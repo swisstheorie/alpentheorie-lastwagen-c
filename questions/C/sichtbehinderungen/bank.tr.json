@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "C-SBH-001",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Direkte Sicht und Verdeckung",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Yerdeki üç noktadan hangisi ön camdan doğrudan görülebilir?",
+    "options": [
+      "I noktası",
+      "III noktası",
+      "II noktası"
+    ],
+    "correct_index": 1,
+    "explanation": "III, alt görüş çizgisinin yerle kesiştiği noktanın ötesindedir.",
+    "option_explanations": [
+      "I, aracın hemen önünde görüş çizgisinin altında kalır.",
+      "III, alt görüş çizgisinin yerle kesiştiği noktanın ötesindedir.",
+      "II de görüş çizgisinin altında kalır."
+    ],
+    "image_id": "c-sbh-001",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Direkte Sicht und Verdeckung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-002",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Spiegelfelder und Einstellung",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Şimdi I noktasında bir çocuk duruyor. Çocuğun başı çizimdeki çizginin altında kalıyor. Hareket etmeden önce hangi görüş kontrolünü yapmalısınız?",
+    "options": [
+      "Kabinin önündeki alanı kontrol etmek için ön aynayı kullanmak.",
+      "Sol ana aynayı arkadan gelen trafiğe çevirmek.",
+      "Ön camdan yolun daha ilerisini gözden geçirmek."
+    ],
+    "correct_index": 0,
+    "explanation": "Ön ayna, aracın yüksek ön kısmının gizlediği yakın alanı gösterir. Bu alan boşsa hareket edin.",
+    "option_explanations": [
+      "Ön ayna, aracın yüksek ön kısmının gizlediği yakın alanı gösterir. Bu alan boşsa hareket edin.",
+      "Sol ana ayna daha çok aracın sol arka tarafındaki trafiği gösterir.",
+      "İleriye bakmak aracın hemen önündeki durumu açıklığa kavuşturmaz."
+    ],
+    "image_id": "c-sbh-001",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA31",
+      "SBH-SPIEGEL",
+      "SBH-VRV17"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Spiegelfelder und Einstellung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-003",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Direkte Sicht und Verdeckung",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Görseldeki göz konumundan bakıldığında, çizimdeki kabin direği hangi işareti tamamen gizler?",
+    "options": [
+      "II işaretini",
+      "I işaretini",
+      "III işaretini"
+    ],
+    "correct_index": 0,
+    "explanation": "Gözden II işaretine uzanan çizgi direğin içinden geçer.",
+    "option_explanations": [
+      "Gözden II işaretine uzanan çizgi direğin içinden geçer.",
+      "I işaretine giden görüş çizgisi direğin solundan geçer.",
+      "III işaretine giden görüş çizgisi direğin sağından geçer."
+    ],
+    "image_id": "c-sbh-002",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Direkte Sicht und Verdeckung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-004",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Direkte Sicht und Verdeckung",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Kamyon duruyor. Direğin gizlediği alanı doğrudan nasıl kontrol edebilirsiniz?",
+    "options": [
+      "Başımı yana kaydırıp direğin yanından bakarım.",
+      "Gözlerimi aynı noktaya dikip daha uzun süre bakarım.",
+      "Gözlerimi aynı konumda tutup sırayla direğin iki kenarına bakarım."
+    ],
+    "correct_index": 0,
+    "explanation": "Gözün yerini değiştirmek görüş çizgisinin yönünü değiştirir.",
+    "option_explanations": [
+      "Gözün yerini değiştirmek görüş çizgisinin yönünü değiştirir.",
+      "Daha uzun süre bakmak direği saydam yapmaz.",
+      "Aynı konumdan bakış yönünü değiştirmek, gizlenen alanı göstermez."
+    ],
+    "image_id": "c-sbh-002",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Direkte Sicht und Verdeckung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-005",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Spiegelfelder und Einstellung",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "II işaretindeki zemin şeridini kontrol etmek istiyorsunuz. Yakındaki bu alan için hangi ayna özellikle uygundur?",
+    "options": [
+      "Sağ yakın görüş aynası",
+      "Sol ana ayna",
+      "Ön ayna"
+    ],
+    "correct_index": 0,
+    "explanation": "II, yolcu kapısının hemen yanında, yakın görüş aynasının gösterdiği alandadır.",
+    "option_explanations": [
+      "II, yolcu kapısının hemen yanında, yakın görüş aynasının gösterdiği alandadır.",
+      "Sol ana ayna aracın öbür tarafını gösterir.",
+      "Ön ayna öncelikle kabinin hemen önündeki alanı görmek içindir."
+    ],
+    "image_id": "c-sbh-003",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA31",
+      "SBH-SPIEGEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Spiegelfelder und Einstellung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-006",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Spiegelfelder und Einstellung",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "III işaretinin bulunduğu tarafta arkadan bir otomobil yaklaşıyor. Aracın bu yanı boyunca trafiği izlemek için önce hangi aynayı kullanırsınız?",
+    "options": [
+      "Sağ geniş açılı aynayı",
+      "Sağ yakın görüş aynasını",
+      "Sol ana aynayı"
+    ],
+    "correct_index": 2,
+    "explanation": "III, kabinin arkasında sürücü tarafındadır. Sol ana ayna bu taraftaki trafiği gösterir.",
+    "option_explanations": [
+      "Sağ geniş açılı ayna, aracın karşı tarafındaki yan arka alanı gösterir.",
+      "Sağ yakın görüş aynası, yolcu kapısının hemen yanındaki alanı görmek içindir.",
+      "III, kabinin arkasında sürücü tarafındadır. Sol ana ayna bu taraftaki trafiği gösterir."
+    ],
+    "image_id": "c-sbh-003",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA31",
+      "SBH-SPIEGEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Spiegelfelder und Einstellung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-007",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Spiegelfelder und Einstellung",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Bu ölçümde hangi test nesnesi sağdaki iki aynada da görünür?",
+    "options": [
+      "I numaralı test nesnesi",
+      "II numaralı test nesnesi",
+      "III numaralı test nesnesi"
+    ],
+    "correct_index": 1,
+    "explanation": "II, ölçülen iki görüş alanının kesiştiği bölgededir.",
+    "option_explanations": [
+      "I yalnızca ana aynanın görüş alanındadır.",
+      "II, ölçülen iki görüş alanının kesiştiği bölgededir.",
+      "III yalnızca geniş açılı aynanın görüş alanındadır."
+    ],
+    "image_id": "c-sbh-004",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA31",
+      "SBH-SPIEGEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Spiegelfelder und Einstellung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-008",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Spiegelfelder und Einstellung",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Bir bisiklet II’den III’e ilerliyor. Ölçülen görüş alanlarına göre ne olması beklenir?",
+    "options": [
+      "Ana aynanın görüntüsünden çıktıktan sonra geniş açılı aynada görünmeye devam eder.",
+      "Kamyonu geçene kadar her iki aynada da görünür.",
+      "Aynı anda iki aynanın da görüntüsünden çıkar."
+    ],
+    "correct_index": 0,
+    "explanation": "Bisikletin izlediği yol, burada yalnızca geniş açılı aynanın gösterdiği bölgede sona erer.",
+    "option_explanations": [
+      "Bisikletin izlediği yol, burada yalnızca geniş açılı aynanın gösterdiği bölgede sona erer.",
+      "İki görüş alanının kesişimi III’e ulaşmadan biter.",
+      "Geniş açılı ayna çizimde gösterilen yolun tamamını kapsar."
+    ],
+    "image_id": "c-sbh-004",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA31",
+      "SBH-SPIEGEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Spiegelfelder und Einstellung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-009",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Spiegelfelder und Einstellung",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Ana aynanın iki ayarından hangisi, aracın kenarı görünür kalırken trafiğe görüntüde daha fazla yer ayırır?",
+    "options": [
+      "II. ayar",
+      "I. ayar",
+      "İkisi de görüntüde trafiğe eşit yer ayırır."
+    ],
+    "correct_index": 0,
+    "explanation": "II. ayarda kendi aracınızın yanı ince bir referans olarak görünürken çevrenin daha büyük bir bölümü görüntüye girer.",
+    "option_explanations": [
+      "II. ayarda kendi aracınızın yanı ince bir referans olarak görünürken çevrenin daha büyük bir bölümü görüntüye girer.",
+      "I. ayarda aracın yanı görüntünün büyük bir bölümünü kaplar.",
+      "Görünen çevrenin görüntüdeki payı belirgin biçimde farklıdır."
+    ],
+    "image_id": "c-sbh-005",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA31",
+      "SBH-SPIEGEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Spiegelfelder und Einstellung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-010",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Spiegelfelder und Einstellung",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Sürücü değişiminden sonra yeni sürücü koltuğundan baktığında II yerine I numaralı görüntüyü görüyor. Sürüş konumunu ve aynaları hangi sırayla ayarlamalıdır?",
+    "options": [
+      "Önce kapı basamağından aynaları, ardından koltuğu ayarlamalıdır.",
+      "Koltuk, önceki sürücünün ayna ayarına uyana kadar kaydırılmalıdır.",
+      "Önce sürüş konumunu almalı, sonra aynaları bu konumdan ayarlamalıdır."
+    ],
+    "correct_index": 2,
+    "explanation": "Ayna kontrolünde esas alınan nokta, uygun sürüş konumundaki göz hizasıdır.",
+    "option_explanations": [
+      "Kapı basamağındayken gözün konumu farklıdır.",
+      "Koltuk kumandaların rahat kullanılabileceği konuma getirilmelidir. Aynalar bu konuma göre ayarlanır.",
+      "Ayna kontrolünde esas alınan nokta, uygun sürüş konumundaki göz hizasıdır."
+    ],
+    "image_id": "c-sbh-005",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA31",
+      "SBH-SPIEGEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Spiegelfelder und Einstellung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-011",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Weitwinkel und Bildmassstab",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "İki görüntü aynı anda aynı duran otomobili gösteriyor. Otomobil sağdaki görüntüde neden daha küçük görünüyor?",
+    "options": [
+      "Sağdaki görüntü çekildiğinde otomobile olan mesafe artmıştır.",
+      "Sağdaki görüntü otomobil genişliğinin yalnızca bir kısmını gösterir.",
+      "Sağdaki görüntüde aynı görüntü genişliğine daha geniş bir alan sığdırılmıştır."
+    ],
+    "correct_index": 2,
+    "explanation": "Daha geniş görüş alanında aynı otomobil daha küçük görünür.",
+    "option_explanations": [
+      "Burada çekim noktası ve çekim anı aynıdır.",
+      "Otomobilin tam genişliği her iki görüntüde de görülür.",
+      "Daha geniş görüş alanında aynı otomobil daha küçük görünür."
+    ],
+    "image_id": "c-sbh-006",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33",
+      "SBH-OPTIK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Weitwinkel und Bildmassstab"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-012",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Weitwinkel und Bildmassstab",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Sağdaki görüntünün daha küçük olmasından, şerit değiştirmek için gereken boşluk hakkında ne anlaşılabilir?",
+    "options": [
+      "Görüntüdeki boyut tek başına boşluğu değerlendirmeye yetmez.",
+      "Otomobil, görüntü genişliğinin üçte birinden dar göründüğünde boşluk yeterlidir.",
+      "Sağdaki boşluk, soldaki görüntüdekinin iki katıdır."
+    ],
+    "correct_index": 0,
+    "explanation": "Görüntünün ölçeği görüş alanına bağlıdır. Trafiğin seyri ve yaklaşması da değerlendirilmelidir.",
+    "option_explanations": [
+      "Görüntünün ölçeği görüş alanına bağlıdır. Trafiğin seyri ve yaklaşması da değerlendirilmelidir.",
+      "Görüntü genişliğinin belirli bir oranı güvenli mesafeyi güvenilir biçimde göstermez.",
+      "İki görüntü aynı trafik durumunu gösterir."
+    ],
+    "image_id": "c-sbh-006",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33",
+      "SBH-OPTIK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Weitwinkel und Bildmassstab"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-013",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Beobachtung während des Manövers",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Kamyon sağa dönmeden önce bekliyor. İki an arasında gerçekleşen hangi değişiklik, sağ tarafı yeniden kontrol etmenizi gerektirir?",
+    "options": [
+      "Bisiklet kamyonun arka ucunun gerisine düşmüştür.",
+      "Bisiklet kabinin yanına kadar ilerlemiştir.",
+      "Kamyon bisikleti sollamıştır."
+    ],
+    "correct_index": 1,
+    "explanation": "Bisikletli artık kabinin yanında ve dönüş sırasında tehlikeye girebilir.",
+    "option_explanations": [
+      "İkinci konum daha ileridedir.",
+      "Bisikletli artık kabinin yanında ve dönüş sırasında tehlikeye girebilir.",
+      "Kamyon iki görüntü arasında hareket etmemiştir."
+    ],
+    "image_id": "c-sbh-007",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33",
+      "SBH-BERN",
+      "SBH-BFU"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Beobachtung während des Manövers"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-014",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Beobachtung während des Manövers",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "İkinci görüntüden kısa süre sonra, sağa dönmeden önce bisikleti hiçbir aynada göremiyorsunuz. Ne yaparsınız?",
+    "options": [
+      "Sağ ana aynada kimseyi görmediğim anda dönüşe başlarım.",
+      "Bisiklet bir sonraki aynada görünene kadar kamyonu yavaşça hareket ettiririm.",
+      "Bisikletin yeri kesinleşip dönüş yolu boş olana kadar beklerim."
+    ],
+    "correct_index": 2,
+    "explanation": "Son olarak kabinin yanında görülen bisiklet hâlâ tehlike bölgesinde olabilir.",
+    "option_explanations": [
+      "Ayna görüntüsünde kimsenin olmaması, yolun boş olduğunu doğrulamaz.",
+      "Aracın harekete geçmesi bile bisikletliyi tehlikeye atabilir.",
+      "Son olarak kabinin yanında görülen bisiklet hâlâ tehlike bölgesinde olabilir."
+    ],
+    "image_id": "c-sbh-007",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33",
+      "SBH-BERN",
+      "SBH-BFU"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Beobachtung während des Manövers"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-015",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Eingeschränkte Hecksicht",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Düz geri giderken yönlendirme yapan kişi nerede durmalıdır? Kişi görünür olmalı ve aracın izleyeceği güzergâhın dışında kalmalıdır.",
+    "options": [
+      "II konumu",
+      "I konumu",
+      "III konumu"
+    ],
+    "correct_index": 1,
+    "explanation": "I, geri gidiş yolunun yanında, güzergâhın dışında ve sol aynadan görülebilecek bir noktadadır.",
+    "option_explanations": [
+      "II doğrudan geri gidiş yolunun üzerindedir.",
+      "I, geri gidiş yolunun yanında, güzergâhın dışında ve sol aynadan görülebilecek bir noktadadır.",
+      "III’te duran kişiyi duvar nedeniyle sürücü göremez."
+    ],
+    "image_id": "c-sbh-008",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33",
+      "SBH-BG-RANG",
+      "SBH-VRV17",
+      "SBH-SUVA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Eingeschränkte Hecksicht"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-016",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Eingeschränkte Hecksicht",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Geri giderken yardımcı kişi I noktasından duvarın arkasındaki III noktasına geçiyor. Son işareti «devam et» idi. Nasıl tepki verirsiniz?",
+    "options": [
+      "Son «devam et» işareti hâlâ geçerli olduğu için bir sonraki işarete kadar ilerlerim.",
+      "Hemen dururum ve devam etmeden önce yardımcıyı yeniden görebildiğimden emin olurum.",
+      "Bir ses duymadığım sürece yürüme hızında geri giderim."
+    ],
+    "correct_index": 1,
+    "explanation": "Görsel temas yoksa sürücü yeni işaretleri veya tehlikeleri güvenilir biçimde fark edemez.",
+    "option_explanations": [
+      "Son işaretten sonra durum değişmiş olabilir.",
+      "Görsel temas yoksa sürücü yeni işaretleri veya tehlikeleri güvenilir biçimde fark edemez.",
+      "Ses gelmemesi geri gidiş yolunun boş olduğunu doğrulamaz."
+    ],
+    "image_id": "c-sbh-008",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33",
+      "SBH-BG-RANG",
+      "SBH-VRV17",
+      "SBH-SUVA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Eingeschränkte Hecksicht"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-017",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Beobachtung während des Manövers",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Sağa dönüşte sağ arka tekerlek içteki izi takip eder. Bu tekerlek izi hangi işaretin üzerinden geçer?",
+    "options": [
+      "II işaretinin",
+      "I işaretinin",
+      "III işaretinin"
+    ],
+    "correct_index": 0,
+    "explanation": "II, çizimde arka tekerleğin izleyeceği yol üzerindedir.",
+    "option_explanations": [
+      "II, çizimde arka tekerleğin izleyeceği yol üzerindedir.",
+      "I, ön tekerleğin dıştaki izi üzerindedir.",
+      "III, çizimdeki iki tekerlek izinin de dışındadır."
+    ],
+    "image_id": "c-sbh-009",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33",
+      "SBH-BERN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Beobachtung während des Manövers"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-018",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Beobachtung während des Manövers",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Sağ ön tekerlek II’yi çoktan geçti. Neden sağ taraftaki alanı izlemeye devam etmelisiniz?",
+    "options": [
+      "Dönüş başlayınca arka tekerlek, ön tekerlekle aynı izi takip eder.",
+      "Kabinin ön kısmı engeli geçer geçmez kontrol sonlandırılabilir.",
+      "Sağ arka tekerlek, daha içeride kalan bölgeye ancak dönüş ilerledikçe ulaşır."
+    ],
+    "correct_index": 2,
+    "explanation": "Daha dar olan arka tekerlek izi, aracın ön kısmının çoktan geçtiği bir noktadan geçebilir.",
+    "option_explanations": [
+      "Dönüşte arka ve ön tekerleklerin izleri çakışmaz.",
+      "Ön kısmın yolu boş olsa da aracın arka kısmının güvenle geçeceği anlaşılmaz.",
+      "Daha dar olan arka tekerlek izi, aracın ön kısmının çoktan geçtiği bir noktadan geçebilir."
+    ],
+    "image_id": "c-sbh-009",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33",
+      "SBH-BERN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Beobachtung während des Manövers"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-019",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Kamerabild und Sichtgrenzen",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Geri görüş kamerası taralı alanı gösteriyor. Aracın arkasındaki hangi test nesnesi kameranın görüş alanının yanında, görüntü dışında kalır?",
+    "options": [
+      "II numaralı test nesnesi",
+      "III numaralı test nesnesi",
+      "I numaralı test nesnesi"
+    ],
+    "correct_index": 2,
+    "explanation": "I, kameranın kapsadığı alanın sınırının dışında kalır.",
+    "option_explanations": [
+      "II kamera görüntüsünün kapsadığı alandadır.",
+      "III de çizimdeki görüş alanındadır.",
+      "I, kameranın kapsadığı alanın sınırının dışında kalır."
+    ],
+    "image_id": "c-sbh-010",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA31",
+      "SBH-BG-RANG",
+      "SBH-OPTIK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Kamerabild und Sichtgrenzen"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-020",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Eingeschränkte Hecksicht",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Üstyapı arkaya doğrudan bakmanızı engelliyor. I noktasının bulunduğu bölgeden insanlar geri gidiş yoluna çıkabilir. Bu durumda ne yapmalısınız?",
+    "options": [
+      "Kamera görüntüsünde aracın arkasında kimse görünmediği anda tek başıma geri gitmeliyim.",
+      "Tehlike olasılığı ortadan kaldırılamadığı için bir yardımcıdan destek almalıyım.",
+      "Önce sesli uyarı verip tek başıma geri gitmeliyim."
+    ],
+    "correct_index": 1,
+    "explanation": "Arka görüş kısıtlıysa ve tehlike ihtimali tamamen ortadan kaldırılamıyorsa geri gitmek için bir yardımcı gerekir.",
+    "option_explanations": [
+      "Ekran I yönünden yaklaşabilecek kişileri tam olarak göstermez.",
+      "Arka görüş kısıtlıysa ve tehlike ihtimali tamamen ortadan kaldırılamıyorsa geri gitmek için bir yardımcı gerekir.",
+      "Sesli uyarı, tehlike bölgesinde kimsenin bulunmadığını göstermez."
+    ],
+    "image_id": "c-sbh-010",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33",
+      "SBH-BG-RANG",
+      "SBH-VRV17"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Eingeschränkte Hecksicht"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-021",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Spiegelfelder und Einstellung",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Ayna ayar alanında ön ayna iki hedef işaretini de göstermelidir. Hangi görüntü bu kontrol ölçütünü karşılar?",
+    "options": [
+      "I. görüntü",
+      "II. görüntü",
+      "III. görüntü"
+    ],
+    "correct_index": 2,
+    "explanation": "III. görüntüde daire ve üçgenin tamamı görünür.",
+    "option_explanations": [
+      "I. görüntüde üçgen görünmez.",
+      "II. görüntüde daire görünmez.",
+      "III. görüntüde daire ve üçgenin tamamı görünür."
+    ],
+    "image_id": "c-sbh-011",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA31",
+      "SBH-SPIEGEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Spiegelfelder und Einstellung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-022",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Spiegelfelder und Einstellung",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Ayna koluna çarpıldıktan sonra koltuk aynı konumdayken yalnızca II. görüntüyü görüyorsunuz. Yola çıkmadan önce ne yaparsınız?",
+    "options": [
+      "Yalnızca ikinci işaret görüntüye girene kadar koltuğu yükseltirim.",
+      "Görünen işaret netse aynanın ayarına dokunmam.",
+      "Aynanın sıkıca yerinde durduğunu kontrol eder, ayarını yapar ve görüş alanını yeniden denetlerim."
+    ],
+    "correct_index": 2,
+    "explanation": "Çarpmanın etkisiyle aynanın ayarı bozulmuş veya ayna gevşemiş olabilir. Hedef işaretler görüş alanını denetlemek için kullanılır.",
+    "option_explanations": [
+      "Koltuk yüksekliğini değiştirmek aynadaki olası gevşemeyi gidermez.",
+      "Kısmi görüntünün net olması, görüş alanındaki eksikliği ortadan kaldırmaz.",
+      "Çarpmanın etkisiyle aynanın ayarı bozulmuş veya ayna gevşemiş olabilir. Hedef işaretler görüş alanını denetlemek için kullanılır."
+    ],
+    "image_id": "c-sbh-011",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA31",
+      "SBH-SPIEGEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Spiegelfelder und Einstellung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-023",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Direkte Sicht und Verdeckung",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Farklı yükseklikte iki test nesnesi kabine eşit uzaklıkta duruyor. Ön camdan hangisi en azından kısmen görülebilir?",
+    "options": [
+      "Yalnızca alçak test nesnesi",
+      "İki test nesnesinin de tamamı görünür.",
+      "Yalnızca yüksek test nesnesi"
+    ],
+    "correct_index": 2,
+    "explanation": "Yalnızca yüksek test nesnesinin tepesi, alt görüş çizgisinin üzerinde kalır.",
+    "option_explanations": [
+      "Alçak test nesnesinin tamamı görüş çizgisinin altında kalır.",
+      "Yüksek test nesnesinin de alt kısmı gizlidir.",
+      "Yalnızca yüksek test nesnesinin tepesi, alt görüş çizgisinin üzerinde kalır."
+    ],
+    "image_id": "c-sbh-012",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Direkte Sicht und Verdeckung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-024",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Direkte Sicht und Verdeckung",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Bir kişinin başını görseldeki görüş sınırının üzerinde görüyorsunuz. Ayaklarının hemen önündeki zemin hakkında ne biliyorsunuz?",
+    "options": [
+      "Zemin aynı oturma konumundan hâlâ görünmeyebilir.",
+      "Baş ve ayaklar eşit uzaklıkta olduğundan zemin mutlaka görünür.",
+      "Kişi başını kaldırıp kabine baktığında zemin görünür."
+    ],
+    "correct_index": 0,
+    "explanation": "Burada görüş, bakılan noktanın yüksekliğine de bağlıdır.",
+    "option_explanations": [
+      "Burada görüş, bakılan noktanın yüksekliğine de bağlıdır.",
+      "Uzaklık aynı olsa da baş ve zemin görüş çizgisinin farklı taraflarında kalabilir.",
+      "Kişinin nereye baktığı sürücünün görüş çizgisini değiştirmez."
+    ],
+    "image_id": "c-sbh-012",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Direkte Sicht und Verdeckung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-025",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Direkte Sicht und Verdeckung",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Kapalı kasalı bir kamyona geçiyorsunuz. Koltuk yüksekliği, daha önce kullandığınız açık yük platformlu araçla aynıdır. Bu durum arkaya doğru görüşü nasıl etkiler?",
+    "options": [
+      "Koltuk yüksekliği aynıysa doğrudan arka görüş değişmez.",
+      "Yeni araçta gerçekten hangi alanların görülebildiğini kontrol etmem gerekir.",
+      "Yan aynalar kasanın orta hattının arkasındaki alanın tamamını gösterir."
+    ],
+    "correct_index": 1,
+    "explanation": "Kapalı üstyapı görüş çizgilerini kesebilir. Manevra yapmadan önce hangi alanların gerçekten görülebildiği belirlenmelidir.",
+    "option_explanations": [
+      "Göz yüksekliği tek başına görüşü belirlemez. Üstyapı arkaya doğru görüşü kapatabilir.",
+      "Kapalı üstyapı görüş çizgilerini kesebilir. Manevra yapmadan önce hangi alanların gerçekten görülebildiği belirlenmelidir.",
+      "Yan aynalar ağırlıklı olarak yanları gösterir. Arka ucun gerisindeki bütün alanı gösterdikleri sonucuna varılamaz."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Direkte Sicht und Verdeckung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-026",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Spiegelfelder und Einstellung",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Yola çıkmadan önce dış aynalar temiz. Ancak sağ yan cam buğulu olduğu için koltuktan aynalardaki görüntüleri neredeyse seçemiyorsunuz. Görüşü hangi işlem düzeltir?",
+    "options": [
+      "Görüntü daha aydınlık görünene kadar aynaları daha dışa çevirmek.",
+      "Sağ yan camın buğusunu giderip koltuktan aynaların görülüp görülmediğini kontrol etmek.",
+      "Yalnızca dış ayna ısıtmasını açıp yan camı buğulu bırakmak."
+    ],
+    "correct_index": 1,
+    "explanation": "Göz ile ayna arasındaki görüş hattı da açık olmalıdır.",
+    "option_explanations": [
+      "Aynanın yönünü değiştirmek yan camdaki buğuyu gidermez.",
+      "Göz ile ayna arasındaki görüş hattı da açık olmalıdır.",
+      "Önlerindeki cam görüşü engellediği sürece temiz aynalar pek işe yaramaz."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA31",
+      "SBH-SPIEGEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Spiegelfelder und Einstellung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-027",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Kamerabild und Sichtgrenzen",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "İşlev kontrolü sırasında araç duruyor. Bir yardımcı kamera alanında test levhasını hareket ettiriyor, ancak ekrandaki görüntü değişmiyor. Bu görüntüyü nasıl değerlendirirsiniz?",
+    "options": [
+      "Son görüntü net kaldığı sürece kullanılabilir.",
+      "Güncel durumun kontrolü için güvenilir değildir.",
+      "Ekranda arıza uyarısı yoksa güvenilirdir."
+    ],
+    "correct_index": 1,
+    "explanation": "Gerçek hareketle yapılan karşılaştırma, görüntünün güvenilir biçimde güncellenmediğini gösterir.",
+    "option_explanations": [
+      "Net ama donmuş bir görüntü önceki durumu gösteriyor olabilir.",
+      "Gerçek hareketle yapılan karşılaştırma, görüntünün güvenilir biçimde güncellenmediğini gösterir.",
+      "Hata uyarısı olmasa da gözlenen fark önemlidir."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA31",
+      "SBH-BG-RANG",
+      "SBH-OPTIK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Kamerabild und Sichtgrenzen"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-028",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Beobachtung während des Manövers",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Sola şerit değiştirirken sol ana aynada yol boş görünüyor. Daha önce sol arkanızda giden motosiklet artık bu aynada görünmüyor. Hangi kontrolü henüz yapmadınız?",
+    "options": [
+      "Motosikletin sağ ana aynada görünüp görünmediğine bakmak.",
+      "Şerit değiştirmeden önce mevcut görüş alanlarını kullanarak kabinin sol yanındaki durumu netleştirmek.",
+      "Sol sinyali daha uzun süre açık tutup ardından şerit değiştirmek."
+    ],
+    "correct_index": 1,
+    "explanation": "Motosiklet arka bölgeden kabinin yanına gelmiş olabilir.",
+    "option_explanations": [
+      "Sağ ana ayna, soldaki komşu şeridi göstermez.",
+      "Motosiklet arka bölgeden kabinin yanına gelmiş olabilir.",
+      "Sinyal manevrayı bildirir, şeridin boş olduğunu doğrulamaz."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33",
+      "SBH-BERN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Beobachtung während des Manövers"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-029",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Eingeschränkte Hecksicht",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Teslimat yerinden bir dönüş güzergâhıyla ileri çıkabilir veya arka görüşünüz kısıtlıyken geldiğiniz yoldan geri gidebilirsiniz. Her iki yol da açık ve kullanılmasına izin veriliyor. Hangi plan görüş kısıtından kaynaklanan riski azaltır?",
+    "options": [
+      "Geri çıkıp geri vites ikaz sesini açık bırakmak.",
+      "Daha kısa geri dönüş güzergâhını seçip sırayla iki yan aynayı izlemek.",
+      "Dönüş güzergâhını kullanarak ileri çıkmak."
+    ],
+    "correct_index": 2,
+    "explanation": "Dönüş güzergâhı, arka kısmın zor görüldüğü manevrayı yapmayı gerektirmez.",
+    "option_explanations": [
+      "İkaz sesi, görünmeyen alanı görünür hâle getirmez.",
+      "İki yan ayna kullanılsa da üstyapının hemen arkasında görünmeyen bir alan kalabilir.",
+      "Dönüş güzergâhı, arka kısmın zor görüldüğü manevrayı yapmayı gerektirmez."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33",
+      "SBH-BG-RANG",
+      "SBH-VRV17"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Eingeschränkte Hecksicht"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-SBH-030",
+    "category": "C",
+    "locale": "tr",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Beobachtung während des Manövers",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Dönüş destek sistemi uyarı vermiyor. Ancak kabinin hemen sağında scooter süren bir çocuk görüyorsunuz. Sağa dönme kararını neye dayandırırsınız?",
+    "options": [
+      "Gözlemlediğim duruma ve dönüş yolunun açık olduğunu doğrulamama.",
+      "Sinyal açıkken uyarı gelmemesine.",
+      "Harekete geçtiğimde sistemin frene müdahale etmemesine."
+    ],
+    "correct_index": 0,
+    "explanation": "Kendi gözleminiz olası bir tehlikeyi gösteriyor. Durum netleşip yol boşalmadan dönmeyin.",
+    "option_explanations": [
+      "Kendi gözleminiz olası bir tehlikeyi gösteriyor. Durum netleşip yol boşalmadan dönmeyin.",
+      "Uyarı gelmemesi, sağ tarafın boş olduğunu garanti etmez.",
+      "Sistemin olası bir müdahalesi, harekete geçmeden önce vermeniz gereken kararın yerine geçmez."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA33",
+      "SBH-BERN",
+      "SBH-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sichtkontrolle",
+      "Beobachtung während des Manövers"
+    ],
+    "version": 1
+  }
+]
