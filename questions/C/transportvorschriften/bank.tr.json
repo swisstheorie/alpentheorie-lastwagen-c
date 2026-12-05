@@ -1,0 +1,1053 @@
+[
+  {
+    "id": "C-TRV-001",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Berechnung",
+    "difficulty": "Grundlagen",
+    "question": "Sürücü kabine bindikten sonra, görseldeki kabinde kaç kişi daha yolculuk edebilir?",
+    "options": [
+      "Üç",
+      "Bir",
+      "İki"
+    ],
+    "correct_index": 2,
+    "explanation": "Onaylı üç koltuğun birinde sürücü oturur. 3 − 1 = 2.",
+    "option_explanations": [
+      "Üç kişinin daha binebilmesi için toplam dört koltuk gerekir.",
+      "Sürücü bindikten sonra iki yolcu koltuğu da boştur.",
+      "Onaylı üç koltuğun birinde sürücü oturur. 3 − 1 = 2."
+    ],
+    "image_id": "c-trv-001",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-002",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Her iki yolcu koltuğu da dolu. Direksiyonu devreden sürücü, seyir hâlindeyken gösterilen yatakta kalabilir mi?",
+    "options": [
+      "Hayır, boş ve onaylı bir yere ihtiyacı var.",
+      "Evet, kabine açılan perde açık kalırsa.",
+      "Evet, dinlenme süresini orada geçiriyorsa."
+    ],
+    "correct_index": 0,
+    "explanation": "Bu yatak açıkça yalnızca araç dururken kullanılmak üzere tasarlanmıştır.",
+    "option_explanations": [
+      "Bu yatak açıkça yalnızca araç dururken kullanılmak üzere tasarlanmıştır.",
+      "Diğer kişileri görebilmek, yatağın onay koşullarını değiştirmez.",
+      "Molanın türü, yatağı onaylı bir yolculuk yerine dönüştürmez."
+    ],
+    "image_id": "c-trv-001",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-003",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Grundlagen",
+    "question": "Bu toplama güzergâhında kayıtlarda belirtilen ayakta yolculuk yerini kim kullanabilir?",
+    "options": [
+      "Yükleme için gerekli olan çalışan.",
+      "Büroya giden çalışan.",
+      "Güzergâhı tanımak isteyen ziyaretçi."
+    ],
+    "correct_index": 0,
+    "explanation": "Yükün elleçlenmesi için yükleme görevlisine ihtiyaç vardır.",
+    "option_explanations": [
+      "Yükün elleçlenmesi için yükleme görevlisine ihtiyaç vardır.",
+      "İşe gidiş, yükle ilgili bir faaliyet değildir.",
+      "Ziyaretçi olarak eşlik etmek, izin verilen görevler arasında değildir."
+    ],
+    "image_id": "c-trv-002",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-004",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Boşaltma yerine gitmek için iki yükleme görevlisi gerekiyor. İki koltukta sürücü ve bir tamirci oturuyor. Hangi çözüm yasaldır?",
+    "options": [
+      "Görevlilerden birini ayrı taşımak, diğerini onaylı ayakta yolculuk yerinde götürmek.",
+      "Tutunabiliyorlarsa iki görevliyi de basamakta götürmek.",
+      "Araç yerleşim yeri sınırları içinde kaldığı sürece ikinci görevliyi yük platformunda götürmek."
+    ],
+    "correct_index": 0,
+    "explanation": "Gerekli yükleme personeli için yalnızca bir onaylı ayakta yolculuk yeri var.",
+    "option_explanations": [
+      "Gerekli yükleme personeli için yalnızca bir onaylı ayakta yolculuk yeri var.",
+      "Buradaki basamak, onaylı ikinci bir yer sağlamaz.",
+      "Bu normal kamyon için yerleşim yeri içinde böyle bir istisna yoktur."
+    ],
+    "image_id": "c-trv-002",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-005",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Dernek, görselde yük platformunda insanların bulunduğu yolculuğu planlıyor. Bu ek yolcu taşımacılığına kim izin verebilir?",
+    "options": [
+      "Kantonun yetkili makamı",
+      "Etkinlik yönetimi",
+      "Mali sorumluluk sigortacısı"
+    ],
+    "correct_index": 0,
+    "explanation": "Kantonun yetkili makamı, şenlik geçidinde ilave yolcu taşımaya izin verebilir ve güvenlik tedbirleri öngörebilir.",
+    "option_explanations": [
+      "Kantonun yetkili makamı, şenlik geçidinde ilave yolcu taşımaya izin verebilir ve güvenlik tedbirleri öngörebilir.",
+      "Geçidi düzenlemek, trafik mevzuatı uyarınca izin verme yetkisi sağlamaz.",
+      "Sigorta teminatı, yetkili makamın kararının yerini tutmaz."
+    ],
+    "image_id": "c-trv-003",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-006",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Planda belirtilen kişi sayısı nedeniyle dernek ayrıca hangi koşulu kontrol etmelidir?",
+    "options": [
+      "Kapalı bir grupta araç sahibinin yazılı onayı yeterlidir.",
+      "Geçit aynı kanton içinde kalıyorsa mali sorumluluk sigortası yeterlidir.",
+      "Araç ruhsatında bu sayıya izin verilmeli ve mali sorumluluk sigortası teminatı yeterli olmalıdır."
+    ],
+    "correct_index": 2,
+    "explanation": "9’dan fazla kişi için 61. maddenin 5. fıkrası, ruhsata ilgili kaydın işlenmesini ve yeterli sigorta teminatını zorunlu kılar.",
+    "option_explanations": [
+      "Araç sahibinin onayı, ne ruhsat kaydının ne de sigorta teminatının yerini tutar.",
+      "Kanton içindeki bir yolculuk için de ilgili ruhsat kaydı gerekir.",
+      "9’dan fazla kişi için 61. maddenin 5. fıkrası, ruhsata ilgili kaydın işlenmesini ve yeterli sigorta teminatını zorunlu kılar."
+    ],
+    "image_id": "c-trv-003",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-007",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Üç konumdan hangisinde, boşaltma boyunca yayalara yeterli geçiş alanı kalır?",
+    "options": [
+      "II. konumda",
+      "I. konumda",
+      "III. konumda"
+    ],
+    "correct_index": 0,
+    "explanation": "II. konumda kesintisiz olarak 1,55 m, yani en az 1,50 m boşluk kalır.",
+    "option_explanations": [
+      "II. konumda kesintisiz olarak 1,55 m, yani en az 1,50 m boşluk kalır.",
+      "I. konumda geçiş için yalnızca 1,40 m kalır.",
+      "III. konumda bırakılan palet geçişi 1,20 m’ye daraltır."
+    ],
+    "image_id": "c-trv-004",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-41"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-008",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "II. konumda boşaltma tamamlandı. Sürücü, bir sonraki görevi kaldırımda beklemek istiyor. Doğru davranış hangisidir?",
+    "options": [
+      "1,55 m boşluk kaldığı sürece orada bekler.",
+      "Oradan ayrılır ve beklemek için uygun, izinli bir yer arar.",
+      "Kabin içinde kaldığı sürece orada bekler."
+    ],
+    "correct_index": 1,
+    "explanation": "Yük elleçleme bittiğinde kaldırımda durmanın gerekçesi ortadan kalkar.",
+    "option_explanations": [
+      "Yalnızca geçişi açık bırakmak, burada park etmeye izin vermez.",
+      "Yük elleçleme bittiğinde kaldırımda durmanın gerekçesi ortadan kalkar.",
+      "Sürücünün araçtan inip inmemesi, beklemenin amacını değiştirmez."
+    ],
+    "image_id": "c-trv-004",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-41"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-009",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Manuel palet taşıyıcıyı her iki güzergâhta da güvenle kullanabiliyorsanız teslimat planında hangi yeri seçersiniz?",
+    "options": [
+      "Girişin hemen önündeki taşıt yolunu",
+      "Arkadan bir araç yaklaşana kadar taşıt yolunu",
+      "Avludaki boş yükleme rampasını"
+    ],
+    "correct_index": 2,
+    "explanation": "Rampa, yükü tamamen trafiğin dışında elleçlemeye imkân verir.",
+    "option_explanations": [
+      "Güzergâhın daha kısa olması, önlenebilir bir engelleme için gerekçe değildir.",
+      "Bir şeridin başlangıçta boş olması da kullanılabilir rampanın yerini tutmaz.",
+      "Rampa, yükü tamamen trafiğin dışında elleçlemeye imkân verir."
+    ],
+    "image_id": "c-trv-005",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-010",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Bugün avlu kapalı. Görseldeki taşıt yolu kenarında yük boşaltmanız gerekiyor. Durma işlemini nasıl düzenlersiniz?",
+    "options": [
+      "Boşalttıktan sonra aynı yerde sevk birimiyle bir sonraki güzergâhı görüşürsünüz.",
+      "Durmadan önce yükü teslime hazırlar, boşaltır boşaltmaz şeridi açarsınız.",
+      "Teslimden sonra satış personelinin raf kontrolünü tamamlamasını beklersiniz."
+    ],
+    "correct_index": 1,
+    "explanation": "Elleçleme yalnızca yolda yapılabiliyorsa, trafiğe engel en aza indirilmeli ve işlem hızla tamamlanmalıdır.",
+    "option_explanations": [
+      "Güzergâhı konuşmak, boşaltmayla ilgisi olmayan bir şekilde trafiğin engellenme süresini uzatır.",
+      "Elleçleme yalnızca yolda yapılabiliyorsa, trafiğe engel en aza indirilmeli ve işlem hızla tamamlanmalıdır.",
+      "İşletmenin kendi raf kontrolü artık teslim işleminin bir parçası değildir."
+    ],
+    "image_id": "c-trv-005",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-011",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "İşaretli noktada yükün elleçlenmesi kaçınılmaz. Görüşü kapalı viraj nedeniyle tehlike var. Bu noktayı nasıl güvenli hâle getirirsiniz?",
+    "options": [
+      "Kamyonun dörtlü ikaz lambalarını yakar, başka önlem almazsınız.",
+      "İlk paleti kamyonun arkasına uyarı olarak bırakırsınız.",
+      "Yaklaşanların zamanında uyarılması için arıza uyarı işaretleri yerleştirir veya uyarı görevlisi bulundurursunuz."
+    ],
+    "correct_index": 2,
+    "explanation": "Tehlikeli ve kaçınılmaz bir yükleme duruşunda VRV, arıza uyarı işaretleri veya uyarı görevlileri kullanılmasını gerektirir.",
+    "option_explanations": [
+      "Viraj görüşü kısıtladığından ikaz lambaları çok geç fark edilebilir.",
+      "Palet bir uyarı aracı değildir ve yeni bir engel oluşturur.",
+      "Tehlikeli ve kaçınılmaz bir yükleme duruşunda VRV, arıza uyarı işaretleri veya uyarı görevlileri kullanılmasını gerektirir."
+    ],
+    "image_id": "c-trv-006",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-012",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Yolcu, planda işaretlenen taraftan inmek istiyor. Kapıyı açmadan önce neye dikkat etmelidir?",
+    "options": [
+      "Bisikletli yolunu değiştirsin diye kapıyı hemen aralamalıdır.",
+      "Arkadan gelen trafiği kontrol etmeli ve bisikletlinin geçmesini beklemelidir.",
+      "Kamyon tamamen durur durmaz kapıyı açmalıdır."
+    ],
+    "correct_index": 1,
+    "explanation": "Bisikletli, kapının açılırken kapladığı alana doğru yaklaşıyor.",
+    "option_explanations": [
+      "Biraz aralanmış kapı bile bisikletliyi tehlikeye sokabilir.",
+      "Bisikletli, kapının açılırken kapladığı alana doğru yaklaşıyor.",
+      "Kamyonun duruyor olması, yanından geçen trafiğin durumunu göstermez."
+    ],
+    "image_id": "c-trv-007",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-013",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Normal mobilya taşıyan üç seferden hangisi, sürüş izni olmadan gece sürüş yasağı başlamadan tamamen bitirilebilir?",
+    "options": [
+      "II. sefer",
+      "I. sefer",
+      "III. sefer"
+    ],
+    "correct_index": 0,
+    "explanation": "II. sefer, yasağın başlamasından beş dakika önce, saat 21.55’te sona erer.",
+    "option_explanations": [
+      "II. sefer, yasağın başlamasından beş dakika önce, saat 21.55’te sona erer.",
+      "I. sefer ancak saat 22.10’da sona erer.",
+      "III. sefer tam gece sürüş yasağı başladığında hareket eder."
+    ],
+    "image_id": "c-trv-008",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-014",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "I. seferin en geç saat 22.00’de varış noktasında olması için sefer en az kaç dakika öne alınmalıdır?",
+    "options": [
+      "5 dakika",
+      "10 dakika",
+      "20 dakika"
+    ],
+    "correct_index": 1,
+    "explanation": "Planlanan bitiş saati 22.10. Saat 22.00’ye yetişmek için 10 dakika kazanmak gerekir.",
+    "option_explanations": [
+      "Beş dakika öne çekilirse varış saati 22.05 olur.",
+      "Planlanan bitiş saati 22.10. Saat 22.00’ye yetişmek için 10 dakika kazanmak gerekir.",
+      "On dakika öne almak zaten yeterlidir."
+    ],
+    "image_id": "c-trv-008",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-015",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Gösterilen hafta sonunun ardından mobilya seferi, özel izin olmadan en erken ne zaman başlayabilir?",
+    "options": [
+      "Pazar günü saat 22.00’de",
+      "Pazartesi günü saat 05.00’te",
+      "Pazartesi günü saat 00.00’da"
+    ],
+    "correct_index": 1,
+    "explanation": "Pazar günü sürüş yasağının ardından gece sürüş yasağı pazartesi saat 05.00’e kadar sürer.",
+    "option_explanations": [
+      "Pazar saat 22.00’de pazar günü sürüş yasağı hâlâ geçerlidir.",
+      "Pazar günü sürüş yasağının ardından gece sürüş yasağı pazartesi saat 05.00’e kadar sürer.",
+      "Gece yarısında sadece pazar günü sürüş yasağı sona erer."
+    ],
+    "image_id": "c-trv-009",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-016",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Pazar günü öğle saatinde kamyon boş. Mobilya seferi için yakındaki bir sonraki depoya götürülmesi gerekiyor. Hangi kural geçerlidir?",
+    "options": [
+      "Yük yoksa depolar arasında hareket etmesine izin verilir.",
+      "Boş bir sefer için sevk biriminin talimatı yeterlidir.",
+      "Olağan boş sefer, pazar günü sürüş yasağı kapsamındadır."
+    ],
+    "correct_index": 2,
+    "explanation": "Burada belirleyici olan, aracın ağır motorlu taşıt olmasıdır. Bu boş sefer bir istisna kapsamındaki taşımayla bağlantılı değildir.",
+    "option_explanations": [
+      "Yük bölümünün boş olması kamyonu yasaktan muaf tutmaz.",
+      "İşletme içinden verilen talimat, istisna izni değildir.",
+      "Burada belirleyici olan, aracın ağır motorlu taşıt olmasıdır. Bu boş sefer bir istisna kapsamındaki taşımayla bağlantılı değildir."
+    ],
+    "image_id": "c-trv-009",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-017",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Gösterilen süt teslimatlarından hangisi, işlem biçimi ve tüketim süresi nedeniyle gıda istisnasına girer?",
+    "options": [
+      "II. teslimat",
+      "III. teslimat",
+      "I. teslimat"
+    ],
+    "correct_index": 2,
+    "explanation": "Pastörize süt, derin dondurulmamış, ultra yüksek sıcaklıkta işlem görmemiş ve sterilize edilmemiştir. Tüketim süresi 30 günden kısadır.",
+    "option_explanations": [
+      "Ultra yüksek sıcaklık işlemi, II. teslimatı kapsam dışına çıkarır.",
+      "35 günlük tüketim süresi fazla uzundur.",
+      "Pastörize süt, derin dondurulmamış, ultra yüksek sıcaklıkta işlem görmemiş ve sterilize edilmemiştir. Tüketim süresi 30 günden kısadır."
+    ],
+    "image_id": "c-trv-010",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-018",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Grundlagen",
+    "question": "Hangi gönderi, basın ürünü olarak pazar günü sürüş izni olmadan ağır kamyonla taşınabilir?",
+    "options": [
+      "I. gönderi",
+      "II. gönderi",
+      "III. gönderi"
+    ],
+    "correct_index": 1,
+    "explanation": "Günlük gazete her gün çıkar ve editoryal yazılar içerir.",
+    "option_explanations": [
+      "Yalnızca reklam içeren bir broşürde editoryal içerik yoktur.",
+      "Günlük gazete her gün çıkar ve editoryal yazılar içerir.",
+      "Aylık dergi bir günlük gazete değildir."
+    ],
+    "image_id": "c-trv-011",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-019",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Gösterilen gazete taşımasında yük hacminin en fazla ne kadarı normal ticari mallarla doldurulabilir?",
+    "options": [
+      "8 m³",
+      "6 m³",
+      "12 m³"
+    ],
+    "correct_index": 0,
+    "explanation": "Aracın yük hacminin dörtte biri 32 ÷ 4 = 8 m³’tür.",
+    "option_explanations": [
+      "Aracın yük hacminin dörtte biri 32 ÷ 4 = 8 m³’tür.",
+      "6 m³, gazetelerin kapladığı hacmin dörtte biridir. Esas alınan değer aracın yük hacmidir.",
+      "12 m³, aracın yük hacminin dörtte biri olan sınırı aşar."
+    ],
+    "image_id": "c-trv-012",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-020",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Görseldeki sefer için gazeteler hazır. Yasak saatlerinde depodan yükleme noktasına boş gidilecek. Ne yapmak gerekir?",
+    "options": [
+      "Gazeteler için geçerli istisna, bu boş seferi de kendiliğinden kapsar.",
+      "Planlanan boş sefer için izin alınmalıdır.",
+      "Yüklü bölüm daha uzun sürerse boş sefer serbesttir."
+    ],
+    "correct_index": 1,
+    "explanation": "Yükleme noktasına ulaşmak 35 dakika sürüyor. Ek izin olmadan en fazla 30 dakika kapsanır.",
+    "option_explanations": [
+      "Yük için geçerli istisna, boş seferi süresiz olarak kapsamaz.",
+      "Yükleme noktasına ulaşmak 35 dakika sürüyor. Ek izin olmadan en fazla 30 dakika kapsanır.",
+      "Belirleyici olan, boş seferin kendi süresidir."
+    ],
+    "image_id": "c-trv-012",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-021",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Grundlagen",
+    "question": "Canlı hayvan taşımacılığı istisnası hangi görev için geçerlidir?",
+    "options": [
+      "I. görev",
+      "III. görev",
+      "II. görev"
+    ],
+    "correct_index": 1,
+    "explanation": "III. görevde canlı koyunlar taşınıyor.",
+    "option_explanations": [
+      "Boş taşıma kafesleri canlı hayvan değildir.",
+      "III. görevde canlı koyunlar taşınıyor.",
+      "Acil ihtiyaç duyulan hayvan yemi de canlı hayvan değildir."
+    ],
+    "image_id": "c-trv-013",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-022",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Gösterilen tiyatro malzemesi taşıması için gece sürüş izni başvurusunda hangi güzergâh esas alınır? Her iki güzergâh da kamyona uygundur.",
+    "options": [
+      "Sürüş süresi daha kısa olan güzergâh",
+      "18 km uzunluğundaki güzergâh",
+      "Otoyol payı daha yüksek olan güzergâh"
+    ],
+    "correct_index": 1,
+    "explanation": "İzin, en kısa güzergâhta yapılacak taşıma için verilir.",
+    "option_explanations": [
+      "24 km’lik güzergâh zaman kazandırır ama daha uzundur.",
+      "İzin, en kısa güzergâhta yapılacak taşıma için verilir.",
+      "Otoyolun güzergâhtaki payı, en kısa mesafeyi belirlemez."
+    ],
+    "image_id": "c-trv-014",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-92"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-023",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Sevk birimi, malzemeyi iki güzergâhtan birini kullanarak öğleden sonra da teslim edebiliyor. Bu durum gece sürüş iznini nasıl etkiler?",
+    "options": [
+      "Önlenebilir gece seferi izin koşulunu karşılamaz.",
+      "Teslim zamanı ne olursa olsun tiyatro malzemesi için izin alma hakkı vardır.",
+      "Otoyolda zaman kazanmak, izin için yeterli gerekçedir."
+    ],
+    "correct_index": 0,
+    "explanation": "Daha erken teslimat yapılabiliyorsa gece seferi gerekli değildir.",
+    "option_explanations": [
+      "Daha erken teslimat yapılabiliyorsa gece seferi gerekli değildir.",
+      "Tiyatro malzemesi için de taşıma acil olmalı ve gece seferinden kaçınılamamalıdır.",
+      "Sürüş süresinin daha kısa olması, gece seferini kaçınılmaz kılmaz."
+    ],
+    "image_id": "c-trv-014",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-92"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-024",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Araç ruhsatındaki kayıt, gösterilen kamyonla kişisel amaçlı hangi sürüşe izin verir?",
+    "options": [
+      "Salı günü saat 23.00’teki sürüşe",
+      "Pazar günü saat 14.00’teki sürüşe",
+      "Her iki sürüşe de"
+    ],
+    "correct_index": 1,
+    "explanation": "Ruhsattaki resmî tarihî araç kaydı, pazar günü sürüş yasağına istisna sağlar.",
+    "option_explanations": [
+      "Tarihî araç istisnası, gece sürüş yasağını kapsamaz.",
+      "Ruhsattaki resmî tarihî araç kaydı, pazar günü sürüş yasağına istisna sağlar.",
+      "Kayıt, önerilen seferlerden sadece pazar günü gündüz yapılacak olanı kapsar."
+    ],
+    "image_id": "c-trv-015",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-025",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Teslimat için kaldırımdan geçmeniz gerekiyor. Bir çocuk kaldırımda ayakla itilen scooter kullanıyor. Nasıl davranırsınız?",
+    "options": [
+      "Çocukla göz teması kurar kurmaz önce ben geçerim.",
+      "Yalnızca scooter’dan inerse çocuğa geçiş hakkı veririm.",
+      "Önce çocuğun geçmesini beklerim."
+    ],
+    "correct_index": 2,
+    "explanation": "Kaldırım kullanılırken, taşıta benzer araçlar üzerindeki kişiler de geçiş önceliğine sahiptir.",
+    "option_explanations": [
+      "Göz teması geçiş önceliğini kamyona vermez.",
+      "Çocuk scooter üzerindeyken de geçiş önceliğine sahiptir.",
+      "Kaldırım kullanılırken, taşıta benzer araçlar üzerindeki kişiler de geçiş önceliğine sahiptir."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-41"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-026",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Bir mobilya taşıma görevlisi, içine girilebilen yük bölümünde yolculuk etmek istiyor. Kapı yalnızca dışarıdan açılabiliyor. Bu, olağan teslimat seferi açısından ne anlama gelir?",
+    "options": [
+      "Görevlinin yanında telsiz varsa yük bölümünde yolculuk edebilir.",
+      "Kabinde anahtarı olan ikinci bir çalışanın bulunması yeterlidir.",
+      "Kapının içeriden açılamaması, orada yolculuk etmesini tek başına engeller."
+    ],
+    "correct_index": 2,
+    "explanation": "Olağan taşımada hiç kimse, içeriden açamadığı bir bölümde yolculuk edemez.",
+    "option_explanations": [
+      "Telsiz bağlantısı, kapıyı içeriden açabilmenin yerini tutmaz.",
+      "Anahtar kabinde olsa da yük bölümündeki kişi kapıyı kendisi açamaz.",
+      "Olağan taşımada hiç kimse, içeriden açamadığı bir bölümde yolculuk edemez."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-027",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Pazar günü bir kamyon, afet boyutundaki bir selde doğrudan yardım amacıyla pompalar götürüyor. Bu sefer için hangi kural geçerlidir?",
+    "options": [
+      "İstisna yalnızca itfaiyeye ait kamyonlar için geçerlidir.",
+      "İstisna ancak müdahaleden sonraki dönüşte geçerlidir.",
+      "Doğrudan yardım seferi istisna kapsamındadır."
+    ],
+    "correct_index": 2,
+    "explanation": "Afetlerde yardım sağlamak için yapılan seferler yasak kapsamı dışındadır.",
+    "option_explanations": [
+      "Afet yardımında aracın itfaiyeye ait olması şart değildir.",
+      "Gidiş seferi, yardım araçlarını doğrudan müdahale yerine götürür.",
+      "Afetlerde yardım sağlamak için yapılan seferler yasak kapsamı dışındadır."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-028",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Konutların önünde izinli bir gece teslimatı yapıyorsunuz. Bir iş arkadaşınız rampada bekliyor. Geldiğinizi ona nasıl haber verirsiniz?",
+    "options": [
+      "Kamyon dururken sessizce telefonla haber veririm.",
+      "Teslimat gece sürüş yasağından muaf olduğu için kısa süreli korna çalarım.",
+      "Dikkatini çekmek için kabin kapısını birkaç kez çarparım."
+    ],
+    "correct_index": 0,
+    "explanation": "İzinli bir gece sürüşünde de önlenebilir gürültüden kaçınılmalıdır.",
+    "option_explanations": [
+      "İzinli bir gece sürüşünde de önlenebilir gürültüden kaçınılmalıdır.",
+      "Geldiğinizi haber vermek için korna çalmak burada önlenebilir bir gürültüdür.",
+      "Kapıyı tekrar tekrar çarpmak, işle ilgili bir neden olmadan gece sessizliğini bozar."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-029",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "26 Aralık cumartesiye denk geliyor. Noel cuma günüydü. Yerel bir kısıtlama yoksa sıradan bir mobilya kamyonu cumartesi saat 10.00’da özel izin olmadan yola çıkabilir mi?",
+    "options": [
+      "Evet, bu takvim düzeninde federal resmî tatil sürüş yasağı 26 Aralık’ta geçerli değildir.",
+      "Hayır, sürüş yasağı açısından 26 Aralık her zaman pazar günü sayılır.",
+      "Evet, ancak sadece aynı belediye sınırları içinde kalırsa."
+    ],
+    "correct_index": 0,
+    "explanation": "Noel cumaya denk geldiğinde 91. maddenin 1. fıkrasına göre ertesi cumartesi yasak günlerinden sayılmaz.",
+    "option_explanations": [
+      "Noel cumaya denk geldiğinde 91. maddenin 1. fıkrasına göre ertesi cumartesi yasak günlerinden sayılmaz.",
+      "VRV, 26 Aralık için açıkça bir takvim istisnası öngörür.",
+      "Belediye sınırının bu takvim kuralıyla ilgisi yoktur."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-030",
+    "category": "C",
+    "locale": "tr",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Bir inşaat şirketi pazar günü iki sefer planlıyor. İlk seferde malzeme doğrudan kamuya açık bir yolun bakımına, ikinci seferde sıradan büro mobilyaları şirketin deposuna götürülecek. Yol bakımı istisnası hangisi için geçerlidir?",
+    "options": [
+      "Görevlendirilmiş inşaat şirketinin her iki seferi için",
+      "Yalnızca kendi deposuna yaptığı sefer için",
+      "Yalnızca bakım noktasına malzeme götüren sefer için"
+    ],
+    "correct_index": 2,
+    "explanation": "İlk seferin amacı doğrudan yol bakımıdır.",
+    "option_explanations": [
+      "İstisna, her bir seferin amacına bağlıdır.",
+      "Şirket içi mobilya taşıması yol bakımına hizmet etmez.",
+      "İlk seferin amacı doğrudan yol bakımıdır."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]

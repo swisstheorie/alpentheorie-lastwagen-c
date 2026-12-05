@@ -1,0 +1,1053 @@
+[
+  {
+    "id": "C-TRV-001",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Berechnung",
+    "difficulty": "Grundlagen",
+    "question": "Dopo che la conducente è salita nella cabina raffigurata, quante altre persone possono viaggiare a bordo?",
+    "options": [
+      "Tre",
+      "Una",
+      "Due"
+    ],
+    "correct_index": 2,
+    "explanation": "Dei tre posti a sedere autorizzati, la conducente ne occupa uno. 3 − 1 = 2.",
+    "option_explanations": [
+      "Per tre persone in più occorrerebbero quattro posti in tutto.",
+      "Una volta salita la conducente, entrambi i posti per i passeggeri sono ancora liberi.",
+      "Dei tre posti a sedere autorizzati, la conducente ne occupa uno. 3 − 1 = 2."
+    ],
+    "image_id": "c-trv-001",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-002",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Entrambi i posti per i passeggeri sono occupati. Un conducente che ha ceduto il volante può rimanere sulla cuccetta raffigurata durante la marcia?",
+    "options": [
+      "No, gli occorre un posto libero autorizzato.",
+      "Sì, se la tenda verso la cabina rimane aperta.",
+      "Sì, se vi si sdraia durante il suo periodo di riposo."
+    ],
+    "correct_index": 0,
+    "explanation": "In questo caso la cuccetta è espressamente riservata all’uso a veicolo fermo.",
+    "option_explanations": [
+      "In questo caso la cuccetta è espressamente riservata all’uso a veicolo fermo.",
+      "Il contatto visivo non cambia l’omologazione della cuccetta.",
+      "Il tipo di pausa non rende la cuccetta un posto autorizzato."
+    ],
+    "image_id": "c-trv-001",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-003",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Grundlagen",
+    "question": "Chi può utilizzare il posto in piedi iscritto nella licenza di circolazione durante questo giro di raccolta?",
+    "options": [
+      "La collaboratrice necessaria per le operazioni di carico.",
+      "La collaboratrice che si reca in ufficio.",
+      "Il visitatore che vuole conoscere il giro di raccolta."
+    ],
+    "correct_index": 0,
+    "explanation": "L’addetta al carico è necessaria per la movimentazione delle merci.",
+    "option_explanations": [
+      "L’addetta al carico è necessaria per la movimentazione delle merci.",
+      "Il tragitto casa-lavoro non è un’attività legata al carico.",
+      "Partecipare come visitatore non rientra nei compiti ammessi."
+    ],
+    "image_id": "c-trv-002",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-004",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Per il tragitto fino al luogo di scarico servono due addetti al carico. Il conducente e un meccanico occupano i due sedili. Quale soluzione è consentita?",
+    "options": [
+      "Trasportare separatamente un addetto e portare l’altro sul posto in piedi autorizzato.",
+      "Portare entrambi gli addetti sul predellino, se possono tenersi.",
+      "Portare il secondo addetto sul pianale, purché l’autocarro resti nell’abitato."
+    ],
+    "correct_index": 0,
+    "explanation": "È disponibile un solo posto in piedi autorizzato per il personale addetto al carico necessario.",
+    "option_explanations": [
+      "È disponibile un solo posto in piedi autorizzato per il personale addetto al carico necessario.",
+      "Il predellino non offre un secondo posto autorizzato.",
+      "Nell’abitato non si applica una simile eccezione a questo normale autocarro."
+    ],
+    "image_id": "c-trv-002",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-005",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "L’associazione prevede il tragitto raffigurato con persone sul pianale di carico. Chi può autorizzare questo ulteriore trasporto di persone?",
+    "options": [
+      "L’autorità cantonale",
+      "La direzione della manifestazione",
+      "L’assicurazione di responsabilità civile"
+    ],
+    "correct_index": 0,
+    "explanation": "Per un corteo festivo l’autorità cantonale può autorizzare ulteriori trasporti di persone e disporre misure di sicurezza.",
+    "option_explanations": [
+      "Per un corteo festivo l’autorità cantonale può autorizzare ulteriori trasporti di persone e disporre misure di sicurezza.",
+      "Organizzare il corteo non conferisce la competenza di rilasciare autorizzazioni in materia di circolazione stradale.",
+      "La copertura assicurativa non sostituisce la decisione dell’autorità."
+    ],
+    "image_id": "c-trv-003",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-006",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Quale ulteriore requisito deve verificare l’associazione in base al numero di persone indicato nel piano?",
+    "options": [
+      "Per un gruppo chiuso basta l’assenso scritto del detentore.",
+      "Se il corteo resta nello stesso Cantone, basta la copertura di responsabilità civile.",
+      "La licenza di circolazione deve ammettere questo numero di persone e la copertura di responsabilità civile deve essere sufficiente."
+    ],
+    "correct_index": 2,
+    "explanation": "Per più di nove persone, l’art. 61 cpv. 5 richiede l’iscrizione corrispondente e una copertura assicurativa sufficiente.",
+    "option_explanations": [
+      "L’assenso del detentore non sostituisce né l’iscrizione né la copertura.",
+      "Anche un tragitto all’interno del Cantone richiede l’iscrizione corrispondente.",
+      "Per più di nove persone, l’art. 61 cpv. 5 richiede l’iscrizione corrispondente e una copertura assicurativa sufficiente."
+    ],
+    "image_id": "c-trv-003",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-007",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "In quale dei tre punti rimane abbastanza spazio libero per i pedoni durante l’intero scarico?",
+    "options": [
+      "Al punto II",
+      "Al punto I",
+      "Al punto III"
+    ],
+    "correct_index": 0,
+    "explanation": "Al punto II restano sempre liberi 1,55 m, quindi almeno 1,50 m.",
+    "option_explanations": [
+      "Al punto II restano sempre liberi 1,55 m, quindi almeno 1,50 m.",
+      "Al punto I il passaggio libero è di soli 1,40 m.",
+      "Al punto III il pallet lasciato sul posto riduce il passaggio a 1,20 m."
+    ],
+    "image_id": "c-trv-004",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-41"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-008",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Al punto II lo scarico è terminato. Il conducente vuole attendere sul marciapiede il prossimo incarico. Come deve comportarsi?",
+    "options": [
+      "Attende sul posto finché restano liberi 1,55 m.",
+      "Si allontana e cerca un posto dove sia consentito attendere.",
+      "Attende sul posto se resta in cabina."
+    ],
+    "correct_index": 1,
+    "explanation": "Terminata la movimentazione delle merci, viene meno il motivo della fermata sul marciapiede.",
+    "option_explanations": [
+      "In questo caso, il solo fatto di lasciare libero il passaggio non consente di parcheggiare.",
+      "Terminata la movimentazione delle merci, viene meno il motivo della fermata sul marciapiede.",
+      "Che il conducente scenda o meno non cambia lo scopo dell’attesa."
+    ],
+    "image_id": "c-trv-004",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-41"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-009",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Quale posizione scegliete sul piano di consegna se potete usare il transpallet manuale in sicurezza lungo entrambi i percorsi?",
+    "options": [
+      "La carreggiata davanti all’ingresso",
+      "La carreggiata, finché non sopraggiunge un veicolo da dietro",
+      "La rampa libera nel cortile"
+    ],
+    "correct_index": 2,
+    "explanation": "La rampa consente di movimentare le merci interamente al di fuori del traffico.",
+    "option_explanations": [
+      "Il percorso più breve non giustifica un intralcio evitabile.",
+      "Anche se inizialmente è libera, la corsia non sostituisce la rampa disponibile.",
+      "La rampa consente di movimentare le merci interamente al di fuori del traffico."
+    ],
+    "image_id": "c-trv-005",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-010",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Oggi il cortile è chiuso. Dovete scaricare al margine della carreggiata raffigurato. Come organizzate la fermata?",
+    "options": [
+      "Terminato lo scarico, discutete sul posto il prossimo giro con l’ufficio di pianificazione.",
+      "Preparate la merce per la consegna prima della fermata e liberate la corsia subito dopo lo scarico.",
+      "Dopo la consegna attendete che il personale di vendita controlli gli scaffali."
+    ],
+    "correct_index": 1,
+    "explanation": "Se si può movimentare la merce solo sulla strada, bisogna ridurre al minimo l’intralcio e concludere rapidamente le operazioni.",
+    "option_explanations": [
+      "Discutere del giro prolunga l’intralcio senza alcun legame con lo scarico.",
+      "Se si può movimentare la merce solo sulla strada, bisogna ridurre al minimo l’intralcio e concludere rapidamente le operazioni.",
+      "Il controllo interno degli scaffali non fa più parte della consegna."
+    ],
+    "image_id": "c-trv-005",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-011",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Nel punto indicato è inevitabile movimentare le merci. La curva a visibilità limitata crea un pericolo. Come mettete in sicurezza il punto?",
+    "options": [
+      "Accendete le luci di emergenza dell’autocarro senza prendere altre misure.",
+      "Lasciate il primo pallet dietro l’autocarro come avvertimento.",
+      "Utilizzate segnali di veicolo fermo o addetti alla segnalazione in modo da avvertire per tempo chi sopraggiunge."
+    ],
+    "correct_index": 2,
+    "explanation": "In caso di fermata di carico pericolosa e inevitabile, l’ONC prescrive segnali di veicolo fermo o addetti alla segnalazione.",
+    "option_explanations": [
+      "Dietro la curva a visibilità limitata le luci lampeggianti potrebbero vedersi troppo tardi.",
+      "Un pallet non è un dispositivo di segnalazione e costituisce un ulteriore ostacolo.",
+      "In caso di fermata di carico pericolosa e inevitabile, l’ONC prescrive segnali di veicolo fermo o addetti alla segnalazione."
+    ],
+    "image_id": "c-trv-006",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-012",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Il passeggero vuole scendere dal lato segnato sulla piantina. A che cosa deve prestare attenzione prima di aprire la portiera?",
+    "options": [
+      "Deve socchiudere subito la portiera perché la ciclista si scosti.",
+      "Deve controllare il traffico che sopraggiunge da dietro e lasciar passare la ciclista.",
+      "Può aprire la portiera non appena l’autocarro è completamente fermo."
+    ],
+    "correct_index": 1,
+    "explanation": "La ciclista si avvicina nella zona di apertura della portiera.",
+    "option_explanations": [
+      "Anche la portiera appena socchiusa può mettere in pericolo la ciclista.",
+      "La ciclista si avvicina nella zona di apertura della portiera.",
+      "Il fatto che l’autocarro sia fermo non dice nulla del traffico al suo fianco."
+    ],
+    "image_id": "c-trv-007",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-013",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Quale dei tre giri con un carico di mobili comuni può concludersi interamente prima dell’inizio del divieto di circolazione notturna, senza autorizzazione a circolare?",
+    "options": [
+      "Giro II",
+      "Giro I",
+      "Giro III"
+    ],
+    "correct_index": 0,
+    "explanation": "Il giro II termina alle 21:55, cinque minuti prima dell’inizio del divieto.",
+    "option_explanations": [
+      "Il giro II termina alle 21:55, cinque minuti prima dell’inizio del divieto.",
+      "Il giro I termina solo alle 22:10.",
+      "Il giro III inizia proprio quando scatta il divieto di circolazione notturna."
+    ],
+    "image_id": "c-trv-008",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-014",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Di quanti minuti bisogna anticipare come minimo il giro I per trovarsi a destinazione entro le 22:00?",
+    "options": [
+      "5 minuti",
+      "10 minuti",
+      "20 minuti"
+    ],
+    "correct_index": 1,
+    "explanation": "L’arrivo è previsto alle 22:10. Per arrivare entro le 22:00 occorre guadagnare dieci minuti.",
+    "option_explanations": [
+      "Anticipando di cinque minuti si arriverebbe alle 22:05.",
+      "L’arrivo è previsto alle 22:10. Per arrivare entro le 22:00 occorre guadagnare dieci minuti.",
+      "È sufficiente anticipare di dieci minuti."
+    ],
+    "image_id": "c-trv-008",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-015",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Dopo il fine settimana raffigurato, quando può partire il trasporto di mobili al più presto senza autorizzazione speciale?",
+    "options": [
+      "Domenica alle 22:00",
+      "Lunedì alle 05:00",
+      "Lunedì alle 00:00"
+    ],
+    "correct_index": 1,
+    "explanation": "Al divieto di circolazione domenicale segue quello notturno, fino alle 05:00 di lunedì.",
+    "option_explanations": [
+      "Alle 22:00 della domenica è ancora in vigore il divieto di circolazione domenicale.",
+      "Al divieto di circolazione domenicale segue quello notturno, fino alle 05:00 di lunedì.",
+      "A mezzanotte termina soltanto il divieto di circolazione domenicale."
+    ],
+    "image_id": "c-trv-009",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-016",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "A mezzogiorno di domenica l’autocarro è vuoto. Va trasferito al deposito successivo per il giro di consegna dei mobili. Quale regola si applica?",
+    "options": [
+      "Senza carico è consentito trasferirlo da un deposito all’altro.",
+      "Per un tragitto a vuoto basta un ordine di marcia dell’ufficio di pianificazione.",
+      "Il normale tragitto a vuoto è soggetto al divieto di circolazione domenicale."
+    ],
+    "correct_index": 2,
+    "explanation": "In questo caso conta che si tratti di un autoveicolo pesante. Il tragitto a vuoto non è collegato a un trasporto esentato.",
+    "option_explanations": [
+      "Il vano di carico vuoto non esenta l’autocarro dal divieto.",
+      "Un incarico aziendale non è un’autorizzazione speciale.",
+      "In questo caso conta che si tratti di un autoveicolo pesante. Il tragitto a vuoto non è collegato a un trasporto esentato."
+    ],
+    "image_id": "c-trv-009",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-017",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Quale delle consegne di latte raffigurate beneficia dell’eccezione per le derrate alimentari, considerati il trattamento e il termine di consumo?",
+    "options": [
+      "Consegna II",
+      "Consegna III",
+      "Consegna I"
+    ],
+    "correct_index": 2,
+    "explanation": "Il latte pastorizzato non è surgelato, trattato a temperatura ultraelevata né sterilizzato. Il termine di consumo è inferiore a 30 giorni.",
+    "option_explanations": [
+      "Il trattamento a temperatura ultraelevata esclude la consegna II.",
+      "Il termine di consumo di 35 giorni è troppo lungo.",
+      "Il latte pastorizzato non è surgelato, trattato a temperatura ultraelevata né sterilizzato. Il termine di consumo è inferiore a 30 giorni."
+    ],
+    "image_id": "c-trv-010",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-018",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Grundlagen",
+    "question": "Quale spedizione può essere trasportata di domenica come prodotto della stampa, con un autocarro pesante e senza autorizzazione a circolare?",
+    "options": [
+      "Spedizione I",
+      "Spedizione II",
+      "Spedizione III"
+    ],
+    "correct_index": 1,
+    "explanation": "Il quotidiano esce tutti i giorni e contiene articoli redazionali.",
+    "option_explanations": [
+      "Un opuscolo puramente pubblicitario non contiene articoli redazionali.",
+      "Il quotidiano esce tutti i giorni e contiene articoli redazionali.",
+      "Una rivista mensile non è un quotidiano."
+    ],
+    "image_id": "c-trv-011",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-019",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Quale volume di carico si può occupare al massimo con merci commerciali ordinarie nel trasporto di giornali raffigurato?",
+    "options": [
+      "8 m³",
+      "6 m³",
+      "12 m³"
+    ],
+    "correct_index": 0,
+    "explanation": "Un quarto del volume di carico del veicolo dà 32 ÷ 4 = 8 m³.",
+    "option_explanations": [
+      "Un quarto del volume di carico del veicolo dà 32 ÷ 4 = 8 m³.",
+      "6 m³ corrispondono a un quarto della quantità di giornali. Il riferimento è il volume del veicolo.",
+      "12 m³ superano il limite di un quarto del volume del veicolo."
+    ],
+    "image_id": "c-trv-012",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-020",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Per il tragitto raffigurato i giornali sono pronti. Il veicolo parte a vuoto dal deposito durante il periodo di divieto. Che cosa occorre?",
+    "options": [
+      "L’eccezione per i giornali copre automaticamente anche questo tragitto a vuoto.",
+      "Occorre ottenere un’autorizzazione per il tragitto a vuoto previsto.",
+      "Il tragitto a vuoto è esente se la tratta con carico dura di più."
+    ],
+    "correct_index": 1,
+    "explanation": "Il tragitto di avvicinamento dura 35 minuti. Senza ulteriore autorizzazione sono coperti al massimo 30 minuti.",
+    "option_explanations": [
+      "L’eccezione per il carico non copre tragitti a vuoto di durata illimitata.",
+      "Il tragitto di avvicinamento dura 35 minuti. Senza ulteriore autorizzazione sono coperti al massimo 30 minuti.",
+      "È determinante la durata del tragitto a vuoto in sé."
+    ],
+    "image_id": "c-trv-012",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-021",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Grundlagen",
+    "question": "A quale incarico si applica l’eccezione per il trasporto di animali vivi?",
+    "options": [
+      "Incarico I",
+      "Incarico III",
+      "Incarico II"
+    ],
+    "correct_index": 1,
+    "explanation": "Nell’incarico III si trasportano pecore vive.",
+    "option_explanations": [
+      "I contenitori da trasporto vuoti non sono animali vivi.",
+      "Nell’incarico III si trasportano pecore vive.",
+      "Nemmeno il mangime urgente è un animale vivo."
+    ],
+    "image_id": "c-trv-013",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-022",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Quale percorso fa stato nella richiesta dell’autorizzazione di circolazione notturna per il trasporto di materiale teatrale raffigurato? Entrambi i percorsi sono adatti all’autocarro.",
+    "options": [
+      "Il percorso con il tempo di percorrenza più breve",
+      "Il percorso di 18 km",
+      "Il percorso con la tratta autostradale maggiore"
+    ],
+    "correct_index": 1,
+    "explanation": "L’autorizzazione è rilasciata per il trasporto lungo il percorso più breve.",
+    "option_explanations": [
+      "Il percorso di 24 km fa risparmiare tempo, ma è più lungo.",
+      "L’autorizzazione è rilasciata per il trasporto lungo il percorso più breve.",
+      "La tratta autostradale non determina quale percorso sia il più breve."
+    ],
+    "image_id": "c-trv-014",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-92"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-023",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "L’ufficio di pianificazione può consegnare il materiale già nel pomeriggio su entrambi i percorsi. Che cosa comporta per l’autorizzazione di circolazione notturna?",
+    "options": [
+      "Il tragitto notturno evitabile non soddisfa il requisito per l’autorizzazione.",
+      "Per il materiale teatrale c’è diritto all’autorizzazione a prescindere dall’orario di consegna.",
+      "Il risparmio di tempo in autostrada basta a motivare l’autorizzazione."
+    ],
+    "correct_index": 0,
+    "explanation": "La possibilità di consegnare prima elimina la necessità del tragitto notturno.",
+    "option_explanations": [
+      "La possibilità di consegnare prima elimina la necessità del tragitto notturno.",
+      "Anche per il materiale teatrale occorrono urgenza e impossibilità di evitare il tragitto.",
+      "Un tempo di percorrenza più breve non rende inevitabile il tragitto notturno."
+    ],
+    "image_id": "c-trv-014",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-92"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-024",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Che cosa consente l’iscrizione nella licenza di circolazione per l’uscita privata con l’autocarro raffigurato?",
+    "options": [
+      "Il tragitto di martedì alle 23:00",
+      "Il tragitto di domenica alle 14:00",
+      "Entrambi i tragitti"
+    ],
+    "correct_index": 1,
+    "explanation": "L’iscrizione ufficiale come veicolo d’epoca dà diritto a un’eccezione al divieto di circolazione domenicale.",
+    "option_explanations": [
+      "L’eccezione per i veicoli d’epoca non si estende al divieto di circolazione notturna.",
+      "L’iscrizione ufficiale come veicolo d’epoca dà diritto a un’eccezione al divieto di circolazione domenicale.",
+      "L’iscrizione copre solo il tragitto diurno proposto per la domenica."
+    ],
+    "image_id": "c-trv-015",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-025",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Per effettuare la consegna dovete attraversare un marciapiede. Un bambino vi circola su un monopattino. Come vi comportate?",
+    "options": [
+      "Passo per primo non appena ho stabilito un contatto visivo con il bambino.",
+      "Do la precedenza al bambino solo se scende dal monopattino.",
+      "Lascio passare prima il bambino."
+    ],
+    "correct_index": 2,
+    "explanation": "Quando si usa il marciapiede, hanno la precedenza anche le persone che si spostano con mezzi simili a veicoli.",
+    "option_explanations": [
+      "Il contatto visivo non attribuisce la precedenza all’autocarro.",
+      "Il bambino conserva la precedenza anche sul monopattino.",
+      "Quando si usa il marciapiede, hanno la precedenza anche le persone che si spostano con mezzi simili a veicoli."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-41"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-026",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Un addetto ai traslochi vuole viaggiare in un vano di carico accessibile. La porta si apre solo dall’esterno. Che conseguenza ha per il normale tragitto di consegna?",
+    "options": [
+      "L’addetto può viaggiare nel vano se porta una ricetrasmittente.",
+      "Basta che in cabina ci sia un secondo collaboratore con la chiave.",
+      "La sola impossibilità di aprire dall’interno vieta di viaggiare nel vano."
+    ],
+    "correct_index": 2,
+    "explanation": "In un trasporto ordinario non si può viaggiare in un vano che non si può aprire dall’interno.",
+    "option_explanations": [
+      "Un collegamento radio non sostituisce la possibilità di aprire dall’interno.",
+      "Anche con una chiave in cabina, chi viaggia nel vano non può aprirlo da sé.",
+      "In un trasporto ordinario non si può viaggiare in un vano che non si può aprire dall’interno."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-027",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Di domenica un autocarro trasporta pompe direttamente sul luogo di un intervento di soccorso per un’inondazione di entità catastrofica. Quale regola si applica al tragitto?",
+    "options": [
+      "L’eccezione si applica solo agli autocarri di proprietà dei pompieri.",
+      "L’eccezione si applica soltanto al ritorno dopo l’intervento.",
+      "L’intervento di soccorso diretto rientra in un’eccezione."
+    ],
+    "correct_index": 2,
+    "explanation": "I tragitti di soccorso in caso di catastrofi sono esentati dal divieto.",
+    "option_explanations": [
+      "Per il soccorso in caso di catastrofi la proprietà dei pompieri non è un requisito.",
+      "Il tragitto di andata porta i mezzi di soccorso direttamente sul luogo dell’intervento.",
+      "I tragitti di soccorso in caso di catastrofi sono esentati dal divieto."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-028",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Durante una consegna notturna autorizzata davanti ad abitazioni, un collega vi aspetta alla rampa. Come lo avvisate?",
+    "options": [
+      "Lo contatto sottovoce per telefono mentre l’autocarro è fermo.",
+      "Do un breve colpo di clacson perché la consegna è esentata dal divieto di circolazione notturna.",
+      "Attiro la sua attenzione sbattendo ripetutamente la portiera della cabina."
+    ],
+    "correct_index": 0,
+    "explanation": "Anche in un tragitto notturno consentito bisogna evitare i rumori evitabili.",
+    "option_explanations": [
+      "Anche in un tragitto notturno consentito bisogna evitare i rumori evitabili.",
+      "In questo caso si può evitare di suonare il clacson per annunciare l’arrivo.",
+      "Sbattere ripetutamente la portiera disturba il riposo notturno senza necessità operativa."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-029",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Il 26 dicembre cade di sabato. Natale era venerdì. Un normale autocarro che trasporta mobili può circolare sabato alle 10:00 senza autorizzazione speciale, se non ci sono limitazioni locali?",
+    "options": [
+      "Sì, con questa combinazione di giorni il divieto di circolazione festivo previsto dal diritto federale non si applica il 26 dicembre.",
+      "No, per il divieto di circolazione il 26 dicembre vale sempre come domenica.",
+      "Sì, ma solo per un tragitto all’interno dello stesso Comune."
+    ],
+    "correct_index": 0,
+    "explanation": "Se Natale cade di venerdì, il sabato successivo non rientra nei giorni di divieto ai sensi dell’art. 91 cpv. 1.",
+    "option_explanations": [
+      "Se Natale cade di venerdì, il sabato successivo non rientra nei giorni di divieto ai sensi dell’art. 91 cpv. 1.",
+      "Per il 26 dicembre l’ONC prevede espressamente un’eccezione legata al calendario.",
+      "Il confine comunale è irrilevante per questa regola di calendario."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-030",
+    "category": "C",
+    "locale": "it-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Un’impresa di costruzioni prevede due tragitti di domenica. Il primo porta materiale direttamente per la manutenzione di una strada pubblica; il secondo porta mobili d’ufficio comuni nel deposito dell’impresa. A quale tragitto si applica l’eccezione per la manutenzione stradale?",
+    "options": [
+      "A entrambi i tragitti dell’impresa incaricata",
+      "Solo al tragitto verso il deposito dell’impresa",
+      "Solo al trasporto del materiale sul luogo della manutenzione"
+    ],
+    "correct_index": 2,
+    "explanation": "Lo scopo del primo tragitto è direttamente la manutenzione stradale.",
+    "option_explanations": [
+      "L’eccezione è legata allo scopo di ogni singolo tragitto.",
+      "Il trasporto interno dei mobili non serve alla manutenzione stradale.",
+      "Lo scopo del primo tragitto è direttamente la manutenzione stradale."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]

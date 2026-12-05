@@ -1,0 +1,1053 @@
+[
+  {
+    "id": "C-TRV-001",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Berechnung",
+    "difficulty": "Grundlagen",
+    "question": "Sa persona të tjerë lejohen të udhëtojnë në kabinën e paraqitur pasi të ketë hipur drejtuesja?",
+    "options": [
+      "Tre",
+      "Një",
+      "Dy"
+    ],
+    "correct_index": 2,
+    "explanation": "Nga tre vendet e autorizuara për ulje, njëri zihet nga drejtuesja. 3 − 1 = 2.",
+    "option_explanations": [
+      "Tre persona të tjerë do të kërkonin gjithsej katër vende.",
+      "Pasi hipën drejtuesja, të dy vendet e pasagjerëve mbeten të lira.",
+      "Nga tre vendet e autorizuara për ulje, njëri zihet nga drejtuesja. 3 − 1 = 2."
+    ],
+    "image_id": "c-trv-001",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-002",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Të dy vendet e pasagjerëve janë zënë. A mund të qëndrojë gjatë udhëtimit në shtratin e paraqitur një drejtues që sapo është zëvendësuar?",
+    "options": [
+      "Jo, i duhet një vend i lirë dhe i autorizuar.",
+      "Po, nëse perdja që e ndan shtratin nga kabina mbetet e hapur.",
+      "Po, nëse shtrihet aty gjatë periudhës së pushimit."
+    ],
+    "correct_index": 0,
+    "explanation": "Në këtë rast shtrati është parashikuar shprehimisht vetëm kur mjeti qëndron në vend.",
+    "option_explanations": [
+      "Në këtë rast shtrati është parashikuar shprehimisht vetëm kur mjeti qëndron në vend.",
+      "Mundësia për t'u parë nuk e ndryshon autorizimin e shtratit.",
+      "Lloji i pushimit nuk e bën shtratin një vend të autorizuar."
+    ],
+    "image_id": "c-trv-001",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-003",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Grundlagen",
+    "question": "Kush mund ta përdorë vendin e shënuar për qëndrim në këmbë gjatë këtij itinerari grumbullimi?",
+    "options": [
+      "Punonjësja që nevojitet për ngarkimin.",
+      "Punonjësja që po shkon në zyrë.",
+      "Vizitori që dëshiron të njihet me itinerarin."
+    ],
+    "correct_index": 0,
+    "explanation": "Punonjësja nevojitet për ngarkim-shkarkimin e mallrave.",
+    "option_explanations": [
+      "Punonjësja nevojitet për ngarkim-shkarkimin e mallrave.",
+      "Udhëtimi për në punë nuk është veprimtari që lidhet me ngarkesën.",
+      "Shoqërimi si vizitor nuk bën pjesë në detyrat e lejuara."
+    ],
+    "image_id": "c-trv-002",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-004",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Për udhëtimin deri te vendi i shkarkimit nevojiten dy punëtorë ngarkim-shkarkimi. Drejtuesi dhe një mekanik zënë të dy ndenjëset. Cila zgjidhje lejohet?",
+    "options": [
+      "Njërin punëtor ta transportoni veçmas dhe tjetrin ta merrni në vendin e autorizuar për qëndrim në këmbë.",
+      "T'i merrni të dy punëtorët në shkallën e jashtme, nëse kanë ku të mbahen.",
+      "Ta merrni punëtorin e dytë në platformën e ngarkesës, për sa kohë mjeti mbetet brenda zonës së banuar."
+    ],
+    "correct_index": 0,
+    "explanation": "Ka vetëm një vend të autorizuar për qëndrim në këmbë, për personelin e nevojshëm të ngarkim-shkarkimit.",
+    "option_explanations": [
+      "Ka vetëm një vend të autorizuar për qëndrim në këmbë, për personelin e nevojshëm të ngarkim-shkarkimit.",
+      "Në këtë rast shkalla e jashtme nuk është vend i dytë i autorizuar.",
+      "Brenda zonës së banuar nuk zbatohet një përjashtim i tillë për këtë kamion të zakonshëm."
+    ],
+    "image_id": "c-trv-002",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-005",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Shoqata planifikon udhëtimin e paraqitur me persona në platformën e ngarkesës. Kush mund ta autorizojë këtë transport shtesë udhëtarësh?",
+    "options": [
+      "Autoriteti kantonal",
+      "Organizatorët e veprimtarisë",
+      "Siguruesi i përgjegjësisë civile"
+    ],
+    "correct_index": 0,
+    "explanation": "Për një paradë festive, autoriteti kantonal mund të autorizojë transport shtesë udhëtarësh dhe të caktojë masa sigurie.",
+    "option_explanations": [
+      "Për një paradë festive, autoriteti kantonal mund të autorizojë transport shtesë udhëtarësh dhe të caktojë masa sigurie.",
+      "Organizimi i paradës nuk i jep organizatorit kompetencë për të dhënë autorizime për qarkullimin rrugor.",
+      "Mbulimi nga sigurimi nuk e zëvendëson vendimin e autoritetit."
+    ],
+    "image_id": "c-trv-003",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-006",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Çfarë kushti shtesë duhet të verifikojë shoqata për shkak të numrit të personave të shënuar në plan?",
+    "options": [
+      "Për një grup të mbyllur mjafton miratimi me shkrim i mbajtësit të mjetit.",
+      "Nëse parada mbetet brenda të njëjtit kanton, mjafton sigurimi i përgjegjësisë civile.",
+      "Leja e qarkullimit duhet ta lejojë këtë numër personash dhe mbulimi nga sigurimi i përgjegjësisë civile duhet të jetë i mjaftueshëm."
+    ],
+    "correct_index": 2,
+    "explanation": "Për më shumë se nëntë persona, neni 61, paragrafi 5, kërkon shënimin përkatës në leje dhe mbulim të mjaftueshëm nga sigurimi.",
+    "option_explanations": [
+      "Miratimi i mbajtësit nuk zëvendëson as shënimin në leje, as mbulimin nga sigurimi.",
+      "Shënimi përkatës nevojitet edhe për një udhëtim brenda kantonit.",
+      "Për më shumë se nëntë persona, neni 61, paragrafi 5, kërkon shënimin përkatës në leje dhe mbulim të mjaftueshëm nga sigurimi."
+    ],
+    "image_id": "c-trv-003",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-007",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Në cilin nga tre vendet mbetet hapësirë e mjaftueshme për këmbësorët gjatë gjithë shkarkimit?",
+    "options": [
+      "Në vendin II",
+      "Në vendin I",
+      "Në vendin III"
+    ],
+    "correct_index": 0,
+    "explanation": "Në vendin II mbeten vazhdimisht 1,55 m të lira, pra të paktën 1,50 m.",
+    "option_explanations": [
+      "Në vendin II mbeten vazhdimisht 1,55 m të lira, pra të paktën 1,50 m.",
+      "Në vendin I kalimi i lirë është vetëm 1,40 m.",
+      "Në vendin III paleta e vendosur aty e ngushton kalimin në 1,20 m."
+    ],
+    "image_id": "c-trv-004",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-41"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-008",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Në vendin II është shkarkuar gjithçka. Drejtuesi dëshiron të presë në trotuar porosinë e radhës. Si duhet të veprojë?",
+    "options": [
+      "Pret aty, për sa kohë mbeten të lira 1,55 m.",
+      "Largohet dhe kërkon një vend ku lejohet të presë.",
+      "Pret aty nëse qëndron në kabinë."
+    ],
+    "correct_index": 1,
+    "explanation": "Me përfundimin e shkarkimit, nuk ka më arsye për të ndaluar në trotuar.",
+    "option_explanations": [
+      "Vetëm lënia e kalimit të lirë nuk e lejon parkimin në këtë rast.",
+      "Me përfundimin e shkarkimit, nuk ka më arsye për të ndaluar në trotuar.",
+      "Qëllimi i pritjes nuk ndryshon edhe nëse drejtuesi nuk zbret nga kabina."
+    ],
+    "image_id": "c-trv-004",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-41"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-009",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Cilin vend zgjidhni në planin e dorëzimit nëse mund ta përdorni në mënyrë të sigurt karrocën manuale për paleta në të dyja rrugët?",
+    "options": [
+      "Pjesën e rrugës menjëherë përpara hyrjes",
+      "Pjesën e rrugës derisa të afrohet nga pas një mjet tjetër",
+      "Rampën e lirë në oborr"
+    ],
+    "correct_index": 2,
+    "explanation": "Rampa mundëson ngarkim-shkarkimin krejtësisht jashtë trafikut.",
+    "option_explanations": [
+      "Rruga më e shkurtër nuk e justifikon pengimin e shmangshëm të trafikut.",
+      "Edhe nëse korsia është fillimisht e lirë, kjo nuk zëvendëson rampën që keni në dispozicion.",
+      "Rampa mundëson ngarkim-shkarkimin krejtësisht jashtë trafikut."
+    ],
+    "image_id": "c-trv-005",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-010",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Sot oborri është i mbyllur. Duhet të shkarkoni në skajin e paraqitur të rrugës. Si e organizoni ndalimin?",
+    "options": [
+      "Pas shkarkimit, të diskutoni në të njëjtin vend itinerarin e radhës me qendrën e koordinimit.",
+      "T'i përgatitni mallrat për dorëzim para ndalimit dhe ta lironi korsinë menjëherë pas shkarkimit.",
+      "Pas dorëzimit, të prisni derisa personeli i shitjes të kontrollojë raftet."
+    ],
+    "correct_index": 1,
+    "explanation": "Kur ngarkim-shkarkimi mund të bëhet vetëm në rrugë, pengesa duhet të mbahet sa më e vogël dhe puna të përfundojë shpejt.",
+    "option_explanations": [
+      "Diskutimi i itinerarit e zgjat pengesën pa pasur lidhje me shkarkimin.",
+      "Kur ngarkim-shkarkimi mund të bëhet vetëm në rrugë, pengesa duhet të mbahet sa më e vogël dhe puna të përfundojë shpejt.",
+      "Kontrolli i brendshëm i rafteve nuk është më pjesë e dorëzimit."
+    ],
+    "image_id": "c-trv-005",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-011",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Në pikën e shënuar ngarkim-shkarkimi nuk mund të shmanget. Kthesa pa fushëpamje krijon rrezik. Si e siguroni vendin?",
+    "options": [
+      "Ndizni dritat paralajmëruese të kamionit dhe mos merrni masa të tjera.",
+      "Lëreni paletën e parë pas kamionit si shenjë.",
+      "Vendosni sinjalizimin e avarisë ose persona paralajmërues në mënyrë që ata që afrohen të njoftohen në kohë."
+    ],
+    "correct_index": 2,
+    "explanation": "Për një ndalim të rrezikshëm dhe të pashmangshëm për ngarkim-shkarkim, VRV-ja kërkon sinjalizim avarie ose persona paralajmërues.",
+    "option_explanations": [
+      "Pas kthesës pa fushëpamje, dritat paralajmëruese mund të shihen tepër vonë.",
+      "Paleta nuk është mjet paralajmërues dhe krijon një pengesë shtesë.",
+      "Për një ndalim të rrezikshëm dhe të pashmangshëm për ngarkim-shkarkim, VRV-ja kërkon sinjalizim avarie ose persona paralajmërues."
+    ],
+    "image_id": "c-trv-006",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-012",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Pasagjeri dëshiron të zbresë nga ana e shënuar në plan. Çfarë duhet të ketë parasysh para se të hapë derën?",
+    "options": [
+      "Ta hapë menjëherë derën pak, që çiklistja t'i shmanget.",
+      "Të kontrollojë trafikun që vjen nga pas dhe ta lërë çiklisten të kalojë.",
+      "Ta hapë derën sapo kamioni të ketë ndaluar plotësisht."
+    ],
+    "correct_index": 1,
+    "explanation": "Çiklistja po afrohet në hapësirën ku hapet dera.",
+    "option_explanations": [
+      "Edhe një derë paksa e hapur mund ta rrezikojë çiklisten.",
+      "Çiklistja po afrohet në hapësirën ku hapet dera.",
+      "Fakti që kamioni qëndron në vend nuk tregon asgjë për trafikun pranë tij."
+    ],
+    "image_id": "c-trv-007",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-013",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Cili nga tre itineraret me mobilie të zakonshme mund të kryhet i plotë, pa leje qarkullimi të posaçme, para fillimit të ndalimit të qarkullimit natën?",
+    "options": [
+      "Itinerari II",
+      "Itinerari I",
+      "Itinerari III"
+    ],
+    "correct_index": 0,
+    "explanation": "Itinerari II përfundon në orën 21:55, pesë minuta para fillimit të ndalimit.",
+    "option_explanations": [
+      "Itinerari II përfundon në orën 21:55, pesë minuta para fillimit të ndalimit.",
+      "Itinerari I përfundon vetëm në orën 22:10.",
+      "Itinerari III fillon pikërisht kur hyn në fuqi ndalimi i qarkullimit natën."
+    ],
+    "image_id": "c-trv-008",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-014",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Sa minuta të paktën duhet të zhvendoset më herët itinerari I, që mjeti të jetë në destinacion jo më vonë se ora 22:00?",
+    "options": [
+      "5 minuta",
+      "10 minuta",
+      "20 minuta"
+    ],
+    "correct_index": 1,
+    "explanation": "Përfundimi i planifikuar është në orën 22:10. Për të arritur deri në orën 22:00, duhen fituar dhjetë minuta.",
+    "option_explanations": [
+      "Me pesë minuta më herët, mbërritja do të ishte në orën 22:05.",
+      "Përfundimi i planifikuar është në orën 22:10. Për të arritur deri në orën 22:00, duhen fituar dhjetë minuta.",
+      "Mjafton ta zhvendosni dhjetë minuta më herët."
+    ],
+    "image_id": "c-trv-008",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-015",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Pas fundjavës së paraqitur, kur mund të fillojë më herët transporti i mobilieve pa leje të posaçme?",
+    "options": [
+      "Të dielën në orën 22:00",
+      "Të hënën në orën 05:00",
+      "Të hënën në orën 00:00"
+    ],
+    "correct_index": 1,
+    "explanation": "Pas ndalimit të qarkullimit të dielën zbatohet ndalimi i qarkullimit natën, deri të hënën në orën 05:00.",
+    "option_explanations": [
+      "Të dielën në orën 22:00, ndalimi i qarkullimit të dielën ende zbatohet.",
+      "Pas ndalimit të qarkullimit të dielën zbatohet ndalimi i qarkullimit natën, deri të hënën në orën 05:00.",
+      "Në mesnatë përfundon vetëm ndalimi i qarkullimit të dielën."
+    ],
+    "image_id": "c-trv-009",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-016",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Të dielën në mesditë kamioni është bosh. Ai duhet të dërgohet në depon tjetër për transportin e mobilieve. Cili rregull zbatohet?",
+    "options": [
+      "Zhvendosja mes depove lejohet kur mjeti është bosh.",
+      "Për një udhëtim pa ngarkesë mjafton urdhri i qendrës së koordinimit.",
+      "Udhëtimi i zakonshëm pa ngarkesë i nënshtrohet ndalimit të qarkullimit të dielën."
+    ],
+    "correct_index": 2,
+    "explanation": "Këtu vendimtar është fakti që bëhet fjalë për një mjet të rëndë motorik. Udhëtimi pa ngarkesë nuk lidhet me asnjë transport të përjashtuar.",
+    "option_explanations": [
+      "Hapësira bosh e ngarkesës nuk e përjashton kamionin nga ndalimi.",
+      "Urdhri i brendshëm i ndërmarrjes nuk është leje për përjashtim.",
+      "Këtu vendimtar është fakti që bëhet fjalë për një mjet të rëndë motorik. Udhëtimi pa ngarkesë nuk lidhet me asnjë transport të përjashtuar."
+    ],
+    "image_id": "c-trv-009",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-017",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Cila nga dërgesat e paraqitura të qumështit plotëson kushtet e përjashtimit për ushqimet, duke marrë parasysh trajtimin dhe afatin e konsumit?",
+    "options": [
+      "Dërgesa II",
+      "Dërgesa III",
+      "Dërgesa I"
+    ],
+    "correct_index": 2,
+    "explanation": "Qumështi i pasterizuar nuk është as i ngrirë thellë, as i trajtuar në temperaturë ultra të lartë dhe as i sterilizuar. Afati i konsumit është më i shkurtër se 30 ditë.",
+    "option_explanations": [
+      "Trajtimi në temperaturë ultra të lartë e përjashton dërgesën II.",
+      "Afati i konsumit prej 35 ditësh është tepër i gjatë.",
+      "Qumështi i pasterizuar nuk është as i ngrirë thellë, as i trajtuar në temperaturë ultra të lartë dhe as i sterilizuar. Afati i konsumit është më i shkurtër se 30 ditë."
+    ],
+    "image_id": "c-trv-010",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-018",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Grundlagen",
+    "question": "Cila dërgesë mund të transportohet të dielën me kamion të rëndë, pa leje të posaçme, si produkt i shtypit?",
+    "options": [
+      "Dërgesa I",
+      "Dërgesa II",
+      "Dërgesa III"
+    ],
+    "correct_index": 1,
+    "explanation": "Gazeta botohet çdo ditë dhe përmban artikuj redaksionalë.",
+    "option_explanations": [
+      "Një fletëpalosje thjesht reklamuese nuk ka përmbajtje redaksionale.",
+      "Gazeta botohet çdo ditë dhe përmban artikuj redaksionalë.",
+      "Një revistë mujore nuk është gazetë e përditshme."
+    ],
+    "image_id": "c-trv-011",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-019",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Sa nga vëllimi i ngarkesës mund të mbushet, maksimumi, me mallra të zakonshme tregtare gjatë transportit të paraqitur të gazetave?",
+    "options": [
+      "8 m³",
+      "6 m³",
+      "12 m³"
+    ],
+    "correct_index": 0,
+    "explanation": "Një e katërta e vëllimit të ngarkesës së mjetit është 32 ÷ 4 = 8 m³.",
+    "option_explanations": [
+      "Një e katërta e vëllimit të ngarkesës së mjetit është 32 ÷ 4 = 8 m³.",
+      "6 m³ janë një e katërta e vëllimit të gazetave. Si bazë merret vëllimi i ngarkesës së mjetit.",
+      "12 m³ tejkalojnë kufirin prej një të katërtës së vëllimit të mjetit."
+    ],
+    "image_id": "c-trv-012",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-020",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Gazetat janë gati për udhëtimin e paraqitur. Rruga nga depoja për te vendi i ngarkimit do të bëhet me mjet bosh, gjatë orarit të ndalimit. Çfarë nevojitet?",
+    "options": [
+      "Përjashtimi për gazetat e mbulon pa kushte edhe këtë udhëtim pa ngarkesë.",
+      "Për udhëtimin e planifikuar pa ngarkesë duhet të merret leje.",
+      "Udhëtimi pa ngarkesë lejohet nëse segmenti me ngarkesë zgjat më shumë."
+    ],
+    "correct_index": 1,
+    "explanation": "Rruga për te vendi i ngarkimit zgjat 35 minuta. Pa leje shtesë mbulohen maksimumi 30 minuta.",
+    "option_explanations": [
+      "Përjashtimi për ngarkesën nuk mbulon çdo udhëtim pa ngarkesë, pavarësisht kohëzgjatjes.",
+      "Rruga për te vendi i ngarkimit zgjat 35 minuta. Pa leje shtesë mbulohen maksimumi 30 minuta.",
+      "Vendimtare është kohëzgjatja e vetë udhëtimit pa ngarkesë."
+    ],
+    "image_id": "c-trv-012",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-021",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Grundlagen",
+    "question": "Për cilën porosi zbatohet përjashtimi për transportin e kafshëve të gjalla?",
+    "options": [
+      "Porosia I",
+      "Porosia III",
+      "Porosia II"
+    ],
+    "correct_index": 1,
+    "explanation": "Për porosinë III transportohen dele të gjalla.",
+    "option_explanations": [
+      "Kutitë bosh të transportit nuk janë kafshë të gjalla.",
+      "Për porosinë III transportohen dele të gjalla.",
+      "Edhe ushqimi i nevojshëm urgjentisht për kafshët nuk është kafshë e gjallë."
+    ],
+    "image_id": "c-trv-013",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-022",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Cili itinerar është vendimtar për kërkesën e lejes së qarkullimit natën për transportin e paraqitur të pajisjeve të teatrit? Të dy itineraret janë të përshtatshme për kamionin.",
+    "options": [
+      "Itinerari me kohën më të shkurtër të udhëtimit",
+      "Itinerari 18 km i gjatë",
+      "Itinerari me pjesën më të madhe në autostradë"
+    ],
+    "correct_index": 1,
+    "explanation": "Leja jepet për transportin në itinerarin më të shkurtër.",
+    "option_explanations": [
+      "Itinerari 24 km i gjatë kursen kohë, por është më i gjatë.",
+      "Leja jepet për transportin në itinerarin më të shkurtër.",
+      "Pjesa që përshkohet në autostradë nuk përcakton itinerarin më të shkurtër."
+    ],
+    "image_id": "c-trv-014",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-92"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-023",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Qendra e koordinimit mund ta dorëzojë materialin që pasdite, në të dy itineraret. Çfarë pasoje ka kjo për lejen e qarkullimit natën?",
+    "options": [
+      "Meqë udhëtimi natën mund të shmanget, nuk plotësohet kushti për lejen.",
+      "Për pajisjet e teatrit ka të drejtë për leje, pavarësisht orarit të dorëzimit.",
+      "Koha që kursehet në autostradë është arsye e mjaftueshme për lejen."
+    ],
+    "correct_index": 0,
+    "explanation": "Nëse dorëzimi mund të bëhet më herët, udhëtimi natën nuk është i nevojshëm.",
+    "option_explanations": [
+      "Nëse dorëzimi mund të bëhet më herët, udhëtimi natën nuk është i nevojshëm.",
+      "Edhe për pajisjet e teatrit duhen plotësuar kushtet e urgjencës dhe të pamundësisë për ta shmangur udhëtimin.",
+      "Një udhëtim më i shkurtër në kohë nuk e bën të pashmangshëm udhëtimin natën."
+    ],
+    "image_id": "c-trv-014",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-92"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-024",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Çfarë lejon shënimi në lejen e qarkullimit për udhëtimin privat me kamionin e paraqitur?",
+    "options": [
+      "Udhëtimin të martën në orën 23:00",
+      "Udhëtimin të dielën në orën 14:00",
+      "Të dy udhëtimet"
+    ],
+    "correct_index": 1,
+    "explanation": "Shënimi zyrtar si mjet historik përbën bazë për përjashtim nga ndalimi i qarkullimit të dielën.",
+    "option_explanations": [
+      "Përjashtimi për mjetin historik nuk shtrihet te ndalimi i qarkullimit natën.",
+      "Shënimi zyrtar si mjet historik përbën bazë për përjashtim nga ndalimi i qarkullimit të dielën.",
+      "Shënimi mbulon vetëm udhëtimin e propozuar të dielën gjatë ditës."
+    ],
+    "image_id": "c-trv-015",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-025",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Për dorëzimin ju duhet të kaloni mbi një trotuar. Në trotuar po lëviz një fëmijë me monopatinë. Si veproni?",
+    "options": [
+      "Kaloj i pari sapo të kem kontakt me sy me fëmijën.",
+      "I jap përparësi fëmijës vetëm nëse zbret nga monopatina.",
+      "E lë fëmijën të kalojë i pari."
+    ],
+    "correct_index": 2,
+    "explanation": "Në trotuar kanë përparësi edhe personat që përdorin mjete të ngjashme me automjetet.",
+    "option_explanations": [
+      "Kontakti me sy nuk i jep përparësi kamionit.",
+      "Fëmija e ruan përparësinë edhe kur është në monopatinë.",
+      "Në trotuar kanë përparësi edhe personat që përdorin mjete të ngjashme me automjetet."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-41"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-026",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Një punëtor që transporton mobilie dëshiron të udhëtojë në hapësirën e ngarkesës ku mund të hyjë. Dera hapet vetëm nga jashtë. Çfarë nënkupton kjo për udhëtimin e zakonshëm të dorëzimit?",
+    "options": [
+      "Udhëtimi aty lejohet nëse punëtori mban një radio komunikimi.",
+      "Mjafton një punonjës i dytë me çelës në kabinë.",
+      "Vetëm fakti që dera nuk hapet nga brenda e përjashton udhëtimin aty."
+    ],
+    "correct_index": 2,
+    "explanation": "Në një transport të zakonshëm nuk lejohet të udhëtojë askush në një hapësirë që nuk hapet nga brenda.",
+    "option_explanations": [
+      "Komunikimi me radio nuk e zëvendëson mundësinë e hapjes nga brenda.",
+      "Edhe nëse çelësi është në kabinë, personi që udhëton aty nuk mund ta hapë vetë hapësirën.",
+      "Në një transport të zakonshëm nuk lejohet të udhëtojë askush në një hapësirë që nuk hapet nga brenda."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-027",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Të dielën një kamion dërgon pompa drejtpërdrejt për të ndihmuar gjatë një përmbytjeje me përmasa katastrofe. Cili rregull zbatohet për këtë udhëtim?",
+    "options": [
+      "Përjashtimi vlen vetëm për kamionë në pronësi të zjarrfikësve.",
+      "Përjashtimi zbatohet vetëm për kthimin pas ndërhyrjes.",
+      "Dhënia e ndihmës së menjëhershme mbulohet nga një përjashtim."
+    ],
+    "correct_index": 2,
+    "explanation": "Udhëtimet për dhënien e ndihmës në raste katastrofash përjashtohen nga ndalimi.",
+    "option_explanations": [
+      "Për ndihmën në rast katastrofe nuk është kusht që mjeti të jetë në pronësi të zjarrfikësve.",
+      "Udhëtimi për në vendngjarje dërgon pajisjet e ndihmës drejtpërdrejt te ndërhyrja.",
+      "Udhëtimet për dhënien e ndihmës në raste katastrofash përjashtohen nga ndalimi."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-028",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Gjatë një dorëzimi të lejuar natën përpara banesave, një koleg ju pret te rampa. Si e njoftoni?",
+    "options": [
+      "E kontaktoj me telefon pa bërë zhurmë, ndërsa kamioni qëndron në vend.",
+      "I bie shkurt borisë, sepse dorëzimi përjashtohet nga ndalimi i qarkullimit natën.",
+      "Ia tërheq vëmendjen duke përplasur vazhdimisht derën e kabinës."
+    ],
+    "correct_index": 0,
+    "explanation": "Edhe gjatë një udhëtimi të lejuar natën duhet të shmanget zhurma e panevojshme.",
+    "option_explanations": [
+      "Edhe gjatë një udhëtimi të lejuar natën duhet të shmanget zhurma e panevojshme.",
+      "Në këtë rast borisë për njoftim mund t'i shmangeni.",
+      "Përplasja e përsëritur e derës prish qetësinë e natës pa arsye pune."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-029",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Data 26 dhjetor bie të shtunën. Krishtlindja ishte të premten. A mund të qarkullojë të shtunën në orën 10:00 pa leje të posaçme një kamion i zakonshëm me mobilie, nëse nuk ka kufizime lokale?",
+    "options": [
+      "Po, me këtë renditje të ditëve në kalendar, ndalimi federal i qarkullimit në ditët e festave nuk zbatohet më 26 dhjetor.",
+      "Jo, për ndalimin e qarkullimit 26 dhjetori llogaritet gjithmonë si e diel.",
+      "Po, por vetëm në një udhëtim brenda së njëjtës komunë."
+    ],
+    "correct_index": 0,
+    "explanation": "Kur Krishtlindja bie të premten, e shtuna pas saj nuk renditet ndër ditët e ndalimit sipas nenit 91, paragrafi 1.",
+    "option_explanations": [
+      "Kur Krishtlindja bie të premten, e shtuna pas saj nuk renditet ndër ditët e ndalimit sipas nenit 91, paragrafi 1.",
+      "VRV-ja parashikon shprehimisht një përjashtim kalendarik për 26 dhjetorin.",
+      "Kufijtë e komunës nuk kanë rëndësi për këtë rregull kalendarik."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-030",
+    "category": "C",
+    "locale": "sq",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Një ndërmarrje ndërtimi planifikon dy udhëtime të dielën. I pari dërgon material drejtpërdrejt për mirëmbajtjen e një rruge publike; i dyti dërgon mobilie të zakonshme zyre në depon e ndërmarrjes. Për cilin zbatohet përjashtimi për mirëmbajtjen e rrugëve?",
+    "options": [
+      "Për të dy udhëtimet e ndërmarrjes së kontraktuar",
+      "Vetëm për udhëtimin drejt depos së vet",
+      "Vetëm për transportin e materialit drejt vendit ku kryhet mirëmbajtja"
+    ],
+    "correct_index": 2,
+    "explanation": "Qëllimi i udhëtimit të parë është drejtpërdrejt mirëmbajtja e rrugës.",
+    "option_explanations": [
+      "Përjashtimi lidhet me qëllimin e çdo udhëtimi veçmas.",
+      "Transporti i brendshëm i mobilieve nuk i shërben mirëmbajtjes së rrugës.",
+      "Qëllimi i udhëtimit të parë është drejtpërdrejt mirëmbajtja e rrugës."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]
