@@ -1,0 +1,2494 @@
+[
+  {
+    "id": "C-GAM-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Fahrzeugdaten",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Quelle charge utile peut-on calculer d’après le permis de circulation ?",
+    "options": [
+      "2 000 kg",
+      "8 800 kg",
+      "6 800 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "16 000 − 9 200 = 6 800 kg.",
+    "option_explanations": [
+      "C’est la différence entre le poids garanti et le poids total.",
+      "Ce calcul part du poids garanti, qui est plus élevé.",
+      "16 000 − 9 200 = 6 800 kg."
+    ],
+    "image_id": "c-gam-001",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Fahrzeugdaten",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Le camion de livraison chargé pèse 16,4 t. Quel poids faut-il décharger au minimum pour respecter le poids total inscrit ?",
+    "options": [
+      "400 kg",
+      "2 400 kg",
+      "0 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "16 400 − 16 000 = 400 kg.",
+    "option_explanations": [
+      "16 400 − 16 000 = 400 kg.",
+      "Après ce déchargement, le camion ne pèserait plus que 14 t. Il suffit de décharger 400 kg.",
+      "Le poids techniquement admissible de 18 t n’annule pas la valeur inférieure inscrite."
+    ],
+    "image_id": "c-gam-001",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Fahrzeugdaten",
+    "type": "Beurteilung",
+    "difficulty": "Grundwissen",
+    "question": "Quel poids maximal le constructeur a-t-il fixé comme valeur techniquement admissible ?",
+    "options": [
+      "18 t",
+      "16 t",
+      "9,2 t"
+    ],
+    "correct_index": 0,
+    "explanation": "Le poids garanti est le poids maximal fixé par le constructeur sur le plan technique.",
+    "option_explanations": [
+      "Le poids garanti est le poids maximal fixé par le constructeur sur le plan technique.",
+      "C’est le poids inscrit lors de l’immatriculation.",
+      "C’est le poids à vide."
+    ],
+    "image_id": "c-gam-001",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Waagbeleg",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Combien pèsent les matériaux de construction chargés, si rien d’autre n’a changé ?",
+    "options": [
+      "350 kg",
+      "6 300 kg",
+      "6 650 kg"
+    ],
+    "correct_index": 1,
+    "explanation": "17 650 − 11 350 = 6 300 kg.",
+    "option_explanations": [
+      "Il s’agit de la marge qui reste après le chargement.",
+      "17 650 − 11 350 = 6 300 kg.",
+      "Ce serait toute la marge disponible avant le chargement."
+    ],
+    "image_id": "c-gam-002",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Waagbeleg",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Combien de colis supplémentaires de 120 kg chacun peuvent encore être chargés dans la marge de poids après la deuxième pesée ? Les charges par essieu le permettent.",
+    "options": [
+      "3 colis",
+      "2 colis",
+      "1 colis"
+    ],
+    "correct_index": 1,
+    "explanation": "Une marge de 350 kg permet de charger 240 kg, mais pas 360 kg.",
+    "option_explanations": [
+      "Trois colis pèsent 360 kg et dépassent la marge de 10 kg.",
+      "Une marge de 350 kg permet de charger 240 kg, mais pas 360 kg.",
+      "Deux colis restent aussi en dessous de 350 kg."
+    ],
+    "image_id": "c-gam-002",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Waagbeleg",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "La deuxième pesée a eu lieu avec le conducteur à bord. Une personne de 85 kg monte ensuite dans le véhicule. Quel est le poids effectif ?",
+    "options": [
+      "17 650 kg",
+      "17 735 kg",
+      "17 810 kg"
+    ],
+    "correct_index": 1,
+    "explanation": "17 650 + 85 = 17 735 kg.",
+    "option_explanations": [
+      "La personne supplémentaire compte elle aussi dans le poids effectif.",
+      "17 650 + 85 = 17 735 kg.",
+      "Le conducteur était déjà à bord lors de la pesée. Son poids ne doit pas être ajouté une seconde fois."
+    ],
+    "image_id": "c-gam-002",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Liefertour",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Quel est le poids effectif du camion après le déchargement et la reprise des colis, si rien d’autre ne change ?",
+    "options": [
+      "12 920 kg",
+      "13 880 kg",
+      "13 400 kg"
+    ],
+    "correct_index": 1,
+    "explanation": "15 800 − 2 400 + 480 = 13 880 kg.",
+    "option_explanations": [
+      "Les colis repris ont été soustraits dans ce calcul.",
+      "15 800 − 2 400 + 480 = 13 880 kg.",
+      "C’est le poids avant la reprise des colis."
+    ],
+    "image_id": "c-gam-003",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Liefertour",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "De combien le camion est-il plus léger après cet arrêt qu’au départ ?",
+    "options": [
+      "2 400 kg",
+      "1 920 kg",
+      "2 880 kg"
+    ],
+    "correct_index": 1,
+    "explanation": "La diminution nette est de 2 400 − 480 = 1 920 kg.",
+    "option_explanations": [
+      "Le déchargement seul ne tient pas compte de la reprise.",
+      "La diminution nette est de 2 400 − 480 = 1 920 kg.",
+      "C’est la somme des poids déplacés."
+    ],
+    "image_id": "c-gam-003",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Liefertour",
+    "type": "Beurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Le poids total inscrit est de 16 t. Quel poids maximal total pourrait être repris immédiatement après le déchargement si le poids total est le seul facteur limitant ?",
+    "options": [
+      "2 400 kg",
+      "200 kg",
+      "2 600 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "Après le déchargement, le camion pèse 13 400 kg. Il reste 2 600 kg jusqu’à 16 000 kg.",
+    "option_explanations": [
+      "Il faut ajouter au poids déchargé les 200 kg de marge déjà disponibles au départ.",
+      "Ce n’était que la marge avant le déchargement.",
+      "Après le déchargement, le camion pèse 13 400 kg. Il reste 2 600 kg jusqu’à 16 000 kg."
+    ],
+    "image_id": "c-gam-003",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Palettenauftrag",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Combien de palettes chargées complètes pouvez-vous prendre au maximum compte tenu du poids ?",
+    "options": [
+      "6",
+      "7",
+      "5"
+    ],
+    "correct_index": 0,
+    "explanation": "Une unité pèse 500 kg. Six pèsent 3 000 kg et sept pèsent 3 500 kg.",
+    "option_explanations": [
+      "Une unité pèse 500 kg. Six pèsent 3 000 kg et sept pèsent 3 500 kg.",
+      "Sept unités dépassent la marge de 400 kg.",
+      "Il reste encore 600 kg de marge après cinq unités."
+    ],
+    "image_id": "c-gam-004",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Palettenauftrag",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Quelle part de la marge est occupée par le seul emballage de six palettes de ce type ?",
+    "options": [
+      "150 kg",
+      "2 850 kg",
+      "25 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "6 × 25 = 150 kg pour les palettes seules.",
+    "option_explanations": [
+      "6 × 25 = 150 kg pour les palettes seules.",
+      "C’est le poids des marchandises seules sur six palettes.",
+      "Il s’agit de l’emballage d’une seule palette."
+    ],
+    "image_id": "c-gam-004",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Palettenauftrag",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Le client souhaite vous confier cinq palettes pleines et une machine. Quel poids maximal la machine et son support de transport peuvent-ils atteindre ensemble si la marge de poids est le seul facteur limitant ?",
+    "options": [
+      "600 kg",
+      "725 kg",
+      "500 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "3 100 − 5 × (475 + 25) = 600 kg.",
+    "option_explanations": [
+      "3 100 − 5 × (475 + 25) = 600 kg.",
+      "Le poids des cinq palettes vides manque dans ce calcul.",
+      "Une palette chargée pèse 500 kg. La marge restante est supérieure."
+    ],
+    "image_id": "c-gam-004",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Achswägung",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Que donne la somme des deux mesures pour ce camion sans remorque ?",
+    "options": [
+      "Un poids effectif de 17,2 t",
+      "Un poids effectif de 4,4 t",
+      "Un poids effectif de 18,0 t"
+    ],
+    "correct_index": 0,
+    "explanation": "6,4 + 10,8 = 17,2 t sur la chaussée.",
+    "option_explanations": [
+      "6,4 + 10,8 = 17,2 t sur la chaussée.",
+      "La différence entre les charges par essieu ne donne pas le poids du véhicule.",
+      "18,0 t est la valeur maximale inscrite."
+    ],
+    "image_id": "c-gam-005",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Achswägung",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "L’entreprise limite le chargement à la valeur inscrite de 11,0 t pour l’essieu arrière. Quelle charge supplémentaire ce plan autorise-t-il sur cet essieu ?",
+    "options": [
+      "0,8 t",
+      "0,2 t",
+      "0,7 t"
+    ],
+    "correct_index": 1,
+    "explanation": "11,0 − 10,8 = 0,2 t sur l’essieu arrière.",
+    "option_explanations": [
+      "Il s’agit de la marge calculée par rapport au poids total.",
+      "11,0 − 10,8 = 0,2 t sur l’essieu arrière.",
+      "Cette valeur est calculée d’après 11,5 t au lieu de la valeur retenue pour la planification."
+    ],
+    "image_id": "c-gam-005",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Achswägung",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Une autre caisse augmente la charge de l’essieu avant de 0,1 t et celle de l’essieu arrière de 0,6 t. Que montre la comparaison avec le poids total de 18,0 t et la charge inscrite de 11,0 t pour l’essieu arrière ?",
+    "options": [
+      "Le poids total est respecté, mais l’essieu arrière est surchargé.",
+      "Le poids total est dépassé, mais la charge de l’essieu arrière est respectée.",
+      "Les deux valeurs sont respectées."
+    ],
+    "correct_index": 0,
+    "explanation": "17,2 + 0,7 = 17,9 t. La charge arrière est de 11,4 t : elle dépasse même 11,0 t plus 2 %.",
+    "option_explanations": [
+      "17,2 + 0,7 = 17,9 t. La charge arrière est de 11,4 t : elle dépasse même 11,0 t plus 2 %.",
+      "17,9 t reste en dessous de 18,0 t, mais 11,4 t dépasse la valeur admissible pour l’essieu arrière.",
+      "La marge restante sur le poids total ne compense pas le dépassement à l’arrière."
+    ],
+    "image_id": "c-gam-005",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-016",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Lastverteilung",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Dans ce modèle simplifié sur sol horizontal, la caisse est assimilée à une charge ponctuelle. Quelle part de sa masse s’ajoute à la charge de l’essieu arrière ?",
+    "options": [
+      "0,5 t",
+      "1,0 t",
+      "1,5 t"
+    ],
+    "correct_index": 2,
+    "explanation": "Le calcul du moment par rapport à l’essieu avant donne 2,0 × 3,0 ÷ 4,0 = 1,5 t.",
+    "option_explanations": [
+      "Cette part s’exerce sur l’essieu avant.",
+      "La masse ne serait répartie par moitié que si la caisse était au milieu.",
+      "Le calcul du moment par rapport à l’essieu avant donne 2,0 × 3,0 ÷ 4,0 = 1,5 t."
+    ],
+    "image_id": "c-gam-006",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-017",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Lastverteilung",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Sans modifier l’empattement, on déplace la caisse exactement au milieu des deux essieux. Comment la charge supplémentaire sur l’essieu avant évolue-t-elle par rapport à la position représentée ?",
+    "options": [
+      "Elle diminue de 0,5 t.",
+      "Elle augmente de 1,0 t.",
+      "Elle augmente de 0,5 t."
+    ],
+    "correct_index": 2,
+    "explanation": "Au départ, l’essieu avant supporte 2 × 1 ÷ 4 = 0,5 t ; au milieu, il supporte 1,0 t.",
+    "option_explanations": [
+      "Le déplacement vers l’avant augmente la charge sur l’essieu avant.",
+      "1,0 t est la nouvelle part, et non la variation.",
+      "Au départ, l’essieu avant supporte 2 × 1 ÷ 4 = 0,5 t ; au milieu, il supporte 1,0 t."
+    ],
+    "image_id": "c-gam-006",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-018",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Lastverteilung",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Lors de la livraison suivante, la même caisse est placée juste au-dessus de l’essieu arrière. Dans le modèle simplifié, qu’est-ce qui reste identique par rapport à la position représentée ?",
+    "options": [
+      "La charge sur l’essieu arrière.",
+      "Le poids effectif du camion.",
+      "La charge sur l’essieu avant."
+    ],
+    "correct_index": 1,
+    "explanation": "La même caisse reste sur le même véhicule.",
+    "option_explanations": [
+      "Si la caisse est placée juste au-dessus de l’essieu arrière, toute sa charge s’exerce sur cet essieu.",
+      "La même caisse reste sur le même véhicule.",
+      "La part de la charge de la caisse qui s’exerçait sur l’essieu avant disparaît."
+    ],
+    "image_id": "c-gam-006",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-019",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Wiegeprotokoll",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Quelle charge totale le groupe d’essieux arrière transmet-il à la chaussée ?",
+    "options": [
+      "24,0 t",
+      "16,4 t",
+      "8,2 t"
+    ],
+    "correct_index": 1,
+    "explanation": "8,1 + 8,3 = 16,4 t.",
+    "option_explanations": [
+      "C’est la somme des trois charges par essieu.",
+      "8,1 + 8,3 = 16,4 t.",
+      "La moyenne n’est pas la charge du groupe."
+    ],
+    "image_id": "c-gam-007",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-020",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Wiegeprotokoll",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Pour ce camion diesel conventionnel à trois essieux, la limite est normalement de 25 t. Quel pourcentage de cette limite est atteint d’après le relevé ?",
+    "options": [
+      "100 %",
+      "92 %",
+      "96 %"
+    ],
+    "correct_index": 2,
+    "explanation": "24,0 ÷ 25,0 × 100 = 96 %.",
+    "option_explanations": [
+      "Il faudrait que la somme des charges sur les trois essieux atteigne 25 t.",
+      "92 % ne correspondrait qu’à 23 t.",
+      "24,0 ÷ 25,0 × 100 = 96 %."
+    ],
+    "image_id": "c-gam-007",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-021",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Wiegeprotokoll",
+    "type": "Beurteilung",
+    "difficulty": "Grundwissen",
+    "question": "Seul le premier essieu arrière est moteur. Quel poids d’adhérence ressort de la pesée ?",
+    "options": [
+      "8,3 t",
+      "8,1 t",
+      "16,4 t"
+    ],
+    "correct_index": 1,
+    "explanation": "C’est la charge sur l’essieu moteur qui est déterminante.",
+    "option_explanations": [
+      "Il s’agit de la valeur du second essieu arrière, qui n’est pas moteur.",
+      "C’est la charge sur l’essieu moteur qui est déterminante.",
+      "Le second essieu arrière n’est pas moteur ici."
+    ],
+    "image_id": "c-gam-007",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-022",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Tandemvergleich",
+    "type": "Beurteilung",
+    "difficulty": "Grundwissen",
+    "question": "Les cotes indiquent les entraxes de tandems ordinaires non moteurs de remorque. Quelle valeur maximale le tableau de l’art. 67, al. 2, OCR prévoit-il pour le groupe A ?",
+    "options": [
+      "16 t",
+      "11 t",
+      "11,5 t"
+    ],
+    "correct_index": 1,
+    "explanation": "Pour la remorque dont l’entraxe est inférieur à 1,00 m, la valeur du tableau est de 11 t.",
+    "option_explanations": [
+      "Ce palier commence à 1,00 m.",
+      "Pour la remorque dont l’entraxe est inférieur à 1,00 m, la valeur du tableau est de 11 t.",
+      "Pour un tel entraxe, c’est la valeur qui s’applique à un véhicule automobile."
+    ],
+    "image_id": "c-gam-008",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-023",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Tandemvergleich",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Pour quel groupe de remorque représenté le palier de 16 t de l’art. 67, al. 2, OCR commence-t-il exactement ?",
+    "options": [
+      "Pour C.",
+      "Pour A.",
+      "Pour B."
+    ],
+    "correct_index": 2,
+    "explanation": "1,00 m est déjà compris dans la plage allant de 1,00 m à moins de 1,30 m.",
+    "option_explanations": [
+      "Le palier suivant commence à 1,30 m.",
+      "0,95 m est inférieur au seuil.",
+      "1,00 m est déjà compris dans la plage allant de 1,00 m à moins de 1,30 m."
+    ],
+    "image_id": "c-gam-008",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-024",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Tandemvergleich",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Un agent de planification retient 20 t pour le groupe C au seul motif qu’il comporte un tandem. Quelle valeur du tableau s’applique à cet entraxe pour le groupe non moteur ?",
+    "options": [
+      "16 t",
+      "20 t",
+      "18 t"
+    ],
+    "correct_index": 2,
+    "explanation": "1,30 m relève de la plage allant de 1,30 m à moins de 1,80 m.",
+    "option_explanations": [
+      "Ce palier s’arrête en dessous de 1,30 m.",
+      "Pour les tandems de remorque, cette valeur ne s’applique qu’à partir de 1,80 m.",
+      "1,30 m relève de la plage allant de 1,30 m à moins de 1,80 m."
+    ],
+    "image_id": "c-gam-008",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-025",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Dreifachachse",
+    "type": "Beurteilung",
+    "difficulty": "Grundwissen",
+    "question": "Quel groupe de trois essieux se trouve exactement à la limite supérieure d’entraxe du palier de 21 t ?",
+    "options": [
+      "R",
+      "P",
+      "Q"
+    ],
+    "correct_index": 1,
+    "explanation": "Le palier va jusqu’à 1,30 m inclus.",
+    "option_explanations": [
+      "1,45 m est au-dessus des deux paliers inférieurs.",
+      "Le palier va jusqu’à 1,30 m inclus.",
+      "1,40 m relève du palier de 24 t."
+    ],
+    "image_id": "c-gam-009",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-026",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Dreifachachse",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Pour quelle configuration le tableau indique-t-il 24 t pour le groupe de trois essieux ?",
+    "options": [
+      "P",
+      "R",
+      "Q"
+    ],
+    "correct_index": 2,
+    "explanation": "Un entraxe supérieur à 1,30 m et allant jusqu’à 1,40 m inclus donne 24 t.",
+    "option_explanations": [
+      "À exactement 1,30 m, la valeur est de 21 t.",
+      "Au-delà de 1,40 m, la valeur est de 27 t.",
+      "Un entraxe supérieur à 1,30 m et allant jusqu’à 1,40 m inclus donne 24 t."
+    ],
+    "image_id": "c-gam-009",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-027",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Dreifachachse",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "De combien la valeur du tableau du groupe R dépasse-t-elle celle du groupe P ?",
+    "options": [
+      "3 t",
+      "6 t",
+      "0 t"
+    ],
+    "correct_index": 1,
+    "explanation": "27 − 21 = 6 t.",
+    "option_explanations": [
+      "C’est la différence entre deux paliers voisins.",
+      "27 − 21 = 6 t.",
+      "Même avec le même nombre d’essieux, les valeurs varient en fonction de leur espacement."
+    ],
+    "image_id": "c-gam-009",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-028",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Antriebsachsen",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Quel poids minimal doit reposer sur les essieux moteurs de cet ensemble de véhicules ?",
+    "options": [
+      "10,0 t",
+      "9,0 t",
+      "7,92 t"
+    ],
+    "correct_index": 1,
+    "explanation": "25 % de 36 t donnent 9,0 t.",
+    "option_explanations": [
+      "Un quart de 40 t ne serait pertinent qu’avec un poids effectif de 40 t.",
+      "25 % de 36 t donnent 9,0 t.",
+      "22 % concernent une autre classe de vitesse."
+    ],
+    "image_id": "c-gam-010",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-029",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Antriebsachsen",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Le poids de l’ensemble reste inchangé ; il faut seulement corriger la répartition de la charge. Quelle charge supplémentaire minimale doit être transférée sur l’unique essieu moteur ?",
+    "options": [
+      "40 kg",
+      "1 400 kg",
+      "400 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "9,0 − 8,6 = 0,4 t, soit 400 kg.",
+    "option_explanations": [
+      "0,4 t correspondent à 400 kg.",
+      "On atteindrait alors 10 t, ce qui dépasse les 9 t requises.",
+      "9,0 − 8,6 = 0,4 t, soit 400 kg."
+    ],
+    "image_id": "c-gam-010",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-030",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Antriebsachsen",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Après transformation, la charge sur l’essieu moteur doit rester de 8,6 t. Si l’on tient compte uniquement de la règle des 25 %, quel est le poids effectif maximal autorisé ?",
+    "options": [
+      "34,4 t",
+      "32,0 t",
+      "36,0 t"
+    ],
+    "correct_index": 0,
+    "explanation": "8,6 ÷ 0,25 = 34,4 t.",
+    "option_explanations": [
+      "8,6 ÷ 0,25 = 34,4 t.",
+      "À 32 t, 8 t suffisent. Les 8,6 t disponibles permettent davantage.",
+      "Il faudrait 9 t sur les essieux moteurs."
+    ],
+    "image_id": "c-gam-010",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-031",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Wechselaufbau",
+    "type": "Beurteilung",
+    "difficulty": "Grundwissen",
+    "question": "Quelle part de la charge utile inscrite la caisse mobile vide occupe-t-elle ?",
+    "options": [
+      "15 200 kg",
+      "0 kg",
+      "3 200 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "La caisse mobile n’est pas comprise dans le poids à vide indiqué et pèse elle-même 3 200 kg.",
+    "option_explanations": [
+      "Il s’agit de toute la charge utile calculée, et non du poids propre de la caisse.",
+      "Le poids propre de la caisse mobile n’entre pas dans le poids à vide du véhicule qui la porte.",
+      "La caisse mobile n’est pas comprise dans le poids à vide indiqué et pèse elle-même 3 200 kg."
+    ],
+    "image_id": "c-gam-011",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-032",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Wechselaufbau",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Le conducteur correspond au poids de référence et il n’y a pas de chargement supplémentaire. Quel poids maximal de marchandises le véhicule peut-il transporter avec cette caisse ?",
+    "options": [
+      "12 000 kg",
+      "15 200 kg",
+      "11 925 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "26 000 − 10 800 − 3 200 = 12 000 kg.",
+    "option_explanations": [
+      "26 000 − 10 800 − 3 200 = 12 000 kg.",
+      "Cette valeur comprend encore la caisse mobile.",
+      "Les 75 kg du conducteur sont déjà inclus dans le poids à vide."
+    ],
+    "image_id": "c-gam-011",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-033",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Wechselaufbau",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Une caisse de remplacement doit contenir 12 500 kg de marchandises. Quel est son poids maximal si toutes les autres conditions restent identiques ?",
+    "options": [
+      "3 700 kg",
+      "2 700 kg",
+      "3 200 kg"
+    ],
+    "correct_index": 1,
+    "explanation": "26 000 − 10 800 − 12 500 = 2 700 kg.",
+    "option_explanations": [
+      "La caisse plus lourde augmenterait le dépassement.",
+      "26 000 − 10 800 − 12 500 = 2 700 kg.",
+      "Avec cette caisse, le véhicule dépasserait le poids total de 500 kg."
+    ],
+    "image_id": "c-gam-011",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-034",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Sattelzug",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Le chargement du tracteur à sellette reste identique. Quelle charge la semi-remorque transmet-elle à la sellette ?",
+    "options": [
+      "19,6 t",
+      "16,2 t",
+      "8,4 t"
+    ],
+    "correct_index": 2,
+    "explanation": "La sellette transmet 16,2 − 7,8 = 8,4 t.",
+    "option_explanations": [
+      "Il s’agit de la charge exercée sur la chaussée par les essieux de la semi-remorque.",
+      "C’est le poids du tracteur, charge sur la sellette comprise.",
+      "La sellette transmet 16,2 − 7,8 = 8,4 t."
+    ],
+    "image_id": "c-gam-012",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-035",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Sattelzug",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Quelle est la masse de la semi-remorque chargée seule, en comptant la part supportée par le tracteur ?",
+    "options": [
+      "35,8 t",
+      "28,0 t",
+      "19,6 t"
+    ],
+    "correct_index": 1,
+    "explanation": "19,6 t sur les essieux plus 8,4 t sur la sellette donnent 28,0 t.",
+    "option_explanations": [
+      "Le poids propre du tracteur est aussi compris ici.",
+      "19,6 t sur les essieux plus 8,4 t sur la sellette donnent 28,0 t.",
+      "La mesure ne comprend pas la charge supportée par la sellette."
+    ],
+    "image_id": "c-gam-012",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-036",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Sattelzug",
+    "type": "Beurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Comment calculez-vous le poids effectif de l’ensemble à partir des mesures, sans compter une charge deux fois ?",
+    "options": [
+      "Additionner 7,8 t et 19,6 t.",
+      "Additionner 16,2 t et 19,6 t.",
+      "Additionner 16,2 t et 28,0 t."
+    ],
+    "correct_index": 1,
+    "explanation": "La somme des charges de tous les essieux de l’ensemble attelé donne 35,8 t.",
+    "option_explanations": [
+      "Il manque alors les 8,4 t supportées par la sellette.",
+      "La somme des charges de tous les essieux de l’ensemble attelé donne 35,8 t.",
+      "La charge sur la sellette serait comptée deux fois."
+    ],
+    "image_id": "c-gam-012",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-037",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Mehrgewicht des Antriebs",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Le permis de circulation autorise la totalité du supplément légal. Quelle est la limite de poids supérieure pour ce camion ?",
+    "options": [
+      "19,0 t",
+      "19,3 t",
+      "20,0 t"
+    ],
+    "correct_index": 1,
+    "explanation": "18,0 + 1,3 = 19,3 t. Le poids supplémentaire attesté est inférieur à 2 t.",
+    "option_explanations": [
+      "Le supplément pour les véhicules sans émissions n’est pas limité à 1 t.",
+      "18,0 + 1,3 = 19,3 t. Le poids supplémentaire attesté est inférieur à 2 t.",
+      "Pour bénéficier de la totalité du supplément de 2 t, il faut justifier un poids supplémentaire équivalent."
+    ],
+    "image_id": "c-gam-013",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-038",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Mehrgewicht des Antriebs",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Le poids total effectivement inscrit pour ce véhicule à deux essieux n’est que de 19,0 t. Il pèse 18,8 t. Quelle marge par rapport au poids total est utilisable ?",
+    "options": [
+      "500 kg",
+      "1 200 kg",
+      "200 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "19,0 − 18,8 = 0,2 t. C’est la valeur inférieure du permis de circulation qui limite le poids lors du trajet.",
+    "option_explanations": [
+      "Cette valeur suppose la limite théorique plus élevée de 19,3 t.",
+      "20 t ne sont ni inscrites ni justifiées par le poids supplémentaire.",
+      "19,0 − 18,8 = 0,2 t. C’est la valeur inférieure du permis de circulation qui limite le poids lors du trajet."
+    ],
+    "image_id": "c-gam-013",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-039",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Mehrgewicht des Antriebs",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Un second véhicule à deux essieux présente le même poids supplémentaire dû à la propulsion, mais il dispose d’une propulsion alternative reconnue qui n’est pas sans émissions. Quel est le supplément maximal envisageable ?",
+    "options": [
+      "2,0 t",
+      "1,3 t",
+      "1,0 t"
+    ],
+    "correct_index": 2,
+    "explanation": "Malgré les 1,3 t de poids supplémentaire, le supplément pour ce type de propulsion est limité à 1 t.",
+    "option_explanations": [
+      "Ce supplément maximal est réservé à la propulsion sans émissions.",
+      "Le poids supplémentaire pris en totalité dépasse ici le plafond légal.",
+      "Malgré les 1,3 t de poids supplémentaire, le supplément pour ce type de propulsion est limité à 1 t."
+    ],
+    "image_id": "c-gam-013",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-040",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Transportbehälter",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "L’ensemble articulé diesel transporte le conteneur du terminal ferroviaire au destinataire. Quelle limite générale de poids effectif s’applique à ce transport combiné non accompagné si le permis de circulation et les essieux le permettent ?",
+    "options": [
+      "42 t",
+      "40 t",
+      "44 t"
+    ],
+    "correct_index": 2,
+    "explanation": "Le trajet de raccordement avec la même unité de chargement remplit ici les conditions pour 44 t.",
+    "option_explanations": [
+      "C’est un ensemble diesel. La limite du transport combiné non accompagné est de 44 t.",
+      "C’est la limite ordinaire hors de cette disposition particulière.",
+      "Le trajet de raccordement avec la même unité de chargement remplit ici les conditions pour 44 t."
+    ],
+    "image_id": "c-gam-014",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-041",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Transportbehälter",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Lors du trajet de raccordement représenté, quel document permet de justifier la limite de poids plus élevée ?",
+    "options": [
+      "Une lettre de voiture ferroviaire se rapportant au conteneur transporté.",
+      "Le permis de circulation du tracteur à sellette uniquement.",
+      "Un bon de livraison indiquant uniquement le poids de la marchandise."
+    ],
+    "correct_index": 0,
+    "explanation": "Il atteste le trajet ferroviaire et son lien avec le trajet de raccordement.",
+    "option_explanations": [
+      "Il atteste le trajet ferroviaire et son lien avec le trajet de raccordement.",
+      "Il décrit le véhicule et n’atteste pas un trajet ferroviaire particulier.",
+      "Le poids seul ne prouve pas le changement de mode de transport."
+    ],
+    "image_id": "c-gam-014",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-042",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Transportbehälter",
+    "type": "Beurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "L’ensemble articulé sans cabine allongée transporte l’unité représentée en transport combiné non accompagné. Quelle longueur maximale résulte de la règle des 45 pieds ?",
+    "options": [
+      "16,65 m",
+      "18,75 m",
+      "16,50 m"
+    ],
+    "correct_index": 0,
+    "explanation": "16,50 m plus 0,15 m au maximum donnent 16,65 m.",
+    "option_explanations": [
+      "16,50 m plus 0,15 m au maximum donnent 16,65 m.",
+      "C’est la longueur de base d’un train routier.",
+      "C’est la longueur de base avant le supplément particulier."
+    ],
+    "image_id": "c-gam-014",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-65"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-043",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Aufbauvergleich",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Les deux caisses sont destinées à des camions ordinaires. Laquelle respecte la règle de largeur si seule la caisse frigorifique est spécialement aménagée pour le transport à température dirigée ?",
+    "options": [
+      "Les deux caisses.",
+      "Uniquement la caisse pour marchandises sèches.",
+      "Uniquement la caisse frigorifique."
+    ],
+    "correct_index": 2,
+    "explanation": "Ses parois latérales atteignent 45 mm d’épaisseur et sa largeur reste inférieure à 2,60 m.",
+    "option_explanations": [
+      "La caisse pour marchandises sèches dépasse la limite normale de 2,55 m.",
+      "Même la moins large des deux dépasse la limite applicable aux marchandises sèches.",
+      "Ses parois latérales atteignent 45 mm d’épaisseur et sa largeur reste inférieure à 2,60 m."
+    ],
+    "image_id": "c-gam-015",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-64"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-044",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Aufbauvergleich",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "De combien la caisse pour marchandises sèches dépasse-t-elle la largeur maximale générale ?",
+    "options": [
+      "20 mm",
+      "2 mm",
+      "50 mm"
+    ],
+    "correct_index": 0,
+    "explanation": "2,57 − 2,55 = 0,02 m, soit 20 mm.",
+    "option_explanations": [
+      "2,57 − 2,55 = 0,02 m, soit 20 mm.",
+      "0,02 m correspondent à deux centimètres.",
+      "Ce serait la différence entre les deux largeurs maximales légales."
+    ],
+    "image_id": "c-gam-015",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-64"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-045",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Aufbauvergleich",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "La nouvelle caisse frigorifique est construite avec des parois latérales de 44 mm, isolation comprise. Sans autorisation spéciale, quelle largeur maximale doit-elle respecter ?",
+    "options": [
+      "2,55 m",
+      "2,60 m",
+      "2,59 m"
+    ],
+    "correct_index": 0,
+    "explanation": "En dessous de 45 mm d’épaisseur de paroi, la largeur spéciale de 2,60 m ne s’applique pas.",
+    "option_explanations": [
+      "En dessous de 45 mm d’épaisseur de paroi, la largeur spéciale de 2,60 m ne s’applique pas.",
+      "La réfrigération ne suffit pas à remplir les conditions.",
+      "La transformation ne rend pas automatiquement admissible l’ancienne largeur extérieure."
+    ],
+    "image_id": "c-gam-015",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-64"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-046",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Maschinenverlad",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Quelle hauteur atteint le camion chargé si la machine placée sur son support constitue le point le plus haut ?",
+    "options": [
+      "2,86 m",
+      "3,92 m",
+      "4,04 m"
+    ],
+    "correct_index": 2,
+    "explanation": "1,18 + 0,12 + 2,74 = 4,04 m.",
+    "option_explanations": [
+      "La hauteur du plateau au-dessus du sol manque.",
+      "Cette valeur ne tient pas compte du support.",
+      "1,18 + 0,12 + 2,74 = 4,04 m."
+    ],
+    "image_id": "c-gam-016",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-66"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-047",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Maschinenverlad",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Un autre support adapté peut être utilisé. Quelle épaisseur maximale peut-il avoir pour respecter la limite générale, si la hauteur du plateau et celle de la machine restent les mêmes ?",
+    "options": [
+      "8 cm",
+      "4 cm",
+      "12 cm"
+    ],
+    "correct_index": 0,
+    "explanation": "4,00 − 1,18 − 2,74 = 0,08 m.",
+    "option_explanations": [
+      "4,00 − 1,18 − 2,74 = 0,08 m.",
+      "C’est la réduction nécessaire par rapport à 12 cm, et non l’épaisseur maximale.",
+      "Le transport atteindrait ainsi 4,04 m."
+    ],
+    "image_id": "c-gam-016",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-66"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-048",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Maschinenverlad",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Le support doit rester inchangé. Quelle hauteur maximale du plateau permet de transporter la même machine sans dépasser une hauteur totale de 4,00 m ?",
+    "options": [
+      "1,14 m",
+      "1,18 m",
+      "1,26 m"
+    ],
+    "correct_index": 0,
+    "explanation": "4,00 − 2,74 − 0,12 = 1,14 m.",
+    "option_explanations": [
+      "4,00 − 2,74 − 0,12 = 1,14 m.",
+      "Avec le plateau initial, la hauteur reste de 4,04 m.",
+      "Cette valeur ne tient pas compte du support."
+    ],
+    "image_id": "c-gam-016",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-66"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-049",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Längenaufnahme",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Les trois segments mesurés se suivent sans interruption. Quelle est la longueur du train routier à vide, de l’avant du véhicule jusqu’à l’arrière ?",
+    "options": [
+      "18,60 m",
+      "17,65 m",
+      "19,55 m"
+    ],
+    "correct_index": 0,
+    "explanation": "9,80 + 0,95 + 7,85 = 18,60 m.",
+    "option_explanations": [
+      "9,80 + 0,95 + 7,85 = 18,60 m.",
+      "Il manque l’espace entre les carrosseries des véhicules.",
+      "L’espace intermédiaire a été compté deux fois."
+    ],
+    "image_id": "c-gam-017",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-65"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-050",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Längenaufnahme",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Le train routier diesel ordinaire ne bénéficie d’aucune dérogation de longueur. De combien seule son extrémité arrière pourrait-elle encore reculer ?",
+    "options": [
+      "95 cm",
+      "15 cm",
+      "25 cm"
+    ],
+    "correct_index": 1,
+    "explanation": "18,75 − 18,60 = 0,15 m.",
+    "option_explanations": [
+      "L’espace intermédiaire fait déjà partie de la longueur mesurée.",
+      "18,75 − 18,60 = 0,15 m.",
+      "En ajoutant 25 cm, on obtiendrait 18,85 m."
+    ],
+    "image_id": "c-gam-017",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-65"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-051",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Längenaufnahme",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Un autre véhicule tracteur mesure 10,10 m de long. Quel espace libre maximal peut-il rester entre les deux véhicules si le segment arrière garde la même longueur et que seule la longueur totale est limitée ?",
+    "options": [
+      "1,10 m",
+      "0,80 m",
+      "0,95 m"
+    ],
+    "correct_index": 1,
+    "explanation": "18,75 − 10,10 − 7,85 = 0,80 m.",
+    "option_explanations": [
+      "L’ensemble mesurerait alors 19,05 m de long.",
+      "18,75 − 10,10 − 7,85 = 0,80 m.",
+      "Avec le véhicule tracteur plus long, on atteindrait 18,90 m."
+    ],
+    "image_id": "c-gam-017",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-65"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-052",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Fahrzeugwahl",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Les chiffres indiquent les poids effectifs de camions diesel ordinaires. Quel véhicule dépasse sa limite générale même si le véhicule à trois essieux remplit les conditions pour 26 t ?",
+    "options": [
+      "U",
+      "T",
+      "S"
+    ],
+    "correct_index": 0,
+    "explanation": "32,4 t dépassent la limite de 32 t pour les véhicules à quatre essieux.",
+    "option_explanations": [
+      "32,4 t dépassent la limite de 32 t pour les véhicules à quatre essieux.",
+      "Dans les conditions indiquées, il peut atteindre 26 t.",
+      "17,9 t restent en dessous de 18 t."
+    ],
+    "image_id": "c-gam-018",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-053",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Fahrzeugwahl",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Le véhicule T n’a qu’un essieu moteur. Quel équipement de cet essieu permet d’atteindre la limite supérieure de 26 t, si la valeur inscrite sur le permis de circulation le permet ?",
+    "options": [
+      "Des pneus jumelés et une suspension ordinaire à lames, non équivalente à une suspension pneumatique.",
+      "Des pneus simples et une suspension pneumatique.",
+      "Des pneus jumelés et une suspension pneumatique."
+    ],
+    "correct_index": 2,
+    "explanation": "Cette combinaison remplit la condition d’équipement. Une suspension reconnue comme équivalente convient également.",
+    "option_explanations": [
+      "Avec un seul essieu moteur, les pneus seuls ne suffisent pas.",
+      "Cette variante ne comporte pas les pneus jumelés requis.",
+      "Cette combinaison remplit la condition d’équipement. Une suspension reconnue comme équivalente convient également."
+    ],
+    "image_id": "c-gam-018",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-054",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Fahrzeugwahl",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Pour ramener le véhicule U à la limite légale de poids total, le seul moyen prévu est de décharger. Quel poids minimal doit être retiré ?",
+    "options": [
+      "400 kg",
+      "0 kg",
+      "2 400 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "32,4 − 32,0 = 0,4 t.",
+    "option_explanations": [
+      "32,4 − 32,0 = 0,4 t.",
+      "Une règle relative à la charge par essieu n’autorise pas un poids supplémentaire pour le véhicule.",
+      "La limite applicable à ce camion diesel à quatre essieux est de 32 t, et non de 30 t."
+    ],
+    "image_id": "c-gam-018",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-055",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Waagplatz",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Quelle charge sur l’essieu avant ressort des deux pesées par roue ?",
+    "options": [
+      "7 300 kg",
+      "7 000 kg",
+      "3 500 kg"
+    ],
+    "correct_index": 1,
+    "explanation": "3 350 + 3 650 = 7 000 kg.",
+    "option_explanations": [
+      "La valeur du côté le plus chargé a été doublée.",
+      "3 350 + 3 650 = 7 000 kg.",
+      "C’est la moyenne par côté."
+    ],
+    "image_id": "c-gam-019",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-056",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Waagplatz",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Quel calcul permet d’obtenir le poids effectif du véhicule à deux essieux à partir de ces indications ?",
+    "options": [
+      "7 000 + 10 250 kg",
+      "7 000 + 20 500 kg",
+      "3 500 + 10 250 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "À l’avant, les deux côtés donnent 7 000 kg. À l’arrière, la valeur indiquée est déjà celle de l’essieu. Le total est de 17 250 kg.",
+    "option_explanations": [
+      "À l’avant, les deux côtés donnent 7 000 kg. À l’arrière, la valeur indiquée est déjà celle de l’essieu. Le total est de 17 250 kg.",
+      "La charge de l’essieu arrière a été comptée deux fois.",
+      "À l’avant, seule la moyenne par côté a été retenue."
+    ],
+    "image_id": "c-gam-019",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-057",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Waagplatz",
+    "type": "Beurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Dans le modèle simplifié, quelle charge faut-il transférer de la roue avant droite à la roue avant gauche pour équilibrer les deux côtés ?",
+    "options": [
+      "150 kg",
+      "300 kg",
+      "75 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "L’écart est de 300 kg. En transférant 150 kg, on obtient 3 500 kg de chaque côté.",
+    "option_explanations": [
+      "L’écart est de 300 kg. En transférant 150 kg, on obtient 3 500 kg de chaque côté.",
+      "Les deux charges initiales par roue seraient alors inversées.",
+      "Il resterait encore un écart de 150 kg après ce transfert."
+    ],
+    "image_id": "c-gam-019",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-058",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Zwei Grenzen",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Quelle marge la valeur inscrite sur le permis de circulation laisse-t-elle pour l’ensemble ?",
+    "options": [
+      "5,8 t",
+      "1,2 t",
+      "0,8 t"
+    ],
+    "correct_index": 2,
+    "explanation": "35,0 − 17,4 − 16,8 = 0,8 t.",
+    "option_explanations": [
+      "Ce serait la marge jusqu’à 40 t, sans tenir compte de la valeur inférieure inscrite.",
+      "Ce serait la marge de la remorque seule jusqu’à 18 t.",
+      "35,0 − 17,4 − 16,8 = 0,8 t."
+    ],
+    "image_id": "c-gam-020",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-059",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Zwei Grenzen",
+    "type": "Beurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Le véhicule tracteur peut peser 18,0 t. Une palette supplémentaire pèse 0,7 t. Où peut-on la charger si la remorque et ses essieux ont une marge suffisante et qu’aucune charge d’appui n’est transmise ?",
+    "options": [
+      "Sur le véhicule tracteur.",
+      "Sur aucun des véhicules.",
+      "Sur la remorque."
+    ],
+    "correct_index": 2,
+    "explanation": "L’ensemble atteint 34,9 t. Le véhicule tracteur reste à 17,4 t.",
+    "option_explanations": [
+      "Avec 17,4 + 0,7 = 18,1 t, le véhicule tracteur dépasserait sa limite.",
+      "Le poids total de l’ensemble permet de charger cette palette supplémentaire.",
+      "L’ensemble atteint 34,9 t. Le véhicule tracteur reste à 17,4 t."
+    ],
+    "image_id": "c-gam-020",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-060",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Zwei Grenzen",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Une charge remorquable de 17,0 t est inscrite dans le permis de circulation du véhicule tracteur. Sans modifier le véhicule tracteur, quelle valeur limite en premier le chargement supplémentaire de la remorque si les essieux et la remorque elle-même permettent davantage ?",
+    "options": [
+      "La charge remorquable après un ajout de 0,2 t.",
+      "Le poids total de l’ensemble après un ajout de 0,8 t.",
+      "La limite générale de l’ensemble après un ajout de 5,8 t."
+    ],
+    "correct_index": 0,
+    "explanation": "17,0 − 16,8 = 0,2 t.",
+    "option_explanations": [
+      "17,0 − 16,8 = 0,2 t.",
+      "La charge remorquable est atteinte avant cette limite.",
+      "La valeur inscrite pour l’ensemble comme la charge remorquable sont inférieures."
+    ],
+    "image_id": "c-gam-020",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-061",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Leergewicht und Fahrer",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Un conducteur pèse 95 kg. Pour la comparaison avec le poids à vide de son camion, le niveau de carburant, la carrosserie et l’équipement correspondent aux hypothèses du poids à vide. Quel supplément s’explique uniquement par son poids réel ?",
+    "options": [
+      "95 kg",
+      "75 kg",
+      "20 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "Le poids à vide comprend déjà 75 kg. 95 − 75 = 20 kg.",
+    "option_explanations": [
+      "Les 75 kg déjà inclus seraient comptés deux fois.",
+      "Il s’agit du poids de référence, et non de l’écart avec le poids réel.",
+      "Le poids à vide comprend déjà 75 kg. 95 − 75 = 20 kg."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-062",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Treibstoff im Leergewicht",
+    "type": "Anwendung",
+    "difficulty": "Grundwissen",
+    "question": "Un camion diesel non chargé est pesé avec le réservoir à moitié plein. Quelle affirmation est exacte pour déterminer le poids à vide ?",
+    "options": [
+      "Il faut retenir un niveau de carburant d’au moins 90 %.",
+      "Il faut soustraire la totalité du carburant de la valeur mesurée.",
+      "La valeur mesurée suffit dès que le conducteur est à bord."
+    ],
+    "correct_index": 0,
+    "explanation": "La mesure réelle avec un réservoir à moitié plein ne remplit pas cette condition.",
+    "option_explanations": [
+      "La mesure réelle avec un réservoir à moitié plein ne remplit pas cette condition.",
+      "Le poids à vide comprend le carburant.",
+      "Outre le conducteur, il faut tenir compte du niveau de carburant requis."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-063",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Stützlast",
+    "type": "Anwendung",
+    "difficulty": "Grundwissen",
+    "question": "Une remorque à essieu central est attelée. Quelle part de son poids s’exerce sur le véhicule tracteur par le timon ?",
+    "options": [
+      "La charge sur la sellette.",
+      "La charge sur l’essieu de la remorque.",
+      "La charge d’appui."
+    ],
+    "correct_index": 2,
+    "explanation": "Elle s’exerce sur le dispositif d’attelage par l’intermédiaire du timon.",
+    "option_explanations": [
+      "Ce terme concerne une semi-remorque sur un tracteur à sellette.",
+      "Cette charge est transmise à la chaussée par les roues de la remorque.",
+      "Elle s’exerce sur le dispositif d’attelage par l’intermédiaire du timon."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-064",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Einzelachslasten",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Un camion ordinaire comporte un essieu arrière moteur simple. Selon le tableau de l’art. 67, al. 2, OCR, quelles valeurs maximales correspondent, dans cet ordre, à un essieu simple non moteur et à cet essieu moteur ?",
+    "options": [
+      "10 t et 11,5 t",
+      "10 t et 10 t",
+      "11,5 t et 10 t"
+    ],
+    "correct_index": 0,
+    "explanation": "Le tableau attribue la valeur la plus élevée à l’essieu moteur simple du camion.",
+    "option_explanations": [
+      "Le tableau attribue la valeur la plus élevée à l’essieu moteur simple du camion.",
+      "Un palier distinct s’applique à l’essieu moteur simple.",
+      "Les valeurs sont attribuées dans l’ordre inverse."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-065",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Bedingter Achslastzuschlag",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "La charge admissible sur l’essieu est de 10 t. Les poids effectifs du véhicule et de l’ensemble respectent toutes les limites applicables. Quelle charge maximale l’art. 67, al. 8, OCR permet-il sur cet essieu ?",
+    "options": [
+      "10,2 t",
+      "10,02 t",
+      "10,5 t"
+    ],
+    "correct_index": 0,
+    "explanation": "10 t × 1,02 = 10,2 t. Dans les conditions indiquées, la disposition porte sur la charge à l’essieu.",
+    "option_explanations": [
+      "10 t × 1,02 = 10,2 t. Dans les conditions indiquées, la disposition porte sur la charge à l’essieu.",
+      "Le supplément ne serait que de 0,2 %.",
+      "Aucun supplément de 5 % n’est prévu dans ce cas."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-066",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Grenze des Betriebsgewichts",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Un véhicule à deux essieux dont le poids total inscrit est de 18 t pèse 18,1 t. Les charges par essieu se situent dans les limites du tableau. La règle des deux pour cent suffit-elle à autoriser le trajet ?",
+    "options": [
+      "Oui, si les deux essieux sont chargés uniformément.",
+      "Non, le poids total doit être respecté.",
+      "Oui, jusqu’à un poids total de 18,36 t."
+    ],
+    "correct_index": 1,
+    "explanation": "La règle concerne les charges par essieu et suppose le respect des limites applicables au poids effectif.",
+    "option_explanations": [
+      "La répartition ne supprime pas le dépassement du poids total.",
+      "La règle concerne les charges par essieu et suppose le respect des limites applicables au poids effectif.",
+      "Le supplément calculé de 2 % ne s’applique pas au poids total."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-067",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Fünfachser",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Un camion diesel conventionnel à cinq essieux circule hors transport combiné non accompagné. Quelle limite générale s’applique à son poids effectif, à condition que le permis de circulation l’autorise ?",
+    "options": [
+      "32 t",
+      "40 t",
+      "44 t"
+    ],
+    "correct_index": 1,
+    "explanation": "Un véhicule automobile à plus de quatre essieux relève ici de la catégorie des 40 t.",
+    "option_explanations": [
+      "Ce palier s’applique à un véhicule automobile à quatre essieux.",
+      "Un véhicule automobile à plus de quatre essieux relève ici de la catégorie des 40 t.",
+      "La règle du transport combiné non accompagné ne s’applique pas à l’usage indiqué."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-068",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Anhängergewicht",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Un camion tire une remorque ordinaire à trois essieux munie d’un avant-train pivotant. Quelle est la limite légale de poids effectif propre à la remorque avant prise en compte d’éventuelles valeurs inférieures pour le permis de circulation ou les essieux ?",
+    "options": [
+      "25 t",
+      "32 t",
+      "24 t"
+    ],
+    "correct_index": 2,
+    "explanation": "Pour une remorque à trois essieux de ce type, la limite est de 24 t.",
+    "option_explanations": [
+      "C’est la valeur normale d’un véhicule automobile à trois essieux.",
+      "Le palier de 32 t pour la remorque suppose plus de trois essieux.",
+      "Pour une remorque à trois essieux de ce type, la limite est de 24 t."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-069",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Verkehrsträgerwechsel",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Un train de marchandises apporte du gravier en vrac au terminal. Le gravier est transvasé dans la benne d’un camion diesel ordinaire avec remorque. Quelle limite générale de poids s’applique à ce train routier ?",
+    "options": [
+      "32 t",
+      "40 t",
+      "44 t"
+    ],
+    "correct_index": 1,
+    "explanation": "Le gravier change de contenant. Une des conditions de la règle des 44 t n’est donc pas remplie.",
+    "option_explanations": [
+      "La valeur applicable à un véhicule automobile à quatre essieux n’est pas la limite générale du train routier.",
+      "Le gravier change de contenant. Une des conditions de la règle des 44 t n’est donc pas remplie.",
+      "Le trajet ferroviaire préalable de la marchandise ne suffit pas à lui seul."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-070",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Signalisierte Breite",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Une largeur maximale de 2,30 m est signalée sur une route. Lequel de ces véhicules, tous larges de 2,50 m, peut emprunter cette route en vertu de l’exception liée au type de véhicule prévue à l’art. 64, al. 2, OCR ?",
+    "options": [
+      "Un véhicule de transport d’animaux.",
+      "Un camion de déménagement ordinaire dont la vitesse maximale est de 80 km/h.",
+      "Un camion ordinaire de livraison de colis dont la vitesse maximale est de 80 km/h."
+    ],
+    "correct_index": 0,
+    "explanation": "Cette catégorie de véhicule y est admise jusqu’à 2,55 m.",
+    "option_explanations": [
+      "Cette catégorie de véhicule y est admise jusqu’à 2,55 m.",
+      "Un camion de déménagement n’entre pas dans cette exception.",
+      "Le transport de colis ne donne droit à aucune exception."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-64"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-071",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Grundlänge",
+    "type": "Anwendung",
+    "difficulty": "Grundwissen",
+    "question": "On mesure à vide un camion porteur ordinaire sans dérogation de longueur. Quelle longueur maximale générale lui est applicable ?",
+    "options": [
+      "16,50 m",
+      "12,00 m",
+      "18,75 m"
+    ],
+    "correct_index": 1,
+    "explanation": "La limite pour ce véhicule automobile isolé est de 12,00 m.",
+    "option_explanations": [
+      "Cette valeur concerne les véhicules articulés.",
+      "La limite pour ce véhicule automobile isolé est de 12,00 m.",
+      "Cette valeur s’applique notamment aux trains routiers."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-65"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-072",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Verlängerte Führerkabine",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Un constructeur rallonge la cabine aérodynamique d’un poids lourd. Quelles conditions l’OCR impose-t-elle pour dépasser ainsi la longueur de base ?",
+    "options": [
+      "Une résistance à l’air réduite et une largeur du véhicule inchangée.",
+      "Un poids total identique et un nombre d’essieux inchangé.",
+      "Aucune augmentation de la capacité de chargement et respect des conditions d’inscription en virage."
+    ],
+    "correct_index": 2,
+    "explanation": "Les deux conditions doivent être remplies.",
+    "option_explanations": [
+      "Une meilleure aérodynamique ne suffit pas à autoriser une longueur supérieure.",
+      "Ces deux caractéristiques ne remplacent pas les conditions exigées.",
+      "Les deux conditions doivent être remplies."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-65"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-073",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Kreisring",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "L’anneau d’essai d’un camion ordinaire présente un diamètre extérieur de 25,00 m et un diamètre intérieur de 10,60 m. Quelle est, dans le sens radial, la largeur de la zone praticable de l’anneau ?",
+    "options": [
+      "14,40 m",
+      "5,30 m",
+      "7,20 m"
+    ],
+    "correct_index": 2,
+    "explanation": "Les rayons sont de 12,50 m et 5,30 m. Leur différence est de 7,20 m.",
+    "option_explanations": [
+      "Il s’agit de la différence entre les diamètres, soit deux fois la largeur de l’anneau.",
+      "C’est le rayon intérieur.",
+      "Les rayons sont de 12,50 m et 5,30 m. Leur différence est de 7,20 m."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-65A"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-074",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Dachausrüstung",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "D’après les données du véhicule, un camion à caisse mesure 3,72 m de haut. Un équipement fixé au toit constitue désormais le point le plus haut, à 32 cm au-dessus de l’ancien toit. Que montre le contrôle de hauteur pour une utilisation ordinaire ?",
+    "options": [
+      "Il reste une marge de 28 cm.",
+      "La limite est atteinte exactement.",
+      "La hauteur dépasse la limite de 4 cm."
+    ],
+    "correct_index": 2,
+    "explanation": "3,72 + 0,32 = 4,04 m, soit 0,04 m au-dessus de 4,00 m.",
+    "option_explanations": [
+      "Ce serait la marge sans l’équipement sur le toit.",
+      "Il ne reste que 28 cm jusqu’à 4,00 m.",
+      "3,72 + 0,32 = 4,04 m, soit 0,04 m au-dessus de 4,00 m."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-66"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-075",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Zwei Antriebsachsen",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Un camion diesel à trois essieux possède deux essieux moteurs arrière à pneus jumelés, mais aucune suspension pneumatique ni suspension reconnue comme équivalente. Quelle répartition des charges remplit la condition particulière de 9,50 t prévue par la règle des 26 t ?",
+    "options": [
+      "7,0 t à l’avant, 9,8 et 9,2 t à l’arrière.",
+      "7,0 t à l’avant, 9,5 et 9,5 t à l’arrière.",
+      "7,0 t à l’avant, 9,4 et 9,6 t à l’arrière."
+    ],
+    "correct_index": 1,
+    "explanation": "Chacun des essieux moteurs arrière reste à 9,5 t au maximum. La somme atteint 26 t.",
+    "option_explanations": [
+      "Le premier essieu moteur dépasse 9,5 t. La moyenne ne suffit pas.",
+      "Chacun des essieux moteurs arrière reste à 9,5 t au maximum. La somme atteint 26 t.",
+      "Le second essieu moteur dépasse 9,5 t, bien que la somme atteigne 26 t."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]

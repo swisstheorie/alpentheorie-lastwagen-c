@@ -1,0 +1,2494 @@
+[
+  {
+    "id": "C-GAM-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Fahrzeugdaten",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Çfarë ngarkese të dobishme rezulton nga leja e qarkullimit?",
+    "options": [
+      "2 000 kg",
+      "8 800 kg",
+      "6 800 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "16 000 − 9 200 = 6 800 kg.",
+    "option_explanations": [
+      "Kjo është diferenca midis peshës së garantuar dhe peshës totale.",
+      "Këtu llogaritja niset nga pesha më e lartë e garantuar.",
+      "16 000 − 9 200 = 6 800 kg."
+    ],
+    "image_id": "c-gam-001",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Fahrzeugdaten",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Kamioni i shpërndarjes, i ngarkuar, peshon 16,4 t. Sa duhet të shkarkoni të paktën, që të respektoni peshën totale të shënuar në leje?",
+    "options": [
+      "400 kg",
+      "2 400 kg",
+      "0 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "16 400 − 16 000 = 400 kg.",
+    "option_explanations": [
+      "16 400 − 16 000 = 400 kg.",
+      "Pas këtij shkarkimi do të mbeteshin vetëm 14 t. Duhen shkarkuar 400 kg.",
+      "Miratimi teknik deri në 18 t nuk e anulon vlerën më të ulët në lejen e qarkullimit."
+    ],
+    "image_id": "c-gam-001",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Fahrzeugdaten",
+    "type": "Beurteilung",
+    "difficulty": "Grundwissen",
+    "question": "Cilën vlerë e ka përcaktuar prodhuesi si peshën maksimale të lejuar teknikisht?",
+    "options": [
+      "18 t",
+      "16 t",
+      "9,2 t"
+    ],
+    "correct_index": 0,
+    "explanation": "Pesha e garantuar është kufiri teknik i përcaktuar nga prodhuesi.",
+    "option_explanations": [
+      "Pesha e garantuar është kufiri teknik i përcaktuar nga prodhuesi.",
+      "Kjo është vlera e shënuar për regjistrimin e mjetit.",
+      "Kjo është pesha bosh."
+    ],
+    "image_id": "c-gam-001",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Waagbeleg",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Sa peshojnë materialet e ndërtimit të ngarkuara, nëse nuk ka ndryshuar asgjë tjetër?",
+    "options": [
+      "350 kg",
+      "6 300 kg",
+      "6 650 kg"
+    ],
+    "correct_index": 1,
+    "explanation": "17 650 − 11 350 = 6 300 kg.",
+    "option_explanations": [
+      "Kjo është rezerva e mbetur pas ngarkimit.",
+      "17 650 − 11 350 = 6 300 kg.",
+      "Kjo do të ishte e gjithë rezerva para ngarkimit."
+    ],
+    "image_id": "c-gam-002",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Waagbeleg",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Sa njësi të tjera prej 120 kg secila mund të ngarkohen brenda rezervës së peshës pas peshimit të dytë? Ngarkesat në akse e lejojnë këtë.",
+    "options": [
+      "3 njësi",
+      "2 njësi",
+      "1 njësi"
+    ],
+    "correct_index": 1,
+    "explanation": "Rezerva prej 350 kg mjafton për 240 kg, por jo për 360 kg.",
+    "option_explanations": [
+      "Tri njësi peshojnë 360 kg, pra 10 kg më shumë se rezerva.",
+      "Rezerva prej 350 kg mjafton për 240 kg, por jo për 360 kg.",
+      "Edhe dy njësi mbeten nën 350 kg."
+    ],
+    "image_id": "c-gam-002",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Waagbeleg",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Peshimi i dytë u bë me drejtuesin në mjet. Më pas hipën një shoqërues me peshë 85 kg. Sa bëhet pesha efektive?",
+    "options": [
+      "17 650 kg",
+      "17 735 kg",
+      "17 810 kg"
+    ],
+    "correct_index": 1,
+    "explanation": "17 650 + 85 = 17 735 kg.",
+    "option_explanations": [
+      "Edhe personi shtesë përfshihet në peshën efektive.",
+      "17 650 + 85 = 17 735 kg.",
+      "Drejtuesi ishte tashmë në peshore dhe nuk duhet shtuar përsëri."
+    ],
+    "image_id": "c-gam-002",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Liefertour",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Sa është pesha efektive e kamionit pas shkarkimit dhe marrjes së njësive të kthimit, nëse gjithçka tjetër mbetet e pandryshuar?",
+    "options": [
+      "12 920 kg",
+      "13 880 kg",
+      "13 400 kg"
+    ],
+    "correct_index": 1,
+    "explanation": "15 800 − 2 400 + 480 = 13 880 kg.",
+    "option_explanations": [
+      "Këtu janë zbritur njësitë e marra për kthim.",
+      "15 800 − 2 400 + 480 = 13 880 kg.",
+      "Kjo do të ishte pesha para marrjes së njësive të kthimit."
+    ],
+    "image_id": "c-gam-003",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Liefertour",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Sa më i lehtë është kamioni pas këtij ndalimi sesa në nisje?",
+    "options": [
+      "2 400 kg",
+      "1 920 kg",
+      "2 880 kg"
+    ],
+    "correct_index": 1,
+    "explanation": "Ulja neto e peshës është 2 400 − 480 = 1 920 kg.",
+    "option_explanations": [
+      "Vetëm pesha e shkarkuar nuk merr parasysh atë që u mor për kthim.",
+      "Ulja neto e peshës është 2 400 − 480 = 1 920 kg.",
+      "Kjo është shuma e peshave të lëvizura."
+    ],
+    "image_id": "c-gam-003",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Liefertour",
+    "type": "Beurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Pesha totale e shënuar në leje është 16 t. Menjëherë pas shkarkimit, sa mund të merret gjithsej, maksimumi, për kthim, nëse i vetmi kufizim është pesha totale?",
+    "options": [
+      "2 400 kg",
+      "200 kg",
+      "2 600 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "Pas shkarkimit kamioni peshon 13 400 kg. Deri në 16 000 kg mbeten 2 600 kg.",
+    "option_explanations": [
+      "Rezerva prej 200 kg që ishte e lirë në nisje i shtohet peshës së shkarkuar.",
+      "Kjo ishte vetëm rezerva para shkarkimit.",
+      "Pas shkarkimit kamioni peshon 13 400 kg. Deri në 16 000 kg mbeten 2 600 kg."
+    ],
+    "image_id": "c-gam-003",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Palettenauftrag",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Duke marrë parasysh peshën, sa paleta të ngarkuara plotësisht mund të merrni, maksimumi?",
+    "options": [
+      "6",
+      "7",
+      "5"
+    ],
+    "correct_index": 0,
+    "explanation": "Një njësi peshon 500 kg. Gjashtë njësi peshojnë 3 000 kg, ndërsa shtatë 3 500 kg.",
+    "option_explanations": [
+      "Një njësi peshon 500 kg. Gjashtë njësi peshojnë 3 000 kg, ndërsa shtatë 3 500 kg.",
+      "Shtatë njësi e tejkalojnë rezervën me 400 kg.",
+      "Pas pesë njësive mbeten ende 600 kg të lira."
+    ],
+    "image_id": "c-gam-004",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Palettenauftrag",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Sa nga rezerva zë vetëm ambalazhi i gjashtë paletave të tilla?",
+    "options": [
+      "150 kg",
+      "2 850 kg",
+      "25 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "6 × 25 = 150 kg peshë paletash.",
+    "option_explanations": [
+      "6 × 25 = 150 kg peshë paletash.",
+      "Kjo është vetëm pesha e mallit në gjashtë paleta.",
+      "Kjo është pesha e ambalazhit të një palete të vetme."
+    ],
+    "image_id": "c-gam-004",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Palettenauftrag",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Klienti dëshiron të dërgojë pesë paleta të plota dhe një makinë më vete. Sa mund të peshojë maksimumi makina, bashkë me skeletin e transportit, nëse i vetmi kufizim është rezerva e peshës?",
+    "options": [
+      "600 kg",
+      "725 kg",
+      "500 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "3 100 − 5 × (475 + 25) = 600 kg.",
+    "option_explanations": [
+      "3 100 − 5 × (475 + 25) = 600 kg.",
+      "Në këtë llogaritje nuk është përfshirë pesha e pesë paletave bosh.",
+      "Një paletë e ngarkuar peshon 500 kg. Rezerva e mbetur është më e madhe."
+    ],
+    "image_id": "c-gam-004",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Achswägung",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Çfarë rezulton nga shuma e dy matjeve për këtë kamion pa rimorkio?",
+    "options": [
+      "17,2 t peshë efektive",
+      "4,4 t peshë efektive",
+      "18,0 t peshë efektive"
+    ],
+    "correct_index": 0,
+    "explanation": "6,4 + 10,8 = 17,2 t të ushtruara në rrugë.",
+    "option_explanations": [
+      "6,4 + 10,8 = 17,2 t të ushtruara në rrugë.",
+      "Diferenca midis ngarkesave të akseve nuk jep peshën e mjetit.",
+      "18,0 t është vlera maksimale e shënuar në leje."
+    ],
+    "image_id": "c-gam-005",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Achswägung",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Ndërmarrja planifikon deri në vlerën e shënuar për aksin e pasmë, 11,0 t. Sa ngarkesë shtesë lejon ky plan në atë aks?",
+    "options": [
+      "0,8 t",
+      "0,2 t",
+      "0,7 t"
+    ],
+    "correct_index": 1,
+    "explanation": "11,0 − 10,8 = 0,2 t në aksin e pasmë.",
+    "option_explanations": [
+      "Kjo është rezerva e llogaritur për peshën totale.",
+      "11,0 − 10,8 = 0,2 t në aksin e pasmë.",
+      "Kjo vlerë bazohet në 11,5 t, jo në vlerën e planifikuar."
+    ],
+    "image_id": "c-gam-005",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Achswägung",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Një kuti e re e rrit ngarkesën në aksin e përparmë me 0,1 t dhe në aksin e pasmë me 0,6 t. Çfarë tregon krahasimi me peshën totale prej 18,0 t dhe me ngarkesën e shënuar prej 11,0 t për aksin e pasmë?",
+    "options": [
+      "Pesha totale respektohet, por aksi i pasmë mbingarkohet.",
+      "Pesha totale tejkalohet, por kufiri i aksit të pasmë respektohet.",
+      "Të dy kufijtë respektohen."
+    ],
+    "correct_index": 0,
+    "explanation": "17,2 + 0,7 = 17,9 t. Në aksin e pasmë ushtrohen 11,4 t, më shumë edhe se 11,0 t plus 2 %.",
+    "option_explanations": [
+      "17,2 + 0,7 = 17,9 t. Në aksin e pasmë ushtrohen 11,4 t, më shumë edhe se 11,0 t plus 2 %.",
+      "17,9 t janë nën 18,0 t, por 11,4 t e tejkalojnë kufirin e lejuar për aksin e pasmë.",
+      "Rezerva e mbetur e peshës totale nuk e kompenson tejkalimin në aksin e pasmë."
+    ],
+    "image_id": "c-gam-005",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-016",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Lastverteilung",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Sipas një modeli të thjeshtuar, kutia vepron si ngarkesë e përqendruar në një pikë, mbi terren të rrafshët. Sa nga masa e saj bie si ngarkesë shtesë mbi aksin e pasmë?",
+    "options": [
+      "0,5 t",
+      "1,0 t",
+      "1,5 t"
+    ],
+    "correct_index": 2,
+    "explanation": "Nga momenti rreth aksit të përparmë rezulton 2,0 × 3,0 ÷ 4,0 = 1,5 t.",
+    "option_explanations": [
+      "Kjo pjesë bie mbi aksin e përparmë.",
+      "Ndarja përgjysmë do të ishte e saktë vetëm nëse kutia do të ishte në mes.",
+      "Nga momenti rreth aksit të përparmë rezulton 2,0 × 3,0 ÷ 4,0 = 1,5 t."
+    ],
+    "image_id": "c-gam-006",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-017",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Lastverteilung",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Kutia zhvendoset pikërisht në mes të akseve, pa ndryshuar largësinë ndërmjet tyre. Si ndryshon ngarkesa shtesë në aksin e përparmë në krahasim me pozicionin në figurë?",
+    "options": [
+      "Ulet me 0,5 t.",
+      "Rritet me 1,0 t.",
+      "Rritet me 0,5 t."
+    ],
+    "correct_index": 2,
+    "explanation": "Fillimisht mbi aksin e përparmë bien 2 × 1 ÷ 4 = 0,5 t. Kur kutia është në mes, mbi të bien 1,0 t.",
+    "option_explanations": [
+      "Zhvendosja përpara e rrit ngarkesën mbi aksin e përparmë.",
+      "1,0 t është pjesa e re, jo ndryshimi.",
+      "Fillimisht mbi aksin e përparmë bien 2 × 1 ÷ 4 = 0,5 t. Kur kutia është në mes, mbi të bien 1,0 t."
+    ],
+    "image_id": "c-gam-006",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-018",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Lastverteilung",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Gjatë dorëzimit pasues, e njëjta kuti qëndron drejtpërdrejt mbi aksin e pasmë. Në modelin e thjeshtuar, çfarë mbetet e njëjtë në krahasim me pozicionin në figurë?",
+    "options": [
+      "Ngarkesa mbi aksin e pasmë.",
+      "Pesha efektive e kamionit.",
+      "Ngarkesa mbi aksin e përparmë."
+    ],
+    "correct_index": 1,
+    "explanation": "E njëjta kuti mbetet mbi të njëjtin mjet.",
+    "option_explanations": [
+      "Kur kutia është drejtpërdrejt mbi aksin e pasmë, e gjithë ngarkesa e saj bie aty.",
+      "E njëjta kuti mbetet mbi të njëjtin mjet.",
+      "Pjesa e peshës së kutisë që më parë binte mbi aksin e përparmë nuk bie më aty."
+    ],
+    "image_id": "c-gam-006",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-019",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Wiegeprotokoll",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Sa ngarkesë transmeton gjithsej në rrugë grupi i akseve të pasme?",
+    "options": [
+      "24,0 t",
+      "16,4 t",
+      "8,2 t"
+    ],
+    "correct_index": 1,
+    "explanation": "8,1 + 8,3 = 16,4 t.",
+    "option_explanations": [
+      "Kjo është shuma për të tre akset.",
+      "8,1 + 8,3 = 16,4 t.",
+      "Mesatarja nuk është ngarkesa e grupit."
+    ],
+    "image_id": "c-gam-007",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-020",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Wiegeprotokoll",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Për këtë kamion konvencional me naftë dhe tri akse, kufiri në kushte normale është 25 t. Sipas procesverbalit, sa për qind e këtij kufiri shfrytëzohet?",
+    "options": [
+      "100 %",
+      "92 %",
+      "96 %"
+    ],
+    "correct_index": 2,
+    "explanation": "24,0 ÷ 25,0 × 100 = 96 %.",
+    "option_explanations": [
+      "Që të arrihej kjo përqindje, shuma e ngarkesave në tri akset do të duhej të arrinte 25 t.",
+      "92 % do të përkonin vetëm me 23 t.",
+      "24,0 ÷ 25,0 × 100 = 96 %."
+    ],
+    "image_id": "c-gam-007",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-021",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Wiegeprotokoll",
+    "type": "Beurteilung",
+    "difficulty": "Grundwissen",
+    "question": "Vetëm aksi i parë i pasmë është aks lëvizës. Çfarë peshe aderence rezulton nga peshimi?",
+    "options": [
+      "8,3 t",
+      "8,1 t",
+      "16,4 t"
+    ],
+    "correct_index": 1,
+    "explanation": "Vendimtare është ngarkesa në aksin lëvizës.",
+    "option_explanations": [
+      "Kjo është vlera e aksit të dytë të pasmë, i cili nuk është lëvizës.",
+      "Vendimtare është ngarkesa në aksin lëvizës.",
+      "Në këtë rast aksi i dytë i pasmë nuk është lëvizës."
+    ],
+    "image_id": "c-gam-007",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-022",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Tandemvergleich",
+    "type": "Beurteilung",
+    "difficulty": "Grundwissen",
+    "question": "Përmasat tregojnë largësitë ndërmjet akseve të grupeve dyshe të zakonshme të rimorkiove, pa aks lëvizës. Cila vlerë maksimale nga tabela e nenit 67, paragrafi 2, të VRV-së, vlen për grupin A?",
+    "options": [
+      "16 t",
+      "11 t",
+      "11,5 t"
+    ],
+    "correct_index": 1,
+    "explanation": "Për rimorkion me largësi nën 1,00 m, vlera në tabelë është 11 t.",
+    "option_explanations": [
+      "Ky interval fillon në 1,00 m.",
+      "Për rimorkion me largësi nën 1,00 m, vlera në tabelë është 11 t.",
+      "Kjo është vlera që zbatohet në atë largësi për një mjet motorik."
+    ],
+    "image_id": "c-gam-008",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-023",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Tandemvergleich",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Për cilin grup aksesh të rimorkios në figurë fillon pikërisht intervali prej 16 t sipas nenit 67, paragrafi 2, të VRV-së?",
+    "options": [
+      "Për C.",
+      "Për A.",
+      "Për B."
+    ],
+    "correct_index": 2,
+    "explanation": "1,00 m përfshihet tashmë në intervalin prej 1,00 m deri nën 1,30 m.",
+    "option_explanations": [
+      "Në 1,30 m fillon tashmë intervali pasues.",
+      "0,95 m është nën kufirin e poshtëm.",
+      "1,00 m përfshihet tashmë në intervalin prej 1,00 m deri nën 1,30 m."
+    ],
+    "image_id": "c-gam-008",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-024",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Tandemvergleich",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Një planifikues cakton 20 t për grupin C vetëm sepse ka dy akse. Çfarë vlere tregon tabela për këtë largësi, për një grup pa aks lëvizës?",
+    "options": [
+      "16 t",
+      "20 t",
+      "18 t"
+    ],
+    "correct_index": 2,
+    "explanation": "1,30 m hyn në intervalin prej 1,30 m deri nën 1,80 m.",
+    "option_explanations": [
+      "Ky interval përfundon para 1,30 m.",
+      "Për akset dyshe të rimorkiove, kjo vlerë zbatohet vetëm nga 1,80 m e lart.",
+      "1,30 m hyn në intervalin prej 1,30 m deri nën 1,80 m."
+    ],
+    "image_id": "c-gam-008",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-025",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Dreifachachse",
+    "type": "Beurteilung",
+    "difficulty": "Grundwissen",
+    "question": "Cili grup me tri akse përkon pikërisht me kufirin e sipërm të largësisë për intervalin prej 21 t?",
+    "options": [
+      "R",
+      "P",
+      "Q"
+    ],
+    "correct_index": 1,
+    "explanation": "Intervali shkon deri në 1,30 m, përfshirë këtë vlerë.",
+    "option_explanations": [
+      "1,45 m është mbi të dy intervalet e poshtme.",
+      "Intervali shkon deri në 1,30 m, përfshirë këtë vlerë.",
+      "1,40 m hyn në intervalin prej 24 t."
+    ],
+    "image_id": "c-gam-009",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-026",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Dreifachachse",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Për cilin konfigurim vlera në tabelë për grupin me tri akse është 24 t?",
+    "options": [
+      "P",
+      "R",
+      "Q"
+    ],
+    "correct_index": 2,
+    "explanation": "Mbi 1,30 m deri në 1,40 m, përfshirë këtë vlerë, kufiri është 24 t.",
+    "option_explanations": [
+      "Në saktësisht 1,30 m vlera është 21 t.",
+      "Mbi 1,40 m vlera është 27 t.",
+      "Mbi 1,30 m deri në 1,40 m, përfshirë këtë vlerë, kufiri është 24 t."
+    ],
+    "image_id": "c-gam-009",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-027",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Dreifachachse",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Me sa e tejkalon vlera në tabelë për grupin R atë për grupin P?",
+    "options": [
+      "3 t",
+      "6 t",
+      "0 t"
+    ],
+    "correct_index": 1,
+    "explanation": "27 − 21 = 6 t.",
+    "option_explanations": [
+      "Kjo është diferenca midis dy intervaleve fqinje.",
+      "27 − 21 = 6 t.",
+      "Edhe kur numri i akseve është i njëjtë, vlerat ndryshojnë sipas largësisë ndërmjet tyre."
+    ],
+    "image_id": "c-gam-009",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-028",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Antriebsachsen",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Çfarë peshe minimale duhet të bjerë mbi akset lëvizëse të këtij kombinimi mjetesh?",
+    "options": [
+      "10,0 t",
+      "9,0 t",
+      "7,92 t"
+    ],
+    "correct_index": 1,
+    "explanation": "25 % e 36 t janë 9,0 t.",
+    "option_explanations": [
+      "Një e katërta e 40 t do të ishte vendimtare vetëm nëse pesha efektive do të ishte 40 t.",
+      "25 % e 36 t janë 9,0 t.",
+      "22 % vlen për një kategori tjetër shpejtësie."
+    ],
+    "image_id": "c-gam-010",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-029",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Antriebsachsen",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Pesha e kombinimit mbetet e pandryshuar dhe duhet korrigjuar vetëm shpërndarja e ngarkesës. Sa ngarkesë shtesë duhet të kalojë të paktën te aksi i vetëm lëvizës?",
+    "options": [
+      "40 kg",
+      "1 400 kg",
+      "400 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "9,0 − 8,6 = 0,4 t ose 400 kg.",
+    "option_explanations": [
+      "0,4 t janë 400 kg.",
+      "Kjo do të jepte 10 t, më shumë se 9 t e kërkuara.",
+      "9,0 − 8,6 = 0,4 t ose 400 kg."
+    ],
+    "image_id": "c-gam-010",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-030",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Antriebsachsen",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Pas një modifikimi, ngarkesa në aksin lëvizës duhet të mbetet 8,6 t. Sa peshë efektive lejohet maksimumi vetëm sipas rregullit të 25 për qind?",
+    "options": [
+      "34,4 t",
+      "32,0 t",
+      "36,0 t"
+    ],
+    "correct_index": 0,
+    "explanation": "8,6 ÷ 0,25 = 34,4 t.",
+    "option_explanations": [
+      "8,6 ÷ 0,25 = 34,4 t.",
+      "Për 32 t do të mjaftonin 8 t. Me 8,6 t lejohet më shumë.",
+      "Për këtë do të duheshin 9 t mbi akset lëvizëse."
+    ],
+    "image_id": "c-gam-010",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-031",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Wechselaufbau",
+    "type": "Beurteilung",
+    "difficulty": "Grundwissen",
+    "question": "Sa nga ngarkesa e dobishme e shënuar në leje zë superstruktura e këmbyeshme bosh?",
+    "options": [
+      "15 200 kg",
+      "0 kg",
+      "3 200 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "Superstruktura e këmbyeshme nuk përfshihet në peshën bosh të shënuar dhe peshon vetë 3 200 kg.",
+    "option_explanations": [
+      "Kjo është e gjithë ngarkesa e dobishme e llogaritur, jo pesha e vetë superstrukturës.",
+      "Kur superstruktura është e këmbyeshme, pesha e saj nuk përfshihet në peshën bosh të mjetit mbajtës.",
+      "Superstruktura e këmbyeshme nuk përfshihet në peshën bosh të shënuar dhe peshon vetë 3 200 kg."
+    ],
+    "image_id": "c-gam-011",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-032",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Wechselaufbau",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Drejtuesi ka peshën standarde dhe nuk ka ngarkesë tjetër. Duke marrë parasysh peshën, sa mall mund të marrë maksimumi mjeti me këtë superstrukturë?",
+    "options": [
+      "12 000 kg",
+      "15 200 kg",
+      "11 925 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "26 000 − 10 800 − 3 200 = 12 000 kg.",
+    "option_explanations": [
+      "26 000 − 10 800 − 3 200 = 12 000 kg.",
+      "Kjo vlerë përfshin ende peshën e superstrukturës së këmbyeshme.",
+      "75 kg e drejtuesit janë përfshirë tashmë në peshën bosh."
+    ],
+    "image_id": "c-gam-011",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-033",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Wechselaufbau",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Një superstrukturë zëvendësuese duhet të marrë 12 500 kg mall. Nëse kushtet e tjera mbeten të njëjta, sa mund të peshojë ajo maksimumi?",
+    "options": [
+      "3 700 kg",
+      "2 700 kg",
+      "3 200 kg"
+    ],
+    "correct_index": 1,
+    "explanation": "26 000 − 10 800 − 12 500 = 2 700 kg.",
+    "option_explanations": [
+      "Superstruktura më e rëndë do ta rriste tejkalimin.",
+      "26 000 − 10 800 − 12 500 = 2 700 kg.",
+      "Me këtë superstrukturë, mjeti do ta tejkalonte peshën totale me 500 kg."
+    ],
+    "image_id": "c-gam-011",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-034",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Sattelzug",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Ngarkesa e mjetit tërheqës nuk ndryshon. Sa ngarkesë transmeton gjysmërimorkioja në shalën e lidhjes?",
+    "options": [
+      "19,6 t",
+      "16,2 t",
+      "8,4 t"
+    ],
+    "correct_index": 2,
+    "explanation": "16,2 − 7,8 = 8,4 t transmetohen përmes shalës së lidhjes.",
+    "option_explanations": [
+      "Kjo është ngarkesa që akset e gjysmërimorkios përcjellin në rrugë.",
+      "Kjo është pesha e mjetit tërheqës duke përfshirë ngarkesën mbi shalë.",
+      "16,2 − 7,8 = 8,4 t transmetohen përmes shalës së lidhjes."
+    ],
+    "image_id": "c-gam-012",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-035",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Sattelzug",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Sa është masa e vetë gjysmërimorkios së ngarkuar, përfshirë pjesën që mban mjeti tërheqës?",
+    "options": [
+      "35,8 t",
+      "28,0 t",
+      "19,6 t"
+    ],
+    "correct_index": 1,
+    "explanation": "19,6 t mbi akset plus 8,4 t mbi shalë japin 28,0 t.",
+    "option_explanations": [
+      "Këtu përfshihet edhe pesha e vetë mjetit tërheqës.",
+      "19,6 t mbi akset plus 8,4 t mbi shalë japin 28,0 t.",
+      "Kjo matje nuk përfshin ngarkesën e mbështetur në shalë."
+    ],
+    "image_id": "c-gam-012",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-036",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Sattelzug",
+    "type": "Beurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Si e përcaktoni nga matjet peshën efektive të gjithë kombinimit pa llogaritur asgjë dy herë?",
+    "options": [
+      "Mblidhni 7,8 t dhe 19,6 t.",
+      "Mblidhni 16,2 t dhe 19,6 t.",
+      "Mblidhni 16,2 t dhe 28,0 t."
+    ],
+    "correct_index": 1,
+    "explanation": "Të gjitha akset e kombinimit të lidhur japin së bashku 35,8 t.",
+    "option_explanations": [
+      "Këtu nuk përfshihen 8,4 t të ngarkesës mbi shalë.",
+      "Të gjitha akset e kombinimit të lidhur japin së bashku 35,8 t.",
+      "Ngarkesa mbi shalë do të përfshihej dy herë."
+    ],
+    "image_id": "c-gam-012",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-037",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Mehrgewicht des Antriebs",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Leja e qarkullimit lejon zbatimin e plotë të shtesës ligjore. Cili kufi i sipërm i peshës rezulton për këtë kamion?",
+    "options": [
+      "19,0 t",
+      "19,3 t",
+      "20,0 t"
+    ],
+    "correct_index": 1,
+    "explanation": "18,0 + 1,3 = 19,3 t. Pesha shtesë e dokumentuar është nën 2 t.",
+    "option_explanations": [
+      "Për mjetet pa emetime, shtesa nuk kufizohet në 1 t.",
+      "18,0 + 1,3 = 19,3 t. Pesha shtesë e dokumentuar është nën 2 t.",
+      "Shtesa e plotë deri në 2 t kërkon një peshë shtesë përkatëse."
+    ],
+    "image_id": "c-gam-013",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-038",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Mehrgewicht des Antriebs",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Pesha totale e shënuar në leje për këtë mjet me dy akse është në fakt vetëm 19,0 t. Mjeti peshon 18,8 t. Sa nga rezerva e peshës totale mund të përdoret?",
+    "options": [
+      "500 kg",
+      "1 200 kg",
+      "200 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "19,0 − 18,8 = 0,2 t. Vlera më e ulët në lejen e qarkullimit kufizon udhëtimin.",
+    "option_explanations": [
+      "Kjo vlerë do të kërkonte kufirin më të lartë të llogaritur prej 19,3 t.",
+      "20 t as nuk janë shënuar në leje, as nuk justifikohen nga pesha shtesë.",
+      "19,0 − 18,8 = 0,2 t. Vlera më e ulët në lejen e qarkullimit kufizon udhëtimin."
+    ],
+    "image_id": "c-gam-013",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-039",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Mehrgewicht des Antriebs",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Një mjet tjetër me dy akse ka të njëjtën peshë shtesë nga sistemi i lëvizjes, por ka një sistem alternativ të njohur që nuk është pa emetime. Sa mund të jetë, maksimumi, shtesa?",
+    "options": [
+      "2,0 t",
+      "1,3 t",
+      "1,0 t"
+    ],
+    "correct_index": 2,
+    "explanation": "Për këtë sistem lëvizjeje shtesa kufizohet në 1 t, megjithëse pesha shtesë është 1,3 t.",
+    "option_explanations": [
+      "Ky kufi maksimal i shtesës vlen vetëm për sistemet pa emetime.",
+      "E gjithë pesha shtesë e tejkalon në këtë rast kufirin ligjor të sipërm.",
+      "Për këtë sistem lëvizjeje shtesa kufizohet në 1 t, megjithëse pesha shtesë është 1,3 t."
+    ],
+    "image_id": "c-gam-013",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-040",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Transportbehälter",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Mjeti tërheqës me naftë dhe gjysmërimorkio e çon kontejnerin nga terminali hekurudhor te marrësi. Cili kufi i përgjithshëm i peshës efektive zbatohet për këtë transport të kombinuar të pashoqëruar, nëse leja dhe ngarkesat e akseve e lejojnë?",
+    "options": [
+      "42 t",
+      "40 t",
+      "44 t"
+    ],
+    "correct_index": 2,
+    "explanation": "Segmenti rrugor, me të njëjtin kontejner, i përmbush në këtë rast kushtet për 44 t.",
+    "option_explanations": [
+      "Bëhet fjalë për një kombinim me naftë. Kufiri për transportin e kombinuar të pashoqëruar është 44 t.",
+      "Ky është kufiri i zakonshëm jashtë këtij rregulli të posaçëm.",
+      "Segmenti rrugor, me të njëjtin kontejner, i përmbush në këtë rast kushtet për 44 t."
+    ],
+    "image_id": "c-gam-014",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-041",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Transportbehälter",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Cili dokument është i përshtatshëm për të dëshmuar kufirin më të lartë të peshës në segmentin rrugor pasues të paraqitur?",
+    "options": [
+      "Një fletëngarkesë hekurudhore që lidhet me kontejnerin e transportuar.",
+      "Vetëm leja e qarkullimit e mjetit tërheqës të gjysmërimorkios.",
+      "Një fletëdorëzim që tregon vetëm peshën e mallit."
+    ],
+    "correct_index": 0,
+    "explanation": "Ky dokument dëshmon segmentin hekurudhor dhe lidhjen e tij me segmentin rrugor pasues.",
+    "option_explanations": [
+      "Ky dokument dëshmon segmentin hekurudhor dhe lidhjen e tij me segmentin rrugor pasues.",
+      "Leja përshkruan mjetin, por nuk dëshmon një udhëtim të caktuar hekurudhor.",
+      "Vetëm pesha nuk dëshmon kalimin nga një mënyrë transporti në tjetrën."
+    ],
+    "image_id": "c-gam-014",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-042",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Transportbehälter",
+    "type": "Beurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Mjeti tërheqës me gjysmërimorkio, pa kabinë të zgjatur, transporton kontejnerin e paraqitur në transport të kombinuar të pashoqëruar. Cila gjatësi maksimale rezulton nga rregulli i 45 këmbëve?",
+    "options": [
+      "16,65 m",
+      "18,75 m",
+      "16,50 m"
+    ],
+    "correct_index": 0,
+    "explanation": "16,50 m plus maksimumi 0,15 m japin 16,65 m.",
+    "option_explanations": [
+      "16,50 m plus maksimumi 0,15 m japin 16,65 m.",
+      "Kjo është gjatësia bazë e një kombinimi me rimorkio.",
+      "Kjo është gjatësia bazë para shtesës së posaçme."
+    ],
+    "image_id": "c-gam-014",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-65"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-043",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Aufbauvergleich",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Të dyja superstrukturat parashikohen për kamionë të zakonshëm. Cila e respekton kufirin e gjerësisë nëse vetëm karroceria frigoriferike është pajisur posaçërisht për mallra me temperaturë të kontrolluar?",
+    "options": [
+      "Të dyja karroceritë.",
+      "Vetëm karroceria për mallra të thata.",
+      "Vetëm karroceria frigoriferike."
+    ],
+    "correct_index": 2,
+    "explanation": "Muret anësore të saj arrijnë 45 mm dhe gjerësia mbetet nën 2,60 m.",
+    "option_explanations": [
+      "Karroceria për mallra të thata e tejkalon kufirin normal prej 2,55 m.",
+      "Edhe më e vogla nga të dyja gjerësitë është e tepërt për mallra të thata.",
+      "Muret anësore të saj arrijnë 45 mm dhe gjerësia mbetet nën 2,60 m."
+    ],
+    "image_id": "c-gam-015",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-64"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-044",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Aufbauvergleich",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Me sa e tejkalon karroceria për mallra të thata gjerësinë e përgjithshme maksimale?",
+    "options": [
+      "20 mm",
+      "2 mm",
+      "50 mm"
+    ],
+    "correct_index": 0,
+    "explanation": "2,57 − 2,55 = 0,02 m ose 20 mm.",
+    "option_explanations": [
+      "2,57 − 2,55 = 0,02 m ose 20 mm.",
+      "0,02 m janë dy centimetra.",
+      "Kjo do të ishte diferenca midis dy gjerësive maksimale ligjore."
+    ],
+    "image_id": "c-gam-015",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-64"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-045",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Aufbauvergleich",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Karroceria frigoriferike po ndërtohet me mure anësore 44 mm të trasha, përfshirë izolimin. Cila është gjerësia maksimale që duhet të respektojë pa leje të posaçme?",
+    "options": [
+      "2,55 m",
+      "2,60 m",
+      "2,59 m"
+    ],
+    "correct_index": 0,
+    "explanation": "Me trashësi muri nën 45 mm, nuk zbatohet gjerësia e posaçme prej 2,60 m.",
+    "option_explanations": [
+      "Me trashësi muri nën 45 mm, nuk zbatohet gjerësia e posaçme prej 2,60 m.",
+      "Ftohja më vete nuk i plotëson kushtet.",
+      "Modifikimi nuk e bën automatikisht të lejueshme gjerësinë e jashtme të mëparshme."
+    ],
+    "image_id": "c-gam-015",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-64"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-046",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Maschinenverlad",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Çfarë lartësie arrin kamioni i ngarkuar, nëse makina mbi mbështetëse është pika më e lartë?",
+    "options": [
+      "2,86 m",
+      "3,92 m",
+      "4,04 m"
+    ],
+    "correct_index": 2,
+    "explanation": "1,18 + 0,12 + 2,74 = 4,04 m.",
+    "option_explanations": [
+      "Këtu mungon lartësia e platformës së ngarkesës nga toka.",
+      "Kjo vlerë nuk përfshin mbështetësen.",
+      "1,18 + 0,12 + 2,74 = 4,04 m."
+    ],
+    "image_id": "c-gam-016",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-66"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-047",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Maschinenverlad",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Mund të përdoret një mbështetëse tjetër e përshtatshme teknikisht. Me të njëjtën lartësi të platformës dhe të makinës, sa mund të jetë trashësia e saj maksimale për të respektuar kufirin e përgjithshëm?",
+    "options": [
+      "8 cm",
+      "4 cm",
+      "12 cm"
+    ],
+    "correct_index": 0,
+    "explanation": "4,00 − 1,18 − 2,74 = 0,08 m.",
+    "option_explanations": [
+      "4,00 − 1,18 − 2,74 = 0,08 m.",
+      "Kjo është ulja e nevojshme krahasuar me 12 cm, jo trashësia maksimale.",
+      "Me këtë trashësi, transporti arrin 4,04 m."
+    ],
+    "image_id": "c-gam-016",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-66"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-048",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Maschinenverlad",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Mbështetësja duhet të mbetet e pandryshuar. Me një lartësi totale prej 4,00 m, sa më së shumti mund të jetë lartësia e platformës së ngarkesës për të njëjtën makinë?",
+    "options": [
+      "1,14 m",
+      "1,18 m",
+      "1,26 m"
+    ],
+    "correct_index": 0,
+    "explanation": "4,00 − 2,74 − 0,12 = 1,14 m.",
+    "option_explanations": [
+      "4,00 − 2,74 − 0,12 = 1,14 m.",
+      "Me platformën fillestare lartësia mbetet 4,04 m.",
+      "Kjo vlerë nuk merr parasysh mbështetësen."
+    ],
+    "image_id": "c-gam-016",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-66"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-049",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Längenaufnahme",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Të tre segmentet e matura vazhdojnë njëri pas tjetrit, pa boshllëqe. Sa është gjatësia e kombinimit të pangarkuar me rimorkio, nga pjesa e përparme deri në fund?",
+    "options": [
+      "18,60 m",
+      "17,65 m",
+      "19,55 m"
+    ],
+    "correct_index": 0,
+    "explanation": "9,80 + 0,95 + 7,85 = 18,60 m.",
+    "option_explanations": [
+      "9,80 + 0,95 + 7,85 = 18,60 m.",
+      "Këtu mungon hapësira ndërmjet dy karrocerive.",
+      "Këtu hapësira ndërmjet tyre është llogaritur dy herë."
+    ],
+    "image_id": "c-gam-017",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-65"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-050",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Längenaufnahme",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Kombinimi i zakonshëm me naftë dhe rimorkio nuk ka përjashtim nga kufiri i gjatësisë. Sa mund të zhvendosej ende prapa vetëm fundi i tij?",
+    "options": [
+      "95 cm",
+      "15 cm",
+      "25 cm"
+    ],
+    "correct_index": 1,
+    "explanation": "18,75 − 18,60 = 0,15 m.",
+    "option_explanations": [
+      "Hapësira ndërmjet mjeteve është tashmë pjesë e gjatësisë së matur.",
+      "18,75 − 18,60 = 0,15 m.",
+      "Një shtesë prej 25 cm do të jepte 18,85 m."
+    ],
+    "image_id": "c-gam-017",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-65"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-051",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Längenaufnahme",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Një mjet tjetër motorik është 10,10 m i gjatë. Duke mbajtur të njëjtën gjatësi të segmentit të pasmë, sa mund të jetë maksimumi hapësira ndërmjet tyre, nëse kufizohet vetëm gjatësia totale?",
+    "options": [
+      "1,10 m",
+      "0,80 m",
+      "0,95 m"
+    ],
+    "correct_index": 1,
+    "explanation": "18,75 − 10,10 − 7,85 = 0,80 m.",
+    "option_explanations": [
+      "Në këtë rast kombinimi do të ishte 19,05 m i gjatë.",
+      "18,75 − 10,10 − 7,85 = 0,80 m.",
+      "Me mjetin motorik më të gjatë do të rezultonin 18,90 m."
+    ],
+    "image_id": "c-gam-017",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-65"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-052",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Fahrzeugwahl",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Shifrat tregojnë peshat efektive të kamionëve të zakonshëm me naftë. Cili mjet e tejkalon kufirin e përgjithshëm përkatës, edhe nëse mjeti me tri akse i plotëson kushtet për 26 t?",
+    "options": [
+      "U",
+      "T",
+      "S"
+    ],
+    "correct_index": 0,
+    "explanation": "32,4 t e tejkalojnë kufirin prej 32 t për mjetet me katër akse.",
+    "option_explanations": [
+      "32,4 t e tejkalojnë kufirin prej 32 t për mjetet me katër akse.",
+      "Me kushtin e përmendur, lejohen deri në 26 t.",
+      "17,9 t janë nën 18 t."
+    ],
+    "image_id": "c-gam-018",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-053",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Fahrzeugwahl",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Mjeti T ka vetëm një aks lëvizës. Çfarë pajisjeje në këtë aks mundëson kufirin më të lartë prej 26 t, nëse vlera e shënuar në leje e lejon?",
+    "options": [
+      "Goma dyshe dhe pezullim i zakonshëm me susta me fletë, jo i barasvlershëm.",
+      "Goma teke dhe pezullim pneumatik.",
+      "Goma dyshe dhe pezullim pneumatik."
+    ],
+    "correct_index": 2,
+    "explanation": "Ky kombinim e përmbush kushtin e pajisjes. Lejohet edhe një pezullim i njohur si i barasvlershëm.",
+    "option_explanations": [
+      "Vetëm gomat nuk mjaftojnë kur ka vetëm një aks lëvizës.",
+      "Në këtë variant mungojnë gomat dyshe të kërkuara.",
+      "Ky kombinim e përmbush kushtin e pajisjes. Lejohet edhe një pezullim i njohur si i barasvlershëm."
+    ],
+    "image_id": "c-gam-018",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-054",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Fahrzeugwahl",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Mjeti U duhet të arrijë kufirin ligjor të peshës totale vetëm duke u shkarkuar. Sa duhet të hiqet të paktën nga ngarkesa?",
+    "options": [
+      "400 kg",
+      "0 kg",
+      "2 400 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "32,4 − 32,0 = 0,4 t.",
+    "option_explanations": [
+      "32,4 − 32,0 = 0,4 t.",
+      "Rregulli për ngarkesën e aksit nuk lejon shtesë në peshën e mjetit.",
+      "Për një kamion me naftë dhe katër akse zbatohet këtu kufiri prej 32 t, jo 30 t."
+    ],
+    "image_id": "c-gam-018",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-055",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Waagplatz",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Sa është ngarkesa në aksin e përparmë sipas dy peshoreve të rrotave?",
+    "options": [
+      "7 300 kg",
+      "7 000 kg",
+      "3 500 kg"
+    ],
+    "correct_index": 1,
+    "explanation": "3 350 + 3 650 = 7 000 kg.",
+    "option_explanations": [
+      "Këtu është dyfishuar ngarkesa e anës më të rënduar.",
+      "3 350 + 3 650 = 7 000 kg.",
+      "Kjo është mesatarja për secilën anë."
+    ],
+    "image_id": "c-gam-019",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-056",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Waagplatz",
+    "type": "Beurteilung",
+    "difficulty": "Anwendung",
+    "question": "Cila llogaritje jep peshën efektive të mjetit me dy akse nga vlerat e paraqitura?",
+    "options": [
+      "7 000 + 10 250 kg",
+      "7 000 + 20 500 kg",
+      "3 500 + 10 250 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "Përpara, të dyja anët japin 7 000 kg. Pas është shënuar tashmë vlera e aksit. Së bashku bëjnë 17 250 kg.",
+    "option_explanations": [
+      "Përpara, të dyja anët japin 7 000 kg. Pas është shënuar tashmë vlera e aksit. Së bashku bëjnë 17 250 kg.",
+      "Këtu vlera e aksit të pasmë është llogaritur dy herë.",
+      "Përpara është marrë vetëm vlera mesatare e njërës anë."
+    ],
+    "image_id": "c-gam-019",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-057",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Waagplatz",
+    "type": "Beurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Sipas modelit të thjeshtuar, sa ngarkesë duhet zhvendosur nga rrota e përparme e djathtë te rrota e përparme e majtë që të dyja anët të ngarkohen njësoj?",
+    "options": [
+      "150 kg",
+      "300 kg",
+      "75 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "Diferenca është 300 kg. Zhvendosja e 150 kg jep 3 500 kg në secilën anë.",
+    "option_explanations": [
+      "Diferenca është 300 kg. Zhvendosja e 150 kg jep 3 500 kg në secilën anë.",
+      "Në këtë rast dy ngarkesat fillestare të rrotave thjesht do të këmbenin anët.",
+      "Pas kësaj zhvendosjeje do të mbeteshin ende 150 kg diferencë."
+    ],
+    "image_id": "c-gam-019",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-058",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Zwei Grenzen",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Sa rezervë lë vlera e shënuar në leje për të gjithë kombinimin?",
+    "options": [
+      "5,8 t",
+      "1,2 t",
+      "0,8 t"
+    ],
+    "correct_index": 2,
+    "explanation": "35,0 − 17,4 − 16,8 = 0,8 t.",
+    "option_explanations": [
+      "Kjo do të ishte rezerva deri në 40 t dhe nuk merr parasysh vlerën më të ulët në leje.",
+      "Kjo do të ishte rezerva vetëm e rimorkios deri në 18 t.",
+      "35,0 − 17,4 − 16,8 = 0,8 t."
+    ],
+    "image_id": "c-gam-020",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-059",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Zwei Grenzen",
+    "type": "Beurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Mjeti motorik mund të peshojë 18,0 t. Një paletë shtesë peshon 0,7 t. Ku mund të vendoset nëse rimorkioja dhe akset e saj kanë rezervë të mjaftueshme dhe nuk transmetohet ngarkesë vertikale në pikën e lidhjes?",
+    "options": [
+      "Në mjetin motorik.",
+      "Në asnjërin nga dy mjetet.",
+      "Në rimorkio."
+    ],
+    "correct_index": 2,
+    "explanation": "Kombinimi arrin 34,9 t. Mjeti motorik mbetet në 17,4 t.",
+    "option_explanations": [
+      "17,4 + 0,7 = 18,1 t dhe kjo e tejkalon kufirin e mjetit motorik.",
+      "Pesha totale e kombinimit e lejon paletën shtesë.",
+      "Kombinimi arrin 34,9 t. Mjeti motorik mbetet në 17,4 t."
+    ],
+    "image_id": "c-gam-020",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-060",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Zwei Grenzen",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Në lejen e mjetit tërheqës janë shënuar 17,0 t si kufi për peshën e tërhequr. Cila vlerë e kufizon e para ngarkimin e mëtejshëm të rimorkios, nëse mjeti motorik mbetet i pandryshuar, ndërsa akset dhe vetë rimorkioja lejojnë më shumë?",
+    "options": [
+      "Kufiri për peshën e tërhequr, pas 0,2 t ngarkesë shtesë.",
+      "Pesha totale e kombinimit, pas 0,8 t ngarkesë shtesë.",
+      "Kufiri i përgjithshëm i kombinimit, pas 5,8 t ngarkesë shtesë."
+    ],
+    "correct_index": 0,
+    "explanation": "17,0 − 16,8 = 0,2 t.",
+    "option_explanations": [
+      "17,0 − 16,8 = 0,2 t.",
+      "Kufiri për peshën e tërhequr arrihet më herët.",
+      "Si vlera e shënuar për kombinimin, ashtu edhe kufiri për peshën e tërhequr, janë më të ulëta."
+    ],
+    "image_id": "c-gam-020",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-061",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Leergewicht und Fahrer",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Një drejtues peshon 95 kg. Në krahasim me peshën bosh të kamionit, sasia e karburantit, superstruktura dhe pajisjet përputhen me kushtet e peshës bosh. Çfarë shtese shpjegohet vetëm nga pesha reale e trupit të tij?",
+    "options": [
+      "95 kg",
+      "75 kg",
+      "20 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "Në peshën bosh janë përfshirë tashmë 75 kg. 95 − 75 = 20 kg.",
+    "option_explanations": [
+      "Kjo do t'i llogariste dy herë 75 kg që janë përfshirë tashmë.",
+      "Kjo është vlera standarde, jo diferenca me peshën reale.",
+      "Në peshën bosh janë përfshirë tashmë 75 kg. 95 − 75 = 20 kg."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-062",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Treibstoff im Leergewicht",
+    "type": "Anwendung",
+    "difficulty": "Grundwissen",
+    "question": "Një kamion me naftë, pa ngarkesë, peshohet me rezervuarin vetëm gjysmë të mbushur. Cili pohim për përcaktimin e peshës bosh është i saktë?",
+    "options": [
+      "Në përcaktim duhet të merret si bazë një mbushje me karburant prej të paktën 90 %.",
+      "Duhet të zbritet i gjithë karburanti nga vlera e matur.",
+      "Vlera e matur mjafton sapo drejtuesi të jetë në mjet."
+    ],
+    "correct_index": 0,
+    "explanation": "Vlera reale e matur me rezervuar gjysmë të mbushur nuk e plotëson këtë kusht.",
+    "option_explanations": [
+      "Vlera reale e matur me rezervuar gjysmë të mbushur nuk e plotëson këtë kusht.",
+      "Pesha bosh e përfshin karburantin.",
+      "Përveç drejtuesit duhet marrë parasysh edhe niveli i përcaktuar i mbushjes me karburant."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-7"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-063",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Stützlast",
+    "type": "Anwendung",
+    "difficulty": "Grundwissen",
+    "question": "Është lidhur një rimorkio me aks qendror. Cila pjesë e peshës së saj ushtrohet mbi mjetin tërheqës përmes shufrës së tërheqjes?",
+    "options": [
+      "Ngarkesa mbi shalën e lidhjes.",
+      "Ngarkesa në aksin e rimorkios.",
+      "Ngarkesa vertikale në pikën e lidhjes."
+    ],
+    "correct_index": 2,
+    "explanation": "Ajo vepron përmes shufrës së tërheqjes mbi pajisjen e lidhjes së rimorkios.",
+    "option_explanations": [
+      "Ky term vlen për gjysmërimorkion e lidhur në mjetin e saj tërheqës.",
+      "Kjo ngarkesë transmetohet në rrugë përmes rrotave të rimorkios.",
+      "Ajo vepron përmes shufrës së tërheqjes mbi pajisjen e lidhjes së rimorkios."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-064",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Einzelachslasten",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Një kamion i zakonshëm ka një aks të vetëm lëvizës në pjesën e pasme. Cili çift tregon, sipas nenit 67, paragrafi 2, të VRV-së, vlerat maksimale të tabelës për një aks të vetëm jo lëvizës dhe për këtë aks lëvizës, në këtë rend?",
+    "options": [
+      "10 t dhe 11,5 t",
+      "10 t dhe 10 t",
+      "11,5 t dhe 10 t"
+    ],
+    "correct_index": 0,
+    "explanation": "Aksi i vetëm lëvizës i kamionit ka vlerën më të lartë në tabelë.",
+    "option_explanations": [
+      "Aksi i vetëm lëvizës i kamionit ka vlerën më të lartë në tabelë.",
+      "Për një aks të vetëm lëvizës zbatohet një nivel i veçantë.",
+      "Vlerat janë dhënë në rend të kundërt."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-065",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Bedingter Achslastzuschlag",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Ngarkesa e lejuar në aks është 10 t. Pesha efektive e mjetit dhe e kombinimit të tij është brenda të gjithë kufijve përkatës. Çfarë lejon maksimumi neni 67, paragrafi 8, i VRV-së për këtë ngarkesë në aks?",
+    "options": [
+      "10,2 t",
+      "10,02 t",
+      "10,5 t"
+    ],
+    "correct_index": 0,
+    "explanation": "10 t × 1,02 = 10,2 t. Në kushtet e dhëna, dispozita i referohet ngarkesës në aks.",
+    "option_explanations": [
+      "10 t × 1,02 = 10,2 t. Në kushtet e dhëna, dispozita i referohet ngarkesës në aks.",
+      "Kjo do të ishte një shtesë prej vetëm 0,2 %.",
+      "Këtu nuk parashikohet shtesë prej 5 %."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-066",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Grenze des Betriebsgewichts",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Një mjet me dy akse dhe peshë totale të shënuar prej 18 t peshon 18,1 t. Ngarkesat e akseve janë brenda vlerave të tabelës. A lejohet të qarkullojë vetëm në bazë të rregullit të dy për qind?",
+    "options": [
+      "Po, nëse të dy akset janë të ngarkuara njësoj.",
+      "Jo, duhet respektuar pesha totale.",
+      "Po, deri në 18,36 t peshë totale."
+    ],
+    "correct_index": 1,
+    "explanation": "Rregulli vlen për ngarkesat e akseve dhe kërkon që kufijtë përkatës të peshës efektive të respektohen.",
+    "option_explanations": [
+      "Shpërndarja nuk e eliminon tejkalimin e peshës totale.",
+      "Rregulli vlen për ngarkesat e akseve dhe kërkon që kufijtë përkatës të peshës efektive të respektohen.",
+      "Shtesa e llogaritur prej 2 % nuk zbatohet mbi peshën totale."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-067",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Fünfachser",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Një kamion konvencional me naftë dhe pesë akse qarkullon jashtë transportit të kombinuar të pashoqëruar. Cili kufi i përgjithshëm maksimal zbatohet për peshën e tij efektive, nëse e lejon vlera e shënuar në leje?",
+    "options": [
+      "32 t",
+      "40 t",
+      "44 t"
+    ],
+    "correct_index": 1,
+    "explanation": "Në këtë rast një mjet motorik me më shumë se katër akse bën pjesë në kategorinë prej 40 t.",
+    "option_explanations": [
+      "Ky nivel zbatohet për një mjet motorik me katër akse.",
+      "Në këtë rast një mjet motorik me më shumë se katër akse bën pjesë në kategorinë prej 40 t.",
+      "Për përdorimin e përshkruar nuk zbatohet rregulli i transportit të kombinuar të pashoqëruar."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-068",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Anhängergewicht",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Një rimorkio e zakonshme me tri akse dhe platformë të përparme rrotulluese tërhiqet nga një kamion. Cili është kufiri i saj ligjor i peshës efektive, para se të merren parasysh vlerat më të ulëta në leje ose për akset?",
+    "options": [
+      "25 t",
+      "32 t",
+      "24 t"
+    ],
+    "correct_index": 2,
+    "explanation": "Për një rimorkio me tri akse të këtij tipi parashikohen 24 t.",
+    "option_explanations": [
+      "Kjo është vlera normale për një mjet motorik me tri akse.",
+      "Niveli prej 32 t për rimorkiot kërkon më shumë se tri akse.",
+      "Për një rimorkio me tri akse të këtij tipi parashikohen 24 t."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-069",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Verkehrsträgerwechsel",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Një tren mallrash sjell zhavorr të lirshëm në terminal. Atje zhavorri kalon në karrocerinë vetëshkarkuese të një kamioni të zakonshëm me naftë dhe rimorkio. Cili është kufiri i përgjithshëm i peshës për këtë kombinim rrugor?",
+    "options": [
+      "32 t",
+      "40 t",
+      "44 t"
+    ],
+    "correct_index": 1,
+    "explanation": "Zhavorri kalon nga një enë transporti në një tjetër. Prandaj nuk plotësohet njëri nga kushtet e rregullit prej 44 t.",
+    "option_explanations": [
+      "Vlera për një mjet motorik me katër akse nuk është kufiri i përgjithshëm për kombinimin me rimorkio.",
+      "Zhavorri kalon nga një enë transporti në një tjetër. Prandaj nuk plotësohet njëri nga kushtet e rregullit prej 44 t.",
+      "Vetëm fakti që malli është transportuar më parë me tren nuk mjafton."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-070",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Signalisierte Breite",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Në një rrugë është sinjalizuar gjerësi maksimale prej 2,30 m. Cili nga tre mjetet me gjerësi 2,50 m lejohet të kalojë sipas përjashtimit për llojin e mjetit, në nenin 64, paragrafi 2, të VRV-së?",
+    "options": [
+      "Një mjet për transport kafshësh.",
+      "Një kamion i zakonshëm për mobilie me shpejtësi maksimale 80 km/h.",
+      "Një kamion i zakonshëm për pako me shpejtësi maksimale 80 km/h."
+    ],
+    "correct_index": 0,
+    "explanation": "Për këtë lloj mjeti lejohen aty deri në 2,55 m.",
+    "option_explanations": [
+      "Për këtë lloj mjeti lejohen aty deri në 2,55 m.",
+      "Tipi i mjetit për transport mobiliesh nuk përfshihet në këtë përjashtim.",
+      "Transporti i pakove nuk përbën bazë për përjashtim."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-64"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-071",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Grundlänge",
+    "type": "Anwendung",
+    "difficulty": "Grundwissen",
+    "question": "Një kamion i zakonshëm pa rimorkio dhe pa përjashtim nga kufiri i gjatësisë matet pa ngarkesë. Cila është gjatësia e përgjithshme maksimale?",
+    "options": [
+      "16,50 m",
+      "12,00 m",
+      "18,75 m"
+    ],
+    "correct_index": 1,
+    "explanation": "Për këtë mjet motorik të vetëm zbatohet kufiri prej 12,00 m.",
+    "option_explanations": [
+      "Kjo vlerë i referohet kombinimit të mjetit tërheqës me gjysmërimorkio.",
+      "Për këtë mjet motorik të vetëm zbatohet kufiri prej 12,00 m.",
+      "Kjo vlerë zbatohet, ndër të tjera, për kombinimet me rimorkio."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-65"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-072",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Verlängerte Führerkabine",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Një prodhues zgjat kabinën aerodinamike të një kamioni të rëndë. Çfarë kombinimi kushtesh kërkon VRV-ja për tejkalimin e gjatësisë bazë që rezulton nga kjo zgjatje?",
+    "options": [
+      "Rezistencë më e ulët e ajrit dhe gjerësi e pandryshuar e mjetit.",
+      "Peshë totale e njëjtë dhe numër i pandryshuar aksesh.",
+      "Kapacitet ngarkese jo më i madh dhe respektim i kushteve të lëvizjes në rreth."
+    ],
+    "correct_index": 2,
+    "explanation": "Duhet të plotësohen të dy kushtet.",
+    "option_explanations": [
+      "Vetëm aerodinamika më e mirë nuk lejon gjatësinë shtesë.",
+      "Këto dy të dhëna nuk zëvendësojnë kushtet e kërkuara.",
+      "Duhet të plotësohen të dy kushtet."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-65"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-073",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Kreisring",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Unaza e provës për një kamion të zakonshëm ka diametër të jashtëm 25,00 m dhe diametër të brendshëm 10,60 m. Sa është gjerësia radiale e sipërfaqes së kalueshme të unazës?",
+    "options": [
+      "14,40 m",
+      "5,30 m",
+      "7,20 m"
+    ],
+    "correct_index": 2,
+    "explanation": "Rrezet janë 12,50 m dhe 5,30 m. Diferenca e tyre është 7,20 m.",
+    "option_explanations": [
+      "Kjo është diferenca e diametrave, pra dyfishi i gjerësisë së unazës.",
+      "Kjo është rrezja e brendshme.",
+      "Rrezet janë 12,50 m dhe 5,30 m. Diferenca e tyre është 7,20 m."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-65A"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-074",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Dachausrüstung",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Sipas të dhënave të mjetit, një kamion me karroceri të mbyllur është 3,72 m i lartë. Një pajisje e fiksuar në çati formon tani pikën më të lartë, 32 cm mbi çatinë e mëparshme. Çfarë tregon kontrolli i lartësisë për qarkullim të zakonshëm?",
+    "options": [
+      "Mbeten 28 cm rezervë.",
+      "Arrin pikërisht kufirin.",
+      "Lartësia e tejkalon kufirin me 4 cm."
+    ],
+    "correct_index": 2,
+    "explanation": "3,72 + 0,32 = 4,04 m, pra 0,04 m më shumë se 4,00 m.",
+    "option_explanations": [
+      "Kjo do të ishte rezerva pa pajisjen në çati.",
+      "Deri në 4,00 m janë në dispozicion vetëm 28 cm.",
+      "3,72 + 0,32 = 4,04 m, pra 0,04 m më shumë se 4,00 m."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-66"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-GAM-075",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Zwei Antriebsachsen",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Një kamion me naftë dhe tri akse ka dy akse të pasme lëvizëse me goma dyshe, por nuk ka pezullim pneumatik ose të njohur si të barasvlershëm. Cila shpërndarje e ngarkesës plotëson kushtin e posaçëm prej 9,50 t për rregullin e 26 t?",
+    "options": [
+      "Përpara 7,0 t, pas 9,8 dhe 9,2 t.",
+      "Përpara 7,0 t, pas 9,5 dhe 9,5 t.",
+      "Përpara 7,0 t, pas 9,4 dhe 9,6 t."
+    ],
+    "correct_index": 1,
+    "explanation": "Të dy akset e pasme lëvizëse mbeten në maksimumi 9,5 t. Shuma është 26 t.",
+    "option_explanations": [
+      "Aksi i parë lëvizës është mbi 9,5 t. Nuk mjafton mesatarja.",
+      "Të dy akset e pasme lëvizëse mbeten në maksimumi 9,5 t. Shuma është 26 t.",
+      "Aksi i dytë lëvizës është mbi 9,5 t, edhe pse shuma është 26 t."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VRV-67"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]
