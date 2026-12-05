@@ -1,0 +1,101 @@
+{
+  "SBH-VZV26": {
+    "title": "Verkehrszulassungsverordnung, SR 741.51",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de",
+    "provision": "Anhang 11 II Ziff. 2.6, bauartbedingte Sichtbehinderung",
+    "version": "2026-01-01",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending",
+    "reviewer": "Interner Quellenabgleich"
+  },
+  "SBH-ASA31": {
+    "title": "asa: Katalog der Handlungskompetenzen und Lernziele",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=23",
+    "provision": "3.1 Vorbereitung zur Fahrt; VZV-Zuordnung S. 22",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending",
+    "reviewer": "Interner Quellenabgleich"
+  },
+  "SBH-ASA33": {
+    "title": "asa: Katalog der Handlungskompetenzen und Lernziele",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=26",
+    "provision": "3.3 Verhalten im Strassenverkehr; VZV-Zuordnung S. 22",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending",
+    "reviewer": "Interner Quellenabgleich"
+  },
+  "SBH-VRV17": {
+    "title": "Verkehrsregelnverordnung, SR 741.11",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_17",
+    "provision": "Art. 17 Abs. 1 und 2",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending",
+    "reviewer": "Interner Quellenabgleich"
+  },
+  "SBH-SPIEGEL": {
+    "title": "BG Verkehr: Gebrauchsanleitung Spiegeleinstellplanen",
+    "url": "https://www.bg-verkehr.de/redaktion/medien-und-downloads/informationen/branchen/gueterkraftverkehr/spiegeleinstellplanen_gebrauchsanleitung_nach_8_21.pdf",
+    "provision": "Abschnitt 3: Einstellen der Spiegel. Technische Referenz, keine Schweizer Zulassungsvorgabe.",
+    "version": "Planen ab August 2021",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending",
+    "reviewer": "Interner Quellenabgleich"
+  },
+  "SBH-OPTIK": {
+    "title": "Volvo Trucks Schweiz: Fahren mit Kamerasystem oder Aussenspiegeln",
+    "url": "https://www.volvotrucks.ch/de-ch/news/insights/articles/2024/jan/driving-with-a-camera-monitor-system-or-mirrors_msm_moved.html",
+    "provision": "Weitwinkel, Abbildungsgrösse und Abstandsschätzung",
+    "version": "Webfassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending",
+    "reviewer": "Interner Quellenabgleich"
+  },
+  "SBH-BERN": {
+    "title": "Kantonspolizei Bern: Unsichtbar im toten Winkel",
+    "url": "https://www.blog.police.be.ch/2019/08/08/unsichtbar-im-toten-winkel/",
+    "provision": "Sichtlücken neben Lastwagen und Gefährdung beim Abbiegen",
+    "version": "2019-08-08",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending",
+    "reviewer": "Interner Quellenabgleich"
+  },
+  "SBH-BG-RANG": {
+    "title": "BG Verkehr: Rangieren, Rückwärtsfahren und Einweisen",
+    "url": "https://www.bg-verkehr.de/arbeitssicherheit-gesundheit/branchen/gueterkraftverkehr/rund-ums-fahren/rangieren-rueckwaertsfahren-und-einweisen",
+    "provision": "Manöverplanung, Einweisen, Kamera-Monitor-Systeme",
+    "version": "Webfassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending",
+    "reviewer": "Interner Quellenabgleich"
+  },
+  "SBH-SUVA": {
+    "title": "Suva: Gefahr im Griff",
+    "url": "https://pksc.ch/uploads/seminare/gefahr_im_griff.pdf#page=21",
+    "provision": "Einweisen von Lastwagen; sichere Position und Kontakt zum Chauffeur",
+    "version": "PDF-Fassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending",
+    "reviewer": "Interner Quellenabgleich"
+  },
+  "SBH-ASTRA": {
+    "title": "ASTRA: Fahrassistenzsysteme für Lastwagen, Busse und Gesellschaftswagen",
+    "url": "https://www.astra.admin.ch/de/fahrassistenzsysteme-fuer-lastwagen-busse-und-gesellschaftswagen",
+    "provision": "Totwinkelassistent als Kollisionswarnsystem beim Abbiegen",
+    "version": "Webfassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending",
+    "reviewer": "Interner Quellenabgleich"
+  },
+  "SBH-BFU": {
+    "title": "BFU: Sorgfaltspflichten des Lastwagenfahrers beim Abbiegen",
+    "url": "https://www.bfu.ch/de/services/gerichtsentscheide/sorgfaltspflichten-des-lastwagenfahrers-beim-abbiegen-wenn-die-sicht-durch-den-toten-winkel-beschraenkt-ist",
+    "provision": "BGE 127 IV 34: verdecktes Velo beim Rechtsabbiegen",
+    "version": "Urteilsbesprechung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending",
+    "reviewer": "Interner Quellenabgleich"
+  }
+}
