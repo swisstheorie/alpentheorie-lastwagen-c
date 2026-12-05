@@ -1,0 +1,785 @@
+[
+  {
+    "id": "C-ARZ-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.1",
+    "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Tre autoveicoli elettrici a batteria senza rimorchio trasportano merci su tragitti interni alla Svizzera. Il peso effettivo durante il tragitto corrisponde per ciascuno al peso totale indicato nella licenza di circolazione (a sinistra). A destra è indicato il peso supplementare dovuto alla propulsione elettrica. A quale veicolo si applica l’eccezione prevista dall’art. 4 cpv. 4 OLR 1?",
+    "options": [
+      "Al veicolo A",
+      "Al veicolo B",
+      "Al veicolo C"
+    ],
+    "correct_index": 1,
+    "explanation": "B è un veicolo per il trasporto di merci a propulsione a emissioni zero impiegato nel traffico interno. Pesa più di 3,5 t ma non oltre 4,25 t. Le 0,75 t (4,25 − 3,50) che superano le 3,5 t sono dovute interamente alla propulsione elettrica.",
+    "option_explanations": [
+      "Delle 0,70 t che superano le 3,5 t, solo 0,50 t sono dovute alla propulsione a emissioni zero.",
+      "Il limite di 4,25 t è rispettato e tutto il peso oltre le 3,5 t è dovuto alla propulsione.",
+      "Il veicolo supera il limite di 4,25 t."
+    ],
+    "image_id": "c-arz-001",
+    "source_refs": [
+      "VZV-AN11-II-2.1",
+      "ARV1-A3",
+      "ARV1-A4",
+      "VTS-A9A"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-002",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Fahrtschreiber und Symbole",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "State caricando l’autocarro fermo. Quale simbolo selezionate sul tachigrafo digitale?",
+    "options": [
+      "Simbolo 1",
+      "Simbolo 2",
+      "Simbolo 3"
+    ],
+    "correct_index": 0,
+    "explanation": "Il carico rientra nelle altre ore di lavoro e si registra con il simbolo degli attrezzi incrociati.",
+    "option_explanations": [
+      "Gli attrezzi incrociati indicano le altre ore di lavoro.",
+      "Il letto indica le pause o i periodi di riposo.",
+      "Il volante indica il tempo di guida."
+    ],
+    "image_id": "c-arz-002",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A2",
+      "ARV1-A14",
+      "VDO-DTCO41-P33",
+      "VDO-DTCO41-P34"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-003",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Fahrerkarte und digitale Aufzeichnungen",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Nel periodo indicato lavorate senza interruzioni in magazzino, lontano dall’autocarro. Che cosa registrate a posteriori sul tachigrafo digitale prima di riprendere la marcia?",
+    "options": [
+      "45 minuti di altre ore di lavoro",
+      "50 minuti di tempo di disponibilità",
+      "50 minuti di altre ore di lavoro"
+    ],
+    "correct_index": 2,
+    "explanation": "Dalle 06:55 alle 07:00 passano 5 minuti, a cui se ne aggiungono 45. Questi 50 minuti di lavoro in magazzino vanno registrati a posteriori come altre ore di lavoro.",
+    "option_explanations": [
+      "L’intervallo è di 50 minuti.",
+      "Il lavoro attivo in magazzino rientra nelle altre ore di lavoro.",
+      "Si registrano 50 minuti di altre ore di lavoro."
+    ],
+    "image_id": "c-arz-003",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A2",
+      "ARV1-A14B"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-004",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Analoger Fahrtschreiber und Einlageblatt",
+    "type": "Dokumentanwendung",
+    "difficulty": "Anwendung",
+    "question": "Alle 10:30 passate dall’autocarro A all’autocarro B. Entrambi hanno un tachigrafo analogico. Quali letture del contachilometri annotate sul disco di registrazione per questo cambio di veicolo?",
+    "options": [
+      "182 410 km e 396 202 km",
+      "182 495 km e 396 202 km",
+      "182 410 km e 182 495 km"
+    ],
+    "correct_index": 1,
+    "explanation": "Fanno stato le letture del contachilometri di entrambi gli autocarri al momento del cambio, alle 10:30.",
+    "option_explanations": [
+      "182 410 km è la lettura precedente, rilevata sull’autocarro A alle 07:00.",
+      "Entrambe le letture sono state rilevate al momento del cambio: 182 495 km per A e 396 202 km per B.",
+      "Sono due letture dell’autocarro A. Manca quella dell’autocarro B."
+    ],
+    "image_id": "c-arz-004",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A14A"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-005",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Strassenkontrolle und Nachweispflichten",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Per un trasporto commerciale di merci in Svizzera guidate un autocarro soggetto all’OLR 1 con tachigrafo analogico. Quali dischi di registrazione dovete poter esibire durante un controllo su strada?",
+    "options": [
+      "Il disco del giorno in corso e quelli utilizzati nei 56 giorni precedenti",
+      "Il disco del giorno in corso e quelli utilizzati nei 28 giorni precedenti",
+      "Il disco del giorno in corso e quelli utilizzati nei 30 giorni precedenti"
+    ],
+    "correct_index": 0,
+    "explanation": "L’autorità può chiedere il disco di registrazione del giorno in corso e i dischi utilizzati nei 56 giorni civili precedenti. Chi possiede una carta del conducente deve poter esibire anche quella.",
+    "option_explanations": [
+      "I 56 giorni civili precedenti si aggiungono al giorno in corso.",
+      "Per questo autocarro il periodo da considerare è di 56 giorni.",
+      "Anche un periodo di 30 giorni non copre i 56 giorni richiesti."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A14C"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.1",
+    "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+    "type": "Dokumentanwendung",
+    "difficulty": "Grundlagen",
+    "question": "Effettuate consegne commerciali di merci in Svizzera con l’autocarro diesel raffigurato. Non si applica alcuna eccezione. Quale valore determina l’assoggettamento all’OLR 1?",
+    "options": [
+      "Il peso effettivo di 3,40 t rilevato sulla bilancia",
+      "Il peso a vuoto di 3,10 t indicato nella licenza di circolazione",
+      "Il peso totale di 7,20 t indicato nella licenza di circolazione"
+    ],
+    "correct_index": 2,
+    "explanation": "Per il trasporto commerciale di merci con questo autoveicolo conta il peso totale indicato nella licenza di circolazione. Con 7,20 t supera le 3,5 t.",
+    "option_explanations": [
+      "Un carico ridotto non modifica la classificazione secondo la licenza di circolazione.",
+      "Fa stato il peso totale iscritto nella licenza di circolazione.",
+      "Il peso totale iscritto supera le 3,5 t."
+    ],
+    "image_id": "c-arz-006",
+    "source_refs": [
+      "VZV-AN11-II-2.1",
+      "ARV1-A3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-ARZ-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.1",
+    "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Trasportate i vostri mobili con un autocarro diesel per un trasloco privato in Svizzera. Nessuno riceve un compenso né ricava un reddito dal trasporto. Il trasporto non è legato ad alcuna attività professionale o commerciale. Quale affermazione è corretta alla luce dei dati del veicolo raffigurati?",
+    "options": [
+      "Si applica l’eccezione per il trasporto non commerciale di merci.",
+      "Il peso totale immatricolato esclude l’eccezione.",
+      "L’eccezione si applica solo se il peso effettivo non supera le 3,5 t."
+    ],
+    "correct_index": 0,
+    "explanation": "Nel trasporto non commerciale di merci si applica l’eccezione fino a un peso totale di 7,5 t. Il tragitto privato soddisfa le condizioni.",
+    "option_explanations": [
+      "Il peso totale di 7,5 t è esattamente pari al limite massimo, che è incluso.",
+      "Il limite di 7,5 t è compreso nell’eccezione.",
+      "Per questo trasporto non commerciale vale il limite di 7,5 t di peso totale."
+    ],
+    "image_id": "c-arz-007",
+    "source_refs": [
+      "VZV-AN11-II-2.1",
+      "ARV1-A2",
+      "ARV1-A4"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.1",
+    "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Un carro attrezzi specializzato nel soccorso stradale, equipaggiato a tal fine, parte dalla sede indicata. Quale distanza fino al luogo dell’intervento conta per l’eccezione dell’OLR 1 relativa al soccorso stradale?",
+    "options": [
+      "I 105 km lungo la strada percorribile più breve",
+      "I 95 km in linea d’aria tra la sede e il luogo dell’intervento",
+      "I 110 km dell’itinerario effettivamente percorso"
+    ],
+    "correct_index": 1,
+    "explanation": "L’eccezione vale nel raggio di 100 km dalla sede del veicolo appositamente equipaggiato per il soccorso stradale. Qui la distanza in linea d’aria è di 95 km.",
+    "option_explanations": [
+      "La lunghezza dell’itinerario stradale è irrilevante per il raggio.",
+      "Il raggio si misura in linea d’aria dalla sede.",
+      "Nemmeno una deviazione cambia la distanza in linea d’aria dalla sede."
+    ],
+    "image_id": "c-arz-008",
+    "source_refs": [
+      "VZV-AN11-II-2.1",
+      "ARV1-A4"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-ARZ-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.1",
+    "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Una falegname guida un autocarro con un peso totale di 7,5 t. Consegna mobili fabbricati artigianalmente dall’azienda a una distanza massima di 80 km dalla sede. Il trasporto è effettuato per conto dell’azienda. In base al riepilogo settimanale raffigurato, si applica l’eccezione per gli artigiani?",
+    "options": [
+      "Sì, perché il peso totale e il raggio sono rispettati.",
+      "No, il peso totale di 7,5 t esclude l’eccezione.",
+      "No, la guida occupa più della metà del tempo di lavoro."
+    ],
+    "correct_index": 2,
+    "explanation": "La metà di 40 ore è 20 ore. Le 21 ore di guida superano questa soglia. Gli altri dati soddisfano le restanti condizioni dell’eccezione.",
+    "option_explanations": [
+      "Inoltre, il tempo dedicato alla guida non deve superare la metà del tempo di lavoro in media settimanale.",
+      "Il limite di peso include le 7,5 t.",
+      "21 ore di guida sono più della metà di 40 ore."
+    ],
+    "image_id": "c-arz-009",
+    "source_refs": [
+      "VZV-AN11-II-2.1",
+      "ARV1-A4"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.1",
+    "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Un veicolo per il trasporto di merci con un peso totale di 6 t ha, secondo la licenza di circolazione, una velocità massima autorizzata di 40 km/h. Quale affermazione sull’OLR 1 è corretta?",
+    "options": [
+      "L’eccezione relativa alla velocità si applica solo sotto i 40 km/h.",
+      "L’eccezione relativa alla velocità si applica a 40 km/h.",
+      "Il limite di peso di 3,5 t esclude l’eccezione."
+    ],
+    "correct_index": 1,
+    "explanation": "L’OLR 1 esclude i veicoli con una velocità massima autorizzata non superiore a 40 km/h.",
+    "option_explanations": [
+      "Anche esattamente 40 km/h rientrano nell’eccezione.",
+      "La velocità massima autorizzata non deve superare i 40 km/h.",
+      "L’eccezione relativa alla velocità non prevede alcun limite di peso."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.1",
+      "ARV1-A3",
+      "ARV1-A4"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-ARZ-011",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Fahrtschreiber und Symbole",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Sul display di un tachigrafo digitale appare il simbolo di attività raffigurato. Quale tipo di tempo indica?",
+    "options": [
+      "Tempo di disponibilità",
+      "Altre ore di lavoro",
+      "Tempo di pausa e di riposo"
+    ],
+    "correct_index": 0,
+    "explanation": "Il quadrato diviso in diagonale indica il tempo di disponibilità.",
+    "option_explanations": [
+      "Il quadrato diviso in diagonale indica la disponibilità.",
+      "Le altre ore di lavoro sono rappresentate dagli attrezzi incrociati.",
+      "Per le pause e i periodi di riposo si usa il simbolo del letto."
+    ],
+    "image_id": "c-arz-011",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A14",
+      "VDO-DTCO41-P33",
+      "VDO-DTCO41-P34"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-012",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Fahrtschreiber und Symbole",
+    "type": "Gerätebedienung",
+    "difficulty": "Anwendung",
+    "question": "L’autocarro ha un equipaggio di due persone. Alla partenza Nora è al volante ed Elias viaggia con lei. Come inseriscono le loro carte personali del conducente nei lettori raffigurati?",
+    "options": [
+      "Elias nel lettore 1, Nora nel lettore 2.",
+      "Nora nel lettore 1; Elias tiene con sé la propria carta.",
+      "Nora nel lettore 1, Elias nel lettore 2."
+    ],
+    "correct_index": 2,
+    "explanation": "Con Nora nel lettore 1 ed Elias nel lettore 2, l’apparecchio può attribuire senza equivoci le attività a ciascuna persona.",
+    "option_explanations": [
+      "Così i ruoli dei conducenti sarebbero registrati al contrario.",
+      "Anche la carta della persona che viaggia con chi guida rimane inserita durante l’attività professionale.",
+      "Il lettore 1 è per chi guida, il lettore 2 per chi viaggia con chi guida."
+    ],
+    "image_id": "c-arz-012",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A14",
+      "ARV1-A14B",
+      "ASTRA-FT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-ARZ-013",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Fahrtschreiber und Symbole",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "L’illustrazione mostra un estratto di un tachigrafo digitale. Quale attività è registrata dalle 08:20 alle 09:05?",
+    "options": [
+      "Altre ore di lavoro",
+      "Tempo di guida",
+      "Tempo di disponibilità"
+    ],
+    "correct_index": 1,
+    "explanation": "Il simbolo del volante indica il tempo di guida. Il tratto raffigurato va dalle 08:20 alle 09:05.",
+    "option_explanations": [
+      "Le altre ore di lavoro sono indicate dagli attrezzi incrociati.",
+      "Il simbolo del volante indica il tempo trascorso alla guida.",
+      "La disponibilità è indicata da un quadrato diviso in diagonale."
+    ],
+    "image_id": "c-arz-013",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A14",
+      "VDO-DTCO41-P33",
+      "VDO-DTCO41-P34"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-014",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Fahrerkarte und digitale Aufzeichnungen",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Una collega aspetta la sua prima carta del conducente. Vi chiede in prestito la vostra carta per un tragitto. Quale regola si applica?",
+    "options": [
+      "Non può usare la vostra carta del conducente.",
+      "Può usare la vostra carta del conducente se lavora nella stessa azienda.",
+      "Può usare la vostra carta del conducente con il vostro consenso."
+    ],
+    "correct_index": 0,
+    "explanation": "La carta del conducente è personale. Un’altra persona non può usarla per il suo tragitto.",
+    "option_explanations": [
+      "Ogni carta del conducente è personale e non trasferibile.",
+      "Anche all’interno della stessa azienda, ogni carta rimane assegnata alla persona titolare.",
+      "Il consenso privato non rende trasferibile la carta del conducente."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A13B"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-ARZ-015",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Fahrerkarte und digitale Aufzeichnungen",
+    "type": "Gerätebedienung",
+    "difficulty": "Anwendung",
+    "question": "Dalla Svizzera entrate in Germania. Il tachigrafo digitale non registra automaticamente i passaggi di frontiera. L’illustrazione mostra le prossime possibilità di sosta. Quando inserite il Paese in cui siete entrati?",
+    "options": [
+      "All’ultima sosta in Svizzera prima di passare la frontiera",
+      "All’arrivo alla destinazione successiva in Germania",
+      "All’inizio della sosta nella prima area di servizio in Germania"
+    ],
+    "correct_index": 2,
+    "explanation": "Dopo aver passato la frontiera, inserite la Germania all’inizio della prima sosta possibile. In questo caso si tratta della prima area di servizio in Germania.",
+    "option_explanations": [
+      "È il passaggio effettivo della frontiera che fa sorgere l’obbligo di inserimento.",
+      "La prima area di servizio in Germania offre già un luogo adatto per fermarsi.",
+      "Il Paese di ingresso va inserito all’inizio della prima sosta possibile dopo la frontiera."
+    ],
+    "image_id": "c-arz-015",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A14B"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-016",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Fahrerkarte und digitale Aufzeichnungen",
+    "type": "Dokumentanwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "La vostra carta del conducente è danneggiata e prima di iniziare il lavoro il tachigrafo, che funziona, non la legge. Siete autorizzati a proseguire con la procedura sostitutiva. In quali due momenti raffigurati occorre effettuare una stampa?",
+    "options": [
+      "Alle 06:30 e alle 16:00",
+      "Alle 06:30 e alle 11:45",
+      "Alle 11:45 e alle 16:00"
+    ],
+    "correct_index": 0,
+    "explanation": "Occorre una stampa all’inizio e una alla fine dell’attività professionale. Su entrambe vanno indicati nome, cognome, numero della licenza di condurre, data e firma. Sulla stampa finale vanno annotati anche i tempi di lavoro, disponibilità, pausa e riposo non registrati dall’apparecchio.",
+    "option_explanations": [
+      "All’inizio del lavoro si stampano i dati del veicolo, alla fine i dati registrati.",
+      "La stampa durante la pausa non sostituisce quella di fine lavoro.",
+      "La stampa con i dati del veicolo va effettuata già all’inizio del lavoro."
+    ],
+    "image_id": "c-arz-016",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A14B"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-017",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Fahrerkarte und digitale Aufzeichnungen",
+    "type": "Dokumentanwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Il tachigrafo digitale si è guastato. I tempi indicati nell’immagine non possono essere registrati correttamente né stampati o scaricati. Come conservate questi dati?",
+    "options": [
+      "Fino alla riparazione annotate su un foglietto solo i chilometri percorsi.",
+      "Annotate i tempi e le indicazioni obbligatorie su un foglio separato.",
+      "Dopo la riparazione registrate a posteriori solo la durata totale del lavoro."
+    ],
+    "correct_index": 1,
+    "explanation": "Annotate i tempi interessati su un foglio separato. Aggiungete cognome, nome, numero della carta del conducente o della licenza di condurre, numero di targa, luogo di inizio e luogo di fine dell’attività professionale, data e firma.",
+    "option_explanations": [
+      "La distanza non sostituisce i dati sui diversi tipi di tempo.",
+      "Il foglio sostituisce la registrazione mancante e va, tra l’altro, datato e firmato.",
+      "Durante il guasto vanno documentati singolarmente i tipi di tempo interessati."
+    ],
+    "image_id": "c-arz-017",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A14B"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-018",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Analoger Fahrtschreiber und Einlageblatt",
+    "type": "Dokumentanwendung",
+    "difficulty": "Anwendung",
+    "question": "Il disco di registrazione nell’immagine non è ancora stato inserito. Quale dei valori raffigurati annotate nella casella vuota?",
+    "options": [
+      "178 420",
+      "05.12.2026",
+      "ZH 246 810"
+    ],
+    "correct_index": 2,
+    "explanation": "La casella richiede il numero di targa dell’autocarro utilizzato. È ZH 246 810.",
+    "option_explanations": [
+      "Questo valore è la lettura del contachilometri prima del tragitto e va nella casella del chilometraggio.",
+      "La data va nella casella della data, non in quella della targa.",
+      "Il numero di targa va annotato sul disco prima di inserirlo."
+    ],
+    "image_id": "c-arz-018",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A14A"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-ARZ-019",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Analoger Fahrtschreiber und Einlageblatt",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Avete effettuato tutti i tragitti della giornata con lo stesso autocarro. Dopo l’ultimo tragitto estraete il disco di registrazione. Quale totale dei chilometri percorsi annotate in base alle due letture?",
+    "options": [
+      "88 km",
+      "108 km",
+      "118 km"
+    ],
+    "correct_index": 1,
+    "explanation": "Per il totale giornaliero calcolate 248 488 − 248 380 = 108 km. Sul disco va annotata anche la nuova lettura del contachilometri.",
+    "option_explanations": [
+      "88 sono le ultime due cifre della lettura finale. Per ricavare la distanza percorsa occorre la differenza tra le due letture.",
+      "La lettura finale di 248 488 km meno quella iniziale di 248 380 km dà 108 km.",
+      "118 km presuppongono una lettura iniziale inferiore di 10 km."
+    ],
+    "image_id": "c-arz-019",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A14A"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-020",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Analoger Fahrtschreiber und Einlageblatt",
+    "type": "Dokumentanwendung",
+    "difficulty": "Anwendung",
+    "question": "Il disco di registrazione raffigurato si danneggia quando contiene già delle registrazioni. Inserite un disco sostitutivo omologato. Come trattate il disco danneggiato?",
+    "options": [
+      "Lo allegate al disco sostitutivo utilizzato.",
+      "Copiate i valori leggibili e lo gettate.",
+      "Lo tenete separato dal disco sostitutivo."
+    ],
+    "correct_index": 0,
+    "explanation": "Il disco danneggiato che contiene già registrazioni va allegato al disco usato in sostituzione.",
+    "option_explanations": [
+      "Così le registrazioni già effettuate restano insieme al disco sostitutivo.",
+      "Una trascrizione non sostituisce l’originale danneggiato.",
+      "Il disco danneggiato va allegato al disco sostitutivo."
+    ],
+    "image_id": "c-arz-020",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A14A"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-ARZ-021",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Analoger Fahrtschreiber und Einlageblatt",
+    "type": "Dokumentanwendung",
+    "difficulty": "Anwendung",
+    "question": "Per il vostro tachigrafo analogico sono omologati dischi di registrazione con la dicitura «125 km/h». Vi serve un disco sostitutivo vuoto. Quale dei dischi raffigurati potete usare?",
+    "options": [
+      "Disco B",
+      "Disco C",
+      "Disco A"
+    ],
+    "correct_index": 2,
+    "explanation": "Occorre un disco omologato per il tachigrafo in questione, pulito e integro.",
+    "option_explanations": [
+      "Il disco reca la dicitura «140 km/h» anziché «125 km/h».",
+      "I dischi di registrazione danneggiati non possono essere utilizzati.",
+      "Il disco è omologato per questo apparecchio ed è integro."
+    ],
+    "image_id": "c-arz-021",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A14A"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-022",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Strassenkontrolle und Nachweispflichten",
+    "type": "Dokumentanwendung",
+    "difficulty": "Anwendung",
+    "question": "Guidate esclusivamente un autocarro con tachigrafo digitale. Quale dei documenti raffigurati dovete poter esibire durante un controllo su strada come attestazione personale delle attività registrate?",
+    "options": [
+      "Documento A",
+      "Documento B",
+      "Documento C"
+    ],
+    "correct_index": 1,
+    "explanation": "Quando guidate un veicolo con tachigrafo digitale dovete poter esibire la carta del conducente all’autorità d’esecuzione.",
+    "option_explanations": [
+      "La licenza di condurre attesta l’abilitazione alla guida.",
+      "La carta del conducente è l’attestazione personale associata al tachigrafo digitale.",
+      "La licenza di circolazione attesta l’ammissione alla circolazione dell’autocarro."
+    ],
+    "image_id": "c-arz-022",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A14C"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-ARZ-023",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Strassenkontrolle und Nachweispflichten",
+    "type": "Bildinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Guidate alternativamente autocarri con tachigrafo analogico e digitale. Le stampe raffigurate sono state effettuate a causa di una carta del conducente guasta. Tutti gli altri giustificativi sono disponibili. Quali documenti relativi ai tragitti precedenti devono essere disponibili in aggiunta per il controllo su strada?",
+    "options": [
+      "Documento A e documento B",
+      "Documento A e documento C",
+      "Documento B e documento C"
+    ],
+    "correct_index": 0,
+    "explanation": "Se utilizzate alternativamente i due tipi di tachigrafo, dovete esibire i documenti pertinenti per i giorni in cui avete guidato nei 56 giorni civili precedenti. 12 e 43 giorni rientrano in questo periodo, 61 giorni ne restano fuori.",
+    "option_explanations": [
+      "Entrambi i giustificativi rientrano nei 56 giorni precedenti e si riferiscono a giorni in cui avete guidato.",
+      "La stampa di 61 giorni fa non rientra nel periodo. Quella di 43 giorni fa sì.",
+      "Il disco di registrazione di 12 giorni fa rientra nel periodo. La stampa di 61 giorni fa ne resta fuori."
+    ],
+    "image_id": "c-arz-023",
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A14B",
+      "ARV1-A14C"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 2
+  },
+  {
+    "id": "C-ARZ-024",
+    "category": "C",
+    "objective_id": "6.2",
+    "topic": "Strassenkontrolle und Nachweispflichten",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Durante un controllo su strada l’autorità d’esecuzione vuole sapere quale autocarro avete guidato prima del cambio di veicolo di oggi. L’informazione è necessaria per verificare un’annotazione. Come agite?",
+    "options": [
+      "Rimandate l’autorità al vostro ufficio di pianificazione dei trasporti per questa informazione.",
+      "Aspettate il prossimo controllo in azienda per fornire l’informazione.",
+      "Fornite all’autorità d’esecuzione l’informazione richiesta."
+    ],
+    "correct_index": 2,
+    "explanation": "I conducenti devono fornire all’autorità competente le informazioni necessarie al controllo dell’OLR 1.",
+    "option_explanations": [
+      "L’obbligo di fornire informazioni riguarda anche voi in quanto conducenti.",
+      "L’informazione è necessaria per il controllo in corso.",
+      "Le informazioni necessarie all’applicazione e al controllo dell’OLR 1 devono essere fornite."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "ASA-6.2",
+      "ARV1-A18"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]
