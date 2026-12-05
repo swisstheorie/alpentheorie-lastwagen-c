@@ -1,0 +1,1053 @@
+[
+  {
+    "id": "C-TRV-001",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Berechnung",
+    "difficulty": "Grundlagen",
+    "question": "Wie viele weitere Personen dürfen nach dem Einsteigen der Fahrerin in der abgebildeten Kabine mitfahren?",
+    "options": [
+      "Drei",
+      "Eine",
+      "Zwei"
+    ],
+    "correct_index": 2,
+    "explanation": "Von den drei bewilligten Sitzplätzen belegt die Fahrerin einen. 3 − 1 = 2.",
+    "option_explanations": [
+      "Drei zusätzliche Personen bräuchten insgesamt vier Plätze.",
+      "Nach dem Einstieg der Fahrerin sind noch beide Beifahrersitze frei.",
+      "Von den drei bewilligten Sitzplätzen belegt die Fahrerin einen. 3 − 1 = 2."
+    ],
+    "image_id": "c-trv-001",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-002",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Beide Beifahrersitze sind besetzt. Darf ein abgelöster Fahrer während der Fahrt auf der gezeigten Liege bleiben?",
+    "options": [
+      "Nein, er braucht einen freien bewilligten Platz.",
+      "Ja, wenn der Vorhang zur Kabine offen bleibt.",
+      "Ja, wenn er dort während seiner Ruhezeit liegt."
+    ],
+    "correct_index": 0,
+    "explanation": "Die Liege ist hier ausdrücklich nur für den Stillstand vorgesehen.",
+    "option_explanations": [
+      "Die Liege ist hier ausdrücklich nur für den Stillstand vorgesehen.",
+      "Sichtkontakt ändert die Zulassung der Liege nicht.",
+      "Die Art der Pause macht die Liege nicht zum bewilligten Platz."
+    ],
+    "image_id": "c-trv-001",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-003",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Grundlagen",
+    "question": "Wer darf den eingetragenen Stehplatz auf dieser Sammeltour benutzen?",
+    "options": [
+      "Die für das Aufladen benötigte Mitarbeiterin.",
+      "Die Mitarbeiterin auf dem Weg ins Büro.",
+      "Der Besucher, der die Tour kennenlernen will."
+    ],
+    "correct_index": 0,
+    "explanation": "Die Laderin wird für den Güterumschlag benötigt.",
+    "option_explanations": [
+      "Die Laderin wird für den Güterumschlag benötigt.",
+      "Der Arbeitsweg ist keine Tätigkeit an der Ladung.",
+      "Die Begleitung als Besucher gehört nicht zu den zulässigen Aufgaben."
+    ],
+    "image_id": "c-trv-002",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-004",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Für die Fahrt zur Entladestelle werden zwei Lader benötigt. Der Fahrer und ein Mechaniker besetzen die beiden Sitze. Welche Lösung ist zulässig?",
+    "options": [
+      "Einen Lader separat befördern und den anderen auf dem bewilligten Stehplatz mitnehmen.",
+      "Beide Lader auf dem Trittbrett mitnehmen, wenn sie sich festhalten können.",
+      "Den zweiten Lader auf der Ladefläche mitnehmen, solange der Wagen innerorts bleibt."
+    ],
+    "correct_index": 0,
+    "explanation": "Es gibt nur einen bewilligten Stehplatz für erforderliches Ladepersonal.",
+    "option_explanations": [
+      "Es gibt nur einen bewilligten Stehplatz für erforderliches Ladepersonal.",
+      "Das Trittbrett bietet hier keinen zweiten bewilligten Platz.",
+      "Innerorts gilt für diesen gewöhnlichen Lastwagen keine solche Ausnahme."
+    ],
+    "image_id": "c-trv-002",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-005",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Der Verein plant die abgebildete Fahrt mit Personen auf der Ladebrücke. Wer kann diesen zusätzlichen Personentransport gestatten?",
+    "options": [
+      "Die kantonale Behörde",
+      "Die Veranstaltungsleitung",
+      "Die Haftpflichtversicherung"
+    ],
+    "correct_index": 0,
+    "explanation": "Für einen Festumzug kann die kantonale Behörde weitere Personentransporte gestatten und Sicherheitsmassnahmen verfügen.",
+    "option_explanations": [
+      "Für einen Festumzug kann die kantonale Behörde weitere Personentransporte gestatten und Sicherheitsmassnahmen verfügen.",
+      "Die Organisation des Umzugs verleiht keine strassenverkehrsrechtliche Bewilligungskompetenz.",
+      "Eine Versicherungsdeckung ersetzt den behördlichen Entscheid nicht."
+    ],
+    "image_id": "c-trv-003",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-006",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Welche Voraussetzung muss der Verein wegen der im Plan angegebenen Personenzahl zusätzlich prüfen?",
+    "options": [
+      "Eine schriftliche Zusage des Halters genügt bei einer geschlossenen Gruppe.",
+      "Eine Haftpflichtdeckung genügt, wenn der Umzug im selben Kanton bleibt.",
+      "Der Fahrzeugausweis muss diese Zahl gestatten und die Haftpflichtdeckung muss genügen."
+    ],
+    "correct_index": 2,
+    "explanation": "Bei mehr als neun Personen verlangt Art. 61 Abs. 5 den entsprechenden Eintrag und ausreichenden Versicherungsschutz.",
+    "option_explanations": [
+      "Die Zustimmung des Halters ersetzt weder Eintrag noch Deckung.",
+      "Auch eine innerkantonale Fahrt benötigt den passenden Eintrag.",
+      "Bei mehr als neun Personen verlangt Art. 61 Abs. 5 den entsprechenden Eintrag und ausreichenden Versicherungsschutz."
+    ],
+    "image_id": "c-trv-003",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-61"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-007",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "An welchem der drei Standorte bleibt während des gesamten Abladens genügend Raum für Fussgänger frei?",
+    "options": [
+      "Bei Standort II",
+      "Bei Standort I",
+      "Bei Standort III"
+    ],
+    "correct_index": 0,
+    "explanation": "Bei II bleiben durchgehend 1,55 m und damit mindestens 1,50 m frei.",
+    "option_explanations": [
+      "Bei II bleiben durchgehend 1,55 m und damit mindestens 1,50 m frei.",
+      "Bei I beträgt der freie Durchgang nur 1,40 m.",
+      "Bei III verengt die abgestellte Palette den Durchgang auf 1,20 m."
+    ],
+    "image_id": "c-trv-004",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-41"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-008",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Bei Standort II ist alles abgeladen. Der Fahrer möchte auf dem Trottoir auf den nächsten Auftrag warten. Wie handelt er richtig?",
+    "options": [
+      "Er wartet dort, solange 1,55 m frei bleiben.",
+      "Er fährt weg und sucht einen zulässigen Warteplatz.",
+      "Er wartet dort, wenn er in der Kabine bleibt."
+    ],
+    "correct_index": 1,
+    "explanation": "Nach Ende des Umschlags entfällt der Grund für den Halt auf dem Trottoir.",
+    "option_explanations": [
+      "Der freie Durchgang allein erlaubt hier kein Parkieren.",
+      "Nach Ende des Umschlags entfällt der Grund für den Halt auf dem Trottoir.",
+      "Ob der Fahrer aussteigt, ändert den Zweck des Wartens nicht."
+    ],
+    "image_id": "c-trv-004",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-41"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-009",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Welche Position wählen Sie auf dem Lieferplan, wenn Sie den Handhubwagen auf beiden Wegen sicher einsetzen können?",
+    "options": [
+      "Die Fahrbahn unmittelbar vor dem Eingang",
+      "Die Fahrbahn, bis sich ein Fahrzeug von hinten nähert",
+      "Die freie Rampe im Hof"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Rampe ermöglicht den Umschlag vollständig abseits des Verkehrs.",
+    "option_explanations": [
+      "Der kürzere Weg rechtfertigt die vermeidbare Behinderung nicht.",
+      "Auch ein zunächst freier Fahrstreifen ersetzt die verfügbare Rampe nicht.",
+      "Die Rampe ermöglicht den Umschlag vollständig abseits des Verkehrs."
+    ],
+    "image_id": "c-trv-005",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-010",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Heute ist der Hof gesperrt. Sie müssen am gezeigten Fahrbahnrand abladen. Wie organisieren Sie den Halt?",
+    "options": [
+      "Nach dem Abladen am selben Ort die nächste Tour mit der Disposition besprechen.",
+      "Die Ware vor dem Halt zur Übergabe vorbereiten und den Fahrstreifen unmittelbar nach dem Abladen freigeben.",
+      "Nach der Übergabe bis zur Regalprüfung durch das Verkaufspersonal warten."
+    ],
+    "correct_index": 1,
+    "explanation": "Kann der Umschlag nur auf der Strasse erfolgen, ist die Behinderung klein zu halten und der Umschlag zügig abzuschliessen.",
+    "option_explanations": [
+      "Die Tourenbesprechung verlängert die Behinderung ohne Bezug zum Abladen.",
+      "Kann der Umschlag nur auf der Strasse erfolgen, ist die Behinderung klein zu halten und der Umschlag zügig abzuschliessen.",
+      "Die interne Regalprüfung gehört nicht mehr zur Übergabe."
+    ],
+    "image_id": "c-trv-005",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-011",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Am markierten Punkt ist der Umschlag unvermeidbar. Wegen der verdeckten Kurve besteht eine Gefahr. Wie sichern Sie die Stelle?",
+    "options": [
+      "Die Warnblinker am Lastwagen einschalten und auf weitere Massnahmen verzichten.",
+      "Die erste Palette hinter dem Lastwagen als Hinweis stehen lassen.",
+      "Pannensignale oder Warnposten so einsetzen, dass Herannahende rechtzeitig gewarnt werden."
+    ],
+    "correct_index": 2,
+    "explanation": "Bei einem gefährlichen unvermeidbaren Ladehalt verlangt die VRV Pannensignale oder Warnposten.",
+    "option_explanations": [
+      "Hinter der verdeckten Kurve kann das Blinklicht zu spät sichtbar werden.",
+      "Eine Palette ist kein Warnmittel und bildet ein weiteres Hindernis.",
+      "Bei einem gefährlichen unvermeidbaren Ladehalt verlangt die VRV Pannensignale oder Warnposten."
+    ],
+    "image_id": "c-trv-006",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-012",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Der Beifahrer möchte auf der im Plan markierten Seite aussteigen. Was muss er vor dem Öffnen beachten?",
+    "options": [
+      "Die Tür sofort einen Spalt öffnen, damit die Velofahrerin ausweicht.",
+      "Den Verkehr von hinten prüfen und die Velofahrerin vorbeifahren lassen.",
+      "Die Tür öffnen, sobald der Lastwagen vollständig stillsteht."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Velofahrerin nähert sich im Schwenkbereich der Tür.",
+    "option_explanations": [
+      "Schon die leicht geöffnete Tür kann die Velofahrerin gefährden.",
+      "Die Velofahrerin nähert sich im Schwenkbereich der Tür.",
+      "Der Stillstand des Lastwagens sagt nichts über den Verkehr neben ihm aus."
+    ],
+    "image_id": "c-trv-007",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-21"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-013",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Welche der drei Touren mit gewöhnlichen Möbeln lässt sich ohne Fahrbewilligung vollständig vor Beginn des Nachtfahrverbots ausführen?",
+    "options": [
+      "Tour II",
+      "Tour I",
+      "Tour III"
+    ],
+    "correct_index": 0,
+    "explanation": "Tour II endet um 21.55 Uhr, fünf Minuten vor Beginn des Verbots.",
+    "option_explanations": [
+      "Tour II endet um 21.55 Uhr, fünf Minuten vor Beginn des Verbots.",
+      "Tour I endet erst um 22.10 Uhr.",
+      "Tour III beginnt genau mit dem Nachtfahrverbot."
+    ],
+    "image_id": "c-trv-008",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-014",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Um wie viele Minuten muss Tour I mindestens vorverschoben werden, um spätestens um 22.00 Uhr am Ziel zu stehen?",
+    "options": [
+      "5 Minuten",
+      "10 Minuten",
+      "20 Minuten"
+    ],
+    "correct_index": 1,
+    "explanation": "Das geplante Ende liegt um 22.10 Uhr. Bis 22.00 Uhr fehlen zehn Minuten.",
+    "option_explanations": [
+      "Fünf Minuten früher ergäbe eine Ankunft um 22.05 Uhr.",
+      "Das geplante Ende liegt um 22.10 Uhr. Bis 22.00 Uhr fehlen zehn Minuten.",
+      "Eine Verschiebung um zehn Minuten reicht bereits."
+    ],
+    "image_id": "c-trv-008",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-015",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Wann darf die Möbelfahrt nach dem gezeigten Wochenende ohne Sonderbewilligung frühestens beginnen?",
+    "options": [
+      "Sonntag um 22.00 Uhr",
+      "Montag um 05.00 Uhr",
+      "Montag um 00.00 Uhr"
+    ],
+    "correct_index": 1,
+    "explanation": "Auf das Sonntagsfahrverbot folgt bis Montag um 05.00 Uhr das Nachtfahrverbot.",
+    "option_explanations": [
+      "Um 22.00 Uhr gilt sonntags weiterhin das Sonntagsfahrverbot.",
+      "Auf das Sonntagsfahrverbot folgt bis Montag um 05.00 Uhr das Nachtfahrverbot.",
+      "Um Mitternacht endet nur das Sonntagsfahrverbot."
+    ],
+    "image_id": "c-trv-009",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-016",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Der Lastwagen ist am Sonntagmittag leer. Er soll für die Möbeltour ins nächste Depot verschoben werden. Was gilt?",
+    "options": [
+      "Ohne Ladung ist die Verschiebung zwischen Depots erlaubt.",
+      "Für eine Leerfahrt genügt ein Fahrbefehl der Disposition.",
+      "Die gewöhnliche Leerfahrt unterliegt dem Sonntagsfahrverbot."
+    ],
+    "correct_index": 2,
+    "explanation": "Massgebend ist hier der schwere Motorwagen. Die Leerfahrt steht mit keinem ausgenommenen Transport in Verbindung.",
+    "option_explanations": [
+      "Ein leerer Laderaum befreit den Lastwagen nicht vom Verbot.",
+      "Ein betrieblicher Auftrag ist keine Ausnahmebewilligung.",
+      "Massgebend ist hier der schwere Motorwagen. Die Leerfahrt steht mit keinem ausgenommenen Transport in Verbindung."
+    ],
+    "image_id": "c-trv-009",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-017",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Welche der gezeigten Milchlieferungen erfüllt aufgrund von Behandlung und Verbrauchsfrist die Lebensmittelausnahme?",
+    "options": [
+      "Lieferung II",
+      "Lieferung III",
+      "Lieferung I"
+    ],
+    "correct_index": 2,
+    "explanation": "Die pasteurisierte Milch ist weder tiefgefroren noch ultrahocherhitzt oder sterilisiert. Die Verbrauchsfrist liegt unter 30 Tagen.",
+    "option_explanations": [
+      "Die Ultrahocherhitzung schliesst Lieferung II aus.",
+      "Die Verbrauchsfrist von 35 Tagen ist zu lang.",
+      "Die pasteurisierte Milch ist weder tiefgefroren noch ultrahocherhitzt oder sterilisiert. Die Verbrauchsfrist liegt unter 30 Tagen."
+    ],
+    "image_id": "c-trv-010",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-018",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Grundlagen",
+    "question": "Welche Sendung darf als Presseerzeugnis am Sonntag ohne Fahrbewilligung mit einem schweren Lastwagen befördert werden?",
+    "options": [
+      "Sendung I",
+      "Sendung II",
+      "Sendung III"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Tageszeitung erscheint täglich und enthält redaktionelle Beiträge.",
+    "option_explanations": [
+      "Ein reiner Werbeprospekt hat keinen redaktionellen Inhalt.",
+      "Die Tageszeitung erscheint täglich und enthält redaktionelle Beiträge.",
+      "Ein Monatsmagazin ist keine Tageszeitung."
+    ],
+    "image_id": "c-trv-011",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-019",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Wie viel Ladevolumen darf bei der gezeigten Zeitungsfahrt höchstens mit gewöhnlicher Handelsware aufgefüllt werden?",
+    "options": [
+      "8 m³",
+      "6 m³",
+      "12 m³"
+    ],
+    "correct_index": 0,
+    "explanation": "Ein Viertel des Fahrzeugladevolumens ergibt 32 ÷ 4 = 8 m³.",
+    "option_explanations": [
+      "Ein Viertel des Fahrzeugladevolumens ergibt 32 ÷ 4 = 8 m³.",
+      "6 m³ entsprechen einem Viertel der Zeitungsmenge. Bezugsgrösse ist das Fahrzeugvolumen.",
+      "12 m³ überschreiten die Grenze von einem Viertel des Fahrzeugvolumens."
+    ],
+    "image_id": "c-trv-012",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-020",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Für die abgebildete Fahrt stehen die Zeitungen bereit. Die Zufahrt vom Depot erfolgt leer während der Verbotszeit. Was ist nötig?",
+    "options": [
+      "Die Ausnahme für die Zeitungen deckt auch diese Leerfahrt ohne Weiteres.",
+      "Für die geplante Leerfahrt ist eine Bewilligung einzuholen.",
+      "Die Leerfahrt ist frei, wenn der beladene Abschnitt länger dauert."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Zufahrt dauert 35 Minuten. Ohne zusätzliche Bewilligung sind höchstens 30 Minuten gedeckt.",
+    "option_explanations": [
+      "Die Ausnahme für die Ladung deckt keine beliebig lange Leerfahrt.",
+      "Die Zufahrt dauert 35 Minuten. Ohne zusätzliche Bewilligung sind höchstens 30 Minuten gedeckt.",
+      "Entscheidend ist die Dauer der Leerfahrt selbst."
+    ],
+    "image_id": "c-trv-012",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-021",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Grundlagen",
+    "question": "Für welchen Auftrag greift die Ausnahme für den Transport lebender Tiere?",
+    "options": [
+      "Auftrag I",
+      "Auftrag III",
+      "Auftrag II"
+    ],
+    "correct_index": 1,
+    "explanation": "Bei III werden lebende Schafe befördert.",
+    "option_explanations": [
+      "Leere Transportboxen sind keine lebenden Tiere.",
+      "Bei III werden lebende Schafe befördert.",
+      "Auch dringend benötigtes Tierfutter ist kein lebendes Tier."
+    ],
+    "image_id": "c-trv-013",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-022",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Welche Strecke ist bei der Beantragung der Nachtfahrbewilligung für den dargestellten Theatertransport massgebend? Beide Strecken sind für den Lastwagen geeignet.",
+    "options": [
+      "Die Strecke mit der kürzeren Fahrzeit",
+      "Die 18 km lange Strecke",
+      "Die Strecke mit dem grösseren Autobahnanteil"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Bewilligung wird für den Transport auf der kürzesten Strecke erteilt.",
+    "option_explanations": [
+      "Die 24-km-Strecke spart Zeit, ist aber länger.",
+      "Die Bewilligung wird für den Transport auf der kürzesten Strecke erteilt.",
+      "Der Autobahnanteil bestimmt die kürzeste Strecke nicht."
+    ],
+    "image_id": "c-trv-014",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-92"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-023",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Anwendung",
+    "question": "Die Disposition kann das Material auf beiden Strecken schon am Nachmittag liefern. Welche Folge hat das für eine Nachtfahrbewilligung?",
+    "options": [
+      "Die vermeidbare Nachtfahrt erfüllt die Voraussetzung für die Bewilligung nicht.",
+      "Für Theatermaterial besteht unabhängig vom Liefertermin ein Anspruch auf die Bewilligung.",
+      "Die Zeitersparnis auf der Autobahn genügt als Begründung für die Bewilligung."
+    ],
+    "correct_index": 0,
+    "explanation": "Eine mögliche frühere Lieferung beseitigt die Notwendigkeit der Nachtfahrt.",
+    "option_explanations": [
+      "Eine mögliche frühere Lieferung beseitigt die Notwendigkeit der Nachtfahrt.",
+      "Auch bei Theatermaterial müssen Dringlichkeit und Unvermeidbarkeit gegeben sein.",
+      "Eine kürzere Fahrzeit begründet keine unvermeidbare Nachtfahrt."
+    ],
+    "image_id": "c-trv-014",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-92"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-024",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Dokumentenauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Was erlaubt der Eintrag im Fahrzeugausweis für die private Ausfahrt mit dem gezeigten Lastwagen?",
+    "options": [
+      "Die Fahrt am Dienstag um 23.00 Uhr",
+      "Die Fahrt am Sonntag um 14.00 Uhr",
+      "Beide Fahrten"
+    ],
+    "correct_index": 1,
+    "explanation": "Der amtliche Veteraneneintrag begründet eine Ausnahme vom Sonntagsfahrverbot.",
+    "option_explanations": [
+      "Die Veteranenausnahme erstreckt sich nicht auf das Nachtfahrverbot.",
+      "Der amtliche Veteraneneintrag begründet eine Ausnahme vom Sonntagsfahrverbot.",
+      "Nur die vorgeschlagene Tagesfahrt am Sonntag ist vom Eintrag gedeckt."
+    ],
+    "image_id": "c-trv-015",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-025",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Güterumschlag im Verkehr",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Zur Anlieferung müssen Sie ein Trottoir überqueren. Ein Kind fährt dort auf einem Trottinett. Wie verhalten Sie sich?",
+    "options": [
+      "Ich fahre zuerst, sobald ich Blickkontakt mit dem Kind habe.",
+      "Ich lasse dem Kind nur den Vortritt, wenn es absteigt.",
+      "Ich lasse das Kind zuerst passieren."
+    ],
+    "correct_index": 2,
+    "explanation": "Bei der Benützung des Trottoirs haben auch Personen auf fahrzeugähnlichen Geräten Vortritt.",
+    "option_explanations": [
+      "Blickkontakt überträgt den Vortritt nicht auf den Lastwagen.",
+      "Das Kind behält den Vortritt auch auf dem Trottinett.",
+      "Bei der Benützung des Trottoirs haben auch Personen auf fahrzeugähnlichen Geräten Vortritt."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-41"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-026",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Mitfahrende auf Lastwagen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Ein Möbelpacker will in einem begehbaren Laderaum mitfahren. Die Tür lässt sich nur von aussen öffnen. Welche Bedeutung hat das für die gewöhnliche Lieferfahrt?",
+    "options": [
+      "Die Mitfahrt ist zulässig, wenn der Packer ein Funkgerät trägt.",
+      "Ein zweiter Mitarbeiter mit Schlüssel in der Kabine genügt.",
+      "Schon die fehlende Öffnungsmöglichkeit von innen schliesst die Mitfahrt dort aus."
+    ],
+    "correct_index": 2,
+    "explanation": "Bei einem gewöhnlichen Transport darf niemand in einem Raum mitfahren, den man von innen nicht öffnen kann.",
+    "option_explanations": [
+      "Eine Funkverbindung ersetzt die Öffnungsmöglichkeit von innen nicht.",
+      "Auch mit einem Schlüssel in der Kabine kann der Mitfahrende den Raum nicht selbst öffnen.",
+      "Bei einem gewöhnlichen Transport darf niemand in einem Raum mitfahren, den man von innen nicht öffnen kann."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-60"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-027",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Ein Lastwagen bringt am Sonntag Pumpen direkt zur Hilfeleistung bei einer Überschwemmung mit Katastrophencharakter. Was gilt für diese Fahrt?",
+    "options": [
+      "Die Ausnahme gilt nur für Lastwagen im Eigentum der Feuerwehr.",
+      "Die Ausnahme gilt erst für die Rückfahrt nach dem Einsatz.",
+      "Die unmittelbare Hilfeleistung fällt unter eine Ausnahme."
+    ],
+    "correct_index": 2,
+    "explanation": "Fahrten zur Hilfeleistung bei Katastrophen sind vom Verbot ausgenommen.",
+    "option_explanations": [
+      "Für die Katastrophenhilfe ist das Eigentum der Feuerwehr keine Voraussetzung.",
+      "Die Hinfahrt bringt die Hilfsmittel unmittelbar zum Einsatz.",
+      "Fahrten zur Hilfeleistung bei Katastrophen sind vom Verbot ausgenommen."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-028",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Bei einer zulässigen Nachtlieferung vor Wohnhäusern wartet ein Kollege an der Rampe. Wie melden Sie sich bei ihm?",
+    "options": [
+      "Ich kontaktiere ihn leise per Telefon, während der Lastwagen steht.",
+      "Ich hupe kurz, weil die Lieferung vom Nachtfahrverbot ausgenommen ist.",
+      "Ich lasse ihn durch wiederholtes Zuschlagen der Kabinentür auf mich aufmerksam werden."
+    ],
+    "correct_index": 0,
+    "explanation": "Auch auf einer zulässigen Nachtfahrt ist vermeidbarer Lärm zu unterlassen.",
+    "option_explanations": [
+      "Auch auf einer zulässigen Nachtfahrt ist vermeidbarer Lärm zu unterlassen.",
+      "Ein Hupsignal zur Anmeldung ist hier vermeidbar.",
+      "Wiederholtes Türenschlagen stört die Nachtruhe ohne betrieblichen Grund."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-029",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Der 26. Dezember fällt auf einen Samstag. Weihnachten war am Freitag. Darf ein gewöhnlicher Möbellastwagen am Samstag um 10.00 Uhr ohne Sonderbewilligung fahren, wenn keine örtliche Beschränkung besteht?",
+    "options": [
+      "Ja, in dieser Kalenderkonstellation gilt das bundesrechtliche Feiertagsfahrverbot am 26. Dezember nicht.",
+      "Nein, der 26. Dezember gilt beim Fahrverbot immer als Sonntag.",
+      "Ja, aber nur bei einer Fahrt innerhalb derselben Gemeinde."
+    ],
+    "correct_index": 0,
+    "explanation": "Fällt Weihnachten auf einen Freitag, zählt der folgende Samstag nach Art. 91 Abs. 1 nicht zu den Verbotstagen.",
+    "option_explanations": [
+      "Fällt Weihnachten auf einen Freitag, zählt der folgende Samstag nach Art. 91 Abs. 1 nicht zu den Verbotstagen.",
+      "Für den 26. Dezember regelt die VRV ausdrücklich eine Kalenderausnahme.",
+      "Die Gemeindegrenze ist für diese Kalenderregel unerheblich."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-TRV-030",
+    "category": "C",
+    "locale": "de-CH",
+    "academy_ref": null,
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Sonntags- und Nachtfahrverbot",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Eine Baufirma plant am Sonntag zwei Fahrten. Die erste bringt Material direkt zum Unterhalt einer öffentlichen Strasse, die zweite gewöhnliche Büromöbel ins Firmendepot. Für welche gilt die Ausnahme für den Strassenunterhalt?",
+    "options": [
+      "Für beide Fahrten der beauftragten Baufirma",
+      "Nur für die Fahrt zum eigenen Depot",
+      "Nur für die Materialfahrt zur Unterhaltsstelle"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Zweck der ersten Fahrt ist unmittelbar der Strassenunterhalt.",
+    "option_explanations": [
+      "Die Ausnahme knüpft an den Zweck der einzelnen Fahrt an.",
+      "Der interne Möbeltransport dient dem Strassenunterhalt nicht.",
+      "Der Zweck der ersten Fahrt ist unmittelbar der Strassenunterhalt."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "TRV-VRV-91a"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]
