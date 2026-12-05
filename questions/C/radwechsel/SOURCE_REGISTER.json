@@ -1,0 +1,29 @@
+{
+  "VZV-AN11-II-2.4": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+    "title": "VZV, SR 741.51",
+    "provision": "Anhang 11 II.2.4, S. 132",
+    "version": "2026-01-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.4",
+    "expert_review": "pending"
+  },
+  "RAD-ASA-2.3": {
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=18",
+    "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+    "provision": "2.3, S. 15 und 18. Radwechsel unter Einhaltung der Reihenfolge und Sicherheitsmassnahmen (K2).",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.4",
+    "expert_review": "pending"
+  },
+  "RAD-MAN-TG3": {
+    "url": "https://public.man.eu/media/service/asp/media/de/899275.pdf",
+    "title": "MAN Truck & Bus, Pannenhilfe, Bergen und Abschleppen",
+    "provision": "Radwechsel und Reifendruck, S. 97–109. Ausstattungsabhängige Beispiele.",
+    "version": "DI.99185-1067",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.4",
+    "expert_review": "pending"
+  }
+}

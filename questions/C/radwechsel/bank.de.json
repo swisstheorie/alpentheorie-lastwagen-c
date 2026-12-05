@@ -1,0 +1,497 @@
+[
+  {
+    "id": "C-RAD-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Standplatz",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Der Lastwagen steht auf der abgebildeten Fläche und kann nicht gefahrlos umplatziert werden. Was tun Sie vor dem Radwechsel?",
+    "options": [
+      "Die Neigung mit einem schräg gestellten Wagenheber ausgleichen.",
+      "Fahrzeug sichern und den Pannendienst beiziehen.",
+      "Den Wagenheber auf der Talseite ansetzen und langsam heben."
+    ],
+    "correct_index": 1,
+    "explanation": "Auf dem Gefälle fehlt der waagrechte Standplatz für den Wagenheber.",
+    "option_explanations": [
+      "Ein schräger Wagenheber kann unter Last wegrutschen.",
+      "Auf dem Gefälle fehlt der waagrechte Standplatz für den Wagenheber.",
+      "Auch auf der Talseite bleibt die Aufstellfläche geneigt."
+    ],
+    "image_id": "c-rad-001",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Wegrollsicherung",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "Die Feststellbremse ist angezogen. Welche Aufgabe hat das abgebildete Teil, wenn es nach Betriebsanleitung am Bodenrad anliegt?",
+    "options": [
+      "Es hindert das Fahrzeug zusätzlich am Wegrollen.",
+      "Es stützt die Achse nach dem Anheben ab.",
+      "Es verteilt die Hubkraft auf den Achskörper."
+    ],
+    "correct_index": 0,
+    "explanation": "Der Unterlegkeil blockiert die Rollbewegung am Bodenrad.",
+    "option_explanations": [
+      "Der Unterlegkeil blockiert die Rollbewegung am Bodenrad.",
+      "Ein Keil am Rad trägt die angehobene Achse nicht.",
+      "Die Hubkraft wird am Ansatzpunkt des Wagenhebers eingeleitet."
+    ],
+    "image_id": "c-rad-002",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Bodenfreiheit",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Die Skizze zeigt den vorgeschriebenen Ansatzpunkt und den vollständig eingefahrenen Wagenheber. Wie gehen Sie vor?",
+    "options": [
+      "Am höher gelegenen Nachbarbauteil anheben.",
+      "Den Heber schräg einschieben und unter Last aufrichten.",
+      "Den Hebevorgang unterlassen und geeignete Pannenhilfe anfordern."
+    ],
+    "correct_index": 2,
+    "explanation": "Bei 170 mm Freiraum passt der 190 mm hohe Heber nicht an den freigegebenen Punkt.",
+    "option_explanations": [
+      "Die Höhe allein sagt nichts über die Tragfähigkeit des Nachbarbauteils aus.",
+      "Ein schräg belasteter Heber kann kippen.",
+      "Bei 170 mm Freiraum passt der 190 mm hohe Heber nicht an den freigegebenen Punkt."
+    ],
+    "image_id": "c-rad-003",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Niveauregulierung",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "Der luftgefederte Lastwagen ist für den Radwechsel vorbereitet. Das Rad ist in der gezeigten Stellung. Ein Kollege will die bereits deaktivierte Niveauregulierung einschalten. Wie reagieren Sie?",
+    "options": [
+      "Die Regelung einschalten, sobald das Rad frei hängt.",
+      "Die Regelung auf Fahrniveau stellen, bevor die Muttern abgenommen werden.",
+      "Die Regelung während des Radwechsels ausgeschaltet lassen."
+    ],
+    "correct_index": 2,
+    "explanation": "Eine Höhenkorrektur der Luftfederung kann das angehobene Fahrzeug auf dem Heber destabilisieren.",
+    "option_explanations": [
+      "Auch bei frei hängendem Rad kann eine Höhenänderung den sicheren Stand gefährden.",
+      "Das Einstellen des Fahrniveaus kann während des Radwechsels eine unerwünschte Bewegung auslösen.",
+      "Eine Höhenkorrektur der Luftfederung kann das angehobene Fahrzeug auf dem Heber destabilisieren."
+    ],
+    "image_id": "c-rad-004",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Zentrierhülsen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Die Anleitung verlangt zwei Zentrierhülsen auf gegenüberliegenden Bolzen. Die erste sitzt bei P. Wo gehört die zweite hin?",
+    "options": [
+      "Bei Q.",
+      "Bei R.",
+      "Bei S."
+    ],
+    "correct_index": 1,
+    "explanation": "R liegt auf demselben Durchmesser gegenüber von P.",
+    "option_explanations": [
+      "Q ist der nächste Bolzen neben P.",
+      "R liegt auf demselben Durchmesser gegenüber von P.",
+      "S liegt seitlich versetzt zu P."
+    ],
+    "image_id": "c-rad-005",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Anlageflächen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Auf der markierten Anlagefläche der Radnabe haftet loser Rost. Was ist vor dem Aufsetzen des Ersatzrads erforderlich?",
+    "options": [
+      "Beide Anlageflächen reinigen und auf ebenen, trockenen Sitz prüfen.",
+      "Nur die Bolzen reinigen und das Rad aufsetzen.",
+      "Den Rost mit Montagefett binden und das Rad aufsetzen."
+    ],
+    "correct_index": 0,
+    "explanation": "Felge und Nabe müssen sauber und flächig aufeinanderliegen.",
+    "option_explanations": [
+      "Felge und Nabe müssen sauber und flächig aufeinanderliegen.",
+      "Saubere Gewinde beseitigen die Rostschicht zwischen den Anlageflächen nicht.",
+      "Fett beseitigt den Rost nicht und gehört nicht auf diese Anlageflächen."
+    ],
+    "image_id": "c-rad-006",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Beschädigtes Gewinde",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Nach der Demontage des Rads fällt das gezeigte Schadenbild an einem Radbolzen auf. Wie entscheiden Sie über die Weiterfahrt?",
+    "options": [
+      "Eine neue Mutter mit höherem Drehmoment aufziehen.",
+      "Den beschädigten Bolzen vor der Fahrt fachgerecht ersetzen lassen.",
+      "Die betroffene Mutter auslassen und die übrigen nachziehen."
+    ],
+    "correct_index": 1,
+    "explanation": "Das beschädigte Gewinde kann die erforderliche Befestigung nicht gewährleisten.",
+    "option_explanations": [
+      "Höheres Drehmoment stellt ein beschädigtes Gewinde nicht wieder her.",
+      "Das beschädigte Gewinde kann die erforderliche Befestigung nicht gewährleisten.",
+      "Die übrigen Befestigungen ersetzen den fehlenden Kraftschluss an diesem Bolzen nicht."
+    ],
+    "image_id": "c-rad-007",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Druckteller",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Der markierte Druckteller einer Radmutter soll gemäss Anleitung beweglich sein. Er bleibt auch nach der vorgeschriebenen Pflege fest. Was tun Sie?",
+    "options": [
+      "Das Bolzengewinde zusätzlich ölen.",
+      "Die Mutter mit höherem Drehmoment anziehen.",
+      "Die Radmutter ersetzen."
+    ],
+    "correct_index": 2,
+    "explanation": "Bleibt der Druckteller fest, ist diese Mutter zu ersetzen.",
+    "option_explanations": [
+      "Öl am Gewinde behebt den festsitzenden Teller nicht und verändert die Reibung.",
+      "Mehr Drehmoment behebt den Defekt nicht und kann den Bolzen überlasten.",
+      "Bleibt der Druckteller fest, ist diese Mutter zu ersetzen."
+    ],
+    "image_id": "c-rad-008",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Anziehfolge",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Der Montageplan verlangt ein Anziehen über Kreuz. Welche dargestellte Folge zeigt die ersten beiden Muttern eines solchen Durchgangs?",
+    "options": [
+      "Folge II.",
+      "Folge I.",
+      "Folge III."
+    ],
+    "correct_index": 0,
+    "explanation": "Bei II liegt die zweite Mutter der ersten gegenüber. So wird das Rad gleichmässig angelegt.",
+    "option_explanations": [
+      "Bei II liegt die zweite Mutter der ersten gegenüber. So wird das Rad gleichmässig angelegt.",
+      "Bei I folgt die unmittelbar benachbarte Mutter.",
+      "Bei III wird eine Mutter übersprungen. Die zweite liegt noch auf derselben Radhälfte."
+    ],
+    "image_id": "c-rad-009",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Anzugsdrehmoment",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Der Auszug gilt für den MAN-Lastwagen in diesem Beispiel. Welches Endanzugsdrehmoment gehört zum gezeigten Rad mit Schlüsselweite 30 mm?",
+    "options": [
+      "400 Nm.",
+      "600 Nm.",
+      "500 Nm."
+    ],
+    "correct_index": 2,
+    "explanation": "Acht Befestigungen und Schlüsselweite 30 mm ergeben in dieser Tabelle 500 Nm.",
+    "option_explanations": [
+      "400 Nm gehören hier zur Sechsloch-Ausführung mit Schlüsselweite 27 mm.",
+      "600 Nm gehören hier zur Zehnloch-Ausführung mit Schlüsselweite 32 mm.",
+      "Acht Befestigungen und Schlüsselweite 30 mm ergeben in dieser Tabelle 500 Nm."
+    ],
+    "image_id": "c-rad-010",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Werkzeugauswahl",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "Für dieses Rad sind 500 Nm vorgeschrieben. Alle drei Drehmomentschlüssel sind geprüft und passen zur Stecknuss. Welcher ist geeignet?",
+    "options": [
+      "Schlüssel M.",
+      "Schlüssel L.",
+      "Schlüssel N."
+    ],
+    "correct_index": 0,
+    "explanation": "500 Nm liegen innerhalb des Einstellbereichs von M.",
+    "option_explanations": [
+      "500 Nm liegen innerhalb des Einstellbereichs von M.",
+      "500 Nm überschreiten den Höchstwert von L.",
+      "500 Nm liegen unter dem Mindestwert von N."
+    ],
+    "image_id": "c-rad-011",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Nachkontrolle",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Für diesen Lastwagen ist die Nachkontrolle nach 50 bis 150 km vorgesehen. Was folgt aus den Kilometerständen im Bild?",
+    "options": [
+      "Die Nachkontrolle frühestens nach weiteren 50 km durchführen.",
+      "Die Radmuttern jetzt nach Herstellervorgabe kontrollieren und nachziehen.",
+      "Die Nachkontrolle bis zum nächsten regulären Service verschieben."
+    ],
+    "correct_index": 1,
+    "explanation": "42 480 minus 42 360 ergibt 120 km. Damit liegt die Fahrt im vorgegebenen Kontrollfenster.",
+    "option_explanations": [
+      "Nach weiteren 50 km wären 170 km zurückgelegt und das Fenster überschritten.",
+      "42 480 minus 42 360 ergibt 120 km. Damit liegt die Fahrt im vorgegebenen Kontrollfenster.",
+      "Die streckenabhängige Kontrolle ist bereits fällig."
+    ],
+    "image_id": "c-rad-012",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Zwillingsräder",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Bei der Montage des äusseren Zwillingsrads ist die Anlagefläche an der Nabe bereits sauber. Welche weitere Kontaktstelle prüfen Sie?",
+    "options": [
+      "Die einander zugewandten Anlageflächen der beiden Felgen.",
+      "Die Laufflächen beider Reifen entlang der Mittelrille.",
+      "Die Aussenseite der Radmutternabdeckung."
+    ],
+    "correct_index": 0,
+    "explanation": "Auch die beiden Felgen müssen an ihren Kontaktflächen sauber und eben aufeinanderliegen.",
+    "option_explanations": [
+      "Auch die beiden Felgen müssen an ihren Kontaktflächen sauber und eben aufeinanderliegen.",
+      "Die Mittelrille ist keine Kontaktstelle der Radbefestigung.",
+      "Die Abdeckung liegt ausserhalb der Verbindung zwischen den Felgen."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Ventilverlängerung",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Nach der Montage der Zwillingsräder ist die Ventilverlängerung wieder angeschlossen. Was prüfen Sie unmittelbar an der Verschraubung?",
+    "options": [
+      "Ob die Verlängerung das Anzugsdrehmoment einer Radmutter erreicht.",
+      "Ob an der Verbindung Luft austritt.",
+      "Ob die Ventilkappe der Verlängerung die Radmutter berührt."
+    ],
+    "correct_index": 1,
+    "explanation": "Bei einer undichten Verschraubung verliert der innere Reifen Luft.",
+    "option_explanations": [
+      "Das Drehmoment einer Radmutter ist für diese Verschraubung ungeeignet.",
+      "Bei einer undichten Verschraubung verliert der innere Reifen Luft.",
+      "Die Lage zur Radmutter gibt keinen Aufschluss über die Dichtheit."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Endanzug",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Beim Endanzug schlägt ein Kollege einen Drehmomentzuschlag vor, weil der Lastwagen voll beladen ist. Wie entscheiden Sie?",
+    "options": [
+      "Das Drehmoment proportional zur aktuellen Achslast erhöhen.",
+      "Den Zuschlag nur an den Muttern der Antriebsachse anwenden.",
+      "Das vorgeschriebene Drehmoment für diese Radbefestigung einhalten."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Herstellervorgabe gilt für die konkrete Radbefestigung. Ein eigenmächtiger Zuschlag kann die Bolzen überlasten.",
+    "option_explanations": [
+      "Die aktuelle Achslast ist kein Umrechnungsfaktor für das Anzugsdrehmoment.",
+      "Auch an der Antriebsachse kann ein Zuschlag die Bolzen schädigen.",
+      "Die Herstellervorgabe gilt für die konkrete Radbefestigung. Ein eigenmächtiger Zuschlag kann die Bolzen überlasten."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]
