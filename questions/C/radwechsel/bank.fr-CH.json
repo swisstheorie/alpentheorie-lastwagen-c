@@ -1,0 +1,497 @@
+[
+  {
+    "id": "C-RAD-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Standplatz",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Le camion se trouve sur la surface représentée et ne peut pas être déplacé sans danger. Que faites-vous avant de changer la roue ?",
+    "options": [
+      "Compenser la pente en inclinant le cric.",
+      "Immobiliser le véhicule et faire appel au service de dépannage.",
+      "Placer le cric du côté aval et soulever lentement."
+    ],
+    "correct_index": 1,
+    "explanation": "En pente, il n’y a pas de surface horizontale pour poser le cric.",
+    "option_explanations": [
+      "Un cric incliné peut glisser sous la charge.",
+      "En pente, il n’y a pas de surface horizontale pour poser le cric.",
+      "Même du côté aval, la surface d’appui reste inclinée."
+    ],
+    "image_id": "c-rad-001",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Wegrollsicherung",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "Le frein de stationnement est serré. À quoi sert la pièce représentée lorsqu’elle est placée conformément à la notice contre la roue en appui au sol ?",
+    "options": [
+      "Elle empêche en plus le véhicule de se mettre à rouler.",
+      "Elle soutient l’essieu après le levage.",
+      "Elle répartit la force de levage sur le corps de l’essieu."
+    ],
+    "correct_index": 0,
+    "explanation": "La cale empêche la roue en appui au sol de tourner.",
+    "option_explanations": [
+      "La cale empêche la roue en appui au sol de tourner.",
+      "Une cale contre la roue ne soutient pas l’essieu soulevé.",
+      "La force de levage s’exerce au point de levage du cric."
+    ],
+    "image_id": "c-rad-002",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Bodenfreiheit",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Le schéma montre le point de levage prescrit et le cric complètement abaissé. Que faites-vous ?",
+    "options": [
+      "Soulever le véhicule en prenant appui sur la pièce voisine, située plus haut.",
+      "Glisser le cric en biais et le redresser sous la charge.",
+      "Renoncer au levage et demander une assistance de dépannage adaptée."
+    ],
+    "correct_index": 2,
+    "explanation": "Avec 170 mm de dégagement, le cric haut de 190 mm ne passe pas au point de levage autorisé.",
+    "option_explanations": [
+      "La hauteur ne renseigne pas à elle seule sur la capacité de la pièce voisine à supporter la charge.",
+      "Un cric sollicité de biais peut basculer.",
+      "Avec 170 mm de dégagement, le cric haut de 190 mm ne passe pas au point de levage autorisé."
+    ],
+    "image_id": "c-rad-003",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Niveauregulierung",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "Le camion à suspension pneumatique est prêt pour le changement de roue. La roue se trouve dans la position représentée. Un collègue veut remettre en marche la régulation de niveau, déjà désactivée. Comment réagissez-vous ?",
+    "options": [
+      "Réactiver la régulation dès que la roue ne touche plus le sol.",
+      "Régler la suspension à la hauteur de roulage avant de retirer les écrous.",
+      "Laisser la régulation désactivée pendant le changement de roue."
+    ],
+    "correct_index": 2,
+    "explanation": "Une correction de hauteur par la suspension pneumatique peut déstabiliser le véhicule soulevé sur le cric.",
+    "option_explanations": [
+      "Même si la roue ne touche plus le sol, un changement de hauteur peut compromettre la stabilité du véhicule.",
+      "Le réglage à la hauteur de roulage peut provoquer un mouvement indésirable pendant le changement de roue.",
+      "Une correction de hauteur par la suspension pneumatique peut déstabiliser le véhicule soulevé sur le cric."
+    ],
+    "image_id": "c-rad-004",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Zentrierhülsen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "La notice prescrit deux douilles de centrage sur des goujons opposés. La première est en P. Où placer la seconde ?",
+    "options": [
+      "En Q.",
+      "En R.",
+      "En S."
+    ],
+    "correct_index": 1,
+    "explanation": "R se trouve à l’opposé de P sur le même diamètre.",
+    "option_explanations": [
+      "Q est le goujon placé juste à côté de P.",
+      "R se trouve à l’opposé de P sur le même diamètre.",
+      "S est décalé sur le côté par rapport à P."
+    ],
+    "image_id": "c-rad-005",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Anlageflächen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "De la rouille non adhérente recouvre la surface d’appui repérée sur le moyeu. Que faut-il faire avant de poser la roue de secours ?",
+    "options": [
+      "Nettoyer les deux surfaces d’appui et vérifier qu’elles s’ajustent à plat et à sec.",
+      "Nettoyer uniquement les goujons et poser la roue.",
+      "Fixer la rouille avec de la graisse de montage et poser la roue."
+    ],
+    "correct_index": 0,
+    "explanation": "La jante et le moyeu doivent être propres et en contact sur toute leur surface d’appui.",
+    "option_explanations": [
+      "La jante et le moyeu doivent être propres et en contact sur toute leur surface d’appui.",
+      "Des filetages propres n’éliminent pas la couche de rouille entre les surfaces d’appui.",
+      "La graisse n’élimine pas la rouille et ne doit pas être appliquée sur ces surfaces."
+    ],
+    "image_id": "c-rad-006",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Beschädigtes Gewinde",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Après avoir démonté la roue, vous constatez le dommage représenté sur un goujon. Pouvez-vous reprendre la route ?",
+    "options": [
+      "Monter un écrou neuf en appliquant un couple plus élevé.",
+      "Faire remplacer correctement le goujon endommagé avant de repartir.",
+      "Ne pas monter l’écrou concerné et resserrer les autres."
+    ],
+    "correct_index": 1,
+    "explanation": "Le filetage endommagé ne permet pas de garantir la fixation requise.",
+    "option_explanations": [
+      "Un couple plus élevé ne remet pas en état un filetage endommagé.",
+      "Le filetage endommagé ne permet pas de garantir la fixation requise.",
+      "Les autres fixations ne compensent pas l’absence de serrage sur ce goujon."
+    ],
+    "image_id": "c-rad-007",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Druckteller",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Selon la notice, la rondelle d’appui repérée sur l’écrou de roue doit rester mobile. Même après l’entretien prescrit, elle reste bloquée. Que faites-vous ?",
+    "options": [
+      "Huiler davantage le filetage du goujon.",
+      "Serrer l’écrou à un couple plus élevé.",
+      "Remplacer l’écrou de roue."
+    ],
+    "correct_index": 2,
+    "explanation": "Si la rondelle d’appui reste bloquée, il faut remplacer l’écrou.",
+    "option_explanations": [
+      "L’huile sur le filetage ne libère pas la rondelle bloquée et modifie le frottement.",
+      "Un couple plus élevé ne corrige pas le défaut et peut surcharger le goujon.",
+      "Si la rondelle d’appui reste bloquée, il faut remplacer l’écrou."
+    ],
+    "image_id": "c-rad-008",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Anziehfolge",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Le plan de montage prescrit un serrage en croix. Quel ordre représenté montre les deux premiers écrous à serrer lors d’une passe ?",
+    "options": [
+      "Ordre II.",
+      "Ordre I.",
+      "Ordre III."
+    ],
+    "correct_index": 0,
+    "explanation": "Dans l’ordre II, le second écrou est en face du premier. La roue vient ainsi en appui de façon uniforme.",
+    "option_explanations": [
+      "Dans l’ordre II, le second écrou est en face du premier. La roue vient ainsi en appui de façon uniforme.",
+      "Dans l’ordre I, on passe à l’écrou immédiatement voisin.",
+      "Dans l’ordre III, on saute un écrou. Le second reste du même côté de la roue."
+    ],
+    "image_id": "c-rad-009",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Anzugsdrehmoment",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "L’extrait s’applique au camion MAN de cet exemple. Quel est le couple de serrage final de la roue représentée, dont l’ouverture de clé est de 30 mm ?",
+    "options": [
+      "400 Nm.",
+      "600 Nm.",
+      "500 Nm."
+    ],
+    "correct_index": 2,
+    "explanation": "Dans ce tableau, huit fixations et une ouverture de clé de 30 mm correspondent à 500 Nm.",
+    "option_explanations": [
+      "Ici, 400 Nm correspondent à la version à six trous, avec une ouverture de clé de 27 mm.",
+      "Ici, 600 Nm correspondent à la version à dix trous, avec une ouverture de clé de 32 mm.",
+      "Dans ce tableau, huit fixations et une ouverture de clé de 30 mm correspondent à 500 Nm."
+    ],
+    "image_id": "c-rad-010",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Werkzeugauswahl",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "Le couple prescrit pour cette roue est de 500 Nm. Les trois clés dynamométriques sont contrôlées et s’adaptent à la douille. Laquelle convient ?",
+    "options": [
+      "La clé M.",
+      "La clé L.",
+      "La clé N."
+    ],
+    "correct_index": 0,
+    "explanation": "500 Nm se situent dans la plage de réglage de la clé M.",
+    "option_explanations": [
+      "500 Nm se situent dans la plage de réglage de la clé M.",
+      "500 Nm dépassent la valeur maximale de la clé L.",
+      "500 Nm sont en dessous de la valeur minimale de la clé N."
+    ],
+    "image_id": "c-rad-011",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Nachkontrolle",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Pour ce camion, le contrôle de suivi est prévu après 50 à 150 km. Quelle conclusion tirez-vous des relevés kilométriques de l’image ?",
+    "options": [
+      "Effectuer le contrôle au plus tôt après 50 km supplémentaires.",
+      "Contrôler et resserrer dès maintenant les écrous de roue selon les prescriptions du constructeur.",
+      "Reporter le contrôle au prochain entretien périodique."
+    ],
+    "correct_index": 1,
+    "explanation": "42 480 moins 42 360 donnent 120 km. La distance parcourue se situe donc dans la plage prévue pour le contrôle.",
+    "option_explanations": [
+      "Après 50 km supplémentaires, le véhicule aurait parcouru 170 km et dépasserait la plage prévue.",
+      "42 480 moins 42 360 donnent 120 km. La distance parcourue se situe donc dans la plage prévue pour le contrôle.",
+      "Le contrôle lié à la distance parcourue doit déjà être effectué."
+    ],
+    "image_id": "c-rad-012",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Zwillingsräder",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Lors du montage de la roue extérieure du jumelage, la surface d’appui sur le moyeu est déjà propre. Quelle autre zone de contact contrôlez-vous ?",
+    "options": [
+      "Les surfaces d’appui des deux jantes qui se font face.",
+      "Les bandes de roulement des deux pneus le long de la rainure centrale.",
+      "La face extérieure du cache-écrous."
+    ],
+    "correct_index": 0,
+    "explanation": "Les surfaces de contact des deux jantes doivent elles aussi être propres et reposer à plat l’une sur l’autre.",
+    "option_explanations": [
+      "Les surfaces de contact des deux jantes doivent elles aussi être propres et reposer à plat l’une sur l’autre.",
+      "La rainure centrale ne fait pas partie des surfaces de contact de la fixation de la roue.",
+      "Le cache se trouve en dehors de la liaison entre les jantes."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Ventilverlängerung",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Après le montage des roues jumelées, la rallonge de valve est de nouveau raccordée. Que vérifiez-vous directement au raccord vissé ?",
+    "options": [
+      "Si le serrage de la rallonge atteint le couple d’un écrou de roue.",
+      "Si de l’air s’échappe au raccord.",
+      "Si le bouchon de la rallonge de valve touche l’écrou de roue."
+    ],
+    "correct_index": 1,
+    "explanation": "Si le raccord n’est pas étanche, le pneu intérieur perd de l’air.",
+    "option_explanations": [
+      "Le couple d’un écrou de roue ne convient pas à ce raccord vissé.",
+      "Si le raccord n’est pas étanche, le pneu intérieur perd de l’air.",
+      "La position par rapport à l’écrou de roue ne renseigne pas sur l’étanchéité."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Endanzug",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Au serrage final, un collègue suggère d’augmenter le couple parce que le camion est chargé à plein. Quelle décision prenez-vous ?",
+    "options": [
+      "Augmenter le couple proportionnellement à la charge actuelle à l’essieu.",
+      "Appliquer le supplément uniquement aux écrous de l’essieu moteur.",
+      "Respecter le couple prescrit pour cette fixation de roue."
+    ],
+    "correct_index": 2,
+    "explanation": "La prescription du constructeur vaut pour cette fixation précise. Un supplément appliqué de sa propre initiative peut surcharger les goujons.",
+    "option_explanations": [
+      "La charge actuelle à l’essieu ne sert pas de facteur de conversion pour le couple de serrage.",
+      "Un supplément peut aussi endommager les goujons sur l’essieu moteur.",
+      "La prescription du constructeur vaut pour cette fixation précise. Un supplément appliqué de sa propre initiative peut surcharger les goujons."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]

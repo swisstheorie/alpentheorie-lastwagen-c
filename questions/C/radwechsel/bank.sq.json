@@ -1,0 +1,497 @@
+[
+  {
+    "id": "C-RAD-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Standplatz",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Kamioni qëndron në sipërfaqen e paraqitur dhe nuk mund të zhvendoset pa rrezik. Çfarë bëni para ndërrimit të rrotës?",
+    "options": [
+      "E kompensoj pjerrësinë duke e vendosur krikun pjerrtas.",
+      "E siguroj mjetin dhe kërkoj ndihmë rrugore.",
+      "E vendos krikun nga ana e poshtme e pjerrësisë dhe ngre mjetin ngadalë."
+    ],
+    "correct_index": 1,
+    "explanation": "Në pjerrësi mungon një sipërfaqe horizontale ku të mbështetet kriku.",
+    "option_explanations": [
+      "Kriku i vendosur pjerrtas mund të rrëshqasë nën ngarkesë.",
+      "Në pjerrësi mungon një sipërfaqe horizontale ku të mbështetet kriku.",
+      "Edhe nga ana e poshtme, sipërfaqja e mbështetjes mbetet e pjerrët."
+    ],
+    "image_id": "c-rad-001",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Wegrollsicherung",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "Frena e parkimit është aktivizuar. Çfarë funksioni ka pjesa e paraqitur kur, sipas udhëzimeve të përdorimit, mbështetet te rrota që prek tokën?",
+    "options": [
+      "E pengon më tej mjetin të rrokulliset.",
+      "Mban aksin pas ngritjes.",
+      "Shpërndan forcën ngritëse në trupin e aksit."
+    ],
+    "correct_index": 0,
+    "explanation": "Pyka bllokon rrotullimin e rrotës që prek tokën.",
+    "option_explanations": [
+      "Pyka bllokon rrotullimin e rrotës që prek tokën.",
+      "Pyka te rrota nuk mban aksin e ngritur.",
+      "Forca ngritëse ushtrohet në pikën ku vendoset kriku."
+    ],
+    "image_id": "c-rad-002",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Bodenfreiheit",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Skica paraqet pikën e përcaktuar të ngritjes dhe krikun plotësisht të ulur. Si veproni?",
+    "options": [
+      "E ngre mjetin te pjesa ngjitur që ndodhet më lart.",
+      "E fus krikun pjerrtas dhe e drejtoj kur të ketë marrë ngarkesë.",
+      "Nuk e ngre mjetin dhe kërkoj ndihmë rrugore të përshtatshme."
+    ],
+    "correct_index": 2,
+    "explanation": "Me 170 mm hapësirë të lirë, kriku me lartësi 190 mm nuk futet në pikën e miratuar.",
+    "option_explanations": [
+      "Vetëm lartësia nuk tregon nëse pjesa ngjitur mund ta përballojë ngarkesën.",
+      "Kriku mund të përmbyset kur ngarkohet pjerrtas.",
+      "Me 170 mm hapësirë të lirë, kriku me lartësi 190 mm nuk futet në pikën e miratuar."
+    ],
+    "image_id": "c-rad-003",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Niveauregulierung",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "Kamioni me pezullim pneumatik është përgatitur për ndërrimin e rrotës. Rrota ndodhet në pozicionin e paraqitur. Një koleg dëshiron të riaktivizojë sistemin e nivelimit, i cili është çaktivizuar. Si reagoni?",
+    "options": [
+      "E aktivizoj sistemin sapo rrota të mos prekë më tokën.",
+      "E vendos sistemin në lartësinë e lëvizjes para heqjes së dadove.",
+      "E lë sistemin të çaktivizuar gjatë ndërrimit të rrotës."
+    ],
+    "correct_index": 2,
+    "explanation": "Korrigjimi i lartësisë nga pezullimi pneumatik mund ta destabilizojë mjetin e ngritur në krik.",
+    "option_explanations": [
+      "Edhe kur rrota nuk prek tokën, ndryshimi i lartësisë mund të cenojë qëndrueshmërinë.",
+      "Vendosja në lartësinë e lëvizjes mund të shkaktojë lëvizje të padëshiruar gjatë ndërrimit të rrotës.",
+      "Korrigjimi i lartësisë nga pezullimi pneumatik mund ta destabilizojë mjetin e ngritur në krik."
+    ],
+    "image_id": "c-rad-004",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Zentrierhülsen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Udhëzimet kërkojnë dy mëngë qendërzuese në bulona përballë njëri-tjetrit. E para është te P. Ku vendoset e dyta?",
+    "options": [
+      "Te Q.",
+      "Te R.",
+      "Te S."
+    ],
+    "correct_index": 1,
+    "explanation": "R ndodhet në të njëjtin diametër, përballë P-së.",
+    "option_explanations": [
+      "Q është buloni menjëherë pranë P-së.",
+      "R ndodhet në të njëjtin diametër, përballë P-së.",
+      "S ndodhet anash, jo drejtpërdrejt përballë P-së."
+    ],
+    "image_id": "c-rad-005",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Anlageflächen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Në sipërfaqen e shënuar të kontaktit të qendrës së rrotës ka ndryshk të lirshëm. Çfarë duhet bërë para montimit të rrotës rezervë?",
+    "options": [
+      "Të pastroj të dyja sipërfaqet e kontaktit dhe të kontrolloj që të puthiten rrafsh dhe të jenë të thata.",
+      "Të pastroj vetëm bulonat dhe të montoj rrotën.",
+      "Ta mbuloj ndryshkun me graso montimi dhe të montoj rrotën."
+    ],
+    "correct_index": 0,
+    "explanation": "Felga dhe qendra e rrotës duhet të jenë të pastra dhe të puthiten në gjithë sipërfaqen e kontaktit.",
+    "option_explanations": [
+      "Felga dhe qendra e rrotës duhet të jenë të pastra dhe të puthiten në gjithë sipërfaqen e kontaktit.",
+      "Filetot e pastra nuk e heqin shtresën e ndryshkut midis sipërfaqeve të kontaktit.",
+      "Grasoja nuk e heq ndryshkun dhe nuk duhet vendosur në ato sipërfaqe kontakti."
+    ],
+    "image_id": "c-rad-006",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Beschädigtes Gewinde",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Pas çmontimit të rrotës vini re në një bulon dëmtimin e paraqitur. Si vendosni nëse mund ta vazhdoni udhëtimin?",
+    "options": [
+      "Vendos një dado të re duke e shtrënguar me moment më të lartë.",
+      "Kërkoj që buloni i dëmtuar të zëvendësohet siç duhet para nisjes.",
+      "Nuk e vendos dadon përkatëse dhe rishtrëngoj të tjerat."
+    ],
+    "correct_index": 1,
+    "explanation": "Filetoja e dëmtuar nuk garanton fiksimin e kërkuar.",
+    "option_explanations": [
+      "Një moment më i lartë nuk e riparon fileton e dëmtuar.",
+      "Filetoja e dëmtuar nuk garanton fiksimin e kërkuar.",
+      "Pikat e tjera të fiksimit nuk e zëvendësojnë forcën shtrënguese që mungon te ky bulon."
+    ],
+    "image_id": "c-rad-007",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Druckteller",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Sipas udhëzimeve, disku shtypës i shënuar i dados së rrotës duhet të jetë i lëvizshëm. Ai mbetet i bllokuar edhe pas mirëmbajtjes së përcaktuar. Çfarë bëni?",
+    "options": [
+      "E vajos edhe fileton e bulonit.",
+      "E shtrëngoj dadon me moment më të lartë.",
+      "E zëvendësoj dadon e rrotës."
+    ],
+    "correct_index": 2,
+    "explanation": "Nëse disku shtypës mbetet i bllokuar, dadoja duhet zëvendësuar.",
+    "option_explanations": [
+      "Vaji në fileto nuk e zhbllokon diskun dhe ndryshon fërkimin.",
+      "Momenti më i lartë nuk e riparon defektin dhe mund ta mbingarkojë bulonin.",
+      "Nëse disku shtypës mbetet i bllokuar, dadoja duhet zëvendësuar."
+    ],
+    "image_id": "c-rad-008",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Anziehfolge",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Plani i montimit kërkon shtrëngim kryq. Cila renditje e paraqitur tregon dy dadot e para të një kalimi të tillë?",
+    "options": [
+      "Renditja II.",
+      "Renditja I.",
+      "Renditja III."
+    ],
+    "correct_index": 0,
+    "explanation": "Te renditja II, dadoja e dytë është përballë së parës. Kështu rrota ulet në mënyrë të njëtrajtshme.",
+    "option_explanations": [
+      "Te renditja II, dadoja e dytë është përballë së parës. Kështu rrota ulet në mënyrë të njëtrajtshme.",
+      "Te renditja I, pason dadoja menjëherë ngjitur.",
+      "Te renditja III kapërcehet një dado. E dyta mbetet në të njëjtën gjysmë të rrotës."
+    ],
+    "image_id": "c-rad-009",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Anzugsdrehmoment",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Pjesa e paraqitur e udhëzimit vlen për kamionin MAN të këtij shembulli. Cili moment përfundimtar shtrëngimi vlen për rrotën e paraqitur, me çelës 30 mm?",
+    "options": [
+      "400 Nm.",
+      "600 Nm.",
+      "500 Nm."
+    ],
+    "correct_index": 2,
+    "explanation": "Sipas kësaj tabele, tetë pika fiksimi dhe një çelës 30 mm kërkojnë 500 Nm.",
+    "option_explanations": [
+      "Këtu 400 Nm vlejnë për variantin me gjashtë vrima dhe çelës 27 mm.",
+      "Këtu 600 Nm vlejnë për variantin me dhjetë vrima dhe çelës 32 mm.",
+      "Sipas kësaj tabele, tetë pika fiksimi dhe një çelës 30 mm kërkojnë 500 Nm."
+    ],
+    "image_id": "c-rad-010",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Werkzeugauswahl",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "Për këtë rrotë kërkohen 500 Nm. Të tre çelësat dinamometrikë janë kontrolluar dhe përshtaten me kokën e çelësit. Cili është i përshtatshëm?",
+    "options": [
+      "Çelësi M.",
+      "Çelësi L.",
+      "Çelësi N."
+    ],
+    "correct_index": 0,
+    "explanation": "500 Nm janë brenda intervalit të rregullimit të çelësit M.",
+    "option_explanations": [
+      "500 Nm janë brenda intervalit të rregullimit të çelësit M.",
+      "500 Nm e tejkalojnë vlerën maksimale të çelësit L.",
+      "500 Nm janë nën vlerën minimale të çelësit N."
+    ],
+    "image_id": "c-rad-011",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Nachkontrolle",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Për këtë kamion, rikontrolli parashikohet pas 50 deri në 150 km. Çfarë tregojnë leximet e kilometrazhit në figurë?",
+    "options": [
+      "Ta bëj rikontrollin jo më herët se pas 50 km të tjera.",
+      "T'i kontrolloj dhe rishtrëngoj tani dadot e rrotës, sipas udhëzimeve të prodhuesit.",
+      "Ta shtyj rikontrollin deri në servisin e radhës."
+    ],
+    "correct_index": 1,
+    "explanation": "42 480 minus 42 360 japin 120 km. Kjo largësi është brenda intervalit të përcaktuar për kontroll.",
+    "option_explanations": [
+      "Pas 50 km të tjera do të ishin përshkuar 170 km, pra do të tejkalohej intervali.",
+      "42 480 minus 42 360 japin 120 km. Kjo largësi është brenda intervalit të përcaktuar për kontroll.",
+      "Kontrolli që varet nga largësia e përshkuar duhet bërë tashmë."
+    ],
+    "image_id": "c-rad-012",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Zwillingsräder",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Gjatë montimit të rrotës së jashtme të çiftit, sipërfaqja e kontaktit te qendra e rrotës është tashmë e pastër. Cilën pikë tjetër kontakti kontrolloni?",
+    "options": [
+      "Sipërfaqet përballë njëra-tjetrës ku preken dy felgat.",
+      "Sipërfaqet rrotulluese të të dyja gomave përgjatë kanalit qendror.",
+      "Anën e jashtme të kapakut të dadove të rrotës."
+    ],
+    "correct_index": 0,
+    "explanation": "Edhe të dyja felgat, në sipërfaqet e kontaktit, duhet të jenë të pastra dhe të puthiten rrafsh.",
+    "option_explanations": [
+      "Edhe të dyja felgat, në sipërfaqet e kontaktit, duhet të jenë të pastra dhe të puthiten rrafsh.",
+      "Kanali qendror nuk është pikë kontakti e fiksimit të rrotës.",
+      "Kapaku ndodhet jashtë lidhjes ndërmjet felgave."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Ventilverlängerung",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Pas montimit të rrotave dyshe, zgjatuesi i valvulës është lidhur përsëri. Çfarë kontrolloni drejtpërdrejt te lidhja me fileto?",
+    "options": [
+      "Nëse zgjatuesi arrin momentin e shtrëngimit të një dadoje rrote.",
+      "Nëse nga lidhja del ajër.",
+      "Nëse kapaku i valvulës së zgjatuesit prek dadon e rrotës."
+    ],
+    "correct_index": 1,
+    "explanation": "Nëse lidhja me fileto nuk është hermetike, goma e brendshme humbet ajër.",
+    "option_explanations": [
+      "Momenti i shtrëngimit të një dadoje rrote nuk është i përshtatshëm për këtë lidhje.",
+      "Nëse lidhja me fileto nuk është hermetike, goma e brendshme humbet ajër.",
+      "Pozicioni ndaj dados së rrotës nuk tregon nëse lidhja është hermetike."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Endanzug",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Gjatë shtrëngimit përfundimtar, një koleg propozon të rrisni momentin sepse kamioni është plotësisht i ngarkuar. Si vendosni?",
+    "options": [
+      "E rris momentin në përpjesëtim me ngarkesën aktuale të aksit.",
+      "E zbatoj shtesën vetëm te dadot e aksit lëvizës.",
+      "Zbatoj momentin e përcaktuar për këtë fiksim të rrotës."
+    ],
+    "correct_index": 2,
+    "explanation": "Udhëzimi i prodhuesit vlen për fiksimin konkret të rrotës. Një shtesë e vendosur pa miratim mund t'i mbingarkojë bulonat.",
+    "option_explanations": [
+      "Ngarkesa aktuale e aksit nuk është faktor për rillogaritjen e momentit të shtrëngimit.",
+      "Edhe te aksi lëvizës, një shtesë mund t'i dëmtojë bulonat.",
+      "Udhëzimi i prodhuesit vlen për fiksimin konkret të rrotës. Një shtesë e vendosur pa miratim mund t'i mbingarkojë bulonat."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]

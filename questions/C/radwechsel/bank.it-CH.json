@@ -1,0 +1,497 @@
+[
+  {
+    "id": "C-RAD-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Standplatz",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "L’autocarro si trova sulla superficie raffigurata e non può essere spostato senza pericolo. Che cosa fate prima di sostituire la ruota?",
+    "options": [
+      "Compenso la pendenza inclinando il cric.",
+      "Metto in sicurezza il veicolo e chiamo il soccorso stradale.",
+      "Posiziono il cric a valle e sollevo lentamente."
+    ],
+    "correct_index": 1,
+    "explanation": "In pendenza manca una superficie di appoggio orizzontale per il cric.",
+    "option_explanations": [
+      "Un cric inclinato può scivolare sotto il peso del veicolo.",
+      "In pendenza manca una superficie di appoggio orizzontale per il cric.",
+      "Anche a valle la superficie di appoggio rimane inclinata."
+    ],
+    "image_id": "c-rad-001",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Wegrollsicherung",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "Il freno di stazionamento è inserito. A che cosa serve il componente raffigurato, quando è accostato alla ruota a terra secondo le istruzioni d’uso?",
+    "options": [
+      "Fornisce un’ulteriore protezione contro il movimento del veicolo.",
+      "Sostiene l’asse dopo il sollevamento.",
+      "Distribuisce la forza di sollevamento sul corpo dell’asse."
+    ],
+    "correct_index": 0,
+    "explanation": "Il cuneo fermaruota impedisce alla ruota a terra di rotolare.",
+    "option_explanations": [
+      "Il cuneo fermaruota impedisce alla ruota a terra di rotolare.",
+      "Un cuneo contro la ruota non sostiene l’asse sollevato.",
+      "La forza di sollevamento viene applicata nel punto di appoggio del cric."
+    ],
+    "image_id": "c-rad-002",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Bodenfreiheit",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Lo schema mostra il punto di sollevamento prescritto e il cric completamente abbassato. Come procedete?",
+    "options": [
+      "Sollevo in corrispondenza del componente adiacente, che si trova più in alto.",
+      "Inserisco il cric inclinato e lo raddrizzo quando è sotto carico.",
+      "Rinuncio al sollevamento e chiamo un servizio di soccorso stradale adeguato."
+    ],
+    "correct_index": 2,
+    "explanation": "Con 170 mm di spazio libero, il cric alto 190 mm non entra nel punto autorizzato.",
+    "option_explanations": [
+      "L’altezza da sola non dice nulla sulla capacità di carico del componente adiacente.",
+      "Un cric sollecitato di traverso può ribaltarsi.",
+      "Con 170 mm di spazio libero, il cric alto 190 mm non entra nel punto autorizzato."
+    ],
+    "image_id": "c-rad-003",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Niveauregulierung",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "L’autocarro con sospensioni pneumatiche è pronto per il cambio ruota. La ruota si trova nella posizione raffigurata. Un collega vuole riattivare la regolazione del livello, che è già disattivata. Come reagite?",
+    "options": [
+      "Riattivo la regolazione appena la ruota è sollevata da terra.",
+      "Imposto l’altezza di marcia prima di rimuovere i dadi.",
+      "Lascio la regolazione disattivata durante tutto il cambio ruota."
+    ],
+    "correct_index": 2,
+    "explanation": "Una correzione dell’altezza delle sospensioni pneumatiche può destabilizzare il veicolo sollevato con il cric.",
+    "option_explanations": [
+      "Anche con la ruota sollevata da terra, la variazione d’altezza può compromettere la stabilità.",
+      "Impostare l’altezza di marcia durante il cambio ruota può causare un movimento indesiderato.",
+      "Una correzione dell’altezza delle sospensioni pneumatiche può destabilizzare il veicolo sollevato con il cric."
+    ],
+    "image_id": "c-rad-004",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Zentrierhülsen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Le istruzioni prescrivono due boccole di centraggio da montare su due prigionieri opposti. La prima è in P. Dove va collocata la seconda?",
+    "options": [
+      "In Q.",
+      "In R.",
+      "In S."
+    ],
+    "correct_index": 1,
+    "explanation": "R si trova sullo stesso diametro, dalla parte opposta a P.",
+    "option_explanations": [
+      "Q è il prigioniero immediatamente accanto a P.",
+      "R si trova sullo stesso diametro, dalla parte opposta a P.",
+      "S è spostato lateralmente rispetto a P."
+    ],
+    "image_id": "c-rad-005",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Anlageflächen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Sulla superficie di appoggio del mozzo contrassegnata vi è della ruggine non aderente. Che cosa occorre fare prima di montare la ruota di scorta?",
+    "options": [
+      "Pulire entrambe le superfici e verificare che siano asciutte e combacino in piano.",
+      "Pulire soltanto i prigionieri e montare la ruota.",
+      "Fissare la ruggine con grasso di montaggio e montare la ruota."
+    ],
+    "correct_index": 0,
+    "explanation": "Cerchio e mozzo devono essere puliti e combaciare su tutta la superficie di appoggio.",
+    "option_explanations": [
+      "Cerchio e mozzo devono essere puliti e combaciare su tutta la superficie di appoggio.",
+      "Pulire i filetti non elimina lo strato di ruggine fra le superfici di appoggio.",
+      "Il grasso non elimina la ruggine e non va applicato su queste superfici."
+    ],
+    "image_id": "c-rad-006",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Beschädigtes Gewinde",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Una volta smontata la ruota, riscontrate su un prigioniero il danno raffigurato. Che cosa decidete prima di ripartire?",
+    "options": [
+      "Monto un dado nuovo applicando una coppia più alta.",
+      "Faccio sostituire a regola d’arte il prigioniero danneggiato prima di partire.",
+      "Ometto il dado interessato e stringo maggiormente quelli rimanenti."
+    ],
+    "correct_index": 1,
+    "explanation": "Il filetto danneggiato non può garantire il fissaggio necessario.",
+    "option_explanations": [
+      "Una coppia maggiore non ripristina un filetto danneggiato.",
+      "Il filetto danneggiato non può garantire il fissaggio necessario.",
+      "Gli altri fissaggi non compensano la perdita di serraggio su quel prigioniero."
+    ],
+    "image_id": "c-rad-007",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Druckteller",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Secondo le istruzioni, la rondella di pressione contrassegnata sul dado ruota deve poter muoversi. Rimane bloccata anche dopo la manutenzione prescritta. Che cosa fate?",
+    "options": [
+      "Olio ulteriormente il filetto del prigioniero.",
+      "Stringo il dado a una coppia più elevata.",
+      "Sostituisco il dado ruota."
+    ],
+    "correct_index": 2,
+    "explanation": "Se la rondella di pressione resta bloccata, il dado va sostituito.",
+    "option_explanations": [
+      "L’olio sul filetto non sblocca la rondella e modifica l’attrito.",
+      "Una coppia maggiore non elimina il difetto e può sovraccaricare il prigioniero.",
+      "Se la rondella di pressione resta bloccata, il dado va sostituito."
+    ],
+    "image_id": "c-rad-008",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Anziehfolge",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Lo schema di montaggio prescrive un serraggio a croce. Quale sequenza mostra i primi due dadi di un passaggio di serraggio a croce?",
+    "options": [
+      "Sequenza II.",
+      "Sequenza I.",
+      "Sequenza III."
+    ],
+    "correct_index": 0,
+    "explanation": "Nella sequenza II il secondo dado è opposto al primo. La ruota va così in battuta in modo uniforme.",
+    "option_explanations": [
+      "Nella sequenza II il secondo dado è opposto al primo. La ruota va così in battuta in modo uniforme.",
+      "Nella sequenza I si passa al dado immediatamente adiacente.",
+      "Nella sequenza III si salta un dado, ma il secondo rimane sulla stessa metà della ruota."
+    ],
+    "image_id": "c-rad-009",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Anzugsdrehmoment",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "L’estratto si riferisce all’autocarro MAN di questo esempio. Quale coppia di serraggio finale si applica alla ruota raffigurata con apertura di chiave di 30 mm?",
+    "options": [
+      "400 Nm.",
+      "600 Nm.",
+      "500 Nm."
+    ],
+    "correct_index": 2,
+    "explanation": "Nella tabella, otto fissaggi e un’apertura di chiave di 30 mm corrispondono a 500 Nm.",
+    "option_explanations": [
+      "Qui 400 Nm corrispondono alla versione a sei fori con apertura di chiave di 27 mm.",
+      "Qui 600 Nm corrispondono alla versione a dieci fori con apertura di chiave di 32 mm.",
+      "Nella tabella, otto fissaggi e un’apertura di chiave di 30 mm corrispondono a 500 Nm."
+    ],
+    "image_id": "c-rad-010",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Werkzeugauswahl",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "Per questa ruota sono prescritti 500 Nm. Tutte e tre le chiavi dinamometriche sono state verificate e sono compatibili con la bussola. Quale è adatta?",
+    "options": [
+      "La chiave M.",
+      "La chiave L.",
+      "La chiave N."
+    ],
+    "correct_index": 0,
+    "explanation": "500 Nm rientrano nell’intervallo di regolazione di M.",
+    "option_explanations": [
+      "500 Nm rientrano nell’intervallo di regolazione di M.",
+      "500 Nm superano il valore massimo di L.",
+      "500 Nm sono inferiori al valore minimo di N."
+    ],
+    "image_id": "c-rad-011",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Nachkontrolle",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Per questo autocarro è previsto un ricontrollo dopo 50–150 km. Che cosa indicano i valori del contachilometri nell’immagine?",
+    "options": [
+      "Effettuare il ricontrollo non prima di percorrere altri 50 km.",
+      "Controllare e riserrare ora i dadi ruota secondo le istruzioni del costruttore.",
+      "Rimandare il ricontrollo alla prossima manutenzione ordinaria."
+    ],
+    "correct_index": 1,
+    "explanation": "42 480 meno 42 360 fa 120 km. La distanza percorsa rientra quindi nell’intervallo prescritto per il ricontrollo.",
+    "option_explanations": [
+      "Dopo altri 50 km la distanza percorsa sarebbe di 170 km e l’intervallo sarebbe superato.",
+      "42 480 meno 42 360 fa 120 km. La distanza percorsa rientra quindi nell’intervallo prescritto per il ricontrollo.",
+      "Il controllo previsto in funzione dei chilometri percorsi è già da effettuare."
+    ],
+    "image_id": "c-rad-012",
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Zwillingsräder",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Al montaggio della ruota gemellata esterna, la superficie di appoggio sul mozzo è già pulita. Quale altra zona di contatto controllate?",
+    "options": [
+      "Le due superfici di appoggio contrapposte dei cerchi.",
+      "Il battistrada dei due pneumatici lungo l’incavo centrale.",
+      "Il lato esterno della copertura dei dadi ruota."
+    ],
+    "correct_index": 0,
+    "explanation": "Anche le superfici di contatto di entrambi i cerchi devono essere pulite e combaciare in piano.",
+    "option_explanations": [
+      "Anche le superfici di contatto di entrambi i cerchi devono essere pulite e combaciare in piano.",
+      "L’incavo centrale non è una superficie di contatto del fissaggio della ruota.",
+      "La copertura si trova fuori dalla zona di accoppiamento fra i cerchi."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Ventilverlängerung",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Dopo il montaggio delle ruote gemellate, la prolunga della valvola è stata ricollegata. Che cosa controllate direttamente sul raccordo filettato?",
+    "options": [
+      "Se la prolunga raggiunge la coppia di serraggio prevista per un dado ruota.",
+      "Se dal raccordo fuoriesce aria.",
+      "Se il cappuccio della valvola sulla prolunga tocca il dado ruota."
+    ],
+    "correct_index": 1,
+    "explanation": "Se il raccordo non è a tenuta, lo pneumatico interno perde aria.",
+    "option_explanations": [
+      "La coppia prevista per un dado ruota non è adatta a questo raccordo.",
+      "Se il raccordo non è a tenuta, lo pneumatico interno perde aria.",
+      "La posizione rispetto al dado ruota non indica se il raccordo è a tenuta."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RAD-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.4",
+    "topic": "Endanzug",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Durante il serraggio finale un collega propone di aumentare la coppia perché l’autocarro è a pieno carico. Che cosa decidete?",
+    "options": [
+      "Aumento la coppia in proporzione al carico attuale sull’asse.",
+      "Aumento la coppia solo sui dadi dell’asse motore.",
+      "Rispetto la coppia prescritta per quel fissaggio della ruota."
+    ],
+    "correct_index": 2,
+    "explanation": "Le istruzioni del costruttore si riferiscono a quel fissaggio specifico. Un aumento arbitrario può sovraccaricare i prigionieri.",
+    "option_explanations": [
+      "Il carico attuale sull’asse non è un fattore per ricalcolare la coppia di serraggio.",
+      "Un aumento può danneggiare i prigionieri anche sull’asse motore.",
+      "Le istruzioni del costruttore si riferiscono a quel fissaggio specifico. Un aumento arbitrario può sovraccaricare i prigionieri."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.4",
+      "RAD-ASA-2.3",
+      "RAD-MAN-TG3"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]
