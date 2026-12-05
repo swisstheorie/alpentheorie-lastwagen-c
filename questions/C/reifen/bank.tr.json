@@ -1,0 +1,997 @@
+[
+  {
+    "id": "C-RF-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Nennbreite",
+    "type": "Anwendung",
+    "difficulty": "Grundlagen",
+    "question": "Görseldeki ölçülerde bir lastik sipariş ediyorsunuz. Lastiğin anma genişliği olarak hangi değeri belirtirsiniz?",
+    "options": [
+      "70 mm",
+      "315 mm",
+      "225 mm"
+    ],
+    "correct_index": 1,
+    "explanation": "İlk sayı, lastik kesitinin milimetre cinsinden anma genişliğini gösterir.",
+    "option_explanations": [
+      "İkinci sayı, kesit yüksekliğinin genişliğe oranını yüzde cinsinden belirtir.",
+      "İlk sayı, lastik kesitinin milimetre cinsinden anma genişliğini gösterir.",
+      "22.5, jant çapını inç cinsinden belirtir."
+    ],
+    "image_id": "c-rf-mass",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Querschnittshöhe",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Yanak üzerindeki ölçüye göre anma kesit yüksekliği nedir?",
+    "options": [
+      "220,5 mm",
+      "157,5 mm",
+      "450 mm"
+    ],
+    "correct_index": 0,
+    "explanation": "315 mm’nin %70’i, 0,70 × 315 mm = 220,5 mm’dir.",
+    "option_explanations": [
+      "315 mm’nin %70’i, 0,70 × 315 mm = 220,5 mm’dir.",
+      "Bu, anma genişliğinin yarısı ve %50 kesit oranına karşılık gelen değer olurdu.",
+      "315 mm’yi 0,70’e bölünce 450 mm bulunur. Ancak aranan değer genişliğin bir bölümüdür."
+    ],
+    "image_id": "c-rf-mass",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Felgensitzdurchmesser",
+    "type": "Anwendung",
+    "difficulty": "Grundlagen",
+    "question": "Lastik üzerindeki işareti jant teknik föyüyle karşılaştırıyorsunuz. Jant oturma çapı için hangi değer eşleşmelidir?",
+    "options": [
+      "22,5 inç",
+      "22,5 cm",
+      "31,5 cm"
+    ],
+    "correct_index": 0,
+    "explanation": "Yapı tipi işaretinden sonraki sayı, jant oturma yerinin anma çapını belirtir.",
+    "option_explanations": [
+      "Yapı tipi işaretinden sonraki sayı, jant oturma yerinin anma çapını belirtir.",
+      "Sayısal değer doğru, ancak birim inçtir.",
+      "Bu, lastik kesitinin başka bir birime çevrilmiş anma genişliğidir."
+    ],
+    "image_id": "c-rf-mass",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Herstellungszeitpunkt",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Lastik kayıt formu için iki lastiğin üretim sırasını belirlemelisiniz. Hangisi daha sonra üretilmiştir?",
+    "options": [
+      "A lastiği, 2024’ün 48. haftasında.",
+      "B lastiği, 2025’in ikinci haftasında.",
+      "B lastiği, Şubat 2025’te."
+    ],
+    "correct_index": 1,
+    "explanation": "0225, 2025’in 02. haftasını gösterir. Bu tarih 2024’ün 48. haftasından sonradır.",
+    "option_explanations": [
+      "Burada haftası daha büyük olan sayı, daha eski yıla aittir.",
+      "0225, 2025’in 02. haftasını gösterir. Bu tarih 2024’ün 48. haftasından sonradır.",
+      "İlk iki rakam üretim ayını değil, takvim haftasını gösterir."
+    ],
+    "image_id": "c-rf-date",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Tragkraft bei Zwillingsbereifung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Görseldeki lastik aynı tarafta çalışan iki ikiz lastikten biridir. Tabloya göre tek başına bu lastiğin anma taşıma kapasitesi nedir?",
+    "options": [
+      "3350 kg",
+      "3750 kg",
+      "6700 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "İkiz lastiklerde ikinci yük endeksi kullanılır. 150 endeksi lastik başına 3350 kg’a karşılık gelir.",
+    "option_explanations": [
+      "İkiz lastiklerde ikinci yük endeksi kullanılır. 150 endeksi lastik başına 3350 kg’a karşılık gelir.",
+      "İlk endeks olan 154 burada tekli lastik düzeni için geçerlidir.",
+      "Bu, her biri 3350 kg taşıyan ve eşit yüklü iki lastiğin toplamıdır."
+    ],
+    "image_id": "c-rf-load",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK",
+      "RF27-LI"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Tragfähigkeit einer Einzelbereifung",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Tekli lastik takılmış bir dingil, iki tarafa eşit dağılmış 7200 kg taşıyor. Basınç ve hız anma koşullarına uygun. Görsele göre lastik başına ne kadar taşıma kapasitesi kalır?",
+    "options": [
+      "300 kg",
+      "Kapasite kalmaz; tekerlek yükü taşıma kapasitesini 250 kg aşar.",
+      "150 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "7200 kg ÷ 2 = lastik başına 3600 kg. Tekli kullanımda 154 endeksiyle 3750 − 3600 = 150 kg kalır.",
+    "option_explanations": [
+      "Bu, dingildeki iki lastiğin toplam boş kapasitesidir.",
+      "Bu hesapta ikiz lastik düzeninin taşıma kapasitesi kullanılmıştır.",
+      "7200 kg ÷ 2 = lastik başına 3600 kg. Tekli kullanımda 154 endeksiyle 3750 − 3600 = 150 kg kalır."
+    ],
+    "image_id": "c-rf-load",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK",
+      "RF27-LI"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Geschwindigkeitssymbol",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Görseldeki servis tanımında yer alan hız sembolünden hangi sonuç çıkar?",
+    "options": [
+      "Kamyon bu lastiklerle otoyolda 120 km/sa hızla gidebilir.",
+      "150 sayısı, teknik hız sınırının 150 km/sa olduğunu gösterir.",
+      "Lastik, ilgili kullanım koşullarında 120 km/sa’ye kadar olan hız kategorisindedir."
+    ],
+    "correct_index": 2,
+    "explanation": "L, 120 km/sa teknik hız kategorisini belirtir.",
+    "option_explanations": [
+      "İşaret, yolda yasal olarak izin verilen sürüş hızını belirlemez.",
+      "150 bir yük endeksidir.",
+      "L, 120 km/sa teknik hız kategorisini belirtir."
+    ],
+    "image_id": "c-rf-speed",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-R54"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Nachschneidbarkeit",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Servis, hangi lastiğin üretici tarafından yeniden kanal açmaya uygun olarak işaretlendiğini kontrol ediyor. Hangi yazı bunu belirtir?",
+    "options": [
+      "I numaralı yazı",
+      "II numaralı yazı",
+      "III numaralı yazı"
+    ],
+    "correct_index": 1,
+    "explanation": "REGROOVABLE, yeniden kanal açmaya uygun olarak tasarlanmış lastiği belirtir. Lastiğin durumu ve üreticinin talimatları da kontrol edilmelidir.",
+    "option_explanations": [
+      "TUBELESS, iç lastiksiz lastiği belirtir.",
+      "REGROOVABLE, yeniden kanal açmaya uygun olarak tasarlanmış lastiği belirtir. Lastiğin durumu ve üreticinin talimatları da kontrol edilmelidir.",
+      "RADIAL, karkasın yapı tipini belirtir."
+    ],
+    "image_id": "c-rf-labels",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-GROOVE"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Gürtelpaket",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Kesit, radyal lastiğin sırt yüzeyinin altındaki yapıyı gösteriyor. Hangi bölge çok katlı çelik kuşak olarak sırtı dengeler?",
+    "options": [
+      "2 numaralı bölge",
+      "1 numaralı bölge",
+      "3 numaralı bölge"
+    ],
+    "correct_index": 0,
+    "explanation": "Kuşak katları doğrudan lastik sırtının altında bulunur.",
+    "option_explanations": [
+      "Kuşak katları doğrudan lastik sırtının altında bulunur.",
+      "Bu, kauçuktan yapılmış desenli lastik sırtıdır.",
+      "Burada daha derinde bulunan karkas katı gösterilmiştir."
+    ],
+    "image_id": "c-rf-layers",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PART"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Verschleiss an der Innenseite",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Kayıt formu, aynı lastik sırtında üç noktadaki oluk derinliğini gösteriyor. Yola çıkmadan önce lastiği nasıl değerlendirirsiniz?",
+    "options": [
+      "Ortadaki ölçüm noktası lastiğin kullanılabileceğini göstermek için yeterlidir.",
+      "Üç ölçümün ortalaması lastiğin kullanılabileceğini göstermek için yeterlidir.",
+      "İç taraftaki ölçüm, yasal asgari derinliğin altındadır."
+    ],
+    "correct_index": 2,
+    "explanation": "1,4 mm, 1,6 mm’den azdır. Kural sırt yüzeyinin tamamı için geçerlidir.",
+    "option_explanations": [
+      "Ortadaki yeterli ölçüm, iç taraftaki yetersizliği telafi etmez.",
+      "Belirleyici olan sınırın tüm sırt yüzeyinde karşılanmasıdır.",
+      "1,4 mm, 1,6 mm’den azdır. Kural sırt yüzeyinin tamamı için geçerlidir."
+    ],
+    "image_id": "c-rf-depth",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-LAW"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Gesetz und Betriebsgrenze",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Hasarsız yaz lastiğindeki en düşük ölçüm ve işletmenin kendi kullanım sınırı verilmiştir. Yalnızca diş derinliği açısından hangi değerlendirme doğrudur?",
+    "options": [
+      "Yasal asgari derinliğin bile 0,7 mm altında kalınmıştır.",
+      "Her iki asgari değer de karşılanmıştır.",
+      "Yasal asgari derinlik karşılanmış, ancak işletme sınırının altında kalınmıştır."
+    ],
+    "correct_index": 2,
+    "explanation": "2,3 mm, 1,6 mm’nin üstünde ama işletmenin 3,0 mm alt sınırının altındadır.",
+    "option_explanations": [
+      "3,0 mm, işletmenin kendi belirlediği değerdir.",
+      "İşletmenin kullanım onayı için 3,0 − 2,3 = 0,7 mm eksiktir.",
+      "2,3 mm, 1,6 mm’nin üstünde ama işletmenin 3,0 mm alt sınırının altındadır."
+    ],
+    "image_id": "c-rf-policy",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-LAW"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Messpunkt in der Profilrille",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Diş derinliği ölçerin ucu temizlenmiş oluğun tabanına ulaşmalıdır. Görseldeki boyuna kesitte nereden ölçersiniz?",
+    "options": [
+      "Q noktasından.",
+      "P noktasından.",
+      "Sırt bloğunun üst kenarı hizasından."
+    ],
+    "correct_index": 1,
+    "explanation": "P’de ölçüm ucu, aşınma göstergesinin yanındaki oluk tabanına ulaşır.",
+    "option_explanations": [
+      "Burada ölçüm ucu çıkıntılı aşınma göstergesinin üzerine otururdu.",
+      "P’de ölçüm ucu, aşınma göstergesinin yanındaki oluk tabanına ulaşır.",
+      "Bu yükseklik ölçerin dayanak ayağı için referans düzlemidir, ölçüm ucunun varacağı yer değildir."
+    ],
+    "image_id": "c-rf-steg",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Einseitiger Abrieb",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "İki ön lastiğin de diş deseni yeniyken eşitti. Şimdi görseldeki aşınma yalnızca sağ lastikte görülüyor. Soğuk basınç değerleri doğru. Hangi kontrolün yapılması en uygundur?",
+    "options": [
+      "Aşınma nedeniyle önce iki ön lastiğin hedef basıncını artırmak.",
+      "Üretim tarihlerini karşılaştırıp eski lastiği neden olarak görmek.",
+      "Dingil geometrisini kontrol ettirmek."
+    ],
+    "correct_index": 2,
+    "explanation": "Belirgin tek taraflı aşınma, tekerleklerin hizasıyla bağlantılı olabilir. Görüntü tek başına nedeni kanıtlamaz.",
+    "option_explanations": [
+      "Ölçülen basınçlar zaten öngörülen değere uygundur.",
+      "Üretim tarihi, tek taraflı aşınmayı açıklamaz.",
+      "Belirgin tek taraflı aşınma, tekerleklerin hizasıyla bağlantılı olabilir. Görüntü tek başına nedeni kanıtlamaz."
+    ],
+    "image_id": "c-rf-wear",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-WEAR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Zeitpunkt der Druckmessung",
+    "type": "Anwendung",
+    "difficulty": "Grundlagen",
+    "question": "Kayıtlı basınçlardan hangisi öngörülen soğuk basınçla doğrudan karşılaştırılabilir?",
+    "options": [
+      "Saat 06.00’daki ölçüm.",
+      "Saat 08.00’deki ölçüm.",
+      "İki ölçümün ortalaması."
+    ],
+    "correct_index": 0,
+    "explanation": "Gece boyunca park hâlinde kalan lastik yola çıkmadan önce soğuktur.",
+    "option_explanations": [
+      "Gece boyunca park hâlinde kalan lastik yola çıkmadan önce soğuktur.",
+      "Otoyol sürüşünden sonra lastik ısınmıştır.",
+      "Ortalama, iki farklı çalışma koşulunu bir araya getirir."
+    ],
+    "image_id": "c-rf-cold",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Achsspezifischer Sollwert",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Görseldeki kontrol kartında bugünkü yük durumuna uygun soğuk lastik basınçları yazıyor. Tahrik dingilinde hangi değeri kullanırsınız?",
+    "options": [
+      "8,0 bar",
+      "7,75 bar",
+      "7,5 bar"
+    ],
+    "correct_index": 2,
+    "explanation": "Tahrik dingiline ait satırda bu düzen için 7,5 bar öngörülmüştür.",
+    "option_explanations": [
+      "Bu değer burada yönlendirme dingiline aittir.",
+      "İki dingilin ortalaması, öngörülen iki değerden hiçbirinin yerine geçmez.",
+      "Tahrik dingiline ait satırda bu düzen için 7,5 bar öngörülmüştür."
+    ],
+    "image_id": "c-rf-plan",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-016",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Druckabweichung berechnen",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Soğuk ön lastiklerin basıncını belirtilen hedef değerle karşılaştırıyorsunuz. Sağ ön lastiğin basıncı hedefin ne kadar altındadır?",
+    "options": [
+      "0,4 bar",
+      "0,6 bar",
+      "0,2 bar"
+    ],
+    "correct_index": 1,
+    "explanation": "8,0 − 7,4 = 0,6 bar.",
+    "option_explanations": [
+      "Bu, sol ve sağ lastiğin ölçüm değerleri arasındaki farktır.",
+      "8,0 − 7,4 = 0,6 bar.",
+      "Bu, sol lastiğin hedef değerden farkıdır."
+    ],
+    "image_id": "c-rf-delta",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-017",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Wiederkehrender Druckverlust",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Sıcaklık, yük ve ölçüm cihazı değişmiyor. Aynı lastikten alınan ölçüm dizisinden ne sonuç çıkar?",
+    "options": [
+      "Bu lastiğin hedef basıncını son ölçüm değerine düşürmek gerekir.",
+      "Bir sonraki kullanımdan önce tekrarlayan basınç kaybının nedeni bir uzmana inceletilmelidir.",
+      "Değerler, sürüş sırasındaki olağan ısınmanın sonucu olarak değerlendirilmelidir."
+    ],
+    "correct_index": 1,
+    "explanation": "Her ayardan sonra soğuk basınç tekrar düşüyor. Bunun nedeni araştırılmalıdır.",
+    "option_explanations": [
+      "Tekrar tekrar düşük basınç ölçülmesi, yeni bir hedef değer belirlemek için gerekçe değildir.",
+      "Her ayardan sonra soğuk basınç tekrar düşüyor. Bunun nedeni araştırılmalıdır.",
+      "Tüm ölçümler yola çıkmadan önce soğuk lastikte yapılmıştır."
+    ],
+    "image_id": "c-rf-trend",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS",
+      "RF27-REPAIR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-018",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Kontrolle des inneren Zwillingsreifens",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Kontrol kâğıdı, ikiz lastikli arka dingilin bir tarafına aittir. O tarafı değerlendirmek için hangi ölçüm eksiktir?",
+    "options": [
+      "İçteki lastiğin basıncı.",
+      "Sürüşten sonra dıştaki lastiğin basıncı.",
+      "Aynı dış siboptan alınacak ikinci ölçüm."
+    ],
+    "correct_index": 0,
+    "explanation": "İki lastiğin hava hazneleri ayrıdır. Dış lastiğin ölçümü, iç lastik hakkında güvenilir bilgi vermez.",
+    "option_explanations": [
+      "İki lastiğin hava hazneleri ayrıdır. Dış lastiğin ölçümü, iç lastik hakkında güvenilir bilgi vermez.",
+      "Dış lastiği sıcakken ölçmek, iç lastiğin eksik soğuk basınç ölçümünü tamamlamaz.",
+      "Böylece aynı hava haznesi bir kez daha kontrol edilmiş olur."
+    ],
+    "image_id": "c-rf-twin",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-019",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Freiliegendes Gewebe",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Kontrol kartındaki bulgu, diş derinliği yeterli bir lastiğe aittir. Hangi karar doğrudur?",
+    "options": [
+      "Kamyonu bu lastikle kullanmamak.",
+      "Lastiği yalnızca yüksüz seferlerde kullanmaya devam etmek.",
+      "Bir sonraki basınç kontrolüne kadar kullanıma izin vermek."
+    ],
+    "correct_index": 0,
+    "explanation": "Diş derinliği yeterli olsa bile lastiğin dokusunun açığa çıkmış olması kabul edilmez.",
+    "option_explanations": [
+      "Diş derinliği yeterli olsa bile lastiğin dokusunun açığa çıkmış olması kabul edilmez.",
+      "Dokuya ilişkin kural, yüksüz seferde de geçerlidir.",
+      "Basıncın sabit olması, görünür yapı hasarını ortadan kaldırmaz."
+    ],
+    "image_id": "c-rf-cut",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-LAW"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-020",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Durchstich beurteilen",
+    "type": "Bildinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Yola çıkış kontrolünde görseldeki vidayı fark ediyorsunuz. Basınç hâlâ öngörülen değerde. Olay yerinde güvenle ne söylenebilir?",
+    "options": [
+      "Basınç değeri tek başına kullanıma onay vermek için yeterli değildir. Lastiği bir uzman incelemelidir.",
+      "Basınç doğru olduğuna göre delik yalnızca sırt tabakasına kadar uzanır.",
+      "Vidanın sırtta bulunması, dışarıdan onarımın yeterli olacağını kanıtlar."
+    ],
+    "correct_index": 0,
+    "explanation": "Yabancı cisim deliği geçici olarak kapatabilir. Hasarın boyutu dışarıdan güvenilir biçimde belirlenemez.",
+    "option_explanations": [
+      "Yabancı cisim deliği geçici olarak kapatabilir. Hasarın boyutu dışarıdan güvenilir biçimde belirlenemez.",
+      "Anlık basınç değeri deliğin derinliğini göstermez.",
+      "Onarımın mümkün olup olmadığına uzman servis incelemeden sonra karar verir."
+    ],
+    "image_id": "c-rf-puncture",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-REPAIR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-021",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Freigegebene Dimension",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Araç belgelerinde bu dingil için yalnızca üst satırdaki ölçüye izin verilmiştir. Stoktaki hangi lastik, üç ölçüde de bununla eşleşir?",
+    "options": [
+      "A lastiği",
+      "B lastiği",
+      "C lastiği"
+    ],
+    "correct_index": 1,
+    "explanation": "Genişlik, kesit oranı ve jant çapı belirtilen değerlerle eşleşir.",
+    "option_explanations": [
+      "A’nın kesit oranı farklıdır.",
+      "Genişlik, kesit oranı ve jant çapı belirtilen değerlerle eşleşir.",
+      "C’nin anma genişliği farklıdır."
+    ],
+    "image_id": "c-rf-fit",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK",
+      "RF27-LAW"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-022",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Ungleiche Radlast",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Kullanım koşullarında iki tekli lastiğin taşıma kapasitesi de 3750 kg’dır. Sağ ve sol taraf ayrı ayrı tartıldığında sonuç ne gösteriyor?",
+    "options": [
+      "Dingil toplamı sınırı aşmadığı için iki lastik de taşıma kapasitesinin altında kalır.",
+      "Sol lastiğe 100 kg aşırı yük binmiştir.",
+      "Sağ lastiğe 100 kg aşırı yük binmiştir."
+    ],
+    "correct_index": 2,
+    "explanation": "3850 − 3750 = 100 kg. Her lastik kendi tekerlek yükünü taşıyabilmelidir.",
+    "option_explanations": [
+      "Taşıma kapasitelerinin toplamı, sağ taraftaki aşırı yükü gizler.",
+      "Sola 3450 kg biner; bu, kapasitenin 300 kg altındadır.",
+      "3850 − 3750 = 100 kg. Her lastik kendi tekerlek yükünü taşıyabilmelidir."
+    ],
+    "image_id": "c-rf-axle",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-LI",
+      "RF27-LAW"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-023",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Verschleissrate im Kontrollintervall",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Servis aynı diş oluğundaki iki ölçümü karşılaştırıyor. Bu aralıkta lastiğin diş derinliği 10 000 km başına ortalama ne kadar azalmıştır?",
+    "options": [
+      "0,8 mm",
+      "1,6 mm",
+      "2,4 mm"
+    ],
+    "correct_index": 0,
+    "explanation": "20 000 km’de diş derinliği 6,4 − 4,8 = 1,6 mm azalmıştır. 10 000 km’ye ortalama 0,8 mm düşer.",
+    "option_explanations": [
+      "20 000 km’de diş derinliği 6,4 − 4,8 = 1,6 mm azalmıştır. 10 000 km’ye ortalama 0,8 mm düşer.",
+      "Bu, 20 000 km’lik mesafenin tamamındaki azalmadır.",
+      "Mevcut diş derinliğinin yarısı, bu aralıktaki aşınmayı göstermez."
+    ],
+    "image_id": "c-rf-schedule",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-024",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Druckanzeige in anderer Einheit",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Ölçüm cihazı kPa birimine ayarlı. Hangi gösterge değeri kontrol kartındaki öngörülen soğuk basınca karşılık gelir?",
+    "options": [
+      "75 kPa",
+      "750 kPa",
+      "7500 kPa"
+    ],
+    "correct_index": 1,
+    "explanation": "1 bar, 100 kPa’ya eşittir. 7,5 × 100 = 750 kPa.",
+    "option_explanations": [
+      "Bu değer 0,75 bar’a karşılık gelir.",
+      "1 bar, 100 kPa’ya eşittir. 7,5 × 100 = 750 kPa.",
+      "Bu değer 75 bar’a karşılık gelir."
+    ],
+    "image_id": "c-rf-units",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-025",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Schlauchlose Bauweise",
+    "type": "Anwendung",
+    "difficulty": "Grundlagen",
+    "question": "İç lastiksiz kamyon lastiğinde iç taraftan sızdırmazlığı hangi bileşen sağlar?",
+    "options": [
+      "Çelik kuşak katları.",
+      "Sırt deseni blokları.",
+      "Hava geçirmez iç katman."
+    ],
+    "correct_index": 2,
+    "explanation": "Lastik gövdesinden hava kaybını sınırlar.",
+    "option_explanations": [
+      "Kuşak, sırt yüzeyinin altındaki bölgeyi dengeler.",
+      "Bu bloklar yol yüzeyiyle teması sağlar.",
+      "Lastik gövdesinden hava kaybını sınırlar."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK",
+      "RF27-PART"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-026",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Radiale Karkasse",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Radyal lastiğin yük taşıyan karkas kordlarının yönü, çapraz katlı lastiğinkinden nasıl farklıdır?",
+    "options": [
+      "Radyal lastikte kordlar yuvarlanma yönüne paralel olarak lastiğin çevresini dolaşır.",
+      "Radyal lastikte kordlar topuktan topuğa, yuvarlanma yönüne yaklaşık dik doğrultuda uzanır.",
+      "Radyal lastikte kordlar birkaç eğik karkas katında birbirini çaprazlar."
+    ],
+    "correct_index": 1,
+    "explanation": "Radyal düzen, karkas yapısını ifade eder.",
+    "option_explanations": [
+      "Bu, topuktan topuğa uzanan radyal karkas katını tarif etmez.",
+      "Radyal düzen, karkas yapısını ifade eder.",
+      "Çapraz ve eğik karkas katları, çapraz katlı lastiğin özelliğidir."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PART"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-027",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Wärmeentwicklung bei Unterdruck",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Yüklü bir kamyon uzun süre belirgin şekilde düşük lastik basıncıyla gidiyor. Bu durum lastiğin iç yapısına neden zarar verebilir?",
+    "options": [
+      "Yanaklar her dönüşte daha çok esner ve ısınır.",
+      "Düşük basınçla karkas sertleşir ve neredeyse hiç esnemez.",
+      "Basınç düştükçe lastiğin sıcaklığı azalır ve kuşak kırılganlaşır."
+    ],
+    "correct_index": 0,
+    "explanation": "Tekrarlanan ek esneme, lastik yapısına ısıl yük bindirir.",
+    "option_explanations": [
+      "Tekrarlanan ek esneme, lastik yapısına ısıl yük bindirir.",
+      "Yük aynıyken düşük basınç şekil değişimini artırır.",
+      "Düşük basınç, artan esneme nedeniyle çalışma sıcaklığını yükseltebilir."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-028",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Warmer Reifen über Kalt-Sollwert",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Sürüş öncesi soğuk lastik basıncı doğruydu. Uzun otoyol sürüşünden sonra aynı dingildeki iki lastiğin basıncı eşit oranda arttı. Arıza belirtisi yok. Yüksek ölçüm değerini nasıl değerlendirirsiniz?",
+    "options": [
+      "Her iki sıcak lastikten hemen hava indirip soğuk basınç değerine getiririm.",
+      "Sıcakken ölçülen bu değeri bundan sonra soğuk basınç hedefi olarak kullanırım.",
+      "Lastikleri soğumaya bırakır, basıncı soğukken öngörülen değerle karşılaştırırım."
+    ],
+    "correct_index": 2,
+    "explanation": "Isınma, basınç artışını açıklar. Karşılaştırmada esas alınan durum lastiğin soğuk hâlidir.",
+    "option_explanations": [
+      "Lastikler soğuyunca basınç çok düşük kalır.",
+      "Sıcak lastikteki ölçüm, soğuk lastikler için belirlenmiş değeri değiştirmez.",
+      "Isınma, basınç artışını açıklar. Karşılaştırmada esas alınan durum lastiğin soğuk hâlidir."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-029",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Einsatz nach Druckverlust",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Bir lastik uzun süre çok düşük basınçla kullanıldı. Yeniden şişirildiğinde basıncı koruyor. Tekrar kullanılmadan önce hangi işlem belirleyicidir?",
+    "options": [
+      "Şişirdikten hemen sonra ikinci kez basıncı ölçmek.",
+      "İç yapıda oluşmuş olabilecek hasarı bir uzmana inceletmek.",
+      "Lastik omzundaki oluğun yeterince derin olduğunu görmek."
+    ],
+    "correct_index": 1,
+    "explanation": "Aşırı esneme, lastiği yeniden şişirmekle giderilemeyecek görünmez hasar bırakabilir.",
+    "option_explanations": [
+      "Bu, en fazla anlık basıncı doğrular; iç yapının sağlam olduğunu göstermez.",
+      "Aşırı esneme, lastiği yeniden şişirmekle giderilemeyecek görünmez hasar bırakabilir.",
+      "Oradaki diş derinliği, iç yapıda oluşmuş olabilecek hasar hakkında bilgi vermez."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-REPAIR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-030",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Auswahl des richtigen Druckwerts",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "İki kamyonun lastik ölçüsü aynı, fakat dingil yükleri ve lastik düzenleri farklıdır. Basınç değerini neye göre belirlersiniz?",
+    "options": [
+      "Tüm tekerlekler için daha önce ölçülen iki basıncın yüksek olanına göre.",
+      "Bu anma genişliği için geçerli tek bir yasal bar değerine göre.",
+      "Lastik, dingil yükü ve lastik düzeni için geçerli üretici talimatlarına göre."
+    ],
+    "correct_index": 2,
+    "explanation": "Gerekli basınç, kullanım koşullarına ve taşınacak yüke bağlıdır.",
+    "option_explanations": [
+      "Ölçülen bir değer, kullanım için öngörülmüş değer değildir.",
+      "Yalnızca anma genişliğinden İsviçre genelinde geçerli bir soğuk basınç değeri çıkarılamaz.",
+      "Gerekli basınç, kullanım koşullarına ve taşınacak yüke bağlıdır."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]

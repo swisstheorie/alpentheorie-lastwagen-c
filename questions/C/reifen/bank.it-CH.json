@@ -1,0 +1,997 @@
+[
+  {
+    "id": "C-RF-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Nennbreite",
+    "type": "Anwendung",
+    "difficulty": "Grundlagen",
+    "question": "Ordinate uno pneumatico della misura raffigurata. Quale larghezza nominale indicate?",
+    "options": [
+      "70 mm",
+      "315 mm",
+      "225 mm"
+    ],
+    "correct_index": 1,
+    "explanation": "Il primo numero indica la larghezza nominale in millimetri della sezione dello pneumatico.",
+    "option_explanations": [
+      "Il secondo numero indica il rapporto percentuale tra altezza e larghezza.",
+      "Il primo numero indica la larghezza nominale in millimetri della sezione dello pneumatico.",
+      "22.5 indica il diametro del cerchio in pollici."
+    ],
+    "image_id": "c-rf-mass",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Querschnittshöhe",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Quale altezza nominale della sezione si ricava dalle dimensioni riportate sul fianco?",
+    "options": [
+      "220,5 mm",
+      "157,5 mm",
+      "450 mm"
+    ],
+    "correct_index": 0,
+    "explanation": "Il 70 % di 315 mm è 0,70 × 315 mm = 220,5 mm.",
+    "option_explanations": [
+      "Il 70 % di 315 mm è 0,70 × 315 mm = 220,5 mm.",
+      "Sarebbe la metà della larghezza nominale e corrisponderebbe a un rapporto di sezione del 50 %.",
+      "315 mm divisi per 0,70 danno 450 mm, ma qui si cerca una percentuale della larghezza."
+    ],
+    "image_id": "c-rf-mass",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Felgensitzdurchmesser",
+    "type": "Anwendung",
+    "difficulty": "Grundlagen",
+    "question": "Confrontate la marcatura dello pneumatico con la scheda tecnica del cerchio. Quale valore deve coincidere per il diametro della sede del tallone sul cerchio?",
+    "options": [
+      "22,5 pollici",
+      "22,5 cm",
+      "31,5 cm"
+    ],
+    "correct_index": 0,
+    "explanation": "Il numero dopo il simbolo della struttura indica il diametro nominale della sede sul cerchio.",
+    "option_explanations": [
+      "Il numero dopo il simbolo della struttura indica il diametro nominale della sede sul cerchio.",
+      "Il numero è corretto, ma l’unità è il pollice.",
+      "È la larghezza nominale della sezione dello pneumatico convertita in centimetri."
+    ],
+    "image_id": "c-rf-mass",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Herstellungszeitpunkt",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Per il verbale degli pneumatici dovete stabilire quando sono stati prodotti entrambi. Quale è stato fabbricato più tardi?",
+    "options": [
+      "Pneumatico A, nella 48ª settimana del 2024.",
+      "Pneumatico B, nella seconda settimana del 2025.",
+      "Pneumatico B, nel febbraio 2025."
+    ],
+    "correct_index": 1,
+    "explanation": "0225 indica la settimana 02 del 2025, successiva alla settimana 48 del 2024.",
+    "option_explanations": [
+      "In questo caso il numero di settimana più alto appartiene all’anno precedente.",
+      "0225 indica la settimana 02 del 2025, successiva alla settimana 48 del 2024.",
+      "Le prime due cifre indicano la settimana di calendario."
+    ],
+    "image_id": "c-rf-date",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Tragkraft bei Zwillingsbereifung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Lo pneumatico raffigurato è uno dei due pneumatici di una ruota gemellata sullo stesso lato dell’asse. Qual è, secondo la tabella, la capacità di carico nominale di questo singolo pneumatico?",
+    "options": [
+      "3350 kg",
+      "3750 kg",
+      "6700 kg"
+    ],
+    "correct_index": 0,
+    "explanation": "In montaggio gemellato si applica il secondo indice. 150 corrisponde a 3350 kg per pneumatico.",
+    "option_explanations": [
+      "In montaggio gemellato si applica il secondo indice. 150 corrisponde a 3350 kg per pneumatico.",
+      "Il primo indice, 154, vale qui per il montaggio singolo.",
+      "È il totale di due pneumatici caricati in modo uniforme, da 3350 kg ciascuno."
+    ],
+    "image_id": "c-rf-load",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK",
+      "RF27-LI"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Tragfähigkeit einer Einzelbereifung",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Un asse con pneumatici singoli sopporta 7200 kg, distribuiti uniformemente sui due lati. Pressione e velocità corrispondono alle condizioni nominali. Secondo l’immagine, quale margine di carico rimane per pneumatico?",
+    "options": [
+      "300 kg",
+      "Nessuno: il carico sulla ruota supera la capacità di 250 kg.",
+      "150 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "7200 kg ÷ 2 = 3600 kg per pneumatico. Con l’indice 154 per il montaggio singolo restano 3750 − 3600 = 150 kg.",
+    "option_explanations": [
+      "È il margine complessivo dei due pneumatici sull’asse.",
+      "Il calcolo usa la capacità di carico per il montaggio gemellato.",
+      "7200 kg ÷ 2 = 3600 kg per pneumatico. Con l’indice 154 per il montaggio singolo restano 3750 − 3600 = 150 kg."
+    ],
+    "image_id": "c-rf-load",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK",
+      "RF27-LI"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Geschwindigkeitssymbol",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Che cosa indica il simbolo nella descrizione di servizio raffigurata?",
+    "options": [
+      "Con questi pneumatici l’autocarro può circolare in autostrada a 120 km/h.",
+      "Il numero 150 indica il limite tecnico di velocità di 150 km/h.",
+      "Lo pneumatico rientra nella categoria di velocità fino a 120 km/h alle relative condizioni d’impiego."
+    ],
+    "correct_index": 2,
+    "explanation": "L indica la categoria tecnica di velocità di 120 km/h.",
+    "option_explanations": [
+      "La marcatura non stabilisce la velocità consentita su strada.",
+      "150 è un indice di capacità di carico.",
+      "L indica la categoria tecnica di velocità di 120 km/h."
+    ],
+    "image_id": "c-rf-speed",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-R54"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Nachschneidbarkeit",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "L’officina verifica quale pneumatico è marcato dal costruttore come riscolpibile. Quale scritta lo indica?",
+    "options": [
+      "Scritta I",
+      "Scritta II",
+      "Scritta III"
+    ],
+    "correct_index": 1,
+    "explanation": "REGROOVABLE indica uno pneumatico concepito per la riscolpitura. Occorre inoltre verificare lo stato dello pneumatico e le istruzioni del costruttore.",
+    "option_explanations": [
+      "TUBELESS indica uno pneumatico senza camera d’aria.",
+      "REGROOVABLE indica uno pneumatico concepito per la riscolpitura. Occorre inoltre verificare lo stato dello pneumatico e le istruzioni del costruttore.",
+      "RADIAL indica il tipo di costruzione della carcassa."
+    ],
+    "image_id": "c-rf-labels",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-GROOVE"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Gürtelpaket",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "La sezione mostra la struttura sotto il battistrada di uno pneumatico radiale. Quale zona, costituita da più strati di cintura d’acciaio, stabilizza il battistrada?",
+    "options": [
+      "Zona 2",
+      "Zona 1",
+      "Zona 3"
+    ],
+    "correct_index": 0,
+    "explanation": "Gli strati della cintura si trovano subito sotto il battistrada.",
+    "option_explanations": [
+      "Gli strati della cintura si trovano subito sotto il battistrada.",
+      "È il battistrada in gomma con gli intagli.",
+      "È raffigurato lo strato della carcassa che si trova più in profondità."
+    ],
+    "image_id": "c-rf-layers",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PART"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Verschleiss an der Innenseite",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Il verbale mostra gli intagli del battistrada in tre punti dello stesso pneumatico. Come lo valutate prima della partenza?",
+    "options": [
+      "La misurazione al centro basta per autorizzarne l’uso.",
+      "La media delle tre misurazioni basta per autorizzarne l’uso.",
+      "Il punto di misurazione interno è sotto la profondità minima di legge."
+    ],
+    "correct_index": 2,
+    "explanation": "1,4 mm sono meno di 1,6 mm. La prescrizione vale su tutto il battistrada.",
+    "option_explanations": [
+      "Una profondità sufficiente al centro non compensa quella insufficiente sul lato interno.",
+      "È determinante il rispetto del minimo su tutto il battistrada.",
+      "1,4 mm sono meno di 1,6 mm. La prescrizione vale su tutto il battistrada."
+    ],
+    "image_id": "c-rf-depth",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-LAW"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Gesetz und Betriebsgrenze",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Sono indicati il valore minimo misurato sullo pneumatico estivo integro e il limite d’impiego aziendale. Quale valutazione vale per la sola profondità del battistrada?",
+    "options": [
+      "È già inferiore di 0,7 mm al minimo di legge.",
+      "Sono rispettati entrambi i valori minimi.",
+      "Il minimo legale è rispettato, ma il limite aziendale non è raggiunto."
+    ],
+    "correct_index": 2,
+    "explanation": "2,3 mm sono più di 1,6 mm, ma meno dei 3,0 mm minimi prescritti dall’azienda.",
+    "option_explanations": [
+      "I 3,0 mm vengono dalla prescrizione interna.",
+      "Per rispettare il limite aziendale mancano 3,0 − 2,3 = 0,7 mm.",
+      "2,3 mm sono più di 1,6 mm, ma meno dei 3,0 mm minimi prescritti dall’azienda."
+    ],
+    "image_id": "c-rf-policy",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-LAW"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Messpunkt in der Profilrille",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Il profondimetro deve raggiungere il fondo dell’intaglio pulito. In quale punto della sezione longitudinale raffigurata misurate?",
+    "options": [
+      "In Q.",
+      "In P.",
+      "All’altezza della parte superiore del tassello."
+    ],
+    "correct_index": 1,
+    "explanation": "In P il tastatore raggiunge il fondo dell’intaglio accanto all’indicatore di usura.",
+    "option_explanations": [
+      "Qui il tastatore poggerebbe sulla parte rialzata dell’indicatore di usura.",
+      "In P il tastatore raggiunge il fondo dell’intaglio accanto all’indicatore di usura.",
+      "Quest’altezza è il piano di riferimento per la base del profondimetro, non il punto d’arrivo del tastatore."
+    ],
+    "image_id": "c-rf-steg",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Einseitiger Abrieb",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Da nuovi, entrambi gli pneumatici anteriori avevano un profilo uniforme. Ora solo quello destro presenta l’usura raffigurata. Le pressioni a freddo sono corrette. Quale verifica è opportuna?",
+    "options": [
+      "Per via dell’usura, aumento prima la pressione prescritta di entrambi gli pneumatici anteriori.",
+      "Confronto le date di fabbricazione e attribuisco l’usura allo pneumatico più vecchio.",
+      "Faccio verificare la geometria degli assi."
+    ],
+    "correct_index": 2,
+    "explanation": "Un’usura marcatamente unilaterale può dipendere dall’assetto delle ruote. La sola immagine non dimostra la causa.",
+    "option_explanations": [
+      "Le pressioni misurate corrispondono già ai valori prescritti.",
+      "La data di fabbricazione non spiega un’usura così unilaterale.",
+      "Un’usura marcatamente unilaterale può dipendere dall’assetto delle ruote. La sola immagine non dimostra la causa."
+    ],
+    "image_id": "c-rf-wear",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-WEAR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Zeitpunkt der Druckmessung",
+    "type": "Anwendung",
+    "difficulty": "Grundlagen",
+    "question": "Quale pressione registrata si può confrontare direttamente con il valore prescritto a freddo?",
+    "options": [
+      "Quella misurata alle 06:00.",
+      "Quella misurata alle 08:00.",
+      "La media delle due misurazioni."
+    ],
+    "correct_index": 0,
+    "explanation": "Dopo la sosta notturna e prima della partenza, lo pneumatico è freddo.",
+    "option_explanations": [
+      "Dopo la sosta notturna e prima della partenza, lo pneumatico è freddo.",
+      "Dopo la marcia in autostrada, lo pneumatico si è riscaldato.",
+      "La media mescola due condizioni di esercizio differenti."
+    ],
+    "image_id": "c-rf-cold",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Achsspezifischer Sollwert",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "La scheda di controllo raffigurata indica le pressioni a freddo prescritte per il carico odierno. Quale valore usate per l’asse motore?",
+    "options": [
+      "8,0 bar",
+      "7,75 bar",
+      "7,5 bar"
+    ],
+    "correct_index": 2,
+    "explanation": "Per questa configurazione, la riga dell’asse motore prescrive 7,5 bar.",
+    "option_explanations": [
+      "Qui il valore si riferisce all’asse sterzante.",
+      "La media dei due assi non sostituisce nessuno dei due valori prescritti.",
+      "Per questa configurazione, la riga dell’asse motore prescrive 7,5 bar."
+    ],
+    "image_id": "c-rf-plan",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-016",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Druckabweichung berechnen",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Confrontate gli pneumatici anteriori freddi con la pressione prescritta indicata. Di quanto è inferiore la pressione dello pneumatico anteriore destro?",
+    "options": [
+      "0,4 bar",
+      "0,6 bar",
+      "0,2 bar"
+    ],
+    "correct_index": 1,
+    "explanation": "8,0 − 7,4 = 0,6 bar.",
+    "option_explanations": [
+      "È la differenza tra la misurazione a sinistra e quella a destra.",
+      "8,0 − 7,4 = 0,6 bar.",
+      "È lo scarto dello pneumatico sinistro rispetto al valore prescritto."
+    ],
+    "image_id": "c-rf-delta",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-017",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Wiederkehrender Druckverlust",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Temperatura, carico e strumento di misura non cambiano. Che cosa indica la serie di misurazioni sullo stesso pneumatico?",
+    "options": [
+      "Abbassare la pressione prescritta per questo pneumatico all’ultimo valore misurato.",
+      "Fare accertare da uno specialista la perdita ricorrente prima del prossimo impiego.",
+      "Attribuire i valori al normale riscaldamento durante la marcia."
+    ],
+    "correct_index": 1,
+    "explanation": "Dopo ogni correzione, la pressione a freddo scende di nuovo. Occorre cercarne la causa.",
+    "option_explanations": [
+      "Un valore misurato ripetutamente basso non giustifica un nuovo valore prescritto.",
+      "Dopo ogni correzione, la pressione a freddo scende di nuovo. Occorre cercarne la causa.",
+      "Tutte le misurazioni sono state effettuate prima della partenza con lo pneumatico freddo."
+    ],
+    "image_id": "c-rf-trend",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS",
+      "RF27-REPAIR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-018",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Kontrolle des inneren Zwillingsreifens",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "La scheda di controllo riguarda un lato dell’asse posteriore con ruote gemellate. Quale misurazione manca per valutare quel lato?",
+    "options": [
+      "La pressione dello pneumatico interno.",
+      "La pressione dello pneumatico esterno dopo la marcia.",
+      "Una seconda misurazione alla stessa valvola esterna."
+    ],
+    "correct_index": 0,
+    "explanation": "I due pneumatici hanno volumi d’aria separati. Il valore esterno non dà indicazioni affidabili su quello interno.",
+    "option_explanations": [
+      "I due pneumatici hanno volumi d’aria separati. Il valore esterno non dà indicazioni affidabili su quello interno.",
+      "Misurare l’esterno a caldo non fornisce la pressione a freddo mancante dello pneumatico interno.",
+      "Così si controllerebbe di nuovo lo stesso volume d’aria."
+    ],
+    "image_id": "c-rf-twin",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-019",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Freiliegendes Gewebe",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Il riscontro nella scheda di controllo riguarda uno pneumatico con sufficiente profondità del battistrada. Qual è la decisione corretta?",
+    "options": [
+      "Non usare l’autocarro con questo pneumatico.",
+      "Continuare a usare lo pneumatico per viaggi a vuoto.",
+      "Permetterne l’uso fino al prossimo controllo della pressione."
+    ],
+    "correct_index": 0,
+    "explanation": "Il tessuto della carcassa scoperto non è ammesso anche se il battistrada ha profondità sufficiente.",
+    "option_explanations": [
+      "Il tessuto della carcassa scoperto non è ammesso anche se il battistrada ha profondità sufficiente.",
+      "La prescrizione sul tessuto della carcassa vale anche per i viaggi a vuoto.",
+      "Una pressione stabile non elimina il danno strutturale visibile."
+    ],
+    "image_id": "c-rf-cut",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-LAW"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-020",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Durchstich beurteilen",
+    "type": "Bildinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Durante i controlli prima della partenza scoprite la vite raffigurata. La pressione è ancora quella prescritta. Che cosa potete affermare con certezza sul posto?",
+    "options": [
+      "La sola pressione non basta per autorizzare l’uso. Uno specialista deve valutare lo pneumatico.",
+      "Poiché la pressione è corretta, il foro arriva solo al battistrada.",
+      "La posizione nel battistrada dimostra che basta ripararlo dall’esterno."
+    ],
+    "correct_index": 0,
+    "explanation": "Un corpo estraneo può sigillare temporaneamente il foro. Dall’esterno non si può stabilire con sicurezza l’entità del danno.",
+    "option_explanations": [
+      "Un corpo estraneo può sigillare temporaneamente il foro. Dall’esterno non si può stabilire con sicurezza l’entità del danno.",
+      "Una misurazione istantanea della pressione non rivela la profondità del foro.",
+      "La possibilità di riparazione è stabilita dall’officina specializzata dopo l’esame."
+    ],
+    "image_id": "c-rf-puncture",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-REPAIR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-021",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Freigegebene Dimension",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "I documenti del veicolo indicano per quest’asse esclusivamente la misura nell’intestazione. Quale pneumatico in magazzino corrisponde in tutti e tre i valori dimensionali?",
+    "options": [
+      "Pneumatico A",
+      "Pneumatico B",
+      "Pneumatico C"
+    ],
+    "correct_index": 1,
+    "explanation": "Larghezza, rapporto di sezione e diametro del cerchio corrispondono alla prescrizione.",
+    "option_explanations": [
+      "In A è diverso il rapporto di sezione.",
+      "Larghezza, rapporto di sezione e diametro del cerchio corrispondono alla prescrizione.",
+      "In C è diversa la larghezza nominale."
+    ],
+    "image_id": "c-rf-fit",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK",
+      "RF27-LAW"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-022",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Ungleiche Radlast",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Nelle condizioni d’impiego, ciascuno dei due pneumatici singoli ha una capacità di carico di 3750 kg. Che cosa mostra la pesatura separata dei due lati?",
+    "options": [
+      "Entrambi gli pneumatici rientrano nella capacità prevista, perché il totale sull’asse è corretto.",
+      "Lo pneumatico sinistro è sovraccarico di 100 kg.",
+      "Lo pneumatico destro è sovraccarico di 100 kg."
+    ],
+    "correct_index": 2,
+    "explanation": "3850 − 3750 = 100 kg. Ogni pneumatico deve poter sopportare il carico sulla propria ruota.",
+    "option_explanations": [
+      "La somma delle capacità di carico nasconde il sovraccarico sul lato destro.",
+      "A sinistra gravano 3450 kg, quindi 300 kg in meno del limite.",
+      "3850 − 3750 = 100 kg. Ogni pneumatico deve poter sopportare il carico sulla propria ruota."
+    ],
+    "image_id": "c-rf-axle",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-LI",
+      "RF27-LAW"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-023",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Verschleissrate im Kontrollintervall",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "L’officina confronta due misurazioni nello stesso intaglio del battistrada. In questo intervallo, quanto battistrada ha perso in media lo pneumatico ogni 10 000 km?",
+    "options": [
+      "0,8 mm",
+      "1,6 mm",
+      "2,4 mm"
+    ],
+    "correct_index": 0,
+    "explanation": "In 20 000 km la profondità è diminuita di 6,4 − 4,8 = 1,6 mm. In media sono 0,8 mm ogni 10 000 km.",
+    "option_explanations": [
+      "In 20 000 km la profondità è diminuita di 6,4 − 4,8 = 1,6 mm. In media sono 0,8 mm ogni 10 000 km.",
+      "È la diminuzione per l’intero tragitto di 20 000 km.",
+      "La metà della profondità attuale del battistrada non descrive l’usura nell’intervallo."
+    ],
+    "image_id": "c-rf-schedule",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-024",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Druckanzeige in anderer Einheit",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Lo strumento di misura è impostato su kPa. Quale indicazione equivale alla pressione prescritta a freddo nella scheda di controllo?",
+    "options": [
+      "75 kPa",
+      "750 kPa",
+      "7500 kPa"
+    ],
+    "correct_index": 1,
+    "explanation": "1 bar equivale a 100 kPa. 7,5 × 100 = 750 kPa.",
+    "option_explanations": [
+      "Questo valore equivale a 0,75 bar.",
+      "1 bar equivale a 100 kPa. 7,5 × 100 = 750 kPa.",
+      "Questo valore equivale a 75 bar."
+    ],
+    "image_id": "c-rf-units",
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-025",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Schlauchlose Bauweise",
+    "type": "Anwendung",
+    "difficulty": "Grundlagen",
+    "question": "Quale componente assicura la tenuta all’aria dall’interno di uno pneumatico senza camera d’aria per autocarri?",
+    "options": [
+      "Il pacco di cinture d’acciaio.",
+      "I tasselli del battistrada.",
+      "Lo strato interno a tenuta d’aria."
+    ],
+    "correct_index": 2,
+    "explanation": "Limita la perdita d’aria attraverso la struttura dello pneumatico.",
+    "option_explanations": [
+      "La cintura stabilizza la zona sotto il battistrada.",
+      "I tasselli fanno contatto con la carreggiata.",
+      "Limita la perdita d’aria attraverso la struttura dello pneumatico."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-MARK",
+      "RF27-PART"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-026",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Radiale Karkasse",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Come si distingue l’orientamento delle tele portanti della carcassa di uno pneumatico radiale da quello di uno pneumatico diagonale?",
+    "options": [
+      "Nello pneumatico radiale corrono lungo la circonferenza, parallele alla direzione di rotolamento.",
+      "Nello pneumatico radiale corrono da tallone a tallone, quasi perpendicolari al senso di rotolamento.",
+      "Nello pneumatico radiale si incrociano in più strati obliqui della carcassa."
+    ],
+    "correct_index": 1,
+    "explanation": "La disposizione radiale riguarda la carcassa.",
+    "option_explanations": [
+      "Questo non descrive una tela radiale della carcassa che va da tallone a tallone.",
+      "La disposizione radiale riguarda la carcassa.",
+      "La struttura diagonale è caratterizzata da tele oblique incrociate."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PART"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-027",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Wärmeentwicklung bei Unterdruck",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Un autocarro carico viaggia a lungo con una pressione degli pneumatici nettamente troppo bassa. Perché lo pneumatico può danneggiarsi anche all’interno?",
+    "options": [
+      "I fianchi si deformano maggiormente a ogni giro e si riscaldano.",
+      "Con la pressione più bassa, la carcassa diventa più rigida e può deformarsi appena.",
+      "La temperatura dello pneumatico scende con la pressione di gonfiaggio, rendendo fragile la cintura."
+    ],
+    "correct_index": 0,
+    "explanation": "La maggiore flessione ripetuta sollecita termicamente la struttura dello pneumatico.",
+    "option_explanations": [
+      "La maggiore flessione ripetuta sollecita termicamente la struttura dello pneumatico.",
+      "A parità di carico, una pressione insufficiente causa più deformazione.",
+      "Una pressione insufficiente può aumentare la temperatura di esercizio per effetto della flessione ripetuta."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-028",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Warmer Reifen über Kalt-Sollwert",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Prima della partenza la pressione a freddo era corretta. Dopo un lungo tragitto in autostrada, la pressione dei due pneumatici dello stesso asse è aumentata in modo uniforme. Non ci sono segni di anomalia. Che cosa fate del valore più alto?",
+    "options": [
+      "Sgonfio subito entrambi gli pneumatici caldi fino al valore prescritto a freddo.",
+      "In futuro adotto il valore misurato a caldo come valore prescritto a freddo.",
+      "Lascio raffreddare gli pneumatici e confronto la pressione a freddo con il valore prescritto."
+    ],
+    "correct_index": 2,
+    "explanation": "Il riscaldamento spiega l’aumento della pressione. Per il confronto è determinante la pressione a freddo.",
+    "option_explanations": [
+      "Dopo il raffreddamento la pressione sarebbe troppo bassa.",
+      "La misurazione a caldo non modifica il valore prescritto a freddo.",
+      "Il riscaldamento spiega l’aumento della pressione. Per il confronto è determinante la pressione a freddo."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-029",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Einsatz nach Druckverlust",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Uno pneumatico ha circolato a lungo con pressione molto bassa. Dopo il gonfiaggio mantiene la pressione. Che cosa è decisivo prima di rimetterlo in servizio?",
+    "options": [
+      "Una seconda misurazione della pressione subito dopo il gonfiaggio.",
+      "Un esame da parte di uno specialista per accertare eventuali danni interni conseguenti.",
+      "Un intaglio del battistrada sufficientemente profondo sulla spalla dello pneumatico."
+    ],
+    "correct_index": 1,
+    "explanation": "Una deformazione eccessiva può lasciare danni invisibili che il gonfiaggio non risolve.",
+    "option_explanations": [
+      "La misurazione conferma al massimo la pressione del momento, non l’integrità della struttura.",
+      "Una deformazione eccessiva può lasciare danni invisibili che il gonfiaggio non risolve.",
+      "La profondità del battistrada in quel punto non dice nulla sui danni interni conseguenti."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-REPAIR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-RF-030",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.7",
+    "topic": "Auswahl des richtigen Druckwerts",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Due autocarri hanno pneumatici della stessa misura, ma carichi sugli assi e disposizioni degli pneumatici differenti. Su che cosa basate la pressione di gonfiaggio prescritta?",
+    "options": [
+      "Sul più alto dei valori misurati finora, per tutte le posizioni delle ruote.",
+      "Su un valore in bar unico, stabilito dalla legge per questa larghezza nominale.",
+      "Sulle indicazioni del costruttore per pneumatico, carico sull’asse e disposizione degli pneumatici."
+    ],
+    "correct_index": 2,
+    "explanation": "La pressione necessaria dipende dall’impiego effettivo e dal carico da sostenere.",
+    "option_explanations": [
+      "Un valore misurato non costituisce una prescrizione d’impiego.",
+      "La sola larghezza nominale non determina una pressione a freddo generale per la Svizzera.",
+      "La pressione necessaria dipende dall’impiego effettivo e dal carico da sostenere."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "RF27-VZV",
+      "RF27-ASA",
+      "RF27-PRESS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]
