@@ -1,0 +1,178 @@
+{
+  "ASA-6.1": {
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=57",
+    "title": "asa Katalog der Handlungskompetenzen und Lernziele",
+    "provision": "6.1, S. 56–57 (CZV)",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "related_objective": "CZV scope comparison only",
+    "reuse_conditions": "Referenz und eigene Zusammenfassung. Nachdruck nur mit ausdrücklicher Genehmigung der asa.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "ASA-6.2": {
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=58",
+    "title": "asa Katalog der Handlungskompetenzen und Lernziele",
+    "provision": "6.2, S. 56 und 58 (VZV/CZV)",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "related_objective": "6.2",
+    "reuse_conditions": "Referenz und eigene Zusammenfassung. Nachdruck nur mit ausdrücklicher Genehmigung der asa.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "VZV-AN11-II-2.1": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+    "title": "Verkehrszulassungsverordnung (VZV), SR 741.51",
+    "provision": "Art. 21 Abs. 1 und Anhang 11 Ziff. II.2.1",
+    "version": "2026-01-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.1",
+    "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "VDO-DTCO41-P34": {
+    "url": "https://www.fleet.vdo.de/media/w5clxhaa/ba_dtco_41_de_web_2023-02-06.pdf#page=34",
+    "title": "VDO DTCO 4.1 Betriebsanleitung",
+    "provision": "S. 34, Piktogramme (Übersicht)",
+    "version": "Dateifassung 2023-02-06",
+    "verified_on": "2026-12-05",
+    "related_objective": "6.2",
+    "reuse_conditions": "Technischer Vergleich. Keine Herstellerabbildung übernommen.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "ARV1-A3": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+    "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+    "provision": "Art. 3 Abs. 1 Bst. a",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.1",
+    "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "ARV1-A4": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+    "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+    "provision": "Art. 4 Abs. 1 Bst. a, f, h und k sowie Abs. 4",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.1",
+    "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "ARV1-A14": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+    "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+    "provision": "Art. 14 Abs. 1",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "6.2",
+    "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "ARV1-A14A": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+    "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+    "provision": "Art. 14a Abs. 1 Bst. a–e und Abs. 4–5",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "6.2",
+    "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "ARV1-A14B": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+    "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+    "provision": "Art. 14b Abs. 1–6",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "6.2",
+    "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "ARV1-A14C": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+    "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+    "provision": "Art. 14c Abs. 1–3",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "6.2",
+    "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "ARV1-A2": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+    "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+    "provision": "Art. 2 Bst. f, g und l",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "6.2",
+    "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "ARV1-A13B": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+    "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+    "provision": "Art. 13b Abs. 4",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "6.2",
+    "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "ARV1-A18": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+    "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+    "provision": "Art. 18 Abs. 1",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "6.2",
+    "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "VTS-A9A": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1995/4425_4425_4425/de",
+    "title": "Verordnung über die technischen Anforderungen an Strassenfahrzeuge (VTS), SR 741.41",
+    "provision": "Art. 9a Abs. 2",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.1",
+    "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "ASTRA-FT": {
+    "url": "https://www.astra.admin.ch/de/fahrtschreiber",
+    "title": "ASTRA: Fahrtschreiber",
+    "provision": "Digitaler Fahrtschreiber: Fahrer und Vollzugsbeamter",
+    "version": "Abrufstand 2026-12-05",
+    "verified_on": "2026-12-05",
+    "related_objective": "6.2",
+    "reuse_conditions": "Referenz und eigene Zusammenfassung. Keine Abbildung übernommen.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "VDO-DTCO41-P33": {
+    "url": "https://www.fleet.vdo.de/media/w5clxhaa/ba_dtco_41_de_web_2023-02-06.pdf#page=33",
+    "title": "VDO DTCO 4.1 Betriebsanleitung",
+    "provision": "S. 33, Piktogramme der Aktivitäten",
+    "version": "Dateifassung 2023-02-06",
+    "verified_on": "2026-12-05",
+    "related_objective": "6.2",
+    "reuse_conditions": "Technischer Vergleich. Keine Herstellerabbildung übernommen.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  }
+}
