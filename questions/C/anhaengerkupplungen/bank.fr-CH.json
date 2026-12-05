@@ -1,0 +1,993 @@
+[
+  {
+    "id": "C-AK-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Gegenstück zur Kugel",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Le véhicule tracteur est équipé d’une boule d’attelage. Laquelle des pièces représentées du côté remorque enveloppe cette boule ?",
+    "options": [
+      "Pièce A",
+      "Pièce C",
+      "Pièce B"
+    ],
+    "correct_index": 2,
+    "explanation": "La cuvette creuse de la tête d’attelage coiffe la boule et se verrouille sous celle-ci.",
+    "option_explanations": [
+      "L’anneau d’attelage reçoit un axe d’attelage.",
+      "Le pivot d’attelage s’engage dans le verrouillage d’une sellette.",
+      "La cuvette creuse de la tête d’attelage coiffe la boule et se verrouille sous celle-ci."
+    ],
+    "image_id": "c-ak-pairs",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Gegenstück am Sattelanhänger",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Lors d’une formation, vous voyez les trois pièces correspondantes du côté de la remorque. Laquelle est fixée sous la plaque de la semi-remorque et maintenue par le verrouillage de la sellette ?",
+    "options": [
+      "Pièce A",
+      "Pièce B",
+      "Pièce C"
+    ],
+    "correct_index": 2,
+    "explanation": "Le pivot d’attelage fait saillie vers le bas sous la plaque de la semi-remorque.",
+    "option_explanations": [
+      "L’anneau d’attelage est fixé au timon.",
+      "La tête d’attelage à boule exige une boule sur le véhicule tracteur.",
+      "Le pivot d’attelage fait saillie vers le bas sous la plaque de la semi-remorque."
+    ],
+    "image_id": "c-ak-pairs",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Führung der Zugöse",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "À quoi servent les surfaces évasées vers l’extérieur à gauche de la coupe longitudinale ?",
+    "options": [
+      "À empêcher l’ouverture de l’attelage lorsqu’il est fermé.",
+      "À indiquer l’usure de l’axe d’attelage.",
+      "À guider l’anneau d’attelage dans l’axe de la broche."
+    ],
+    "correct_index": 2,
+    "explanation": "La gueule d’attelage facilite l’introduction de l’anneau dans la bonne position.",
+    "option_explanations": [
+      "C’est le rôle de la sécurité du verrouillage.",
+      "Pour évaluer l’usure, on contrôle l’axe lui-même.",
+      "La gueule d’attelage facilite l’introduction de l’anneau dans la bonne position."
+    ],
+    "image_id": "c-ak-maul",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kraftübertragung im Verschluss",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Dans cet attelage à broche fermé, quelle pièce doit traverser l’ouverture de l’anneau d’attelage ?",
+    "options": [
+      "L’axe d’attelage.",
+      "La goupille de contrôle.",
+      "Le levier manuel."
+    ],
+    "correct_index": 0,
+    "explanation": "L’axe maintient mécaniquement l’anneau dans l’attelage par emboîtement.",
+    "option_explanations": [
+      "L’axe maintient mécaniquement l’anneau dans l’attelage par emboîtement.",
+      "La goupille indique la position de fermeture et ne transmet pas l’effort de traction de l’anneau.",
+      "Le levier actionne le mécanisme, mais ne pénètre pas dans l’anneau d’attelage."
+    ],
+    "image_id": "c-ak-maul",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kuppelhöhe",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Les trois lignes montrent des hauteurs possibles du centre de l’anneau face à un attelage RO 400. Quelle ligne correspond à la hauteur d’attelage ?",
+    "options": [
+      "Ligne II",
+      "Ligne I",
+      "Ligne III"
+    ],
+    "correct_index": 0,
+    "explanation": "Le centre de l’anneau doit être à la hauteur du centre de la gueule d’attelage.",
+    "option_explanations": [
+      "Le centre de l’anneau doit être à la hauteur du centre de la gueule d’attelage.",
+      "Le bord supérieur ne correspond pas au milieu de l’ouverture.",
+      "L’anneau arriverait trop bas sur la gueule d’attelage."
+    ],
+    "image_id": "c-ak-height",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kompatibilität der Zugöse",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "L’homologation du fabricant représentée est déterminante pour l’attelage RO 400 prévu. Quel anneau correspond à la désignation et à la norme ?",
+    "options": [
+      "Anneau A",
+      "Anneau B",
+      "Anneau C"
+    ],
+    "correct_index": 1,
+    "explanation": "40 mm et DIN 74054 correspondent à l’homologation indiquée.",
+    "option_explanations": [
+      "Le diamètre diffère de celui visé par l’homologation.",
+      "40 mm et DIN 74054 correspondent à l’homologation indiquée.",
+      "La norme indiquée pour C ne figure pas dans cette homologation."
+    ],
+    "image_id": "c-ak-fit",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Verschlussanzeige",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Lors du contrôle visuel du RO 400, vous voyez la position Y. Comment interprétez-vous ce constat ?",
+    "options": [
+      "Le verrouillage n’est pas correct. La liaison doit être contrôlée avant le départ.",
+      "L’attelage est fermé puisque la goupille est bien visible.",
+      "L’anneau d’attelage est usé et doit être remplacé."
+    ],
+    "correct_index": 0,
+    "explanation": "Sur ce modèle, une goupille de contrôle qui dépasse signale un attelage incorrect.",
+    "option_explanations": [
+      "Sur ce modèle, une goupille de contrôle qui dépasse signale un attelage incorrect.",
+      "La seule visibilité de la goupille n’est pas un signe positif. Ce qui compte, c’est qu’elle dépasse.",
+      "Cette position renseigne sur la fermeture, et non sur le diamètre de l’anneau."
+    ],
+    "image_id": "c-ak-pin",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Bolzenverschleiss",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Anwendung",
+    "question": "Vous lisez le rapport de contrôle d’un attelage RO 400. Quel axe est inférieur à la cote minimale sur sa partie bombée ?",
+    "options": [
+      "Axe Q",
+      "Axe R",
+      "Axe P"
+    ],
+    "correct_index": 2,
+    "explanation": "36,3 mm, c’est 0,2 mm de moins que le minimum de 36,5 mm.",
+    "option_explanations": [
+      "36,6 mm est au-dessus de la limite.",
+      "37,1 mm est au-dessus de la limite.",
+      "36,3 mm, c’est 0,2 mm de moins que le minimum de 36,5 mm."
+    ],
+    "image_id": "c-ak-meter",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Prüfrichtung einer Verschleissgrenze",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "L’atelier indique les deux mesures sur la fiche de contrôle. Quelle mesure ne respecte pas sa limite ?",
+    "options": [
+      "Le diamètre de l’axe d’attelage.",
+      "Le diamètre intérieur de la bague inférieure.",
+      "Les deux mesures respectent les limites."
+    ],
+    "correct_index": 1,
+    "explanation": "31,8 mm dépasse de 0,3 mm la cote maximale de 31,5 mm.",
+    "option_explanations": [
+      "36,9 mm dépasse la cote minimale de 36,5 mm.",
+      "31,8 mm dépasse de 0,3 mm la cote maximale de 31,5 mm.",
+      "Pour la bague, c’est une limite supérieure. Une valeur plus grande est défavorable."
+    ],
+    "image_id": "c-ak-bush",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Prüfstelle am Kupplungskopf",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "La fiche de contrôle indique deux points de mesure différents. Comment interprétez-vous le jeu vertical mesuré ?",
+    "options": [
+      "Les deux valeurs respectent leurs limites.",
+      "Le jeu est dans la limite à la tête d’attelage, mais la dépasse à l’axe d’attelage.",
+      "Le jeu dépasse la limite aux deux points."
+    ],
+    "correct_index": 1,
+    "explanation": "2,6 mm est inférieur à 3,0 mm. À l’axe, 2,4 mm dépasse la limite admissible de 2,0 mm.",
+    "option_explanations": [
+      "La limite de 3,0 mm ne vaut que pour la tête d’attelage au point de mesure indiqué.",
+      "2,6 mm est inférieur à 3,0 mm. À l’axe, 2,4 mm dépasse la limite admissible de 2,0 mm.",
+      "La limite plus basse de l’axe d’attelage ne s’applique pas à la tête."
+    ],
+    "image_id": "c-ak-play",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Pflege nach der Reinigung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "L’attelage RO 400 a été nettoyé conformément à la notice. Quelle consigne le fabricant donne-t-il pour les deux points de contact repérés ?",
+    "options": [
+      "Graisser uniquement l’axe et laisser la bague d’appui sèche.",
+      "Graisser uniquement la bague d’appui et laisser l’axe sec.",
+      "L’axe et la bague d’appui."
+    ],
+    "correct_index": 2,
+    "explanation": "La notice prescrit de regraisser les deux points de contact après le nettoyage.",
+    "option_explanations": [
+      "Il faut aussi regraisser la bague d’appui après le nettoyage.",
+      "La consigne concerne aussi l’axe.",
+      "La notice prescrit de regraisser les deux points de contact après le nettoyage."
+    ],
+    "image_id": "c-ak-wash",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Auflage der Sattelkupplung",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Les schémas montrent deux observations après l’attelage, en position de route. Laquelle satisfait à la condition d’appui de la JSK 37 ?",
+    "options": [
+      "Observation A",
+      "Observation B",
+      "Les deux observations"
+    ],
+    "correct_index": 0,
+    "explanation": "La plaque de la semi-remorque repose sans espace sur la sellette. Il faut en plus contrôler le verrouillage.",
+    "option_explanations": [
+      "La plaque de la semi-remorque repose sans espace sur la sellette. Il faut en plus contrôler le verrouillage.",
+      "Un espace est visible entre les plaques.",
+      "Un verrouillage fermé ne rend pas acceptable un espace entre les plaques."
+    ],
+    "image_id": "c-ak-plate",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Zwei Funktionen der Sattelverbindung",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Par quelle surface de contact la charge verticale de la semi-remorque est-elle transmise au véhicule tracteur dans l’observation A ?",
+    "options": [
+      "Entre la poignée et le cliquet de sécurité.",
+      "Entre la plaque de la semi-remorque et la plaque de la sellette.",
+      "Entre la face d’extrémité du pivot d’attelage et le sol sous la sellette."
+    ],
+    "correct_index": 1,
+    "explanation": "La plaque de la semi-remorque repose sur la sellette d’attelage.",
+    "option_explanations": [
+      "Ces pièces servent à actionner et à sécuriser le verrouillage.",
+      "La plaque de la semi-remorque repose sur la sellette d’attelage.",
+      "Le pivot d’attelage ne constitue pas un appui vertical sur le sol."
+    ],
+    "image_id": "c-ak-plate",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Sicherungsfalle der JSK 37",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Le rapport de contrôle indique deux observations concernant la même JSK 37. Quelle conclusion en tirez-vous ?",
+    "options": [
+      "L’appui sur toute la surface confirme automatiquement la position du cliquet.",
+      "Malgré l’appui sur toute la surface, le contrôle du verrouillage n’est pas concluant.",
+      "La position du cliquet ne concerne que le cadenas en option."
+    ],
+    "correct_index": 1,
+    "explanation": "Sur cette version, le cliquet de sécurité doit aussi être abaissé.",
+    "option_explanations": [
+      "L’appui et la sécurité assurée par le cliquet se contrôlent séparément.",
+      "Sur cette version, le cliquet de sécurité doit aussi être abaissé.",
+      "Le cliquet fait partie du verrouillage. Le cadenas apporte une protection supplémentaire contre l’ouverture non autorisée."
+    ],
+    "image_id": "c-ak-lock",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Statische Stützlast",
+    "type": "Anwendung",
+    "difficulty": "Grundlagen",
+    "question": "Une plaque signalétique porte les valeurs représentées. Laquelle indique la charge d’appui statique admissible de l’attelage ?",
+    "options": [
+      "D = 17 kN",
+      "Les deux valeurs désignent la même charge.",
+      "S = 100 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "S désigne la charge verticale statique admissible de l’attelage.",
+    "option_explanations": [
+      "D est une valeur caractéristique de force horizontale, et non une charge d’appui en kilogrammes.",
+      "D et S décrivent des charges différentes.",
+      "S désigne la charge verticale statique admissible de l’attelage."
+    ],
+    "image_id": "c-ak-load",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-016",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Mehrere Stützlastgrenzen",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Les limites représentées sont homologuées pour une remorque légère à essieu central. Selon ces trois indications, quelle est la charge d’appui statique maximale admissible ?",
+    "options": [
+      "90 kg",
+      "100 kg",
+      "75 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "Les trois limites doivent être respectées. La plus basse est de 75 kg.",
+    "option_explanations": [
+      "La limite fixée pour le véhicule tracteur serait dépassée.",
+      "Cette valeur ne vaut que pour l’attelage et dépasse les deux autres limites.",
+      "Les trois limites doivent être respectées. La plus basse est de 75 kg."
+    ],
+    "image_id": "c-ak-limits",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-017",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Sicherheitsanzeige an der Kugelkupplung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Sur une AK 161, la poignée est à l’horizontale. Il manque dans le rapport de contrôle un second indice confirmant que l’attelage est correct. Lequel ?",
+    "options": [
+      "Le témoin vert de sécurité qui ressort sous l’action de la boule.",
+      "Le verrou à pression mis en place.",
+      "La valeur de la charge d’appui indiquée."
+    ],
+    "correct_index": 0,
+    "explanation": "Le témoin confirme en plus que la boule est bien entrée dans la tête d’attelage.",
+    "option_explanations": [
+      "Le témoin confirme en plus que la boule est bien entrée dans la tête d’attelage.",
+      "Le verrou en option empêche tout accès non autorisé.",
+      "La valeur nominale ne renseigne pas sur la position actuelle de la boule."
+    ],
+    "image_id": "c-ak-ball",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-018",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Verschleissanzeige und Sitzkontrolle",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "La boule est correctement engagée dans l’AK 161, ce qui a été vérifié. Qu’évaluez-vous à l’aide du témoin d’usure présenté séparément sur l’image ?",
+    "options": [
+      "La charge d’appui réelle de la remorque.",
+      "L’état d’usure de l’assemblage formé par la boule et la tête d’attelage.",
+      "Le verrouillage de la tige amovible portant la boule sur le véhicule tracteur."
+    ],
+    "correct_index": 1,
+    "explanation": "Le témoin renseigne sur l’ajustement des deux pièces attelées.",
+    "option_explanations": [
+      "Le témoin n’est pas une balance.",
+      "Le témoin renseigne sur l’ajustement des deux pièces attelées.",
+      "Le témoin d’usure appartient à la tête montée sur la remorque."
+    ],
+    "image_id": "c-ak-ball",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-019",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Reibflächen der Stabilisierungskupplung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "La fiche de contrôle représentée concerne un système AL-KO AKS à garnitures de friction. Comment préparer la boule avant utilisation ?",
+    "options": [
+      "Appliquer sur la boule un léger film de graisse pour la protéger de l’usure.",
+      "Dégraisser uniquement la moitié supérieure de la boule et graisser les surfaces latérales.",
+      "Nettoyer la boule conformément aux prescriptions du fabricant et la maintenir exempte de graisse."
+    ],
+    "correct_index": 2,
+    "explanation": "Les garnitures de friction ont besoin d’une surface d’appui propre et exempte de graisse.",
+    "option_explanations": [
+      "La graisse réduit l’effet stabilisateur obtenu par frottement.",
+      "Les surfaces de contact latérales doivent aussi être exemptes de graisse.",
+      "Les garnitures de friction ont besoin d’une surface d’appui propre et exempte de graisse."
+    ],
+    "image_id": "c-ak-friction",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AKS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-020",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Wirkprinzip der Stabilisierung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Quel mouvement est amorti par les garnitures de friction pressées contre la boule ?",
+    "options": [
+      "La rotation des roues de la remorque au freinage.",
+      "L’enfoncement de la suspension de l’essieu du véhicule tracteur par rapport au châssis.",
+      "Les mouvements de la remorque par rapport au véhicule tracteur."
+    ],
+    "correct_index": 2,
+    "explanation": "Le mouvement au niveau de la boule produit un frottement qui l’amortit.",
+    "option_explanations": [
+      "Les garnitures de l’attelage n’agissent pas sur les roues.",
+      "Les garnitures agissent sur la boule et non entre l’essieu et le châssis.",
+      "Le mouvement au niveau de la boule produit un frottement qui l’amortit."
+    ],
+    "image_id": "c-ak-friction",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AKS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-021",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Bauteilklassen der Kugelverbindung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "L’extrait du stock classe les pièces selon le règlement UNECE R55. Quelles deux entrées constituent en principe les deux éléments d’un attelage à boule de 50 mm ?",
+    "options": [
+      "B50 et D50",
+      "A50 et B50",
+      "A50 et D50"
+    ],
+    "correct_index": 1,
+    "explanation": "La classe A regroupe les boules d’attelage et la classe B les têtes d’attelage correspondantes. L’homologation exacte doit encore être vérifiée.",
+    "option_explanations": [
+      "La tête d’attelage et l’anneau sont tous les deux des pièces du côté de la remorque.",
+      "La classe A regroupe les boules d’attelage et la classe B les têtes d’attelage correspondantes. L’homologation exacte doit encore être vérifiée.",
+      "L’anneau appartient à un attelage à broche et ne coiffe pas la boule comme une cuvette."
+    ],
+    "image_id": "c-ak-class",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-022",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Lastweg zum Fahrzeugrahmen",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Le schéma indique le chemin des efforts dans un attelage fixé à l’arrière. Que relie la pièce M dans cette configuration ?",
+    "options": [
+      "L’attelage au châssis du véhicule.",
+      "L’anneau d’attelage au tube du timon.",
+      "Le pivot d’attelage à la plaque de la semi-remorque."
+    ],
+    "correct_index": 0,
+    "explanation": "Le support d’attelage transmet les efforts de l’attelage à la structure porteuse du véhicule.",
+    "option_explanations": [
+      "Le support d’attelage transmet les efforts de l’attelage à la structure porteuse du véhicule.",
+      "Cette liaison est du côté de la remorque.",
+      "Le schéma montre un attelage arrière, pas une semi-remorque."
+    ],
+    "image_id": "c-ak-transfer",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-023",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kontrolle vor jeder Fahrt",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Les deux entrées du carnet de bord concernent la JSK 37. Quel contrôle reste à faire avant le départ d’aujourd’hui ?",
+    "options": [
+      "Contrôler l’état actuel du verrouillage.",
+      "Réceptionner de nouveau le montage de l’ensemble de la sellette.",
+      "Faire regraisser en atelier uniquement parce que la date a changé."
+    ],
+    "correct_index": 0,
+    "explanation": "Ce contrôle est requis avant chaque trajet, même si celui de la veille est documenté.",
+    "option_explanations": [
+      "Ce contrôle est requis avant chaque trajet, même si celui de la veille est documenté.",
+      "Un nouveau départ ne justifie pas à lui seul une nouvelle réception du montage.",
+      "Le graissage suit le programme d’entretien. Il ne remplace pas le contrôle du verrouillage."
+    ],
+    "image_id": "c-ak-log",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-024",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Bauart und vertikale Belastung",
+    "type": "Bildinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Lequel des timons représentés peut, par construction, transmettre une charge d’appui statique de la remorque à l’attelage ?",
+    "options": [
+      "Le timon B, rigide dans le plan vertical.",
+      "Le timon A, qui pivote librement dans le plan vertical, de la même manière.",
+      "Les deux, à condition que l’anneau d’attelage soit bloqué en rotation."
+    ],
+    "correct_index": 0,
+    "explanation": "Ce timon est solidaire de la remorque dans le plan vertical et peut transmettre une charge d’appui.",
+    "option_explanations": [
+      "Ce timon est solidaire de la remorque dans le plan vertical et peut transmettre une charge d’appui.",
+      "L’articulation dans le plan vertical ne transmet pas la charge statique de la carrosserie comme le ferait le timon rigide.",
+      "L’appui vertical dépend de la conception du timon. Une sécurité antirotation ne change pas le principe de l’articulation."
+    ],
+    "image_id": "c-ak-axis",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-025",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Automatischer Verschluss",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Pourquoi faut-il encore contrôler le verrouillage alors qu’un attelage à broche se ferme automatiquement à l’introduction de l’anneau ?",
+    "options": [
+      "Le mécanisme automatique sert uniquement à l’ouverture.",
+      "Le déclenchement et le verrouillage complet sont deux opérations différentes.",
+      "Seul le contrôle manuel produit l’effort de traction nécessaire."
+    ],
+    "correct_index": 1,
+    "explanation": "Le déclenchement du mécanisme ne confirme pas à lui seul que la liaison est entièrement verrouillée.",
+    "option_explanations": [
+      "Dans ce système, l’introduction de l’anneau déclenche la fermeture.",
+      "Le déclenchement du mécanisme ne confirme pas à lui seul que la liaison est entièrement verrouillée.",
+      "Le contrôle sert à constater l’état du verrouillage, il ne produit pas d’effort de traction."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-026",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Sicherheit am geöffneten Fangmaul",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Un corps étranger se trouve dans la gueule d’attelage ouverte, près du déclencheur. Pourquoi ne devez-vous pas y mettre la main ?",
+    "options": [
+      "Le danger n’existe qu’une fois que le moteur met le véhicule en mouvement.",
+      "Le danger n’existe que lorsque le témoin électrique à distance est activé.",
+      "Le mécanisme précontraint peut libérer l’axe et coincer la main."
+    ],
+    "correct_index": 2,
+    "explanation": "Le danger existe même véhicule à l’arrêt. Le défaut doit être éliminé sans danger conformément à la notice.",
+    "option_explanations": [
+      "L’énergie mécanique accumulée suffit à déclencher le mécanisme.",
+      "Le verrouillage mécanique n’a pas besoin d’un témoin à distance actif pour cela.",
+      "Le danger existe même véhicule à l’arrêt. Le défaut doit être éliminé sans danger conformément à la notice."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-027",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Beweglichkeit und Spiel unterscheiden",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Sur l’attelage RO 400, on souhaite évaluer le jeu longitudinal des paliers. Pourquoi déplace-t-on la tête d’attelage désaccouplée plutôt que la gueule d’attelage ?",
+    "options": [
+      "Pour déterminer le jeu vertical de l’axe en observant le déplacement longitudinal.",
+      "Pour que le contrôle porte sur les paliers de la tête.",
+      "Pour que l’anneau d’attelage reste centré pendant le contrôle."
+    ],
+    "correct_index": 1,
+    "explanation": "La notice prescrit de contrôler à la tête dans le sens de marche. Le mouvement propre de la gueule d’attelage ne permet pas de mesurer ce jeu longitudinal.",
+    "option_explanations": [
+      "Le jeu vertical de l’axe se contrôle à un autre endroit et dans une autre direction.",
+      "La notice prescrit de contrôler à la tête dans le sens de marche. Le mouvement propre de la gueule d’attelage ne permet pas de mesurer ce jeu longitudinal.",
+      "L’attelage est désaccouplé lors de ce contrôle."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-028",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Leitungen und mechanische Sicherung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Une fois le branchement effectué, les feux arrière de la remorque s’allument. Que savez-vous alors de l’attelage mécanique ?",
+    "options": [
+      "Il faut encore contrôler séparément l’état du verrouillage.",
+      "L’emboîtement de la liaison mécanique est également confirmé.",
+      "L’attelage peut reprendre des efforts dès que les clignotants fonctionnent aussi."
+    ],
+    "correct_index": 0,
+    "explanation": "L’essai des feux vérifie une fonction électrique. Il ne contrôle pas le verrouillage.",
+    "option_explanations": [
+      "L’essai des feux vérifie une fonction électrique. Il ne contrôle pas le verrouillage.",
+      "Le circuit électrique peut être fermé malgré une liaison mécanique incorrecte.",
+      "Un contrôle complet de l’éclairage ne vérifie pas non plus la capacité de l’attelage à supporter des efforts."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-029",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Passende Wartungsvorschrift",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Deux sellettes d’attelage se ressemblent. L’une a des plaques de glissement à faible entretien, l’autre une surface de glissement classique. Comment choisissez-vous les consignes de graissage ?",
+    "options": [
+      "Suivre pour les deux la notice de la surface de glissement classique.",
+      "Se référer au type et à la version de la sellette effectivement montée.",
+      "Se référer pour les deux au seul programme d’entretien de la semi-remorque."
+    ],
+    "correct_index": 1,
+    "explanation": "La surface de glissement et le verrouillage peuvent nécessiter des graissages différents.",
+    "option_explanations": [
+      "Les consignes de la surface classique ne peuvent pas être appliquées systématiquement aux plaques de glissement.",
+      "La surface de glissement et le verrouillage peuvent nécessiter des graissages différents.",
+      "Pour le graissage, c’est la conception de la sellette montée sur le véhicule tracteur qui est déterminante."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-030",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Grenze der Verschleissdiagnose",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Sur une AK 270 correctement attelée, le témoin d’usure se trouve hors de la zone positive. Quelle est la prochaine étape justifiée sur le plan technique ?",
+    "options": [
+      "Faire examiner la boule et la tête d’attelage par un spécialiste avant utilisation.",
+      "Remplacer uniquement la tête puisque le témoin y est placé.",
+      "Remplacer uniquement la boule puisqu’elle actionne la tige du témoin."
+    ],
+    "correct_index": 0,
+    "explanation": "Le témoin renseigne sur la liaison. Pour localiser l’usure, il faut contrôler les deux pièces.",
+    "option_explanations": [
+      "Le témoin renseigne sur la liaison. Pour localiser l’usure, il faut contrôler les deux pièces.",
+      "L’emplacement du témoin ne prouve pas que seule la tête est usée.",
+      "L’usure de la tête d’attelage peut aussi expliquer le constat."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]

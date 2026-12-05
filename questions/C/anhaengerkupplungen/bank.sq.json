@@ -1,0 +1,993 @@
+[
+  {
+    "id": "C-AK-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Gegenstück zur Kugel",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Mjeti tërheqës ka një sferë lidhëse. Cila nga pjesët e skicuara të rimorkios e mbështjell këtë sferë?",
+    "options": [
+      "Pjesa A",
+      "Pjesa C",
+      "Pjesa B"
+    ],
+    "correct_index": 2,
+    "explanation": "Zgavra sferike e kokës lidhëse ulet mbi sferë dhe kyçet poshtë saj.",
+    "option_explanations": [
+      "Unaza e tërheqjes pranon një kunj lidhës.",
+      "Kunji i artikulimit kapet në mekanizmin e mbylljes së shalës.",
+      "Zgavra sferike e kokës lidhëse ulet mbi sferë dhe kyçet poshtë saj."
+    ],
+    "image_id": "c-ak-pairs",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Gegenstück am Sattelanhänger",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Në një trajnim shihni tri pjesë lidhëse nga ana e rimorkios. Cila fiksohet poshtë pllakës së gjysmërimorkios dhe kapet nga mekanizmi i mbylljes së shalës?",
+    "options": [
+      "Pjesa A",
+      "Pjesa B",
+      "Pjesa C"
+    ],
+    "correct_index": 2,
+    "explanation": "Kunji i artikulimit del poshtë nga faqja e poshtme e pllakës së gjysmërimorkios.",
+    "option_explanations": [
+      "Unaza e tërheqjes ndodhet në shufrën e tërheqjes.",
+      "Koka lidhëse sferike kërkon një sferë në mjetin tërheqës.",
+      "Kunji i artikulimit del poshtë nga faqja e poshtme e pllakës së gjysmërimorkios."
+    ],
+    "image_id": "c-ak-pairs",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Führung der Zugöse",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Për çfarë shërbejnë sipërfaqet e hapura nga jashtë, në të majtë të prerjes gjatësore në figurë?",
+    "options": [
+      "E mbajnë pajisjen lidhëse të siguruar kundër hapjes.",
+      "Tregojnë konsumimin e kunjit.",
+      "E drejtojnë unazën e tërheqjes drejt boshtit të kunjit."
+    ],
+    "correct_index": 2,
+    "explanation": "Gryka udhëzuese lehtëson futjen e unazës në pozicionin e duhur.",
+    "option_explanations": [
+      "Kjo është detyra e siguresës së mekanizmit të mbylljes.",
+      "Për të vlerësuar konsumimin kontrollohet kunji.",
+      "Gryka udhëzuese lehtëson futjen e unazës në pozicionin e duhur."
+    ],
+    "image_id": "c-ak-maul",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kraftübertragung im Verschluss",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Cila pjesë duhet të kalojë përmes hapjes së unazës së tërheqjes kur lidhësja me kunj është e mbyllur?",
+    "options": [
+      "Kunji lidhës.",
+      "Kunji i kontrollit.",
+      "Leva e dorës."
+    ],
+    "correct_index": 0,
+    "explanation": "Kunji e lidh unazën me pajisjen lidhëse nëpërmjet kapjes mekanike të formave.",
+    "option_explanations": [
+      "Kunji e lidh unazën me pajisjen lidhëse nëpërmjet kapjes mekanike të formave.",
+      "Kunji i kontrollit tregon pozicionin e mbylljes dhe nuk transmeton forcën tërheqëse nga unaza.",
+      "Leva vë në punë mekanizmin, por nuk futet në unazën e tërheqjes."
+    ],
+    "image_id": "c-ak-maul",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kuppelhöhe",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Tri vijat tregojnë lartësitë e mundshme të qendrës së unazës së tërheqjes përpara një lidhëseje RO 400. Cila vijë i përgjigjet lartësisë së lidhjes?",
+    "options": [
+      "Vija II",
+      "Vija I",
+      "Vija III"
+    ],
+    "correct_index": 0,
+    "explanation": "Qendra e unazës duhet të jetë në lartësinë e qendrës së grykës udhëzuese.",
+    "option_explanations": [
+      "Qendra e unazës duhet të jetë në lartësinë e qendrës së grykës udhëzuese.",
+      "Skaji i sipërm nuk është qendra e hyrjes.",
+      "Unaza do ta prekte grykën udhëzuese shumë poshtë."
+    ],
+    "image_id": "c-ak-height",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kompatibilität der Zugöse",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Për lidhësen RO 400 të vënë në dispozicion vlen miratimi i prodhuesit që tregohet në figurë. Cila unazë tërheqjeje përputhet për nga përcaktimi dhe standardi?",
+    "options": [
+      "Unaza A",
+      "Unaza B",
+      "Unaza C"
+    ],
+    "correct_index": 1,
+    "explanation": "40 mm dhe DIN 74054 përputhen me miratimin e treguar.",
+    "option_explanations": [
+      "Diametri nuk përputhet me miratimin.",
+      "40 mm dhe DIN 74054 përputhen me miratimin e treguar.",
+      "Standardi i treguar për C nuk figuron në këtë miratim."
+    ],
+    "image_id": "c-ak-fit",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Verschlussanzeige",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Gjatë kontrollit pamor të lidhëses RO 400 shihni pozicionin Y. Si e vlerësoni gjendjen?",
+    "options": [
+      "Kyçja nuk është në rregull. Lidhja duhet kontrolluar para nisjes.",
+      "Lidhësja është e mbyllur, sepse kunji duket qartë.",
+      "Unaza e tërheqjes është e konsumuar dhe duhet ndërruar."
+    ],
+    "correct_index": 0,
+    "explanation": "Te ky model, kunji i kontrollit që del jashtë tregon një lidhje jo të rregullt.",
+    "option_explanations": [
+      "Te ky model, kunji i kontrollit që del jashtë tregon një lidhje jo të rregullt.",
+      "Fakti që kunji duket nuk është shenjë pozitive në këtë rast. Rëndësi ka që ai del jashtë.",
+      "Pozicioni tregon gjendjen e mbylljes, jo diametrin e unazës."
+    ],
+    "image_id": "c-ak-pin",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Bolzenverschleiss",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Anwendung",
+    "question": "Lexoni procesverbalin e kontrollit për një lidhëse RO 400. Cili kunj është nën përmasën minimale në pjesën e fryrë?",
+    "options": [
+      "Kunji Q",
+      "Kunji R",
+      "Kunji P"
+    ],
+    "correct_index": 2,
+    "explanation": "36,3 mm janë 0,2 mm më pak se minimumi i përcaktuar prej 36,5 mm.",
+    "option_explanations": [
+      "36,6 mm janë mbi kufirin.",
+      "37,1 mm janë mbi kufirin.",
+      "36,3 mm janë 0,2 mm më pak se minimumi i përcaktuar prej 36,5 mm."
+    ],
+    "image_id": "c-ak-meter",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Prüfrichtung einer Verschleissgrenze",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Servisi i shënon dy përmasat në fletën e kontrollit. Cila matje është jashtë vlerës së përcaktuar për të?",
+    "options": [
+      "Diametri i kunjit.",
+      "Diametri i brendshëm i bokullës së poshtme.",
+      "Të dyja përmasat janë brenda kufijve të përcaktuar."
+    ],
+    "correct_index": 1,
+    "explanation": "31,8 mm e tejkalojnë me 0,3 mm përmasën maksimale prej 31,5 mm.",
+    "option_explanations": [
+      "36,9 mm janë mbi minimumin prej 36,5 mm.",
+      "31,8 mm e tejkalojnë me 0,3 mm përmasën maksimale prej 31,5 mm.",
+      "Për bokullën vlen një kufi maksimal. Një vlerë më e madhe është e papërshtatshme."
+    ],
+    "image_id": "c-ak-bush",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Prüfstelle am Kupplungskopf",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Fleta e kontrollit përmban dy pika të ndryshme matjeje. Si vlerësohet loja vertikale e matur?",
+    "options": [
+      "Brenda kufirit në të dyja pikat.",
+      "Brenda kufirit te koka lidhëse, mbi kufirin te kunji lidhës.",
+      "Mbi kufirin në të dyja pikat."
+    ],
+    "correct_index": 1,
+    "explanation": "2,6 mm janë më pak se 3,0 mm. Loja prej 2,4 mm te kunji e tejkalon kufirin e lejuar prej 2,0 mm.",
+    "option_explanations": [
+      "Kufiri i 3,0 mm vlen vetëm për kokën lidhëse në pikën e treguar të matjes.",
+      "2,6 mm janë më pak se 3,0 mm. Loja prej 2,4 mm te kunji e tejkalon kufirin e lejuar prej 2,0 mm.",
+      "Kufiri më i ulët i kunjit nuk vlen për kokën."
+    ],
+    "image_id": "c-ak-play",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Pflege nach der Reinigung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Lidhësja RO 400 është pastruar sipas udhëzimeve. Çfarë përcakton prodhuesi për dy pikat e shënuara të kontaktit?",
+    "options": [
+      "Lyeni vetëm kunjin dhe lëreni unazën mbështetëse të thatë.",
+      "Lyeni vetëm unazën mbështetëse dhe lëreni kunjin të thatë.",
+      "Kunji dhe unaza mbështetëse."
+    ],
+    "correct_index": 2,
+    "explanation": "Udhëzimet përmendin të dyja pikat e kontaktit për lubrifikimin pas pastrimit.",
+    "option_explanations": [
+      "Pas pastrimit duhet të lyhet përsëri edhe unaza mbështetëse.",
+      "Udhëzimi përfshin edhe kunjin.",
+      "Udhëzimet përmendin të dyja pikat e kontaktit për lubrifikimin pas pastrimit."
+    ],
+    "image_id": "c-ak-wash",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Auflage der Sattelkupplung",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Tregohen në skemë dy rezultate kontrolli pas lidhjes së gjysmërimorkios, të dyja në pozicionin e lëvizjes. Cili rezultat plotëson kushtin e mbështetjes për shalën JSK 37?",
+    "options": [
+      "Rezultati A",
+      "Rezultati B",
+      "Të dyja rezultatet"
+    ],
+    "correct_index": 0,
+    "explanation": "Pllaka e gjysmërimorkios mbështetet pa hapësirë ndërmjet pllakave. Duhet kontrolluar edhe mbyllja.",
+    "option_explanations": [
+      "Pllaka e gjysmërimorkios mbështetet pa hapësirë ndërmjet pllakave. Duhet kontrolluar edhe mbyllja.",
+      "Ndërmjet pllakave duket një hapësirë.",
+      "Vetëm mbyllja e mekanizmit nuk e bën të lejueshme një hapësirë ndërmjet pllakave."
+    ],
+    "image_id": "c-ak-plate",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Zwei Funktionen der Sattelverbindung",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Në cilën sipërfaqe kontakti transmetohet te mjeti tërheqës ngarkesa vertikale e gjysmërimorkios në rezultatin A?",
+    "options": [
+      "Ndërmjet dorezës dhe shulit të sigurisë.",
+      "Ndërmjet pllakës së gjysmërimorkios dhe pllakës së shalës së lidhjes.",
+      "Ndërmjet faqes fundore të kunjit të artikulimit dhe tokës poshtë lidhëses."
+    ],
+    "correct_index": 1,
+    "explanation": "Pllaka e gjysmërimorkios mbështetet mbi shalën e lidhjes.",
+    "option_explanations": [
+      "Këto pjesë përdoren për të komanduar dhe siguruar mbylljen.",
+      "Pllaka e gjysmërimorkios mbështetet mbi shalën e lidhjes.",
+      "Kunji i artikulimit nuk është një mbështetëse vertikale mbi tokë."
+    ],
+    "image_id": "c-ak-plate",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Sicherungsfalle der JSK 37",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Raporti i kontrollit shënon dy vëzhgime për të njëjtën shalë JSK 37. Çfarë rezulton?",
+    "options": [
+      "Mbështetja në të gjithë sipërfaqen konfirmon automatikisht pozicionin e shulit.",
+      "Kontrolli i mbylljes nuk kalohet, megjithëse mbështetja është në të gjithë sipërfaqen.",
+      "Pozicioni i shulit ka të bëjë vetëm me drynin opsional."
+    ],
+    "correct_index": 1,
+    "explanation": "Në këtë variant edhe shuli i sigurisë duhet të jetë i ulur.",
+    "option_explanations": [
+      "Mbështetja dhe sigurimi i shulit kontrollohen veçmas.",
+      "Në këtë variant edhe shuli i sigurisë duhet të jetë i ulur.",
+      "Shuli është pjesë e mekanizmit të mbylljes. Dryni siguron mbrojtje shtesë kundër hapjes së paautorizuar."
+    ],
+    "image_id": "c-ak-lock",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Statische Stützlast",
+    "type": "Anwendung",
+    "difficulty": "Grundlagen",
+    "question": "Pllakëza identifikuese mban vlerat karakteristike të treguara. Cila shënon ngarkesën statike vertikale të lejuar mbi pikën e lidhjes?",
+    "options": [
+      "D = 17 kN",
+      "Të dyja shënimet tregojnë të njëjtën ngarkesë.",
+      "S = 100 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "S tregon ngarkesën vertikale statike të lejuar mbi pajisjen lidhëse.",
+    "option_explanations": [
+      "D është vlerë karakteristike e forcës horizontale, jo ngarkesë vertikale në kilogramë.",
+      "D dhe S përshkruajnë ngarkesa të ndryshme.",
+      "S tregon ngarkesën vertikale statike të lejuar mbi pajisjen lidhëse."
+    ],
+    "image_id": "c-ak-load",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-016",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Mehrere Stützlastgrenzen",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Për një rimorkio të lehtë me aks qendror vlejnë kufijtë maksimalë të miratuar në figurë. Sipas këtyre tri të dhënave, sa mund të jetë maksimumi i ngarkesës statike vertikale mbi pikën e lidhjes?",
+    "options": [
+      "90 kg",
+      "100 kg",
+      "75 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "Duhen respektuar të tre kufijtë maksimalë. Më i vogli është 75 kg.",
+    "option_explanations": [
+      "Kjo vlerë do të tejkalonte kufirin maksimal të mjetit tërheqës.",
+      "Kjo vlerë vlen vetëm për pajisjen lidhëse dhe i tejkalon dy kufijtë e tjerë.",
+      "Duhen respektuar të tre kufijtë maksimalë. Më i vogli është 75 kg."
+    ],
+    "image_id": "c-ak-limits",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-017",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Sicherheitsanzeige an der Kugelkupplung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Te një lidhëse AK 161 doreza është horizontale. Në raportin e kontrollit mungon një tregues i dytë i lidhjes së saktë. Cili?",
+    "options": [
+      "Treguesi i gjelbër i sigurisë, i shtyrë jashtë nga sfera.",
+      "Brava me shtypje e vendosur në vend.",
+      "Vlera e shënuar e ngarkesës vertikale mbi pikën e lidhjes."
+    ],
+    "correct_index": 0,
+    "explanation": "Treguesi konfirmon gjithashtu që sfera ka hyrë në kokën lidhëse.",
+    "option_explanations": [
+      "Treguesi konfirmon gjithashtu që sfera ka hyrë në kokën lidhëse.",
+      "Brava opsionale mbron kundër hyrjes së paautorizuar.",
+      "Vlera karakteristike nuk tregon si është vendosur sfera në atë çast."
+    ],
+    "image_id": "c-ak-ball",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-018",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Verschleissanzeige und Sitzkontrolle",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Është verifikuar që sfera është vendosur siç duhet në lidhësen AK 161. Çfarë vlerësoni nga shenja e konsumimit që tregohet veçmas në figurë?",
+    "options": [
+      "Ngarkesën vertikale faktike të rimorkios në pikën e lidhjes.",
+      "Gjendjen e konsumimit të lidhjes ndërmjet sferës dhe kokës lidhëse.",
+      "Sigurimin e shufrës së çmontueshme të sferës në mjetin tërheqës."
+    ],
+    "correct_index": 1,
+    "explanation": "Shenja vlerëson si përputhen të dyja pjesët kur janë të lidhura.",
+    "option_explanations": [
+      "Shenja nuk është peshore.",
+      "Shenja vlerëson si përputhen të dyja pjesët kur janë të lidhura.",
+      "Shenja e konsumimit i përket kokës lidhëse në rimorkio."
+    ],
+    "image_id": "c-ak-ball",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-019",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Reibflächen der Stabilisierungskupplung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Fleta e kontrollit në figurë i përket një lidhëseje AL-KO AKS me ferota fërkimi. Si duhet përgatitur sfera para përdorimit?",
+    "options": [
+      "Mbulojeni sferën me një shtresë të hollë grasoje si mbrojtje kundër konsumimit.",
+      "Hiqini yndyrën vetëm gjysmës së sipërme të sferës dhe lyeni sipërfaqet anësore.",
+      "Pastrojeni sferën sipas udhëzimeve të prodhuesit dhe mbajeni pa graso."
+    ],
+    "correct_index": 2,
+    "explanation": "Ferotat e fërkimit kërkojnë një sipërfaqe kontakti të pastër dhe pa graso.",
+    "option_explanations": [
+      "Grasoja pakëson efektin stabilizues të fërkimit.",
+      "Edhe sipërfaqet anësore të kontaktit duhet të jenë pa graso.",
+      "Ferotat e fërkimit kërkojnë një sipërfaqe kontakti të pastër dhe pa graso."
+    ],
+    "image_id": "c-ak-friction",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AKS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-020",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Wirkprinzip der Stabilisierung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Cila lëvizje zbutet nga ferotat e fërkimit që shtypen mbi sferë?",
+    "options": [
+      "Rrotullimi i rrotave të rimorkios gjatë frenimit.",
+      "Ngjeshja e pezullimit të aksit të mjetit tërheqës në raport me shasinë.",
+      "Lëvizjet e rimorkios në raport me mjetin tërheqës."
+    ],
+    "correct_index": 2,
+    "explanation": "Lëvizja në sferë krijon fërkim dhe kështu zbutet.",
+    "option_explanations": [
+      "Ferotat e lidhëses nuk veprojnë te rrotat.",
+      "Ferotat veprojnë te sfera, jo ndërmjet aksit dhe shasisë.",
+      "Lëvizja në sferë krijon fërkim dhe kështu zbutet."
+    ],
+    "image_id": "c-ak-friction",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AKS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-021",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Bauteilklassen der Kugelverbindung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Ekstrakti i inventarit i klasifikon pjesët sipas rregullores UNECE R55. Cilat dy shënime përbëjnë në parim dy anët e një lidhjeje sferike 50 mm?",
+    "options": [
+      "B50 dhe D50",
+      "A50 dhe B50",
+      "A50 dhe D50"
+    ],
+    "correct_index": 1,
+    "explanation": "Klasa A përfshin sferat lidhëse, kurse klasa B kokat lidhëse përkatëse. Miratimi për kombinimin konkret duhet kontrolluar.",
+    "option_explanations": [
+      "Koka lidhëse dhe unaza e tërheqjes janë të dyja pjesë që vendosen nga ana e rimorkios.",
+      "Klasa A përfshin sferat lidhëse, kurse klasa B kokat lidhëse përkatëse. Miratimi për kombinimin konkret duhet kontrolluar.",
+      "Unaza e tërheqjes i përket një lidhëseje me kunj dhe nuk e mbështjell sferën si një zgavër sferike."
+    ],
+    "image_id": "c-ak-class",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-022",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Lastweg zum Fahrzeugrahmen",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Skica tregon si transmetohen forcat në një pajisje lidhëse të fiksuar në pjesën e pasme të mjetit. Çfarë lidh pjesa M në këtë konfigurim?",
+    "options": [
+      "Pajisjen lidhëse me shasinë e mjetit.",
+      "Unazën e tërheqjes me tubin e shufrës së tërheqjes.",
+      "Kunjin e artikulimit me pllakën e gjysmërimorkios."
+    ],
+    "correct_index": 0,
+    "explanation": "Mbajtësja e lidhëses transmeton forcat nga lidhësja te struktura mbajtëse e mjetit.",
+    "option_explanations": [
+      "Mbajtësja e lidhëses transmeton forcat nga lidhësja te struktura mbajtëse e mjetit.",
+      "Kjo lidhje ndodhet nga ana e rimorkios.",
+      "Skica tregon një lidhëse të pasme, jo një gjysmërimorkio."
+    ],
+    "image_id": "c-ak-transfer",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-023",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kontrolle vor jeder Fahrt",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Për shalën JSK 37, në regjistrin e mjetit ndodhen të dyja shënimet. Cili kontroll mbetet për t’u bërë para nisjes së sotme?",
+    "options": [
+      "Një kontroll i gjendjes aktuale të mbylljes.",
+      "Një verifikim i ri i montimit të gjithë shalës.",
+      "Një lubrifikim i ri në servis vetëm sepse ka ndryshuar data."
+    ],
+    "correct_index": 0,
+    "explanation": "Ky kontroll është i nevojshëm para çdo nisjeje, edhe pas një kontrolli të dokumentuar një ditë më parë.",
+    "option_explanations": [
+      "Ky kontroll është i nevojshëm para çdo nisjeje, edhe pas një kontrolli të dokumentuar një ditë më parë.",
+      "Vetëm nisja për një udhëtim të ri nuk është arsye për një verifikim të montimit.",
+      "Lubrifikimi bëhet sipas planit të mirëmbajtjes dhe nuk zëvendëson kontrollin e mbylljes."
+    ],
+    "image_id": "c-ak-log",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-024",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Bauart und vertikale Belastung",
+    "type": "Bildinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Nga shufrat e tërheqjes në figurë, cila mund të transmetojë, për shkak të ndërtimit të saj, një ngarkesë statike vertikale nga rimorkioja te pika e lidhjes?",
+    "options": [
+      "Shufra B, e ngurtë në planin vertikal.",
+      "Shufra A, që lëviz lirisht në planin vertikal, në të njëjtën mënyrë.",
+      "Të dyja, vetëm kur unaza e tërheqjes është siguruar kundër rrotullimit."
+    ],
+    "correct_index": 0,
+    "explanation": "Shufra është e fiksuar fort me rimorkion në planin vertikal dhe mund të transmetojë ngarkesë vertikale në pikën e lidhjes.",
+    "option_explanations": [
+      "Shufra është e fiksuar fort me rimorkion në planin vertikal dhe mund të transmetojë ngarkesë vertikale në pikën e lidhjes.",
+      "Nyja që lejon lëvizjen vertikale nuk transmeton nga karroceria një ngarkesë statike vertikale si shufra e ngurtë.",
+      "Mbështetja vertikale varet nga ndërtimi i shufrës. Siguresa kundër rrotullimit nuk ndryshon parimin e nyjës."
+    ],
+    "image_id": "c-ak-axis",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-025",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Automatischer Verschluss",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Pse duhet kontrolluar gjendja e mbylljes, megjithëse një lidhëse me kunj mbyllet vetvetiu kur futet unaza e tërheqjes?",
+    "options": [
+      "Mekanizmi automatik shërben vetëm për hapje.",
+      "Aktivizimi i mekanizmit dhe sigurimi i plotë janë dy procese të ndryshme.",
+      "Vetëm kontrolli me dorë krijon forcën e nevojshme të tërheqjes."
+    ],
+    "correct_index": 1,
+    "explanation": "Vetëm aktivizimi i mekanizmit nuk provon se lidhja është kyçur plotësisht.",
+    "option_explanations": [
+      "Në këtë sistem, futja e unazës vë në lëvizje procesin e mbylljes.",
+      "Vetëm aktivizimi i mekanizmit nuk provon se lidhja është kyçur plotësisht.",
+      "Kontrolli vlerëson gjendjen e mbylljes dhe nuk krijon forcë tërheqëse."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-026",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Sicherheit am geöffneten Fangmaul",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Brenda grykës udhëzuese të hapur, pranë mekanizmit të aktivizimit, ka një trup të huaj. Pse nuk duhet të futni dorën brenda?",
+    "options": [
+      "Rreziku lind vetëm kur motori e vë mjetin në lëvizje.",
+      "Rreziku ekziston vetëm kur treguesi elektrik në distancë është ndezur.",
+      "Mekanizmi nën tension mund të lëshojë kunjin dhe të zërë dorën."
+    ],
+    "correct_index": 2,
+    "explanation": "Rreziku ekziston edhe kur mjeti është i palëvizshëm. Problemi duhet zgjidhur në mënyrë të sigurt, sipas udhëzimeve.",
+    "option_explanations": [
+      "Energjia mekanike e grumbulluar mjafton për ta aktivizuar mekanizmin.",
+      "Mbyllja mekanike nuk ka nevojë për tregues aktiv në distancë.",
+      "Rreziku ekziston edhe kur mjeti është i palëvizshëm. Problemi duhet zgjidhur në mënyrë të sigurt, sipas udhëzimeve."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-027",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Beweglichkeit und Spiel unterscheiden",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Te lidhësja RO 400 duhet të kontrolloni lojën gjatësore në mbajtësen e kokës. Pse lëvizet koka e lidhëses, ndërsa rimorkioja është e shkëputur, dhe jo gryka udhëzuese?",
+    "options": [
+      "Që loja vertikale e kunjit të lexohet nga lëvizja gjatësore.",
+      "Që kontrolli të vlerësojë mbajtësen e kokës lidhëse.",
+      "Që unaza e tërheqjes të qëndrojë në qendër gjatë kontrollit."
+    ],
+    "correct_index": 1,
+    "explanation": "Udhëzimet kërkojnë kontrollin te koka, në drejtimin e lëvizjes. Lëvizja vetjake e grykës nuk mat këtë lojë gjatësore.",
+    "option_explanations": [
+      "Loja vertikale e kunjit kontrollohet në një pikë dhe në një drejtim tjetër.",
+      "Udhëzimet kërkojnë kontrollin te koka, në drejtimin e lëvizjes. Lëvizja vetjake e grykës nuk mat këtë lojë gjatësore.",
+      "Gjatë këtij kontrolli rimorkioja është e shkëputur."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-028",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Leitungen und mechanische Sicherung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Pas lidhjes ndizen dritat e pasme të pozicionit të rimorkios. Çfarë mund të thoni për pajisjen lidhëse mekanike?",
+    "options": [
+      "Gjendja e mbylljes duhet të kontrollohet ende veçmas.",
+      "Kjo konfirmon edhe lidhjen mekanike nëpërmjet kapjes së formave.",
+      "Lidhësja e mban ngarkesën sapo të punojnë edhe sinjalizuesit e drejtimit."
+    ],
+    "correct_index": 0,
+    "explanation": "Prova e dritave kontrollon një funksion elektrik. Nuk kontrollon kyçjen.",
+    "option_explanations": [
+      "Prova e dritave kontrollon një funksion elektrik. Nuk kontrollon kyçjen.",
+      "Qarku elektrik mund të jetë i mbyllur edhe kur lidhja mekanike nuk është në rregull.",
+      "Edhe një kontroll i plotë i ndriçimit nuk verifikon nëse lidhësja mekanike e mban ngarkesën."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-029",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Passende Wartungsvorschrift",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Dy shala lidhëse duken të ngjashme. Njëra ka pllaka rrëshqitëse që kërkojnë pak mirëmbajtje, tjetra ka një sipërfaqe rrëshqitëse tradicionale. Si i zgjidhni udhëzimet e lubrifikimit?",
+    "options": [
+      "Për të dyja përdor udhëzimet për sipërfaqen tradicionale.",
+      "Bazohem në tipin dhe variantin e shalës që është montuar në të vërtetë.",
+      "Për të dyja përdor vetëm planin e mirëmbajtjes së gjysmërimorkios."
+    ],
+    "correct_index": 1,
+    "explanation": "Sipërfaqja rrëshqitëse dhe mekanizmi i mbylljes mund të kenë kërkesa të ndryshme për lubrifikim.",
+    "option_explanations": [
+      "Udhëzimet për sipërfaqen tradicionale nuk mund të zbatohen pa dallim për pllakat rrëshqitëse.",
+      "Sipërfaqja rrëshqitëse dhe mekanizmi i mbylljes mund të kenë kërkesa të ndryshme për lubrifikim.",
+      "Për lubrifikimin vendos lloji i shalës së montuar në mjetin tërheqës."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-030",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Grenze der Verschleissdiagnose",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Në një lidhëse AK 270 të lidhur siç duhet, shenja e konsumimit ndodhet jashtë zonës pozitive. Cili hap i radhës është i arsyetuar teknikisht?",
+    "options": [
+      "Të kontrollohen nga një specialist sfera dhe koka lidhëse para përdorimit.",
+      "Të ndërrohet vetëm koka, sepse treguesi ndodhet aty.",
+      "Të ndërrohet vetëm sfera, sepse ajo vë në lëvizje kunjin e treguesit."
+    ],
+    "correct_index": 0,
+    "explanation": "Treguesi vlerëson lidhjen në tërësi. Për të përcaktuar burimin e konsumimit duhen kontrolluar pjesët përkatëse.",
+    "option_explanations": [
+      "Treguesi vlerëson lidhjen në tërësi. Për të përcaktuar burimin e konsumimit duhen kontrolluar pjesët përkatëse.",
+      "Vendndodhja e treguesit nuk provon se vetëm koka është konsumuar.",
+      "Në këtë rezultat mund të ndikojë edhe konsumimi i kokës lidhëse."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]

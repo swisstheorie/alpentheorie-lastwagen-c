@@ -1,0 +1,993 @@
+[
+  {
+    "id": "C-AK-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Gegenstück zur Kugel",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Il veicolo trattore è dotato di una sfera di agganciamento. Quale componente del rimorchio fra quelli raffigurati avvolge la sfera?",
+    "options": [
+      "Componente A",
+      "Componente C",
+      "Componente B"
+    ],
+    "correct_index": 2,
+    "explanation": "La calotta cava della testa del giunto si appoggia sulla sfera e si blocca sotto di essa.",
+    "option_explanations": [
+      "L’occhione di traino accoglie un perno di agganciamento.",
+      "Il perno di articolazione entra nel meccanismo di chiusura della ralla.",
+      "La calotta cava della testa del giunto si appoggia sulla sfera e si blocca sotto di essa."
+    ],
+    "image_id": "c-ak-pairs",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Gegenstück am Sattelanhänger",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Durante una formazione vedete i tre elementi di accoppiamento sul lato del rimorchio. Quale viene fissato sotto la contropiastra del semirimorchio ed è abbracciato dal dispositivo di chiusura della ralla?",
+    "options": [
+      "Componente A",
+      "Componente B",
+      "Componente C"
+    ],
+    "correct_index": 2,
+    "explanation": "Il perno di articolazione sporge verso il basso sotto la contropiastra del semirimorchio.",
+    "option_explanations": [
+      "L’occhione di traino si trova su un timone.",
+      "La testa del giunto a sfera richiede una sfera sul veicolo trattore.",
+      "Il perno di articolazione sporge verso il basso sotto la contropiastra del semirimorchio."
+    ],
+    "image_id": "c-ak-pairs",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Führung der Zugöse",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "A che cosa servono le superfici svasate verso l’esterno, a sinistra nella sezione longitudinale raffigurata?",
+    "options": [
+      "Mantengono il gancio chiuso, impedendone l’apertura.",
+      "Indicano l’usura del perno.",
+      "Guidano l’occhione di traino verso l’asse del perno."
+    ],
+    "correct_index": 2,
+    "explanation": "La bocca di invito agevola l’inserimento dell’occhione nella posizione corretta.",
+    "option_explanations": [
+      "È la funzione del dispositivo di sicurezza della chiusura.",
+      "Per valutare l’usura si controlla il perno.",
+      "La bocca di invito agevola l’inserimento dell’occhione nella posizione corretta."
+    ],
+    "image_id": "c-ak-maul",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kraftübertragung im Verschluss",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Quale componente deve attraversare l’apertura dell’occhione di traino quando il gancio a perno è chiuso?",
+    "options": [
+      "Il perno di agganciamento.",
+      "Il perno di controllo.",
+      "La leva di manovra."
+    ],
+    "correct_index": 0,
+    "explanation": "Il perno vincola meccanicamente l’occhione al gancio mediante accoppiamento di forma.",
+    "option_explanations": [
+      "Il perno vincola meccanicamente l’occhione al gancio mediante accoppiamento di forma.",
+      "Indica la posizione di chiusura e non trasmette la forza di trazione dell’occhione.",
+      "Aziona il meccanismo, ma non si trova nell’occhione."
+    ],
+    "image_id": "c-ak-maul",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kuppelhöhe",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Le tre linee indicano le possibili altezze del centro dell’occhione di traino davanti a un gancio RO 400. Quale linea corrisponde all’altezza di agganciamento?",
+    "options": [
+      "Linea II",
+      "Linea I",
+      "Linea III"
+    ],
+    "correct_index": 0,
+    "explanation": "Il centro dell’occhione deve trovarsi all’altezza del centro della bocca di invito.",
+    "option_explanations": [
+      "Il centro dell’occhione deve trovarsi all’altezza del centro della bocca di invito.",
+      "Il bordo superiore non è il centro dell’imbocco.",
+      "L’occhione incontrerebbe la bocca di invito troppo in basso."
+    ],
+    "image_id": "c-ak-height",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kompatibilität der Zugöse",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Per il gancio RO 400 a disposizione fa fede l’autorizzazione d’impiego del costruttore riportata nell’immagine. Quale occhione di traino è compatibile, per designazione e norma?",
+    "options": [
+      "Occhione A",
+      "Occhione B",
+      "Occhione C"
+    ],
+    "correct_index": 1,
+    "explanation": "40 mm e DIN 74054 corrispondono all’autorizzazione indicata.",
+    "option_explanations": [
+      "Il diametro non corrisponde a quello autorizzato.",
+      "40 mm e DIN 74054 corrispondono all’autorizzazione indicata.",
+      "La norma indicata per C non figura nell’autorizzazione."
+    ],
+    "image_id": "c-ak-fit",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Verschlussanzeige",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Al controllo visivo del gancio RO 400 vedete la posizione Y. Come la valutate?",
+    "options": [
+      "Il bloccaggio non è corretto. Bisogna controllare il collegamento prima di partire.",
+      "Il gancio è chiuso perché il perno è ben visibile.",
+      "L’occhione è usurato e va sostituito."
+    ],
+    "correct_index": 0,
+    "explanation": "Su questo modello, il perno di controllo sporgente indica un agganciamento non corretto.",
+    "option_explanations": [
+      "Su questo modello, il perno di controllo sporgente indica un agganciamento non corretto.",
+      "Qui la visibilità non è un segnale positivo. È determinante che il perno sporga.",
+      "La posizione mostra lo stato della chiusura, non il diametro dell’occhione."
+    ],
+    "image_id": "c-ak-pin",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Bolzenverschleiss",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Anwendung",
+    "question": "Leggete il verbale di controllo di un gancio RO 400. Quale perno è sotto la misura minima nella parte bombata?",
+    "options": [
+      "Perno Q",
+      "Perno R",
+      "Perno P"
+    ],
+    "correct_index": 2,
+    "explanation": "36,3 mm sono 0,2 mm in meno del minimo prescritto di 36,5 mm.",
+    "option_explanations": [
+      "36,6 mm sono al di sopra del limite.",
+      "37,1 mm sono al di sopra del limite.",
+      "36,3 mm sono 0,2 mm in meno del minimo prescritto di 36,5 mm."
+    ],
+    "image_id": "c-ak-meter",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Prüfrichtung einer Verschleissgrenze",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "L’officina riporta nella scheda di controllo le due misure. Quale non rispetta la propria prescrizione?",
+    "options": [
+      "Il diametro del perno.",
+      "Il diametro interno della boccola inferiore.",
+      "Entrambe le misure rispettano le prescrizioni."
+    ],
+    "correct_index": 1,
+    "explanation": "31,8 mm superano di 0,3 mm il massimo di 31,5 mm.",
+    "option_explanations": [
+      "36,9 mm sono al di sopra del minimo prescritto di 36,5 mm.",
+      "31,8 mm superano di 0,3 mm il massimo di 31,5 mm.",
+      "Per la boccola si applica un limite massimo. In quel punto un valore maggiore è sfavorevole."
+    ],
+    "image_id": "c-ak-bush",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Prüfstelle am Kupplungskopf",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "La scheda riporta due diversi punti di misura. Come valutate il gioco verticale misurato?",
+    "options": [
+      "Entro il limite in entrambi i punti.",
+      "Entro il limite alla testa del gancio, oltre il limite al perno di agganciamento.",
+      "Oltre il limite in entrambi i punti."
+    ],
+    "correct_index": 1,
+    "explanation": "2,6 mm sono meno di 3,0 mm. Al perno, 2,4 mm superano i 2,0 mm consentiti.",
+    "option_explanations": [
+      "Il limite di 3,0 mm vale solo per la testa del gancio nel punto di misura indicato.",
+      "2,6 mm sono meno di 3,0 mm. Al perno, 2,4 mm superano i 2,0 mm consentiti.",
+      "Il limite più basso per il perno non si applica alla testa."
+    ],
+    "image_id": "c-ak-play",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Pflege nach der Reinigung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Il gancio RO 400 è stato pulito secondo le istruzioni. Che cosa prescrive il costruttore per i due punti di contatto contrassegnati?",
+    "options": [
+      "Lubrificare solo il perno e lasciare asciutto l’anello di appoggio.",
+      "Lubrificare solo l’anello di appoggio e lasciare asciutto il perno.",
+      "Perno e anello di appoggio."
+    ],
+    "correct_index": 2,
+    "explanation": "Dopo la pulizia, le istruzioni prescrivono di lubrificare di nuovo entrambi i punti di contatto.",
+    "option_explanations": [
+      "Dopo la pulizia occorre ingrassare di nuovo anche l’anello di appoggio.",
+      "La prescrizione riguarda anche il perno.",
+      "Dopo la pulizia, le istruzioni prescrivono di lubrificare di nuovo entrambi i punti di contatto."
+    ],
+    "image_id": "c-ak-wash",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Auflage der Sattelkupplung",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Sono raffigurati due esiti schematici del controllo dopo l’agganciamento del semirimorchio, entrambi in posizione di marcia. Quale soddisfa il requisito di appoggio della ralla JSK 37?",
+    "options": [
+      "Esito A",
+      "Esito B",
+      "Entrambi gli esiti"
+    ],
+    "correct_index": 0,
+    "explanation": "La contropiastra del semirimorchio è in appoggio senza interstizi. Occorre inoltre controllare la chiusura.",
+    "option_explanations": [
+      "La contropiastra del semirimorchio è in appoggio senza interstizi. Occorre inoltre controllare la chiusura.",
+      "Tra le piastre è visibile un interstizio.",
+      "La sola chiusura del meccanismo non rende ammissibile un interstizio."
+    ],
+    "image_id": "c-ak-plate",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Zwei Funktionen der Sattelverbindung",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Nell’esito A, attraverso quale superficie di contatto si trasmette al veicolo trattore il carico verticale del semirimorchio?",
+    "options": [
+      "Fra l’impugnatura e il nottolino di sicurezza.",
+      "Fra la contropiastra del semirimorchio e la piastra della ralla.",
+      "Fra la faccia terminale del perno di articolazione e il suolo sotto la ralla."
+    ],
+    "correct_index": 1,
+    "explanation": "La contropiastra del semirimorchio poggia sulla ralla.",
+    "option_explanations": [
+      "Questi componenti azionano e mettono in sicurezza la chiusura.",
+      "La contropiastra del semirimorchio poggia sulla ralla.",
+      "Il perno di articolazione non è un sostegno verticale sul suolo."
+    ],
+    "image_id": "c-ak-plate",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Sicherungsfalle der JSK 37",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Il rapporto di controllo riporta due osservazioni per la stessa ralla JSK 37. Che cosa ne deducete?",
+    "options": [
+      "L’appoggio su tutta la superficie conferma automaticamente la posizione del nottolino.",
+      "Il controllo della chiusura non è superato, nonostante l’appoggio su tutta la superficie.",
+      "La posizione del nottolino riguarda solo il lucchetto opzionale."
+    ],
+    "correct_index": 1,
+    "explanation": "Su questa versione anche il nottolino di sicurezza deve essere abbassato.",
+    "option_explanations": [
+      "L’appoggio e il blocco del nottolino si controllano separatamente.",
+      "Su questa versione anche il nottolino di sicurezza deve essere abbassato.",
+      "Il nottolino fa parte della chiusura. Un lucchetto offre una protezione aggiuntiva contro l’apertura non autorizzata."
+    ],
+    "image_id": "c-ak-lock",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Statische Stützlast",
+    "type": "Anwendung",
+    "difficulty": "Grundlagen",
+    "question": "Sulla targhetta sono riportati i valori caratteristici raffigurati. Quale indica il carico statico d’appoggio ammissibile sul gancio?",
+    "options": [
+      "D = 17 kN",
+      "Entrambi indicano lo stesso carico.",
+      "S = 100 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "S indica il carico verticale statico ammissibile sul gancio.",
+    "option_explanations": [
+      "D è un valore caratteristico per la forza orizzontale, non un carico d’appoggio in chilogrammi.",
+      "D e S indicano sollecitazioni differenti.",
+      "S indica il carico verticale statico ammissibile sul gancio."
+    ],
+    "image_id": "c-ak-load",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-016",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Mehrere Stützlastgrenzen",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Per un rimorchio leggero ad asse centrale valgono i limiti autorizzati raffigurati. Secondo queste tre indicazioni, quale può essere il carico statico d’appoggio massimo?",
+    "options": [
+      "90 kg",
+      "100 kg",
+      "75 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "Vanno rispettati tutti e tre i limiti. Il più basso è di 75 kg.",
+    "option_explanations": [
+      "Si supererebbe il limite del veicolo trattore.",
+      "È il limite del solo dispositivo di agganciamento e supera gli altri due.",
+      "Vanno rispettati tutti e tre i limiti. Il più basso è di 75 kg."
+    ],
+    "image_id": "c-ak-limits",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-017",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Sicherheitsanzeige an der Kugelkupplung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Sul giunto AK 161 l’impugnatura è orizzontale. Nel rapporto di controllo manca un secondo segno che confermi l’agganciamento corretto. Quale?",
+    "options": [
+      "L’indicatore verde di sicurezza fatto sporgere dalla sfera.",
+      "La serratura a pressione inserita.",
+      "Il valore indicato del carico d’appoggio."
+    ],
+    "correct_index": 0,
+    "explanation": "L’indicatore conferma inoltre che la sfera è entrata nella testa del giunto.",
+    "option_explanations": [
+      "L’indicatore conferma inoltre che la sfera è entrata nella testa del giunto.",
+      "La serratura opzionale protegge contro gli accessi non autorizzati.",
+      "Il valore nominale non dice nulla sulla posizione attuale della sfera."
+    ],
+    "image_id": "c-ak-ball",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-018",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Verschleissanzeige und Sitzkontrolle",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "È stato accertato che la sfera è inserita correttamente nel giunto AK 161. Che cosa valutate con la marcatura di usura mostrata a parte nella figura?",
+    "options": [
+      "Il carico d’appoggio effettivo del rimorchio.",
+      "Lo stato di usura dell’accoppiamento tra la sfera e la testa del giunto.",
+      "Il bloccaggio del collo di cigno estraibile sul veicolo trattore."
+    ],
+    "correct_index": 1,
+    "explanation": "La marcatura valuta l’accoppiamento dei due componenti quando sono agganciati.",
+    "option_explanations": [
+      "La marcatura non è una bilancia.",
+      "La marcatura valuta l’accoppiamento dei due componenti quando sono agganciati.",
+      "La marcatura di usura si trova sulla testa del giunto del rimorchio."
+    ],
+    "image_id": "c-ak-ball",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-019",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Reibflächen der Stabilisierungskupplung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "La scheda di controllo raffigurata riguarda un giunto AL-KO AKS con ferodi. Come va preparata la sfera prima dell’uso?",
+    "options": [
+      "Applicare sulla sfera un sottile strato di grasso contro l’usura.",
+      "Sgrassare solo la metà superiore della sfera e lubrificare le superfici laterali.",
+      "Pulire la sfera secondo le indicazioni del costruttore e mantenerla priva di grasso."
+    ],
+    "correct_index": 2,
+    "explanation": "I ferodi necessitano di una superficie di contatto pulita e priva di grasso.",
+    "option_explanations": [
+      "Il grasso riduce l’attrito necessario alla stabilizzazione.",
+      "Anche le superfici di contatto laterali devono essere prive di grasso.",
+      "I ferodi necessitano di una superficie di contatto pulita e priva di grasso."
+    ],
+    "image_id": "c-ak-friction",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AKS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-020",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Wirkprinzip der Stabilisierung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Quale movimento viene smorzato dai ferodi premuti contro la sfera?",
+    "options": [
+      "La rotazione delle ruote del rimorchio durante la frenata.",
+      "La compressione delle sospensioni fra l’asse del veicolo trattore e il suo telaio.",
+      "I movimenti del rimorchio rispetto al veicolo trattore."
+    ],
+    "correct_index": 2,
+    "explanation": "Il movimento sulla sfera genera attrito e viene così smorzato.",
+    "option_explanations": [
+      "I ferodi del giunto non agiscono sulle ruote.",
+      "I ferodi agiscono sulla sfera, non tra l’asse e il telaio.",
+      "Il movimento sulla sfera genera attrito e viene così smorzato."
+    ],
+    "image_id": "c-ak-friction",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AKS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-021",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Bauteilklassen der Kugelverbindung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "L’estratto dell’inventario raggruppa i componenti secondo il regolamento UNECE R55. Quali due voci corrispondono in linea di principio alle due parti di un giunto a sfera da 50 mm?",
+    "options": [
+      "B50 e D50",
+      "A50 e B50",
+      "A50 e D50"
+    ],
+    "correct_index": 1,
+    "explanation": "La classe A comprende le sfere di agganciamento, la classe B le relative teste del giunto. Occorre comunque verificare l’autorizzazione per l’abbinamento specifico.",
+    "option_explanations": [
+      "La testa del giunto e l’occhione sono entrambi componenti sul lato del rimorchio.",
+      "La classe A comprende le sfere di agganciamento, la classe B le relative teste del giunto. Occorre comunque verificare l’autorizzazione per l’abbinamento specifico.",
+      "L’occhione appartiene a un gancio a perno e non avvolge la sfera come una calotta."
+    ],
+    "image_id": "c-ak-class",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-022",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Lastweg zum Fahrzeugrahmen",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Lo schema mostra come si trasmettono le forze in un gancio fissato nella parte posteriore del veicolo. Che cosa collega il componente M?",
+    "options": [
+      "Il gancio al telaio del veicolo.",
+      "L’occhione di traino al tubo del timone.",
+      "Il perno di articolazione alla contropiastra del semirimorchio."
+    ],
+    "correct_index": 0,
+    "explanation": "Il supporto del gancio trasmette le forze alla struttura portante del veicolo.",
+    "option_explanations": [
+      "Il supporto del gancio trasmette le forze alla struttura portante del veicolo.",
+      "Questo collegamento si trova sul lato del rimorchio.",
+      "Lo schema mostra un gancio posteriore, non un semirimorchio."
+    ],
+    "image_id": "c-ak-transfer",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-023",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kontrolle vor jeder Fahrt",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Nel registro di bordo della ralla JSK 37 figurano le due annotazioni raffigurate. Quale controllo resta da fare prima della partenza di oggi?",
+    "options": [
+      "Un nuovo controllo dello stato della chiusura.",
+      "Un nuovo collaudo del montaggio dell’intera ralla.",
+      "Una nuova lubrificazione in officina per il solo cambio di data."
+    ],
+    "correct_index": 0,
+    "explanation": "Il controllo occorre prima di ogni partenza, anche se quello del giorno prima è documentato.",
+    "option_explanations": [
+      "Il controllo occorre prima di ogni partenza, anche se quello del giorno prima è documentato.",
+      "Una nuova partenza non richiede di per sé un collaudo del montaggio.",
+      "La lubrificazione segue il piano di manutenzione e non sostituisce il controllo della chiusura."
+    ],
+    "image_id": "c-ak-log",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-024",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Bauart und vertikale Belastung",
+    "type": "Bildinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Per le sue caratteristiche costruttive, quale dei timoni raffigurati può trasmettere al gancio un carico statico d’appoggio dal rimorchio?",
+    "options": [
+      "Il timone B, rigido sul piano verticale.",
+      "Il timone A, che può oscillare liberamente sul piano verticale, allo stesso modo.",
+      "Entrambi, ma solo se l’occhione è bloccato contro la rotazione."
+    ],
+    "correct_index": 0,
+    "explanation": "Il timone è unito rigidamente al rimorchio sul piano verticale e può trasmettere un carico d’appoggio.",
+    "option_explanations": [
+      "Il timone è unito rigidamente al rimorchio sul piano verticale e può trasmettere un carico d’appoggio.",
+      "L’articolazione verticale non trasmette un carico statico d’appoggio dalla carrozzeria come fa il timone rigido.",
+      "Il sostegno verticale dipende dalla struttura del timone. Una protezione contro la rotazione non cambia il funzionamento dell’articolazione."
+    ],
+    "image_id": "c-ak-axis",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-025",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Automatischer Verschluss",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Perché occorre controllare lo stato della chiusura anche se inserendo l’occhione il gancio a perno si chiude automaticamente?",
+    "options": [
+      "Il dispositivo automatico serve soltanto all’apertura.",
+      "L’azionamento e il bloccaggio completo sono due operazioni distinte.",
+      "Solo il controllo manuale genera la forza di trazione necessaria."
+    ],
+    "correct_index": 1,
+    "explanation": "Lo scatto del meccanismo da solo non dimostra che il collegamento sia bloccato completamente.",
+    "option_explanations": [
+      "In questo sistema l’inserimento dell’occhione avvia la chiusura.",
+      "Lo scatto del meccanismo da solo non dimostra che il collegamento sia bloccato completamente.",
+      "Il controllo serve a valutare lo stato della chiusura e non genera forza di trazione."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-026",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Sicherheit am geöffneten Fangmaul",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Nella bocca di invito aperta, vicino al dispositivo di scatto, c’è un corpo estraneo. Perché non dovete infilarvi la mano?",
+    "options": [
+      "Il pericolo sorge solo se il motore fa muovere il veicolo.",
+      "Il pericolo esiste solo se l’indicatore elettrico a distanza è acceso.",
+      "Il meccanismo precaricato può far scattare il perno e intrappolare la mano."
+    ],
+    "correct_index": 2,
+    "explanation": "Il pericolo c’è anche a veicolo fermo. L’ostacolo va rimosso in sicurezza, secondo le istruzioni.",
+    "option_explanations": [
+      "L’energia meccanica accumulata basta a far scattare il meccanismo.",
+      "Il meccanismo di chiusura non richiede che l’indicatore a distanza sia attivo.",
+      "Il pericolo c’è anche a veicolo fermo. L’ostacolo va rimosso in sicurezza, secondo le istruzioni."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-027",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Beweglichkeit und Spiel unterscheiden",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Dovete verificare il gioco longitudinale nel supporto del gancio RO 400. Perché si muove la testa del gancio, a rimorchio sganciato, e non la bocca di invito?",
+    "options": [
+      "Per rilevare il gioco verticale del perno dallo spostamento longitudinale.",
+      "Per verificare il supporto della testa del gancio.",
+      "Per mantenere centrato l’occhione di traino durante il controllo."
+    ],
+    "correct_index": 1,
+    "explanation": "Le istruzioni prevedono di controllare la testa nella direzione di marcia. Il movimento proprio della bocca di invito non misura questo gioco longitudinale.",
+    "option_explanations": [
+      "Il gioco verticale del perno si controlla in un altro punto e in un’altra direzione.",
+      "Le istruzioni prevedono di controllare la testa nella direzione di marcia. Il movimento proprio della bocca di invito non misura questo gioco longitudinale.",
+      "Durante questo controllo il rimorchio è sganciato."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-028",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Leitungen und mechanische Sicherung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Dopo il collegamento si accendono le luci di posizione posteriori del rimorchio. Che cosa potete concludere sul collegamento meccanico?",
+    "options": [
+      "Lo stato della chiusura va comunque controllato a parte.",
+      "È confermato anche il collegamento meccanico ad accoppiamento di forma.",
+      "Il gancio può sopportare il carico appena funzionano anche gli indicatori di direzione."
+    ],
+    "correct_index": 0,
+    "explanation": "La prova delle luci verifica una funzione elettrica. Non verifica il bloccaggio.",
+    "option_explanations": [
+      "La prova delle luci verifica una funzione elettrica. Non verifica il bloccaggio.",
+      "Il circuito elettrico può essere chiuso anche se il collegamento meccanico non è corretto.",
+      "Neppure un controllo completo dell’illuminazione verifica la resistenza del collegamento meccanico al carico."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-029",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Passende Wartungsvorschrift",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Due ralle sono simili nell’aspetto. Una ha piastre di scorrimento a manutenzione ridotta, l’altra una superficie di scorrimento convenzionale. Come scegliete le prescrizioni di lubrificazione?",
+    "options": [
+      "Per entrambe seguo le istruzioni per la superficie di scorrimento convenzionale.",
+      "Mi baso sul tipo e sulla versione della ralla effettivamente installata.",
+      "Per entrambe seguo soltanto il piano di manutenzione del semirimorchio."
+    ],
+    "correct_index": 1,
+    "explanation": "La superficie di scorrimento e la chiusura possono avere esigenze di lubrificazione diverse.",
+    "option_explanations": [
+      "Le relative prescrizioni non si possono applicare indistintamente alle piastre di scorrimento.",
+      "La superficie di scorrimento e la chiusura possono avere esigenze di lubrificazione diverse.",
+      "Per la lubrificazione è determinante la costruzione della ralla sul veicolo trattore."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-030",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Grenze der Verschleissdiagnose",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Con un giunto AK 270 correttamente agganciato, la marcatura di usura è fuori dalla zona positiva. Quale passo successivo è giustificato sul piano tecnico?",
+    "options": [
+      "Far controllare da uno specialista la sfera e la testa del giunto prima dell’uso.",
+      "Sostituire solo la testa, perché vi si trova l’indicatore.",
+      "Sostituire solo la sfera, perché aziona il perno dell’indicatore."
+    ],
+    "correct_index": 0,
+    "explanation": "L’indicatore valuta il collegamento. Per individuare l’origine dell’usura occorre controllare i componenti coinvolti.",
+    "option_explanations": [
+      "L’indicatore valuta il collegamento. Per individuare l’origine dell’usura occorre controllare i componenti coinvolti.",
+      "La posizione dell’indicatore non dimostra che sia usurata soltanto la testa del giunto.",
+      "Anche l’usura della testa del giunto può contribuire al risultato."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]
