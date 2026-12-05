@@ -1,0 +1,83 @@
+{
+  "VZV-AN11-II-2.5": {
+    "title": "Verkehrszulassungsverordnung (SR 741.51)",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de",
+    "version": "2026-01-01",
+    "provision": "Anhang 11 II.2.5, Kategorie C",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.5",
+    "expert_review": "pending"
+  },
+  "GAM-ASA-1.5": {
+    "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=13",
+    "version": "2023-09-07",
+    "provision": "1.5, erlaubte Masse und Gewichte schwerer Motorwagen und Anhänger",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.5",
+    "expert_review": "pending"
+  },
+  "GAM-VTS-7": {
+    "title": "VTS (SR 741.41)",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1995/4425_4425_4425/de#art_7",
+    "version": "2026-10-01",
+    "provision": "Art. 7",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.5",
+    "expert_review": "pending"
+  },
+  "GAM-VTS-8": {
+    "title": "VTS (SR 741.41)",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1995/4425_4425_4425/de#art_8",
+    "version": "2026-10-01",
+    "provision": "Art. 8",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.5",
+    "expert_review": "pending"
+  },
+  "GAM-VRV-64": {
+    "title": "VRV (SR 741.11)",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_64",
+    "version": "2026-10-01",
+    "provision": "Art. 64",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.5",
+    "expert_review": "pending"
+  },
+  "GAM-VRV-65": {
+    "title": "VRV (SR 741.11)",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_65",
+    "version": "2026-10-01",
+    "provision": "Art. 65",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.5",
+    "expert_review": "pending"
+  },
+  "GAM-VRV-65A": {
+    "title": "VRV (SR 741.11)",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_65a",
+    "version": "2026-10-01",
+    "provision": "Art. 65a",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.5",
+    "expert_review": "pending"
+  },
+  "GAM-VRV-66": {
+    "title": "VRV (SR 741.11)",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_66",
+    "version": "2026-10-01",
+    "provision": "Art. 66",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.5",
+    "expert_review": "pending"
+  },
+  "GAM-VRV-67": {
+    "title": "VRV (SR 741.11)",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_67",
+    "version": "2026-10-01",
+    "provision": "Art. 67",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.5",
+    "expert_review": "pending"
+  }
+}
