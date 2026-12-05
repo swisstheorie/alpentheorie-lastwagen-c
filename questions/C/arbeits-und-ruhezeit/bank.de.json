@@ -56,7 +56,9 @@
     "image_id": "c-arz-002",
     "source_refs": [
       "ASA-6.2",
+      "ARV1-A2",
       "ARV1-A14",
+      "VDO-DTCO41-P33",
       "VDO-DTCO41-P34"
     ],
     "review_status": {
@@ -64,7 +66,7 @@
       "language_de": "internal_checked",
       "expert": "pending"
     },
-    "version": 1
+    "version": 2
   },
   {
     "id": "C-ARZ-003",
@@ -202,7 +204,7 @@
     "topic": "ARV 1 Geltungsbereich und Ausnahmen",
     "type": "Situation",
     "difficulty": "Anwendung",
-    "question": "Sie transportieren mit einem Diesel-Lastwagen Ihre eigenen Möbel für einen privaten Umzug in der Schweiz. Die Fahrt wird weder entlohnt noch erzielt jemand damit Einkommen. Sie hat keinen beruflichen oder gewerblichen Zusammenhang. Welche Aussage trifft bei den gezeigten Fahrzeugdaten zu?",
+    "question": "Sie transportieren mit einem Diesel-Lastwagen Ihre eigenen Möbel für einen privaten Umzug in der Schweiz. Für den Transport erhält niemand eine Vergütung, und niemand erzielt damit Einkommen. Sie hat keinen beruflichen oder gewerblichen Zusammenhang. Welche Aussage trifft bei den gezeigten Fahrzeugdaten zu?",
     "options": [
       "Die Ausnahme für nicht gewerbliche Sachentransporte greift.",
       "Die Ausnahme fällt wegen des eingetragenen Gesamtgewichts weg.",
@@ -226,7 +228,7 @@
       "language_de": "internal_checked",
       "expert": "pending"
     },
-    "version": 1
+    "version": 2
   },
   {
     "id": "C-ARZ-008",
@@ -267,14 +269,14 @@
     "topic": "ARV 1 Geltungsbereich und Ausnahmen",
     "type": "Berechnung",
     "difficulty": "Prüfungstraining",
-    "question": "Eine Schreinerin fährt einen Lastwagen mit 7,5 t Gesamtgewicht. Sie liefert handwerklich hergestellte Möbel des Betriebs im Umkreis von 80 km um den Unternehmensstandort aus. Sie fährt auf eigene Rechnung des Betriebs. Greift die Handwerkerausnahme bei der gezeigten Wochenbilanz?",
+    "question": "Eine Schreinerin fährt einen Lastwagen mit 7,5 t Gesamtgewicht. Sie liefert handwerklich hergestellte Möbel des Betriebs höchstens 80 km vom Unternehmensstandort entfernt aus. Der Transport erfolgt auf Rechnung ihres Betriebs. Greift die Handwerkerausnahme bei der gezeigten Wochenbilanz?",
     "options": [
       "Ja, weil das Gesamtgewicht und der Umkreis eingehalten sind.",
       "Nein, das Gesamtgewicht von 7,5 t schliesst die Ausnahme aus.",
       "Nein, das Fahren beansprucht mehr als die Hälfte der Arbeitszeit."
     ],
     "correct_index": 2,
-    "explanation": "Die Hälfte von 40 Stunden beträgt 20 Stunden. 21 Stunden Fahrzeit überschreiten diese Grenze. Die übrigen Angaben erfüllen die weiteren Bedingungen der Ausnahme.",
+    "explanation": "Die Hälfte von 40 Stunden beträgt 20 Stunden. 21 Stunden Lenkzeit überschreiten diese Grenze. Die übrigen Angaben erfüllen die weiteren Bedingungen der Ausnahme.",
     "option_explanations": [
       "Zusätzlich muss der Fahranteil im Wochendurchschnitt höchstens die Hälfte betragen.",
       "Die Gewichtsgrenze schliesst 7,5 t ein.",
@@ -290,7 +292,7 @@
       "language_de": "internal_checked",
       "expert": "pending"
     },
-    "version": 1
+    "version": 2
   },
   {
     "id": "C-ARZ-010",
@@ -349,14 +351,15 @@
     "source_refs": [
       "ASA-6.2",
       "ARV1-A14",
-      "VDO-DTCO41-P33"
+      "VDO-DTCO41-P33",
+      "VDO-DTCO41-P34"
     ],
     "review_status": {
       "editorial": "draft",
       "language_de": "internal_checked",
       "expert": "pending"
     },
-    "version": 1
+    "version": 2
   },
   {
     "id": "C-ARZ-012",
@@ -401,9 +404,9 @@
     "difficulty": "Grundlagen",
     "question": "Die Abbildung zeigt einen Auszug aus einem digitalen Fahrtschreiber. Welche Tätigkeit ist von 08:20 bis 09:05 Uhr aufgezeichnet?",
     "options": [
-      "Er zeigt einen aufgezeichneten Abschnitt der übrigen Arbeit.",
-      "Er zeigt einen aufgezeichneten Abschnitt der Lenkzeit.",
-      "Er zeigt einen aufgezeichneten Abschnitt der Bereitschaft."
+      "Übrige Arbeitszeit",
+      "Lenkzeit",
+      "Bereitschaftszeit"
     ],
     "correct_index": 1,
     "explanation": "Das Lenkradsymbol steht für Lenkzeit. Der dargestellte Abschnitt dauert von 08:20 bis 09:05 Uhr.",
@@ -416,14 +419,15 @@
     "source_refs": [
       "ASA-6.2",
       "ARV1-A14",
-      "VDO-DTCO41-P33"
+      "VDO-DTCO41-P33",
+      "VDO-DTCO41-P34"
     ],
     "review_status": {
       "editorial": "draft",
       "language_de": "internal_checked",
       "expert": "pending"
     },
-    "version": 1
+    "version": 2
   },
   {
     "id": "C-ARZ-014",
@@ -474,7 +478,7 @@
     "explanation": "Nach dem Grenzübertritt geben Sie Deutschland zu Beginn des nächstmöglichen Halts ein. Das ist hier der erste deutsche Rastplatz.",
     "option_explanations": [
       "Ausgelöst wird der Eintrag durch den tatsächlichen Grenzübertritt.",
-      "Der frühere Rastplatz ist bereits eine geeignete Haltemöglichkeit.",
+      "Der erste Rastplatz in Deutschland bietet bereits eine geeignete Haltemöglichkeit.",
       "Einzugeben ist das Einreiseland zu Beginn des nächstmöglichen Halts nach der Grenze."
     ],
     "image_id": "c-arz-015",
@@ -487,7 +491,7 @@
       "language_de": "internal_checked",
       "expert": "pending"
     },
-    "version": 1
+    "version": 2
   },
   {
     "id": "C-ARZ-016",
@@ -496,14 +500,14 @@
     "topic": "Fahrerkarte und digitale Aufzeichnungen",
     "type": "Dokumentanwendung",
     "difficulty": "Prüfungstraining",
-    "question": "Ihre Fahrerkarte ist beschädigt und wird vor Arbeitsbeginn vom funktionsfähigen Fahrtschreiber nicht gelesen. Sie fahren zulässigerweise im Ersatzverfahren weiter. Zu welchen der gezeigten Zeitpunkte benötigen Sie Ausdrucke?",
+    "question": "Ihre Fahrerkarte ist beschädigt und wird vor Arbeitsbeginn vom funktionsfähigen Fahrtschreiber nicht gelesen. Sie fahren zulässigerweise im Ersatzverfahren weiter. Zu welchen zwei Zeitpunkten im Bild benötigen Sie Ausdrucke?",
     "options": [
       "Um 06:30 und um 16:00 Uhr",
       "Um 06:30 und um 11:45 Uhr",
       "Um 11:45 und um 16:00 Uhr"
     ],
     "correct_index": 0,
-    "explanation": "Im Ersatzverfahren sind ein Ausdruck zu Arbeitsbeginn und ein Ausdruck am Arbeitsende erforderlich. Beide brauchen die vorgeschriebenen Angaben zur Person, Datum und Unterschrift.",
+    "explanation": "Ein Ausdruck ist zu Beginn und einer am Ende der beruflichen Tätigkeit nötig. Auf beide gehören Name, Vorname, Führerausweisnummer, Datum und Unterschrift. Auf dem Ausdruck am Ende sind auch die vom Gerät nicht erfassten Arbeits-, Bereitschafts-, Pausen- und Ruhezeiten zu vermerken.",
     "option_explanations": [
       "Zu Arbeitsbeginn werden die Fahrzeugangaben, am Arbeitsende die aufgezeichneten Daten ausgedruckt.",
       "Der Ausdruck zur Pause ersetzt den Ausdruck am Arbeitsende nicht.",
@@ -519,7 +523,7 @@
       "language_de": "internal_checked",
       "expert": "pending"
     },
-    "version": 1
+    "version": 2
   },
   {
     "id": "C-ARZ-017",
@@ -535,7 +539,7 @@
       "Sie tragen nach der Reparatur nur die Arbeitsdauer als Gesamtsumme nach."
     ],
     "correct_index": 1,
-    "explanation": "Bei Geräteausfall halten Sie die Zeitarten auf einem besonderen Blatt fest. Dazu kommen die vorgeschriebenen Angaben zur Person, zum Fahrzeug, zu Arbeitsbeginn und Arbeitsende sowie Datum und Unterschrift.",
+    "explanation": "Halten Sie die betroffenen Zeiten auf einem besonderen Blatt fest. Ergänzen Sie Name, Vorname, die Nummer der Fahrerkarte oder des Führerausweises, Kontrollschildnummer, die Orte des Beginns und des Endes der beruflichen Tätigkeit sowie Datum und Unterschrift.",
     "option_explanations": [
       "Die Distanz ersetzt die Angaben zu den verschiedenen Zeitarten nicht.",
       "Das Blatt ersetzt die fehlende Aufzeichnung und wird unter anderem datiert und unterschrieben.",
@@ -551,7 +555,7 @@
       "language_de": "internal_checked",
       "expert": "pending"
     },
-    "version": 1
+    "version": 2
   },
   {
     "id": "C-ARZ-018",
@@ -601,7 +605,7 @@
     "correct_index": 1,
     "explanation": "Für das Tagestotal rechnen Sie 248 488 − 248 380 = 108 km. Auf das Blatt gehört zusätzlich der neue Kilometerstand.",
     "option_explanations": [
-      "88 km sind weniger als die Differenz zwischen Anfangs- und Endstand.",
+      "88 sind die letzten beiden Ziffern des Endstands. Für die gefahrene Strecke brauchen Sie die Differenz beider Stände.",
       "Der Endstand 248 488 km abzüglich des Anfangsstands 248 380 km ergibt 108 km.",
       "118 km setzen einen um 10 km tieferen Anfangsstand voraus."
     ],
@@ -615,7 +619,7 @@
       "language_de": "internal_checked",
       "expert": "pending"
     },
-    "version": 1
+    "version": 2
   },
   {
     "id": "C-ARZ-020",
@@ -656,7 +660,7 @@
     "topic": "Analoger Fahrtschreiber und Einlageblatt",
     "type": "Dokumentanwendung",
     "difficulty": "Anwendung",
-    "question": "Für Ihren analogen Fahrtschreiber sind Einlageblätter mit dem Profil 125 km/h zugelassen. Sie brauchen ein leeres Ersatzblatt. Welches gezeigte Blatt dürfen Sie verwenden?",
+    "question": "Für Ihren analogen Fahrtschreiber sind Einlageblätter mit der Kennzeichnung «125 km/h» zugelassen. Sie brauchen ein leeres Ersatzblatt. Welches gezeigte Blatt dürfen Sie verwenden?",
     "options": [
       "Blatt B",
       "Blatt C",
@@ -665,7 +669,7 @@
     "correct_index": 2,
     "explanation": "Es muss ein für den betreffenden Fahrtschreiber zugelassenes, sauberes und unbeschädigtes Blatt sein.",
     "option_explanations": [
-      "Das Blatt entspricht nicht dem für dieses Gerät zugelassenen Profil.",
+      "Das Blatt ist mit «140 km/h» statt mit «125 km/h» gekennzeichnet.",
       "Beschädigte Einlageblätter dürfen nicht verwendet werden.",
       "Das Blatt ist für dieses Gerät zugelassen und unbeschädigt."
     ],
@@ -679,7 +683,7 @@
       "language_de": "internal_checked",
       "expert": "pending"
     },
-    "version": 1
+    "version": 2
   },
   {
     "id": "C-ARZ-022",
@@ -736,6 +740,7 @@
     "image_id": "c-arz-023",
     "source_refs": [
       "ASA-6.2",
+      "ARV1-A14B",
       "ARV1-A14C"
     ],
     "review_status": {
@@ -743,7 +748,7 @@
       "language_de": "internal_checked",
       "expert": "pending"
     },
-    "version": 1
+    "version": 2
   },
   {
     "id": "C-ARZ-024",
