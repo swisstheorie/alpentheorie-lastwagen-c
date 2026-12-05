@@ -1,0 +1,65 @@
+{
+  "UV23-VZV": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de",
+    "provision": "VZV, Art. 21 und Anhang 11 II.2.3",
+    "version": "konsolidierte Fassung",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "UV23-ASA": {
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=65",
+    "provision": "asa, Kapitel 7.2, S. 65 und 67, VZV/CZV",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "UV23-V23": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_23",
+    "provision": "VRV, Art. 23",
+    "version": "konsolidierte Fassung",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "UV23-V54": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_54",
+    "provision": "VRV, Art. 54",
+    "version": "konsolidierte Fassung",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "UV23-V55": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_55",
+    "provision": "VRV, Art. 55",
+    "version": "konsolidierte Fassung",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "UV23-V56": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_56",
+    "provision": "VRV, Art. 56",
+    "version": "konsolidierte Fassung",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "UV23-SVG": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1959/679_705_685/de#art_51",
+    "provision": "SVG, Art. 51",
+    "version": "konsolidierte Fassung",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "UV23-BR": {
+    "url": "https://www.astra.admin.ch/de/verhaltensregeln",
+    "provision": "ASTRA, Verhalten bei Brand im Tunnel",
+    "version": "Webfassung",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "UV23-TUN": {
+    "url": "https://www.astra.admin.ch/dam/astra/de/dokumente/abteilung_strasseninfrastrukturallgemein/broschuere_sicherheitimtunnel.pdf.download.pdf/broschuere_sicherheitimtunnel.pdf",
+    "provision": "ASTRA, Sicherheit im Tunnel, Unfall im Tunnel",
+    "version": "Broschüre",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  }
+}
