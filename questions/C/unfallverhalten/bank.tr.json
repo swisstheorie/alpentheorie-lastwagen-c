@@ -1,0 +1,789 @@
+[
+  {
+    "id": "C-UV-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Warnung während der Fahrt",
+    "type": "Szenario",
+    "difficulty": "Grundlagen",
+    "question": "Virajın arkasında şeridinizdeki kasaları görüyorsunuz. Bir kamyonet sizi yakından takip ediyor. Yavaşlarken onu nasıl uyarırsınız?",
+    "options": [
+      "Sağ sinyali yakarım.",
+      "Dörtlü ikaz lambalarını yakarım.",
+      "Kısa süre uzun farları yakarım."
+    ],
+    "correct_index": 1,
+    "explanation": "Arkadan gelenleri beklenmedik engel konusunda uyarırsınız.",
+    "option_explanations": [
+      "Bu, yön değiştirme işareti verir ve tehlikenin yanlış anlaşılmasına yol açar.",
+      "Arkadan gelenleri beklenmedik engel konusunda uyarırsınız.",
+      "Farlar öne dönüktür; arkadaki sürücüyü güvenilir biçimde uyarmaz."
+    ],
+    "image_id": "c-uv-kiste",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V23"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Gefahr auf der Gegenfahrbahn",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Yük kamyonunuzdan düştü. İki kasa, taşıt yolundan hemen kaldırılamayacak kadar ağır. İlk güvenlik önlemlerini aldıktan sonra gecikmeden kime haber verirsiniz?",
+    "options": [
+      "Polise.",
+      "Yükün alıcısına.",
+      "Taşıma sigortacısına."
+    ],
+    "correct_index": 0,
+    "explanation": "Trafik için oluşan tehlike hemen giderilemiyor.",
+    "option_explanations": [
+      "Trafik için oluşan tehlike hemen giderilemiyor.",
+      "Alıcı olay yerindeki trafik tehlikesini yönetemez.",
+      "Hasar bildirimi, trafik tehlikesinin hemen bildirilmesinin yerine geçmez."
+    ],
+    "image_id": "c-uv-kiste",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V54"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Aufgabe des Mitfahrers",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Yük düştükten sonra duruyorsunuz. Yaralanmayan yolcunuz güvenli yol kenarından viraj öncesinde yaklaşanları uyarabilir. Önceliği ne olmalıdır?",
+    "options": [
+      "Hasarlı kasa sayısını kaydetmek.",
+      "Üstyapıdaki görünür hasarı fotoğraflamak.",
+      "Yaklaşan trafiği oradan uyarmak."
+    ],
+    "correct_index": 2,
+    "explanation": "Yolcular da trafik tehlikesinde yapabilecekleri makul güvenlik önlemlerini hemen almalıdır.",
+    "option_explanations": [
+      "Hasar tespiti, güvenlik sağlanıncaya kadar bekleyebilir.",
+      "Fotoğraf çekmek, yükle çarpışmayı önlemez.",
+      "Yolcular da trafik tehlikesinde yapabilecekleri makul güvenlik önlemlerini hemen almalıdır."
+    ],
+    "image_id": "c-uv-kiste",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V54"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Abstand des Pannensignals",
+    "type": "Szenario",
+    "difficulty": "Grundlagen",
+    "question": "Kaza yapan kamyon emniyet şeridinde duruyor. Taşıt yolunda trafik hızlı akıyor. Aracın arkasına konacak reflektör için asgari mesafe nedir?",
+    "options": [
+      "50 m",
+      "150 m",
+      "100 m"
+    ],
+    "correct_index": 2,
+    "explanation": "Trafik hızlı akıyorsa asgari mesafe 100 m’dir.",
+    "option_explanations": [
+      "Genel asgari mesafe 50 m’dir. Hızlı trafikte daha büyük mesafe uygulanır.",
+      "Daha büyük bir mesafe yararlı olabilir. Burada en az 100 m zorunludur.",
+      "Trafik hızlı akıyorsa asgari mesafe 100 m’dir."
+    ],
+    "image_id": "c-uv-autobahn",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V23"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Position quer zur Fahrbahn",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Reflektörü kamyonun arkasına, gerekli mesafeye yerleştiriyorsunuz. Görseldeki yol kesitinde reflektör nereye konmalıdır?",
+    "options": [
+      "Normal şeritle emniyet şeridi arasındaki çizginin üzerine.",
+      "Emniyet şeridinin sağ kenarına.",
+      "İki sürüş yönü arasındaki orta refüje."
+    ],
+    "correct_index": 1,
+    "explanation": "Emniyet şeridinde reflektör bu noktaya konmalıdır.",
+    "option_explanations": [
+      "Çizgi emniyet şeridinin sol kenarındadır.",
+      "Emniyet şeridinde reflektör bu noktaya konmalıdır.",
+      "Orta refüj, taşıt yolunun diğer tarafındadır."
+    ],
+    "image_id": "c-uv-autobahn",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V23"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Notruf auf getrennter Fahrbahn",
+    "type": "Szenario",
+    "difficulty": "Prüfungstraining",
+    "question": "Acil çağrı merkezi otoyol numarasını ve kilometreyi zaten biliyor. Krokideki hangi ek bilgi, uygun giriş yolunun seçilmesine yardımcı olur?",
+    "options": [
+      "Kaza, Bern yönündeki taşıt yolundadır.",
+      "Kaza, Bern ile Zürih arasındadır.",
+      "Her iki taşıt yolunda da trafik akmaktadır."
+    ],
+    "correct_index": 0,
+    "explanation": "Sürüş yönü, fiziksel olarak ayrılmış iki taşıt yolunu birbirinden ayırır.",
+    "option_explanations": [
+      "Sürüş yönü, fiziksel olarak ayrılmış iki taşıt yolunu birbirinden ayırır.",
+      "Bu bilgi, yardımın hangi yöndeki taşıt yoluna gerektiğini belirtmez.",
+      "Trafiğin akış durumu kazanın olduğu taşıt yolunu belirtmez."
+    ],
+    "image_id": "c-uv-autobahn",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Gewässerschutz nach einer Kollision",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Çarpma sonrasında kamyonunuzdan dizel sızıyor. Sızıntı dereye doğru ilerliyor. Polise ne zaman haber vermelisiniz?",
+    "options": [
+      "Suyun üzerinde bir yağ tabakası görülür görülmez.",
+      "Hemen, çünkü dizel suya karışabilir.",
+      "Sızan miktar belli olur olmaz."
+    ],
+    "correct_index": 1,
+    "explanation": "Kirlenme ihtimalinin bulunması bile derhâl bildirim yükümlülüğü doğurur.",
+    "option_explanations": [
+      "Sıvı suya ulaştıysa bildirim geç yapılmış olur.",
+      "Kirlenme ihtimalinin bulunması bile derhâl bildirim yükümlülüğü doğurur.",
+      "Bildirim için sızıntı miktarını belirlemek gerekmez."
+    ],
+    "image_id": "c-uv-bach",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V54"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Beobachtungen im Notruf",
+    "type": "Szenario",
+    "difficulty": "Prüfungstraining",
+    "question": "Acil çağrı merkezi başka tehlike olup olmadığını soruyor. Hangi ifade gözle görülebilen durumu doğru yansıtır?",
+    "options": [
+      "Derenin görünen kısmının tamamı kirlenmiş.",
+      "Dizelin tamamı avluda kalıyor.",
+      "Dizel dereye doğru akıyor. Suya ulaşıp ulaşmadığı belli değil."
+    ],
+    "correct_index": 2,
+    "explanation": "Böylece gözlemlediğiniz durumu bildirir, henüz belirlenemeyen noktayı açık bırakırsınız.",
+    "option_explanations": [
+      "Kroki, suyun kirlendiğine dair kanıt göstermiyor.",
+      "Görünen iz, avlunun ötesine uzanıyor.",
+      "Böylece gözlemlediğiniz durumu bildirir, henüz belirlenemeyen noktayı açık bırakırsınız."
+    ],
+    "image_id": "c-uv-bach",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Meldung bei behindertem Bahnbetrieb",
+    "type": "Szenario",
+    "difficulty": "Prüfungstraining",
+    "question": "Çarpışma sonrasında yük platformu demiryolu hattına taşıyor. Polise haber verildi. Engel nedeniyle başka hangi kuruma hemen haber verilmelidir?",
+    "options": [
+      "Demiryolu işletmesine.",
+      "Kanton yolunun bakımından sorumlu birime.",
+      "Kamyonun bakımından sorumlu servise."
+    ],
+    "correct_index": 0,
+    "explanation": "Demiryolu trafiğini etkileyen bir engel derhâl demiryolu işletmesine bildirilmelidir.",
+    "option_explanations": [
+      "Demiryolu trafiğini etkileyen bir engel derhâl demiryolu işletmesine bildirilmelidir.",
+      "Yol bakım birimi demiryolu trafiğini güvenli hâle getiremez.",
+      "Servis onarımı düzenler, demiryolu trafiğinin güvenliğini sağlayamaz."
+    ],
+    "image_id": "c-uv-gleis",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V54"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Sicherer Standort zum Alarmieren",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Kaza yerine yürüyerek geliyorsunuz. İşaretlenen üç noktada da cep telefonu çekiyor. Taşıt yoluna veya demiryolu hattına girmeden nereden acil çağrı yapabilirsiniz?",
+    "options": [
+      "2 numaralı noktadan.",
+      "1 numaralı noktadan.",
+      "3 numaralı noktadan."
+    ],
+    "correct_index": 0,
+    "explanation": "2 numaralı nokta, taşıt yolu ve demiryolu hattının dışında, avludadır.",
+    "option_explanations": [
+      "2 numaralı nokta, taşıt yolu ve demiryolu hattının dışında, avludadır.",
+      "1 numaralı nokta demiryolu hattının üzerindedir.",
+      "3 numaralı nokta trafiğe açık yolun üzerindedir."
+    ],
+    "image_id": "c-uv-gleis",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Hilfe durch Unbeteiligte",
+    "type": "Szenario",
+    "difficulty": "Grundlagen",
+    "question": "Kazaya karışmamış bir kamyon sürücüsü olarak olay yerine varıyorsunuz. Yaralı bisikletçiyle ilgilenen biri var, ancak kimse acil çağrı yapmamış. Güvenli bir noktadan sizden beklenebilecek davranış nedir?",
+    "options": [
+      "Acil çağrıyı kazaya karışan sürücüye bırakıp yoluma devam etmek.",
+      "Tıbbi eğitim almış birinin gelmesini beklemek.",
+      "Kurtarma ekiplerine haber verip kaza yerini bildirmek."
+    ],
+    "correct_index": 2,
+    "explanation": "Kazaya karışmamış kişiler de makul ölçüde yardım sağlamalıdır. Henüz yapılmamış acil çağrıyı yapmak somut bir yardımdır.",
+    "option_explanations": [
+      "Kazaya karışan sürücü yaralıyla ilgileniyor. Acil çağrı hâlâ yapılmamış olur.",
+      "Acil çağrı yapmak için tıbbi eğitim gerekmez.",
+      "Kazaya karışmamış kişiler de makul ölçüde yardım sağlamalıdır. Henüz yapılmamış acil çağrıyı yapmak somut bir yardımdır."
+    ],
+    "image_id": "c-uv-velo",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-SVG"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Verdacht auf innere Verletzungen",
+    "type": "Szenario",
+    "difficulty": "Prüfungstraining",
+    "question": "Bisikletçi çarpışmadan sonra şiddetli karın ağrısından yakınıyor. Dışarıdan görünen bir yara yok. Tıbbi acil çağrının yanı sıra polise haber verme konusunda ne yapılmalıdır?",
+    "options": [
+      "Hastanedeki muayene beklenmelidir.",
+      "Polise hemen haber verilmelidir.",
+      "Yalnızca bisikletçi açıkça isterse bildirim yapılmalıdır."
+    ],
+    "correct_index": 1,
+    "explanation": "İç yaralanma ihtimali varsa polise hemen haber verilmelidir.",
+    "option_explanations": [
+      "İç yaralanmadan şüphelenmek bildirim için yeterlidir.",
+      "İç yaralanma ihtimali varsa polise hemen haber verilmelidir.",
+      "İç yaralanma şüphesinde bildirim, bisikletçinin isteğine bağlı değildir."
+    ],
+    "image_id": "c-uv-velo",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Veränderung der Unfallstelle",
+    "type": "Szenario",
+    "difficulty": "Prüfungstraining",
+    "question": "Polis yolda. Bisiklet, yaralıya ulaşmak için kullanılabilecek tek güvenli yolu kapatıyor. Hangi koşulda bisikletin yerini değiştirebilirsiniz?",
+    "options": [
+      "Kazaya karışan sürücünün kimlik bilgilerini paylaşmasını kolaylaştırmak istediğinizde.",
+      "Kazaya karışan iki kişi olayın nasıl gerçekleştiği konusunda anlaşır anlaşmaz.",
+      "Yaralıyı korumak için gerekliyse."
+    ],
+    "correct_index": 2,
+    "explanation": "Yaralının korunması bisikletin yerini değiştirmeyi haklı kılar. Mümkünse önce ilk konumu işaretlenmelidir.",
+    "option_explanations": [
+      "Daha rahat görüşmek bisikletin yerini değiştirmeyi haklı kılmaz.",
+      "Tarafların anlaşması tek başına polis gelmeden önce yer değişikliğine izin vermez.",
+      "Yaralının korunması bisikletin yerini değiştirmeyi haklı kılar. Mümkünse önce ilk konumu işaretlenmelidir."
+    ],
+    "image_id": "c-uv-velo",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V56"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Standortbezogener Tunnelnotruf",
+    "type": "Szenario",
+    "difficulty": "Grundlagen",
+    "question": "Tünelde bir kaza oldu. Krokide gösterilen SOS nişine güvenle ulaşabiliyorsunuz. Kazayı acil çağrı merkezine bildirmenin en uygun yolu hangisidir?",
+    "options": [
+      "Nişteki SOS telefonunu kullanmak.",
+      "Tünel ağzına vardıktan sonra cep telefonuyla aramak.",
+      "Eller serbest sisteminden şirketin sevk birimini aramak."
+    ],
+    "correct_index": 0,
+    "explanation": "Acil çağrı merkezi tünel telefonunun yerini bilir.",
+    "option_explanations": [
+      "Acil çağrı merkezi tünel telefonunun yerini bilir.",
+      "Tünel ağzına kadar gitmek bildirimi gereksiz yere geciktirir.",
+      "Şirket üzerinden yapılan bildirimde ek bir aracı vardır."
+    ],
+    "image_id": "c-uv-tunnel",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-TUN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Anhalten hinter einer Unfallstelle",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Önünüzdeki kaza yapmış araç, tünelde sağ şeridi kapatıyor. Kaza yerinin gerisinde kalmanız gerekiyorsa kamyonu nerede durdurursunuz?",
+    "options": [
+      "Kaza yapmış aracın hemen arkasında, taşıt yolunun ortasında.",
+      "Güvenli bir mesafe bırakarak mümkün olduğunca sağda.",
+      "Kaza yapmış aracın yanında, sol şeritte."
+    ],
+    "correct_index": 1,
+    "explanation": "Böylece kaza yerine mesafe bırakır ve müdahale için alan açarsınız.",
+    "option_explanations": [
+      "Mesafe bırakmamak, kaza yerine erişimi zorlaştırır.",
+      "Böylece kaza yerine mesafe bırakır ve müdahale için alan açarsınız.",
+      "Kamyon, geçiş için açık kalan bölümü kapatır."
+    ],
+    "image_id": "c-uv-tunnel",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-TUN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-016",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Flucht mit einem Mitfahrer",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Kamyonunuzun önünde bir araç yanıyor. Siz ve yolcunuz araçtan çıkabiliyorsunuz. Motoru durdurduktan sonra hangi yolu izlersiniz?",
+    "options": [
+      "Yangından uzaklaşan işaretli kaçış yolunu.",
+      "Duman bulutunun önündeki araca kadar trafik şeridini.",
+      "Orada yardım beklemek için kenar şeridinden SOS nişine giden yolu."
+    ],
+    "correct_index": 0,
+    "explanation": "Kaçış işaretleri, korunaklı bir çıkışa yönlendirir.",
+    "option_explanations": [
+      "Kaçış işaretleri, korunaklı bir çıkışa yönlendirir.",
+      "Bu yol sizi yangına yaklaştırır.",
+      "SOS nişi bir acil bildirim noktasıdır, korunaklı bir sığınak değildir."
+    ],
+    "image_id": "c-uv-brand",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-BR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-017",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Zugang zum abgestellten Fahrzeug",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Yangın nedeniyle kamyonunuz tünelin kenarında duruyor. Kamyonunuzda anahtarlı bir kontak var. Kaçış yoluna gitmeden önce anahtarla ne yaparsınız?",
+    "options": [
+      "Motoru durdurup anahtarı acil bildirim noktasına götürürüm.",
+      "Motoru durdurup anahtarı kontakta bırakırım.",
+      "Motoru durdurup anahtarı yük bölümüne koyarım."
+    ],
+    "correct_index": 1,
+    "explanation": "Böylece müdahale ekipleri gerekirse aracı hareket ettirebilir.",
+    "option_explanations": [
+      "Bu durumda anahtar araçta olmaz.",
+      "Böylece müdahale ekipleri gerekirse aracı hareket ettirebilir.",
+      "Ekiplerin yük bölümündeki anahtarı bulması zor olur."
+    ],
+    "image_id": "c-uv-brand",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-BR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-018",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Abstand zur Brandstelle",
+    "type": "Szenario",
+    "difficulty": "Prüfungstraining",
+    "question": "Yanan araç önünüzde. Sağda durabileceğiniz yer var. Yolcunuzla araçtan ayrılmadan önce nerede durursunuz?",
+    "options": [
+      "Taşıt yolunun kenarında, yanan araca olabildiğince yakın.",
+      "Dumanın başladığı yerin hemen önünde, iki şeridi de enlemesine kapatarak.",
+      "Taşıt yolunun kenarında, yangına olabildiğince uzak."
+    ],
+    "correct_index": 2,
+    "explanation": "Mesafe, ısı ve dumanın yarattığı doğrudan tehlikeyi azaltır.",
+    "option_explanations": [
+      "Araçtan inerken yangına gereksiz yere yakın olursunuz.",
+      "Bu konum yangına yakındır ve ekiplerin geçişini kapatır.",
+      "Mesafe, ısı ve dumanın yarattığı doğrudan tehlikeyi azaltır."
+    ],
+    "image_id": "c-uv-brand",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-BR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-019",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Sachschaden bei Abwesenheit",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Geri giderken park hâlindeki otomobile zarar veriyorsunuz. Yaralanan yok. Zarar gören kişiye hemen ulaşamıyorsunuz. Ne yaparsınız?",
+    "options": [
+      "Adımı ve adresimi yazıp sileceğin altına bırakır ve ayrılırım.",
+      "Derhâl polise haber veririm.",
+      "Hasarı sigortaya bildirip geri aramalarını beklerim."
+    ],
+    "correct_index": 1,
+    "explanation": "Zarar gören kişiye hemen haber verilemiyorsa polise bildirim yapılmalıdır.",
+    "option_explanations": [
+      "Not bırakmak zorunlu bildirimin yerine geçmez.",
+      "Zarar gören kişiye hemen haber verilemiyorsa polise bildirim yapılmalıdır.",
+      "Sigorta, polise derhâl bildirme yükümlülüğünüzü üstlenmez."
+    ],
+    "image_id": "c-uv-park",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-SVG"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-020",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Personalien bei reinem Sachschaden",
+    "type": "Szenario",
+    "difficulty": "Grundlagen",
+    "question": "Zarar gören otomobilin sahibi olay yerinde. Yalnızca maddi hasar var. Hasara neden olan kişi olarak kendisine hemen yapacağınız bildirimde hangi bilgileri vermelisiniz?",
+    "options": [
+      "Adımı ve adresimi.",
+      "Plaka numaramı ve servisin adresini.",
+      "Sigorta numaramı ve sevk biriminin telefon numarasını."
+    ],
+    "correct_index": 0,
+    "explanation": "Hasara neden olan kişi, zarar gören kişiye bu bilgileri vermek zorundadır.",
+    "option_explanations": [
+      "Hasara neden olan kişi, zarar gören kişiye bu bilgileri vermek zorundadır.",
+      "Bu durumda zorunlu kişisel bilgiler verilmemiş olur.",
+      "Bu bilgiler işlemlerde yararlı olabilir, ancak yasal yükümlülüğü karşılamaz."
+    ],
+    "image_id": "c-uv-park",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-SVG"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-021",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Polizeibeizug auf Verlangen",
+    "type": "Szenario",
+    "difficulty": "Prüfungstraining",
+    "question": "Yalnızca maddi hasar var. Zarar gören araç sahibi polisin çağrılmasını istiyor. Kimlik bilgilerinizi zaten verdiniz. Nasıl davranırsınız?",
+    "options": [
+      "Sigorta bilgilerini paylaştıktan sonra yoluma devam ederim.",
+      "Yalnızca araç sahibi telefon görüşmesini bitirene kadar beklerim.",
+      "Polis ayrılmama izin verene kadar olayın tespitine yardımcı olurum."
+    ],
+    "correct_index": 2,
+    "explanation": "Başlangıçta bildirim zorunlu olmasa bile bu yükümlülük geçerlidir.",
+    "option_explanations": [
+      "Bilgi paylaşımı burada iş birliği yükümlülüğünü sona erdirmez.",
+      "Belirleyici olan, polisin ayrılmanıza izin vermesidir.",
+      "Başlangıçta bildirim zorunlu olmasa bile bu yükümlülük geçerlidir."
+    ],
+    "image_id": "c-uv-park",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V56"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-022",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Rettungszufahrt bezeichnen",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Bir kamyon, işletme sahasında kaza yaptı. Acil çağrı merkezindeki telefonda yalnızca posta adresi görünüyor. Ambulansa hangi giriş yolunu bildirirsiniz?",
+    "options": [
+      "Uferstrasse üzerindeki doğu kapısını.",
+      "Dere üzerindeki yaya köprüsünü.",
+      "Werkstrasse üzerindeki batı kapısını."
+    ],
+    "correct_index": 2,
+    "explanation": "Bu açık kapı, kamu yolundan doğrudan kaza yerine ulaştırır.",
+    "option_explanations": [
+      "Bu kapı kilitlidir.",
+      "Ambulans yaya yolundan geçemez.",
+      "Bu açık kapı, kamu yolundan doğrudan kaza yerine ulaştırır."
+    ],
+    "image_id": "c-uv-zufahrt",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-023",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Zahl der betroffenen Personen",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Acil çağrı merkezi yaralıları soruyor. Durum krokisi şu ana kadar tespit ettiklerinizi gösteriyor. Ne bildirirsiniz?",
+    "options": [
+      "İki kişi yaralı.",
+      "Bir kişi yaralı. İkinci kişinin durumu henüz belli değil.",
+      "Bir kişi yaralı, ikincisi yaralanmamış."
+    ],
+    "correct_index": 1,
+    "explanation": "Bu ifade, doğrulanmış gözlemleri henüz kesinleşmemiş durumdan ayırır.",
+    "option_explanations": [
+      "İkinci kişinin yaralandığı henüz tespit edilmemiştir.",
+      "Bu ifade, doğrulanmış gözlemleri henüz kesinleşmemiş durumdan ayırır.",
+      "İkinci kişinin yaralanmadığı henüz doğrulanmamıştır."
+    ],
+    "image_id": "c-uv-zufahrt",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-024",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Kleine Schürfung und Personalien",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Aynı yerdeki başka bir çarpışmada bisikletçinin yalnızca hafif bir sıyrığı var. Başka yaralanma veya tehlike yok. Kimse polisin çağrılmasını istemiyor. Kazaya neden olan kişi olarak ne yapmalısınız?",
+    "options": [
+      "Bisikletçiye adımı ve adresimi vermeliyim.",
+      "Yalnızca kamyonun plakasını bildirmeliyim.",
+      "Kimlik bilgilerimi ancak doktor faturası gelirse vermeliyim."
+    ],
+    "correct_index": 0,
+    "explanation": "Bu koşullarda hafif bir sıyrık için polise bildirim gerekmez. Bilgi verme yükümlülüğü devam eder.",
+    "option_explanations": [
+      "Bu koşullarda hafif bir sıyrık için polise bildirim gerekmez. Bilgi verme yükümlülüğü devam eder.",
+      "Plaka, hasara neden olan kişinin adı ve adresinin yerini tutmaz.",
+      "Bu yükümlülük olayın kayda alınması sırasında zaten geçerlidir."
+    ],
+    "image_id": "c-uv-velo",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]

@@ -1,0 +1,789 @@
+[
+  {
+    "id": "C-UV-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Warnung während der Fahrt",
+    "type": "Szenario",
+    "difficulty": "Grundlagen",
+    "question": "Dopo la curva vedete delle casse sulla vostra corsia. Un furgone vi segue da vicino. Come avvertite il suo conducente mentre rallentate?",
+    "options": [
+      "Aziono l’indicatore di direzione destro.",
+      "Accendo le luci lampeggianti d’emergenza.",
+      "Passo brevemente alle luci abbaglianti."
+    ],
+    "correct_index": 1,
+    "explanation": "Avvertite chi vi segue dell’ostacolo imprevisto.",
+    "option_explanations": [
+      "L’indicatore segnala un cambio di direzione e può far fraintendere il pericolo.",
+      "Avvertite chi vi segue dell’ostacolo imprevisto.",
+      "Gli abbaglianti sono rivolti in avanti e non avvertono in modo affidabile chi vi segue."
+    ],
+    "image_id": "c-uv-kiste",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V23"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Gefahr auf der Gegenfahrbahn",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Il carico è caduto dal vostro autocarro. Due casse sono troppo pesanti per toglierle subito dalla carreggiata. Chi avvertite senza indugio dopo aver adottato le prime misure di sicurezza?",
+    "options": [
+      "La polizia.",
+      "Il destinatario del carico.",
+      "L’assicurazione del trasporto."
+    ],
+    "correct_index": 0,
+    "explanation": "Il pericolo per la circolazione non può essere eliminato subito.",
+    "option_explanations": [
+      "Il pericolo per la circolazione non può essere eliminato subito.",
+      "Il destinatario non può gestire sul posto il pericolo che permane per la circolazione.",
+      "La notifica del danno non sostituisce la segnalazione immediata del pericolo per la circolazione."
+    ],
+    "image_id": "c-uv-kiste",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V54"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Aufgabe des Mitfahrers",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Vi fermate dopo aver perso il carico. Il passeggero, rimasto illeso, può avvertire prima della curva chi sopraggiunge, da una posizione sicura al margine della strada. Quale compito ha la precedenza?",
+    "options": [
+      "Contare le casse danneggiate.",
+      "Fotografare i danni visibili alla carrozzeria dell’autocarro.",
+      "Avvertire da lì chi sopraggiunge."
+    ],
+    "correct_index": 2,
+    "explanation": "Anche i passeggeri devono adottare subito le misure di sicurezza ragionevolmente esigibili di fronte a un pericolo per la circolazione.",
+    "option_explanations": [
+      "L’inventario può attendere finché il luogo non è stato messo in sicurezza.",
+      "Le fotografie non impediscono una collisione con il carico.",
+      "Anche i passeggeri devono adottare subito le misure di sicurezza ragionevolmente esigibili di fronte a un pericolo per la circolazione."
+    ],
+    "image_id": "c-uv-kiste",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V54"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Abstand des Pannensignals",
+    "type": "Szenario",
+    "difficulty": "Grundlagen",
+    "question": "L’autocarro incidentato si trova sulla corsia d’emergenza. Sulla carreggiata il traffico è veloce. A quale distanza minima dietro il veicolo va collocato il segnale di veicolo fermo?",
+    "options": [
+      "50 m",
+      "150 m",
+      "100 m"
+    ],
+    "correct_index": 2,
+    "explanation": "Con traffico veloce la distanza minima è di 100 m.",
+    "option_explanations": [
+      "50 m è il minimo generale. Con traffico veloce si applica una distanza maggiore.",
+      "Una distanza maggiore può essere opportuna. Qui sono prescritti almeno 100 m.",
+      "Con traffico veloce la distanza minima è di 100 m."
+    ],
+    "image_id": "c-uv-autobahn",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V23"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Position quer zur Fahrbahn",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Collocate il segnale di veicolo fermo alla distanza prescritta dietro l’autocarro. Dove va posto nella sezione stradale raffigurata?",
+    "options": [
+      "Sulla linea tra la corsia di marcia e quella d’emergenza.",
+      "Sul margine destro della corsia d’emergenza.",
+      "Sullo spartitraffico tra i due sensi di marcia."
+    ],
+    "correct_index": 1,
+    "explanation": "Sulla corsia d’emergenza, il segnale va collocato in quel punto.",
+    "option_explanations": [
+      "La linea si trova al margine sinistro della corsia d’emergenza.",
+      "Sulla corsia d’emergenza, il segnale va collocato in quel punto.",
+      "Lo spartitraffico si trova dall’altro lato della carreggiata."
+    ],
+    "image_id": "c-uv-autobahn",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V23"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Notruf auf getrennter Fahrbahn",
+    "type": "Szenario",
+    "difficulty": "Prüfungstraining",
+    "question": "La centrale operativa conosce già il numero dell’autostrada e il chilometro. Quale ulteriore informazione ricavabile dallo schema aiuta a scegliere l’accesso?",
+    "options": [
+      "L’incidente si trova sulla carreggiata in direzione di Berna.",
+      "L’incidente si trova tra Berna e Zurigo.",
+      "Su entrambe le carreggiate vi sono veicoli in movimento."
+    ],
+    "correct_index": 0,
+    "explanation": "Il senso di marcia permette di distinguere le due carreggiate fisicamente separate.",
+    "option_explanations": [
+      "Il senso di marcia permette di distinguere le due carreggiate fisicamente separate.",
+      "L’indicazione non dice su quale carreggiata occorra intervenire.",
+      "Lo stato del traffico non identifica la carreggiata interessata."
+    ],
+    "image_id": "c-uv-autobahn",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Gewässerschutz nach einer Kollision",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Dopo un urto, dall’autocarro fuoriesce gasolio. La scia si avvicina al ruscello. Quando dovete avvertire la polizia?",
+    "options": [
+      "Non appena si vede una pellicola oleosa sull’acqua.",
+      "Subito, perché il gasolio potrebbe raggiungere il corso d’acqua.",
+      "Non appena è nota la quantità fuoriuscita."
+    ],
+    "correct_index": 1,
+    "explanation": "Anche la sola possibilità di inquinamento fa scattare l’obbligo di segnalazione immediata.",
+    "option_explanations": [
+      "Se il liquido avesse già raggiunto l’acqua, la segnalazione arriverebbe troppo tardi.",
+      "Anche la sola possibilità di inquinamento fa scattare l’obbligo di segnalazione immediata.",
+      "Non occorre determinare la quantità per effettuare la segnalazione."
+    ],
+    "image_id": "c-uv-bach",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V54"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Beobachtungen im Notruf",
+    "type": "Szenario",
+    "difficulty": "Prüfungstraining",
+    "question": "La centrale operativa chiede se vi siano altri pericoli. Quale comunicazione rispecchia quanto è stato osservato?",
+    "options": [
+      "Il ruscello è già inquinato in tutto il tratto visibile.",
+      "Il gasolio resta interamente sul piazzale.",
+      "Il gasolio scorre verso il ruscello. Non è chiaro se abbia raggiunto l’acqua."
+    ],
+    "correct_index": 2,
+    "explanation": "Così riferite la direzione osservata e chiarite che l’arrivo del gasolio in acqua non è ancora accertato.",
+    "option_explanations": [
+      "Lo schema non dimostra che l’acqua sia contaminata.",
+      "La scia visibile si estende oltre il piazzale.",
+      "Così riferite la direzione osservata e chiarite che l’arrivo del gasolio in acqua non è ancora accertato."
+    ],
+    "image_id": "c-uv-bach",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Meldung bei behindertem Bahnbetrieb",
+    "type": "Szenario",
+    "difficulty": "Prüfungstraining",
+    "question": "Dopo la collisione, il piano di carico sporge sul binario. La polizia è già stata allertata. Quale ente va avvertito subito per la presenza dell’ostacolo?",
+    "options": [
+      "L’amministrazione ferroviaria.",
+      "Il servizio di manutenzione della strada cantonale.",
+      "L’officina responsabile dell’autocarro."
+    ],
+    "correct_index": 0,
+    "explanation": "Un ostacolo all’esercizio ferroviario richiede di avvertire subito l’amministrazione ferroviaria.",
+    "option_explanations": [
+      "Un ostacolo all’esercizio ferroviario richiede di avvertire subito l’amministrazione ferroviaria.",
+      "Il servizio di manutenzione stradale non può mettere in sicurezza l’esercizio ferroviario.",
+      "L’officina organizza le riparazioni, non la messa in sicurezza della circolazione ferroviaria."
+    ],
+    "image_id": "c-uv-gleis",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V54"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Sicherer Standort zum Alarmieren",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Raggiungete a piedi il luogo dell’incidente. In tutti e tre i punti segnati c’è copertura mobile. Da dove potete dare l’allarme senza entrare sulla carreggiata o sul binario?",
+    "options": [
+      "Dal punto 2.",
+      "Dal punto 1.",
+      "Dal punto 3."
+    ],
+    "correct_index": 0,
+    "explanation": "Il punto 2 si trova sul piazzale, fuori dalla carreggiata e dal binario.",
+    "option_explanations": [
+      "Il punto 2 si trova sul piazzale, fuori dalla carreggiata e dal binario.",
+      "Il punto 1 si trova nella zona del binario.",
+      "Il punto 3 si trova sulla strada aperta al traffico."
+    ],
+    "image_id": "c-uv-gleis",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Hilfe durch Unbeteiligte",
+    "type": "Szenario",
+    "difficulty": "Grundlagen",
+    "question": "Arrivate sul posto alla guida di un autocarro e non siete coinvolti nell’incidente. Il ciclista ferito è già assistito, ma nessuno ha dato l’allarme. Cosa potete ragionevolmente fare da una posizione sicura?",
+    "options": [
+      "Lasciare la chiamata d’emergenza al conducente coinvolto e proseguire.",
+      "Attendere l’arrivo di una persona con formazione sanitaria.",
+      "Allertare i servizi di soccorso e indicare il luogo dell’incidente."
+    ],
+    "correct_index": 2,
+    "explanation": "Anche chi non è coinvolto deve prestare aiuto nei limiti di quanto si può ragionevolmente esigere. Effettuare la chiamata d’emergenza ancora mancante è un aiuto concreto.",
+    "option_explanations": [
+      "Il conducente coinvolto è già impegnato nell’assistenza. Resta da dare l’allarme.",
+      "Per dare l’allarme non serve una formazione sanitaria.",
+      "Anche chi non è coinvolto deve prestare aiuto nei limiti di quanto si può ragionevolmente esigere. Effettuare la chiamata d’emergenza ancora mancante è un aiuto concreto."
+    ],
+    "image_id": "c-uv-velo",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-SVG"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Verdacht auf innere Verletzungen",
+    "type": "Szenario",
+    "difficulty": "Prüfungstraining",
+    "question": "Dopo l’urto il ciclista lamenta forti dolori addominali. Non vedete ferite esterne. Oltre a chiamare il soccorso sanitario, che cosa dovete fare per quanto riguarda la polizia?",
+    "options": [
+      "Attendere l’esame in ospedale.",
+      "Avvertire subito la polizia.",
+      "Avvertire la polizia solo se il ciclista lo chiede espressamente."
+    ],
+    "correct_index": 1,
+    "explanation": "Se si sospettano lesioni interne, occorre avvertire subito la polizia.",
+    "option_explanations": [
+      "La possibilità di lesioni interne basta a far scattare l’obbligo di segnalazione.",
+      "Se si sospettano lesioni interne, occorre avvertire subito la polizia.",
+      "In caso di sospette lesioni interne, la segnalazione non dipende dalla volontà del ciclista."
+    ],
+    "image_id": "c-uv-velo",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Veränderung der Unfallstelle",
+    "type": "Szenario",
+    "difficulty": "Prüfungstraining",
+    "question": "La polizia sta arrivando. La bicicletta ostacola l’unico accesso sicuro al ferito. A quale condizione potete spostarla?",
+    "options": [
+      "Quando volete facilitare al conducente lo scambio dei dati personali.",
+      "Quando entrambe le persone coinvolte concordano sulla dinamica.",
+      "Se è necessario per proteggere il ferito."
+    ],
+    "correct_index": 2,
+    "explanation": "La protezione del ferito giustifica lo spostamento. Se possibile, prima va contrassegnata la posizione originaria.",
+    "option_explanations": [
+      "La possibilità di parlare più comodamente non giustifica lo spostamento.",
+      "Il solo accordo non autorizza lo spostamento prima dell’arrivo della polizia.",
+      "La protezione del ferito giustifica lo spostamento. Se possibile, prima va contrassegnata la posizione originaria."
+    ],
+    "image_id": "c-uv-velo",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V56"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Standortbezogener Tunnelnotruf",
+    "type": "Szenario",
+    "difficulty": "Grundlagen",
+    "question": "Dopo un incidente in galleria potete raggiungere in sicurezza la nicchia SOS indicata. Qual è il modo più adatto per segnalare l’incidente alla centrale operativa?",
+    "options": [
+      "Usare il telefono SOS della nicchia.",
+      "Usare il cellulare solo dopo aver raggiunto l’imbocco della galleria.",
+      "Chiamare l’ufficio di coordinamento aziendale con il vivavoce."
+    ],
+    "correct_index": 0,
+    "explanation": "La centrale operativa sa dove si trova il telefono della galleria.",
+    "option_explanations": [
+      "La centrale operativa sa dove si trova il telefono della galleria.",
+      "Recarsi all’imbocco della galleria ritarda inutilmente la segnalazione.",
+      "Passando per l’azienda si aggiunge un intermediario."
+    ],
+    "image_id": "c-uv-tunnel",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-TUN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Anhalten hinter einer Unfallstelle",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Davanti a voi un veicolo incidentato blocca la corsia destra della galleria. Dove fermate l’autocarro se dovete restare dietro al luogo dell’incidente?",
+    "options": [
+      "Subito dietro al veicolo incidentato, al centro della carreggiata.",
+      "Il più a destra possibile, a distanza di sicurezza.",
+      "Accanto al veicolo incidentato, sulla corsia sinistra."
+    ],
+    "correct_index": 1,
+    "explanation": "Così mantenete la distanza dal luogo dell’incidente e lasciate spazio ai soccorsi.",
+    "option_explanations": [
+      "La mancanza di distanza ostacola l’accesso al luogo dell’incidente.",
+      "Così mantenete la distanza dal luogo dell’incidente e lasciate spazio ai soccorsi.",
+      "L’autocarro bloccherebbe il passaggio ancora disponibile."
+    ],
+    "image_id": "c-uv-tunnel",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-TUN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-016",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Flucht mit einem Mitfahrer",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Davanti al vostro autocarro un veicolo è in fiamme. Voi e il passeggero potete scendere. Quale percorso imboccate dopo aver spento il motore?",
+    "options": [
+      "La via di fuga segnalata, allontanandovi dall’incendio.",
+      "La corsia di marcia fino al veicolo che precede la nube di fumo.",
+      "La corsia laterale fino alla nicchia SOS, dove attendete aiuto."
+    ],
+    "correct_index": 0,
+    "explanation": "La segnaletica della via di fuga conduce a un’uscita protetta.",
+    "option_explanations": [
+      "La segnaletica della via di fuga conduce a un’uscita protetta.",
+      "Questo percorso vi porta più vicino all’incendio.",
+      "Una nicchia SOS è un punto di allarme, non uno spazio protetto per l’evacuazione."
+    ],
+    "image_id": "c-uv-brand",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-BR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-017",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Zugang zum abgestellten Fahrzeug",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "A causa dell’incendio il vostro autocarro è fermo al margine della carreggiata in galleria. Ha un blocchetto di accensione tradizionale. Che cosa fate della chiave prima di mettervi in salvo?",
+    "options": [
+      "Spengo il motore e porto la chiave al punto di allarme.",
+      "Spengo il motore e lascio la chiave nel blocchetto di accensione.",
+      "Spengo il motore e ripongo la chiave nel vano di carico."
+    ],
+    "correct_index": 1,
+    "explanation": "Così i soccorritori possono spostare il veicolo se necessario.",
+    "option_explanations": [
+      "La chiave non sarebbe più a disposizione sul veicolo.",
+      "Così i soccorritori possono spostare il veicolo se necessario.",
+      "Nel vano di carico è difficile per i soccorritori ritrovarla."
+    ],
+    "image_id": "c-uv-brand",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-BR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-018",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Abstand zur Brandstelle",
+    "type": "Szenario",
+    "difficulty": "Prüfungstraining",
+    "question": "Il veicolo in fiamme è davanti a voi. A destra c’è spazio per fermarsi. Dove vi fermate prima di mettervi in salvo con il passeggero?",
+    "options": [
+      "Al margine della carreggiata il più vicino possibile al veicolo in fiamme.",
+      "Di traverso sulle due corsie, appena prima del fumo.",
+      "Al margine della carreggiata, il più lontano possibile dall’incendio."
+    ],
+    "correct_index": 2,
+    "explanation": "La distanza riduce il pericolo immediato dovuto al calore e al fumo.",
+    "option_explanations": [
+      "Scendendo, vi trovereste inutilmente vicino all’incendio.",
+      "Il punto è vicino all’incendio e ostacola il passaggio dei soccorritori.",
+      "La distanza riduce il pericolo immediato dovuto al calore e al fumo."
+    ],
+    "image_id": "c-uv-brand",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-BR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-019",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Sachschaden bei Abwesenheit",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Facendo retromarcia danneggiate un’automobile parcheggiata. Nessuno è ferito. Non riuscite a contattare subito la persona danneggiata. Che cosa fate?",
+    "options": [
+      "Lascio un foglietto con nome e indirizzo sotto il tergicristallo e riparto.",
+      "Avverto senza indugio la polizia.",
+      "Segnalo il danno all’assicurazione e aspetto che mi richiami."
+    ],
+    "correct_index": 1,
+    "explanation": "Se non è possibile avvertire subito la persona danneggiata, occorre avvertire la polizia.",
+    "option_explanations": [
+      "Un foglietto non sostituisce la segnalazione prescritta.",
+      "Se non è possibile avvertire subito la persona danneggiata, occorre avvertire la polizia.",
+      "L’assicurazione non provvede ad avvertire subito la polizia al vostro posto."
+    ],
+    "image_id": "c-uv-park",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-SVG"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-020",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Personalien bei reinem Sachschaden",
+    "type": "Szenario",
+    "difficulty": "Grundlagen",
+    "question": "La proprietaria dell’automobile danneggiata è presente. Vi sono soltanto danni materiali. Quali dati dovete comunicarle immediatamente come responsabili del danno?",
+    "options": [
+      "Il mio nome e il mio indirizzo.",
+      "La mia targa e l’indirizzo dell’officina.",
+      "Il mio numero di polizza e il numero di telefono dell’ufficio di coordinamento."
+    ],
+    "correct_index": 0,
+    "explanation": "Questi sono i dati che chi ha causato il danno deve comunicare alla persona danneggiata.",
+    "option_explanations": [
+      "Questi sono i dati che chi ha causato il danno deve comunicare alla persona danneggiata.",
+      "Mancano i dati personali prescritti.",
+      "Possono essere utili per gestire il sinistro, ma non bastano per adempiere all’obbligo di legge."
+    ],
+    "image_id": "c-uv-park",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-SVG"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-021",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Polizeibeizug auf Verlangen",
+    "type": "Szenario",
+    "difficulty": "Prüfungstraining",
+    "question": "Ci sono soltanto danni materiali. La proprietaria danneggiata chiede l’intervento della polizia. Avete già comunicato i vostri dati personali. Come vi comportate?",
+    "options": [
+      "Riparto dopo lo scambio dei dati assicurativi.",
+      "Aspetto solo che la proprietaria abbia finito la telefonata.",
+      "Collaboro all’accertamento dei fatti finché la polizia non mi autorizza ad andare via."
+    ],
+    "correct_index": 2,
+    "explanation": "L’obbligo vale anche se inizialmente non era obbligatorio avvertire la polizia.",
+    "option_explanations": [
+      "Lo scambio dei dati non pone fine all’obbligo di collaborare.",
+      "È determinante il permesso della polizia di lasciare il luogo.",
+      "L’obbligo vale anche se inizialmente non era obbligatorio avvertire la polizia."
+    ],
+    "image_id": "c-uv-park",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V56"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-022",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Rettungszufahrt bezeichnen",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Un autocarro è rimasto coinvolto in un incidente nel piazzale di servizio. Il telefono della centrale mostra solo l’indirizzo postale. Quale accesso indicate all’ambulanza?",
+    "options": [
+      "Il cancello est in Uferstrasse.",
+      "Il ponte pedonale sul ruscello.",
+      "Il cancello ovest in Werkstrasse."
+    ],
+    "correct_index": 2,
+    "explanation": "Questo cancello aperto conduce direttamente dalla rete stradale pubblica al luogo dell’incidente.",
+    "option_explanations": [
+      "Questo cancello è chiuso.",
+      "Il percorso pedonale non è percorribile da un’ambulanza.",
+      "Questo cancello aperto conduce direttamente dalla rete stradale pubblica al luogo dell’incidente."
+    ],
+    "image_id": "c-uv-zufahrt",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-023",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Zahl der betroffenen Personen",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "La centrale chiede se ci sono feriti. La mappa della situazione mostra ciò che avete potuto accertare finora. Che cosa riferite?",
+    "options": [
+      "Ci sono due feriti.",
+      "Una persona è ferita. Le condizioni della seconda persona non sono ancora chiare.",
+      "Una persona è ferita, la seconda è illesa."
+    ],
+    "correct_index": 1,
+    "explanation": "La comunicazione distingue le osservazioni confermate da quanto resta da accertare.",
+    "option_explanations": [
+      "Per la seconda persona non è ancora stata accertata una lesione.",
+      "La comunicazione distingue le osservazioni confermate da quanto resta da accertare.",
+      "Per la seconda persona manca la conferma."
+    ],
+    "image_id": "c-uv-zufahrt",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-UV-024",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Kleine Schürfung und Personalien",
+    "type": "Szenario",
+    "difficulty": "Anwendung",
+    "question": "Dopo un’altra collisione nello stesso luogo, il ciclista ha soltanto una lieve escoriazione. Non vi sono altri feriti o pericoli. Nessuno chiede l’intervento della polizia. Che cosa dovete fare come responsabili dell’incidente?",
+    "options": [
+      "Comunicare al ciclista il mio nome e il mio indirizzo.",
+      "Comunicare soltanto la targa dell’autocarro.",
+      "Comunicare i dati personali solo se arriva una fattura medica."
+    ],
+    "correct_index": 0,
+    "explanation": "Con una lieve escoriazione, in queste circostanze non occorre avvertire la polizia. Resta l’obbligo di comunicare i dati.",
+    "option_explanations": [
+      "Con una lieve escoriazione, in queste circostanze non occorre avvertire la polizia. Resta l’obbligo di comunicare i dati.",
+      "La targa non sostituisce il nome e l’indirizzo di chi ha causato il danno.",
+      "L’obbligo sorge già quando si rileva l’incidente."
+    ],
+    "image_id": "c-uv-velo",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]
