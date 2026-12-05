@@ -1,0 +1,993 @@
+[
+  {
+    "id": "C-AK-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Gegenstück zur Kugel",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Das Zugfahrzeug hat eine Kupplungskugel. Welches der skizzierten Teile am Anhänger umschliesst diese Kugel?",
+    "options": [
+      "Teil A",
+      "Teil C",
+      "Teil B"
+    ],
+    "correct_index": 2,
+    "explanation": "Die hohle Kugelpfanne des Kupplungskopfs sitzt auf der Kugel und wird darunter verriegelt.",
+    "option_explanations": [
+      "Die Zugöse nimmt einen Kupplungsbolzen auf.",
+      "Der Königszapfen greift in den Verschluss einer Sattelkupplung.",
+      "Die hohle Kugelpfanne des Kupplungskopfs sitzt auf der Kugel und wird darunter verriegelt."
+    ],
+    "image_id": "c-ak-pairs",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Gegenstück am Sattelanhänger",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Bei einer Schulung sehen Sie die drei Gegenstücke von der Anhängerseite. Welches wird unter der Aufliegerplatte befestigt und vom Sattelverschluss umfasst?",
+    "options": [
+      "Teil A",
+      "Teil B",
+      "Teil C"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Königszapfen ragt an der Unterseite der Aufliegerplatte nach unten.",
+    "option_explanations": [
+      "Die Zugöse sitzt an einer Deichsel.",
+      "Der Kugelkupplungskopf benötigt eine Kugel am Zugfahrzeug.",
+      "Der Königszapfen ragt an der Unterseite der Aufliegerplatte nach unten."
+    ],
+    "image_id": "c-ak-pairs",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Führung der Zugöse",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Welchen Zweck erfüllen die nach aussen geöffneten Flächen links im gezeigten Längsschnitt?",
+    "options": [
+      "Sie halten die geschlossene Kupplung gegen Öffnen gesichert.",
+      "Sie zeigen den Verschleiss des Bolzens an.",
+      "Sie führen die Zugöse zur Bolzenachse."
+    ],
+    "correct_index": 2,
+    "explanation": "Das Fangmaul erleichtert das Einführen der Öse in die richtige Lage.",
+    "option_explanations": [
+      "Das ist die Aufgabe der Verschlusssicherung.",
+      "Für die Verschleissbeurteilung wird der Bolzen geprüft.",
+      "Das Fangmaul erleichtert das Einführen der Öse in die richtige Lage."
+    ],
+    "image_id": "c-ak-maul",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kraftübertragung im Verschluss",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Welches Teil muss bei der geschlossenen Bolzenkupplung durch die Öffnung der Zugöse reichen?",
+    "options": [
+      "Der Kupplungsbolzen.",
+      "Der Kontrollstift.",
+      "Der Handhebel."
+    ],
+    "correct_index": 0,
+    "explanation": "Er verbindet die Öse formschlüssig mit der Kupplung.",
+    "option_explanations": [
+      "Er verbindet die Öse formschlüssig mit der Kupplung.",
+      "Er zeigt die Verschlussstellung an und überträgt keine Zugkraft von der Öse.",
+      "Er betätigt den Mechanismus, sitzt aber nicht in der Zugöse."
+    ],
+    "image_id": "c-ak-maul",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kuppelhöhe",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Die drei Linien zeigen mögliche Höhen der Zugösenmitte vor einer RO 400. Welche Linie entspricht der Kuppelhöhe?",
+    "options": [
+      "Linie II",
+      "Linie I",
+      "Linie III"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Ösenmitte soll auf Höhe der Fangmaulmitte liegen.",
+    "option_explanations": [
+      "Die Ösenmitte soll auf Höhe der Fangmaulmitte liegen.",
+      "Die obere Kante ist nicht die Einlaufmitte.",
+      "Die Öse würde zu tief auf das Fangmaul treffen."
+    ],
+    "image_id": "c-ak-height",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kompatibilität der Zugöse",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Für die bereitgestellte RO 400 ist die gezeigte Herstellerfreigabe massgebend. Welche Zugöse passt nach Bezeichnung und Norm?",
+    "options": [
+      "Öse A",
+      "Öse B",
+      "Öse C"
+    ],
+    "correct_index": 1,
+    "explanation": "40 mm und DIN 74054 entsprechen der angegebenen Freigabe.",
+    "option_explanations": [
+      "Der Durchmesser weicht von der Freigabe ab.",
+      "40 mm und DIN 74054 entsprechen der angegebenen Freigabe.",
+      "Die für C angegebene Norm ist in dieser Freigabe nicht aufgeführt."
+    ],
+    "image_id": "c-ak-fit",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Verschlussanzeige",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Bei der Sichtkontrolle der RO 400 sehen Sie Stellung Y. Wie beurteilen Sie diesen Befund?",
+    "options": [
+      "Die Verriegelung ist nicht ordnungsgemäss. Die Verbindung muss vor der Fahrt geprüft werden.",
+      "Die Kupplung ist geschlossen, weil der Stift gut sichtbar ist.",
+      "Die Zugöse ist abgenutzt und muss ersetzt werden."
+    ],
+    "correct_index": 0,
+    "explanation": "Der hervorstehende Kontrollstift zeigt bei diesem Modell eine fehlerhafte Kupplung an.",
+    "option_explanations": [
+      "Der hervorstehende Kontrollstift zeigt bei diesem Modell eine fehlerhafte Kupplung an.",
+      "Sichtbarkeit ist hier kein positives Signal. Entscheidend ist der Überstand.",
+      "Die Stellung zeigt den Verschlusszustand, nicht den Durchmesser der Öse."
+    ],
+    "image_id": "c-ak-pin",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Bolzenverschleiss",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Anwendung",
+    "question": "Sie lesen das Prüfprotokoll einer RO 400. Welcher Bolzen unterschreitet das Mindestmass am balligen Teil?",
+    "options": [
+      "Bolzen Q",
+      "Bolzen R",
+      "Bolzen P"
+    ],
+    "correct_index": 2,
+    "explanation": "36,3 mm sind 0,2 mm weniger als die Mindestvorgabe von 36,5 mm.",
+    "option_explanations": [
+      "36,6 mm liegen oberhalb der Grenze.",
+      "37,1 mm liegen oberhalb der Grenze.",
+      "36,3 mm sind 0,2 mm weniger als die Mindestvorgabe von 36,5 mm."
+    ],
+    "image_id": "c-ak-meter",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Prüfrichtung einer Verschleissgrenze",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Die Werkstatt meldet die beiden Masse im Prüfblatt. Welcher Befund liegt ausserhalb seiner Vorgabe?",
+    "options": [
+      "Der Durchmesser des Bolzens.",
+      "Der Innendurchmesser der unteren Buchse.",
+      "Beide Masse liegen innerhalb der Vorgaben."
+    ],
+    "correct_index": 1,
+    "explanation": "31,8 mm überschreiten das Höchstmass von 31,5 mm um 0,3 mm.",
+    "option_explanations": [
+      "36,9 mm liegen über seinem Mindestmass von 36,5 mm.",
+      "31,8 mm überschreiten das Höchstmass von 31,5 mm um 0,3 mm.",
+      "Bei der Buchse gilt eine obere Grenze. Ein grösserer Wert ist dort ungünstig."
+    ],
+    "image_id": "c-ak-bush",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Prüfstelle am Kupplungskopf",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Das Prüfblatt enthält zwei verschiedene Messstellen. Wie ist das gemessene Höhenspiel zu beurteilen?",
+    "options": [
+      "An beiden Stellen eingehalten.",
+      "Am Kupplungskopf eingehalten, am Kupplungsbolzen überschritten.",
+      "An beiden Stellen überschritten."
+    ],
+    "correct_index": 1,
+    "explanation": "2,6 mm liegen unter 3,0 mm. Am Bolzen sind 2,4 mm mehr als die zulässigen 2,0 mm.",
+    "option_explanations": [
+      "Die Grenze von 3,0 mm gilt nur für den Kupplungskopf an der angegebenen Messstelle.",
+      "2,6 mm liegen unter 3,0 mm. Am Bolzen sind 2,4 mm mehr als die zulässigen 2,0 mm.",
+      "Der niedrigere Grenzwert des Bolzens gilt nicht für den Kopf."
+    ],
+    "image_id": "c-ak-play",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Pflege nach der Reinigung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Die RO 400 wurde gemäss Anleitung gereinigt. Was schreibt der Hersteller für die beiden markierten Kontaktstellen vor?",
+    "options": [
+      "Nur den Bolzen schmieren und den Auflagering trocken lassen.",
+      "Nur den Auflagering schmieren und den Bolzen trocken lassen.",
+      "Bolzen und Auflagering."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Anleitung nennt beide Kontaktstellen für die Nachschmierung nach dem Reinigen.",
+    "option_explanations": [
+      "Auch der Auflagering muss nach der Reinigung nachgefettet werden.",
+      "Die Vorgabe umfasst auch den Bolzen.",
+      "Die Anleitung nennt beide Kontaktstellen für die Nachschmierung nach dem Reinigen."
+    ],
+    "image_id": "c-ak-wash",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Auflage der Sattelkupplung",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Gezeigt sind zwei schematische Kontrollbefunde nach dem Aufsatteln, jeweils in Fahrstellung. Welcher Befund erfüllt die Auflagebedingung der JSK 37?",
+    "options": [
+      "Befund A",
+      "Befund B",
+      "Beide Befunde"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Aufliegerplatte liegt ohne Luftspalt auf. Die Verschlusskontrolle ist zusätzlich erforderlich.",
+    "option_explanations": [
+      "Die Aufliegerplatte liegt ohne Luftspalt auf. Die Verschlusskontrolle ist zusätzlich erforderlich.",
+      "Zwischen den Platten ist ein Luftspalt sichtbar.",
+      "Ein geschlossener Verschluss allein macht einen Luftspalt nicht zulässig."
+    ],
+    "image_id": "c-ak-plate",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Zwei Funktionen der Sattelverbindung",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "An welcher Kontaktfläche wird bei Befund A die vertikale Aufliegelast in das Zugfahrzeug eingeleitet?",
+    "options": [
+      "Zwischen Handgriff und Sicherungsfalle.",
+      "Zwischen Aufliegerplatte und Sattelkupplungsplatte.",
+      "Zwischen der Stirnfläche des Königszapfens und dem Boden unter der Kupplung."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Aufliegerplatte stützt sich auf der Sattelkupplung ab.",
+    "option_explanations": [
+      "Diese Teile bedienen und sichern den Verschluss.",
+      "Die Aufliegerplatte stützt sich auf der Sattelkupplung ab.",
+      "Der Königszapfen ist keine senkrechte Abstützung auf dem Boden."
+    ],
+    "image_id": "c-ak-plate",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Sicherungsfalle der JSK 37",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Der Kontrollbericht nennt für dieselbe JSK 37 zwei Beobachtungen. Was folgt daraus?",
+    "options": [
+      "Die flächige Auflage bestätigt automatisch die Lage der Falle.",
+      "Die Verschlusskontrolle ist trotz flächiger Auflage nicht bestanden.",
+      "Die Stellung der Falle betrifft nur das optionale Vorhängeschloss."
+    ],
+    "correct_index": 1,
+    "explanation": "Bei dieser Ausführung muss auch die Sicherungsfalle nach unten stehen.",
+    "option_explanations": [
+      "Auflage und Fallensicherung werden getrennt kontrolliert.",
+      "Bei dieser Ausführung muss auch die Sicherungsfalle nach unten stehen.",
+      "Die Falle gehört zum Verschluss. Ein Vorhängeschloss dient zusätzlich dem Schutz vor unbefugtem Öffnen."
+    ],
+    "image_id": "c-ak-lock",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Statische Stützlast",
+    "type": "Anwendung",
+    "difficulty": "Grundlagen",
+    "question": "Ein Typenschild trägt die abgebildeten Kennwerte. Welcher Eintrag nennt die zulässige statische Stützlast der Kupplung?",
+    "options": [
+      "D = 17 kN",
+      "Beide Einträge bezeichnen dieselbe Belastung.",
+      "S = 100 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "S bezeichnet die statisch zulässige vertikale Belastung der Kupplung.",
+    "option_explanations": [
+      "D ist ein horizontaler Kraftkennwert, keine Stützlast in Kilogramm.",
+      "D und S beschreiben unterschiedliche Belastungen.",
+      "S bezeichnet die statisch zulässige vertikale Belastung der Kupplung."
+    ],
+    "image_id": "c-ak-load",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-016",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Mehrere Stützlastgrenzen",
+    "type": "Messwertbeurteilung",
+    "difficulty": "Prüfungstraining",
+    "question": "Für einen leichten Zentralachsanhänger gelten die abgebildeten freigegebenen Höchstwerte. Wie hoch darf die statische Stützlast nach diesen drei Angaben höchstens sein?",
+    "options": [
+      "90 kg",
+      "100 kg",
+      "75 kg"
+    ],
+    "correct_index": 2,
+    "explanation": "Alle drei Höchstwerte müssen eingehalten sein. Der kleinste beträgt 75 kg.",
+    "option_explanations": [
+      "Damit würde der Höchstwert am Zugfahrzeug überschritten.",
+      "Dieser Wert gilt nur für die Kupplung und überschreitet zwei weitere Grenzen.",
+      "Alle drei Höchstwerte müssen eingehalten sein. Der kleinste beträgt 75 kg."
+    ],
+    "image_id": "c-ak-limits",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-017",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Sicherheitsanzeige an der Kugelkupplung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Bei einer AK 161 ist der Griff waagrecht. Im Kontrollbericht fehlt ein zweites Merkmal für das richtige Ankuppeln. Welches?",
+    "options": [
+      "Die durch die Kugel herausgedrückte grüne Sicherheitsanzeige.",
+      "Das eingesetzte Druckschloss.",
+      "Der angegebene Stützlastwert."
+    ],
+    "correct_index": 0,
+    "explanation": "Die Anzeige bestätigt zusätzlich, dass die Kugel in den Kopf eingetaucht ist.",
+    "option_explanations": [
+      "Die Anzeige bestätigt zusätzlich, dass die Kugel in den Kopf eingetaucht ist.",
+      "Das optionale Schloss schützt vor unbefugtem Zugriff.",
+      "Der Kennwert gibt keinen Aufschluss über den aktuellen Sitz der Kugel."
+    ],
+    "image_id": "c-ak-ball",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-018",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Verschleissanzeige und Sitzkontrolle",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Die Kugel sitzt nachweislich richtig in der AK 161. Was beurteilen Sie anhand der im Bild separat aufgeführten Verschleissmarkierung?",
+    "options": [
+      "Die tatsächliche Stützlast des Anhängers.",
+      "Den Verschleisszustand der Verbindung von Kugel und Kupplungskopf.",
+      "Die Sicherung der abnehmbaren Kugelstange am Zugfahrzeug."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Markierung beurteilt das Zusammenspiel beider Teile im angekuppelten Zustand.",
+    "option_explanations": [
+      "Die Markierung ist keine Waage.",
+      "Die Markierung beurteilt das Zusammenspiel beider Teile im angekuppelten Zustand.",
+      "Die Verschleissmarkierung gehört zum Kopf am Anhänger."
+    ],
+    "image_id": "c-ak-ball",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-019",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Reibflächen der Stabilisierungskupplung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Die abgebildete Kontrollkarte betrifft eine AL-KO AKS mit Reibbelägen. Wie ist die Kugel vor dem Einsatz vorzubereiten?",
+    "options": [
+      "Die Kugel mit einem dünnen Fettfilm gegen Verschleiss versehen.",
+      "Nur die obere Kugelhälfte entfetten und die seitlichen Flächen schmieren.",
+      "Die Kugel nach Herstellervorgabe reinigen und fettfrei halten."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Reibbeläge brauchen eine saubere, fettfreie Gegenfläche.",
+    "option_explanations": [
+      "Fett beeinträchtigt die Reibwirkung der Stabilisierung.",
+      "Auch die seitlichen Kontaktflächen müssen fettfrei sein.",
+      "Die Reibbeläge brauchen eine saubere, fettfreie Gegenfläche."
+    ],
+    "image_id": "c-ak-friction",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AKS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-020",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Wirkprinzip der Stabilisierung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Welche Bewegung wird durch die an die Kugel angepressten Reibbeläge gedämpft?",
+    "options": [
+      "Die Drehung der Anhängerräder beim Bremsen.",
+      "Das Einfedern der Zugfahrzeugachse gegenüber ihrem Rahmen.",
+      "Relativbewegungen des Anhängers gegenüber dem Zugfahrzeug."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Bewegung an der Kugel erzeugt Reibung und wird dadurch gedämpft.",
+    "option_explanations": [
+      "Die Reibbeläge der Kupplung greifen nicht an den Rädern an.",
+      "Die Beläge wirken an der Kugel und nicht zwischen Achse und Rahmen.",
+      "Die Bewegung an der Kugel erzeugt Reibung und wird dadurch gedämpft."
+    ],
+    "image_id": "c-ak-friction",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AKS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-021",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Bauteilklassen der Kugelverbindung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Der Lagerauszug ordnet Teile nach UNECE R55. Welche zwei Einträge bilden grundsätzlich die beiden Seiten einer 50-mm-Kugelverbindung?",
+    "options": [
+      "B50 und D50",
+      "A50 und B50",
+      "A50 und D50"
+    ],
+    "correct_index": 1,
+    "explanation": "Klasse A umfasst Kupplungskugeln, Klasse B die zugehörigen Kupplungsköpfe. Die konkrete Freigabe bleibt zu prüfen.",
+    "option_explanations": [
+      "Ein Kupplungskopf und eine Zugöse sind beide anhängerseitige Gegenstücke.",
+      "Klasse A umfasst Kupplungskugeln, Klasse B die zugehörigen Kupplungsköpfe. Die konkrete Freigabe bleibt zu prüfen.",
+      "Die Zugöse gehört zu einer Bolzenkupplung und umschliesst die Kugel nicht als Kugelpfanne."
+    ],
+    "image_id": "c-ak-class",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-022",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Lastweg zum Fahrzeugrahmen",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Die Skizze zeigt den mechanischen Lastweg einer am Heck befestigten Kupplung. Was verbindet Bauteil M in dieser Anordnung?",
+    "options": [
+      "Die Kupplung mit dem Fahrzeugrahmen.",
+      "Die Zugöse mit dem Deichselrohr.",
+      "Den Königszapfen mit der Aufliegerplatte."
+    ],
+    "correct_index": 0,
+    "explanation": "Der Kupplungsträger leitet Kräfte von der Kupplung in die tragende Fahrzeugstruktur ein.",
+    "option_explanations": [
+      "Der Kupplungsträger leitet Kräfte von der Kupplung in die tragende Fahrzeugstruktur ein.",
+      "Diese Verbindung liegt auf der Anhängerseite.",
+      "Die Skizze zeigt eine Heckkupplung, keinen Sattelanhänger."
+    ],
+    "image_id": "c-ak-transfer",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-023",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Kontrolle vor jeder Fahrt",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Für die JSK 37 liegen die beiden Einträge im Bordbuch vor. Welche Prüfung steht vor der heutigen Abfahrt noch aus?",
+    "options": [
+      "Die aktuelle Kontrolle des Verschlusszustands.",
+      "Eine erneute Montageabnahme der ganzen Kupplung.",
+      "Eine erneute Werkstattschmierung allein wegen des Datumswechsels."
+    ],
+    "correct_index": 0,
+    "explanation": "Sie ist vor jeder Fahrt erforderlich, auch nach einer dokumentierten Kontrolle am Vortag.",
+    "option_explanations": [
+      "Sie ist vor jeder Fahrt erforderlich, auch nach einer dokumentierten Kontrolle am Vortag.",
+      "Ein neuer Fahrtantritt ist für sich kein Anlass für eine Montageabnahme.",
+      "Die Schmierung folgt dem Wartungsplan. Sie ersetzt die Verschlusskontrolle nicht."
+    ],
+    "image_id": "c-ak-log",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-024",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Bauart und vertikale Belastung",
+    "type": "Bildinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Welche der dargestellten Deichseln kann bauartbedingt eine statische Stützlast vom Anhänger auf die Kupplung übertragen?",
+    "options": [
+      "Die in der Vertikalebene starre Deichsel B.",
+      "Die in der Vertikalebene frei schwenkende Deichsel A in gleicher Weise.",
+      "Beide nur dann, wenn die Zugöse gegen Verdrehen gesichert ist."
+    ],
+    "correct_index": 0,
+    "explanation": "Sie ist in der Vertikalebene fest mit dem Anhänger verbunden und kann Stützlast übertragen.",
+    "option_explanations": [
+      "Sie ist in der Vertikalebene fest mit dem Anhänger verbunden und kann Stützlast übertragen.",
+      "Das vertikale Gelenk überträgt so keine statische Stützlast aus dem Aufbau wie die starre Deichsel.",
+      "Die vertikale Abstützung hängt von der Bauart der Deichsel ab. Eine Verdrehsicherung ändert das Gelenkprinzip nicht."
+    ],
+    "image_id": "c-ak-axis",
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-R55"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-025",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Automatischer Verschluss",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Warum bleibt die Kontrolle des Verschlusszustands nötig, obwohl eine Bolzenkupplung beim Einführen der Zugöse selbsttätig schliesst?",
+    "options": [
+      "Die Automatik dient ausschliesslich zum Öffnen.",
+      "Das Auslösen und die vollständige Sicherung sind unterschiedliche Vorgänge.",
+      "Erst die Kontrolle von Hand erzeugt die erforderliche Zugkraft."
+    ],
+    "correct_index": 1,
+    "explanation": "Eine ausgelöste Mechanik allein belegt noch keine vollständig verriegelte Verbindung.",
+    "option_explanations": [
+      "Bei diesem System löst das Einführen der Öse den Schliessvorgang aus.",
+      "Eine ausgelöste Mechanik allein belegt noch keine vollständig verriegelte Verbindung.",
+      "Die Kontrolle beurteilt den Verschlusszustand und erzeugt keine Zugkraft."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-026",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Sicherheit am geöffneten Fangmaul",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Im geöffneten Fangmaul liegt ein Fremdkörper nahe am Auslöser. Warum dürfen Sie nicht mit der Hand hineingreifen?",
+    "options": [
+      "Die Gefahr entsteht erst, wenn der Motor das Fahrzeug bewegt.",
+      "Die Gefahr besteht nur bei eingeschalteter elektrischer Fernanzeige.",
+      "Der vorgespannte Mechanismus kann den Bolzen auslösen und die Hand einklemmen."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Gefahr besteht auch am stehenden Fahrzeug. Die Störung muss sicher nach Anleitung behoben werden.",
+    "option_explanations": [
+      "Die gespeicherte mechanische Energie genügt zum Auslösen.",
+      "Der mechanische Verschluss benötigt dafür keine aktive Fernanzeige.",
+      "Die Gefahr besteht auch am stehenden Fahrzeug. Die Störung muss sicher nach Anleitung behoben werden."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-027",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Beweglichkeit und Spiel unterscheiden",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Bei der RO 400 soll die Lagerung auf Längsspiel beurteilt werden. Warum wird der abgekuppelte Kupplungskopf statt des Fangmauls bewegt?",
+    "options": [
+      "Damit sich das Höhenspiel des Bolzens aus der Längsbewegung ablesen lässt.",
+      "Damit die Prüfung die Lagerung des Kopfs erfasst.",
+      "Damit die Zugöse während der Prüfung zentriert bleibt."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Anleitung prüft am Kopf in Fahrtrichtung. Die Eigenbewegung des Fangmauls ist kein Mass für dieses Längsspiel.",
+    "option_explanations": [
+      "Bolzenhöhenspiel wird an einer anderen Stelle und in anderer Richtung geprüft.",
+      "Die Anleitung prüft am Kopf in Fahrtrichtung. Die Eigenbewegung des Fangmauls ist kein Mass für dieses Längsspiel.",
+      "Bei dieser Prüfung ist abgekuppelt."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-RO"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-028",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Leitungen und mechanische Sicherung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Nach dem Anschliessen leuchten die Schlusslichter des Anhängers. Was ist damit über die mechanische Kupplung bekannt?",
+    "options": [
+      "Der Verschlusszustand ist weiterhin gesondert zu kontrollieren.",
+      "Die formschlüssige Verbindung ist damit ebenfalls bestätigt.",
+      "Die Kupplung ist belastbar, sobald auch die Blinker funktionieren."
+    ],
+    "correct_index": 0,
+    "explanation": "Die Leuchtenprobe prüft eine elektrische Funktion. Sie erfasst die Verriegelung nicht.",
+    "option_explanations": [
+      "Die Leuchtenprobe prüft eine elektrische Funktion. Sie erfasst die Verriegelung nicht.",
+      "Der Stromkreis kann trotz fehlerhafter mechanischer Verbindung geschlossen sein.",
+      "Auch eine vollständige Beleuchtungskontrolle prüft keine mechanische Belastbarkeit."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-029",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Passende Wartungsvorschrift",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Zwei Sattelkupplungen sehen ähnlich aus. Eine hat wartungsarme Gleitscheiben, die andere eine konventionelle Gleitfläche. Wie wählen Sie die Schmiervorschrift?",
+    "options": [
+      "Für beide nach der Anleitung der konventionellen Gleitfläche.",
+      "Nach Typ und Ausführung der tatsächlich eingebauten Kupplung.",
+      "Für beide nach dem Wartungsplan des Sattelanhängers allein."
+    ],
+    "correct_index": 1,
+    "explanation": "Gleitfläche und Verschluss können unterschiedliche Schmieranforderungen haben.",
+    "option_explanations": [
+      "Deren Vorgaben lassen sich nicht pauschal auf Gleitscheiben übertragen.",
+      "Gleitfläche und Verschluss können unterschiedliche Schmieranforderungen haben.",
+      "Die Bauart der Kupplung am Zugfahrzeug ist für deren Schmierung entscheidend."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-JSK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-AK-030",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.8",
+    "topic": "Grenze der Verschleissdiagnose",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Bei einer korrekt angekuppelten AK 270 liegt die Verschleissmarkierung ausserhalb des positiven Bereichs. Welcher nächste Schritt ist fachlich begründet?",
+    "options": [
+      "Kugel und Kupplungskopf vor dem Einsatz fachlich prüfen lassen.",
+      "Nur den Kopf ersetzen, weil die Anzeige dort sitzt.",
+      "Nur die Kugel ersetzen, weil sie den Anzeigestift betätigt."
+    ],
+    "correct_index": 0,
+    "explanation": "Die Anzeige bewertet die Verbindung. Zur Eingrenzung des Verschleisses müssen die beteiligten Teile geprüft werden.",
+    "option_explanations": [
+      "Die Anzeige bewertet die Verbindung. Zur Eingrenzung des Verschleisses müssen die beteiligten Teile geprüft werden.",
+      "Der Sitz der Anzeige beweist nicht, dass ausschliesslich der Kopf verschlissen ist.",
+      "Auch Verschleiss im Kupplungskopf kann zum Befund beitragen."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "AK28-VZV",
+      "AK28-ASA",
+      "AK28-AK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]

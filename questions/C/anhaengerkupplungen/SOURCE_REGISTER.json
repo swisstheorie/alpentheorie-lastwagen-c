@@ -1,0 +1,44 @@
+{
+  "AK28-VZV": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de",
+    "provision": "VZV Art. 21, Anhang 11 II.2.8; theoretische Kenntnisse der Kategorie C.",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AK28-ASA": {
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf",
+    "provision": "asa 07.09.2023, S. 15 und 21, 2.6; S. 37, 3.12 nur Systeme, Verschluss und Sicherheitskontrollen.",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AK28-R55": {
+    "url": "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/2015/r055r2e.pdf",
+    "provision": "UNECE R55 Rev. 2, Begriffe, Klassen, Kennwerte und Anhang 5.",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AK28-RO": {
+    "url": "https://www.hirschi.com/media/itemfile/2022-06/284_211_1.pdf",
+    "provision": "ROCKINGER RO 400, Montage- und Betriebsanleitung, Geltungsbereich und Abschnitte 2 und 3. Modellbezogene Werte.",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AK28-JSK": {
+    "url": "https://www.hirschi.com/media/itemfile/2022-06/8399_211_1.pdf",
+    "provision": "JOST JSK 36 & JSK 37, MUB 002 004 M01 Rev. E, 03/2021, Verschlusskontrolle und Wartung.",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AK28-AK": {
+    "url": "https://www.alko-tech.com/de_DE/get-download-file-data/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6IjI2OTEyIn0.n-hZg_kporOkMtDPkLD6YSdLAGPcEc7qg_k3fytJRxE",
+    "provision": "AL-KO Sicherheitskupplungen, S. 12, AK 161 / AK 270, getrennte Sicherheits- und Verschleissanzeigen.",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AK28-AKS": {
+    "url": "https://store.alko-tech.com/product/attachment/1225763/Manual_1.PDF",
+    "provision": "AL-KO AKS Sicherheitskupplung, Bedienung und Wartung, Reibbeläge und fettfreie Kugel.",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  }
+}
