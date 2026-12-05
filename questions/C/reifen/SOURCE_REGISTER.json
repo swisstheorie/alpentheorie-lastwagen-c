@@ -1,0 +1,74 @@
+{
+  "RF27-MESS": {
+    "url": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifenprofil/",
+    "provision": "ADAC, Messstelle neben dem Verschleissanzeiger; nur Messmethode",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RF27-VZV": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de",
+    "provision": "VZV, Art. 21 und Anhang 11 II.2.7",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RF27-ASA": {
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=18",
+    "provision": "asa, Katalog vom 7. September 2023, S. 15 und 18, 2.3 Räder, Reifen, Federung (VZV)",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RF27-LAW": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1995/4425_4425_4425/de#art_58",
+    "provision": "VTS, Art. 58 Abs. 1, 4 und 6",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RF27-MARK": {
+    "url": "https://business.michelin.de/help-advice/truck/tyre-basics-what-tyre-size-for-truck",
+    "provision": "Michelin, Grössen- und Betriebskennzeichnung, Lastindex und Fertigungsdatum",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RF27-R54": {
+    "url": "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/r054r2e.pdf",
+    "provision": "UNECE R54, Rev. 2, Definition der Geschwindigkeitskategorien",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RF27-LI": {
+    "url": "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/r054r2e.pdf",
+    "provision": "UNECE R54, Rev. 2, Anhang 4, Zuordnung von Tragfähigkeitsindex und Masse",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RF27-GROOVE": {
+    "url": "https://business.michelin.de/reifen-nachschneiden",
+    "provision": "Michelin, Kennzeichnung und Voraussetzungen für das Nachschneiden",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RF27-PART": {
+    "url": "https://www.continental-tires.com/content/dam/conti-tires-cms/continental/b2b/truck/generation-5/continental-whitepaper-tires.pdf.coredownload.pdf",
+    "provision": "Continental, White Paper Commercial Vehicle Tires, Aufbau des Nutzfahrzeugreifens",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RF27-WEAR": {
+    "url": "https://business.michelin.de/blog/articles/lkw-reifenrotation-die-antworten-auf-ihre-fragen",
+    "provision": "Michelin, Warnzeichen für unregelmässigen Reifenverschleiss",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RF27-PRESS": {
+    "url": "https://business.michelin.de/hilfe-ratgeber/lkw/wie-und-wann-lkw-reifendruck-pruefen",
+    "provision": "Michelin, Kaltdruckmessung, Druckvorgaben, Unterdruck und Wärmeentwicklung",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RF27-REPAIR": {
+    "url": "https://business.michelin.de/help-advice/truck/tyre-wear-truck-tyre-repair",
+    "provision": "Michelin, Druckverlust und fachliche Beurteilung von Reifenschäden",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  }
+}
