@@ -1580,5 +1580,1173 @@
     "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=107",
     "sha256": "c6559e70dadfc1d39a159646d4f9da71559cfa37c1d1711e9ad1b3e7a7336b04",
     "size_exception_reason": "Detailaufnahme. Innerhalb der Obergrenze von 100 KB."
+  },
+  "at18-b01-c-arz-017": {
+    "path": "questions/C/shared/images/at18-b01-c-arz-017.webp",
+    "image_id": "at18-b01-c-arz-017",
+    "question_ids": [
+      "C-ARZ-017"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 30596,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Fahrtschreiberausfall. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "88fb8f4bfac6bf33d24e61a4b3177012b1f45325d1fe79ae7726962615d49294",
+      "batch": "4a25aa1a-247b-49a6-8a62-027d44bd2025",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Fehlende Angaben",
+        "value": "Lenkzeit"
+      },
+      {
+        "label": "",
+        "value": "Arbeitszeit"
+      },
+      {
+        "label": "",
+        "value": "Bereitschaftszeit"
+      },
+      {
+        "label": "",
+        "value": "Ruhezeit"
+      }
+    ],
+    "sha256": "476d48c265417c91e57edde98cb18c742ad8e8fd076832c2c1c4d7f5dbc5ab81"
+  },
+  "at18-b01-c-arz-022": {
+    "path": "questions/C/shared/images/at18-b01-c-arz-022.webp",
+    "image_id": "at18-b01-c-arz-022",
+    "question_ids": [
+      "C-ARZ-022"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 32334,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Dokumente. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2d5b7bc46993f1697dfc716af29000bba0466a0822e1a8a2815439c85079c35a",
+      "batch": "863fe1ed-53a6-4040-91e7-4a7ce6d53326",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "Führerausweis"
+      },
+      {
+        "label": "B",
+        "value": "Fahrerkarte"
+      },
+      {
+        "label": "C",
+        "value": "Fahrzeugausweis"
+      }
+    ],
+    "sha256": "72b2a0986b40ff42ba7b3b5a66ebf00417486962b2da38e2da6369380d339d87"
+  },
+  "at18-b01-c-arz-023": {
+    "path": "questions/C/shared/images/at18-b01-c-arz-023.webp",
+    "image_id": "at18-b01-c-arz-023",
+    "question_ids": [
+      "C-ARZ-023"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 43284,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Unterlagen zur Strassenkontrolle. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2d5b7bc46993f1697dfc716af29000bba0466a0822e1a8a2815439c85079c35a",
+      "batch": "863fe1ed-53a6-4040-91e7-4a7ce6d53326",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A · Einlageblatt",
+        "value": "vor 12 Tagen"
+      },
+      {
+        "label": "B · Ausdruck",
+        "value": "vor 43 Tagen"
+      },
+      {
+        "label": "C · Ausdruck",
+        "value": "vor 61 Tagen"
+      }
+    ],
+    "sha256": "43bd5f52cfc53c39f790cff887e5323e212ba5e4dcea73bfe709d1af2afe8f03"
+  },
+  "at18-b02-c-trv-010": {
+    "path": "questions/C/shared/images/at18-b02-c-trv-010.webp",
+    "image_id": "at18-b02-c-trv-010",
+    "question_ids": [
+      "C-TRV-017"
+    ],
+    "categories": [
+      "transportvorschriften"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 46012,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Milchlieferungen · keine Tiefkühlware. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "4e276dba77f1f01326311a8a56d6a40871f4d069969fb5cac8519612bb08d417",
+      "batch": "931fd810-f7ce-444b-b10f-fc6579aed8a6",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I · pasteurisiert",
+        "value": "10 Tage"
+      },
+      {
+        "label": "II · ultrahocherhitzt",
+        "value": "25 Tage"
+      },
+      {
+        "label": "III · pasteurisiert",
+        "value": "35 Tage"
+      }
+    ],
+    "sha256": "22fce6f71867ce80586ad82f3e27418a24e8753a955be78a93a1d8e14f5d7dad"
+  },
+  "at18-b02-c-trv-011": {
+    "path": "questions/C/shared/images/at18-b02-c-trv-011.webp",
+    "image_id": "at18-b02-c-trv-011",
+    "question_ids": [
+      "C-TRV-018"
+    ],
+    "categories": [
+      "transportvorschriften"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 42638,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Drei separate Sonntagslieferungen. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "8949c487f0c68612f87eda7e7c7f36e8e35c49dd7e8621e27dfa6a39c1e54f64",
+      "batch": "049b89c0-8e9a-457b-b2cd-ce910a1755f5",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I · Werbeprospekt",
+        "value": "täglich"
+      },
+      {
+        "label": "II · Tageszeitung",
+        "value": "mit Nachrichten"
+      },
+      {
+        "label": "III · Monatsmagazin",
+        "value": "mit Reportagen"
+      }
+    ],
+    "sha256": "8b7d1d687f949bb2c071c6cd6fe60393d23ccaeb47670f73e39f8cbf5d98a16b"
+  },
+  "at18-b02-c-trv-012": {
+    "path": "questions/C/shared/images/at18-b02-c-trv-012.webp",
+    "image_id": "at18-b02-c-trv-012",
+    "question_ids": [
+      "C-TRV-019",
+      "C-TRV-020"
+    ],
+    "categories": [
+      "transportvorschriften"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 39314,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zeitungstour · Tageszeitungen. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "8949c487f0c68612f87eda7e7c7f36e8e35c49dd7e8621e27dfa6a39c1e54f64",
+      "batch": "049b89c0-8e9a-457b-b2cd-ce910a1755f5",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Ladevolumen",
+        "value": "32 m³"
+      },
+      {
+        "label": "Zeitungen",
+        "value": "24 m³"
+      },
+      {
+        "label": "Leere Zufahrt · Sonntag",
+        "value": "04.10–04.45 Uhr"
+      }
+    ],
+    "sha256": "d8a005329b54cf73c8c66824991c336a3a1605c350d8e15e1834fd675b35a56b"
+  },
+  "at18-b05-c-gam-007": {
+    "path": "questions/C/shared/images/at18-b05-c-gam-007.webp",
+    "image_id": "at18-b05-c-gam-007",
+    "question_ids": [
+      "C-GAM-019",
+      "C-GAM-020",
+      "C-GAM-021"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 52044,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Wiegeprotokoll · Dreiachser. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "5d36d23c169d0b5d9f8c9113927afeab4e793972563503fa4a5781dea8aeb5be",
+      "batch": "389698eb-6c91-480e-a50a-057478b05869",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Vorderachse",
+        "value": "7,6 t"
+      },
+      {
+        "label": "Hinterachse 1",
+        "value": "8,1 t"
+      },
+      {
+        "label": "Hinterachse 2",
+        "value": "8,3 t"
+      }
+    ],
+    "sha256": "838052eb947af6004ff5011f58776169a0285a706fcd03a3e1e5e25d50309ec7"
+  },
+  "at18-b05-c-gam-010": {
+    "path": "questions/C/shared/images/at18-b05-c-gam-010.webp",
+    "image_id": "at18-b05-c-gam-010",
+    "question_ids": [
+      "C-GAM-028",
+      "C-GAM-029",
+      "C-GAM-030"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 50104,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Antriebsachsen · Strassenfahrt. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "4e276dba77f1f01326311a8a56d6a40871f4d069969fb5cac8519612bb08d417",
+      "batch": "931fd810-f7ce-444b-b10f-fc6579aed8a6",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Betriebsgewicht des Zugs",
+        "value": "36 t"
+      },
+      {
+        "label": "Angetriebene Achse",
+        "value": "8,6 t"
+      },
+      {
+        "label": "Höchstgeschw. (Bauart)",
+        "value": "80 km/h"
+      }
+    ],
+    "sha256": "3bb369ec5044d3714156171d79e608ddfc50e90094e57bbca7848f26e4bc2518"
+  },
+  "at18-b05-c-gam-012": {
+    "path": "questions/C/shared/images/at18-b05-c-gam-012.webp",
+    "image_id": "at18-b05-c-gam-012",
+    "question_ids": [
+      "C-GAM-034",
+      "C-GAM-035",
+      "C-GAM-036"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 48828,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Sattelzug · Wägung. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "4e276dba77f1f01326311a8a56d6a40871f4d069969fb5cac8519612bb08d417",
+      "batch": "931fd810-f7ce-444b-b10f-fc6579aed8a6",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Schlepper abgekuppelt",
+        "value": "7,8 t"
+      },
+      {
+        "label": "Schlepper angekuppelt",
+        "value": "16,2 t"
+      },
+      {
+        "label": "Aufliegerachsen zusammen",
+        "value": "19,6 t"
+      }
+    ],
+    "sha256": "c0a37e5d834c527a92a467db3fd55afcb0ed7c12af24601ed9964df4828d90ec"
+  },
+  "at18-b05-c-gam-016": {
+    "path": "questions/C/shared/images/at18-b05-c-gam-016.webp",
+    "image_id": "at18-b05-c-gam-016",
+    "question_ids": [
+      "C-GAM-046",
+      "C-GAM-047",
+      "C-GAM-048"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 53520,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Maschinenverlad · Seitenansicht. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "4e276dba77f1f01326311a8a56d6a40871f4d069969fb5cac8519612bb08d417",
+      "batch": "931fd810-f7ce-444b-b10f-fc6579aed8a6",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Ladefläche über Boden",
+        "value": "1,18 m"
+      },
+      {
+        "label": "Unterlage",
+        "value": "0,12 m"
+      },
+      {
+        "label": "Maschine",
+        "value": "2,74 m"
+      }
+    ],
+    "sha256": "66db83246be4234cb4a0848827824328cfe3cbf8d101cfc18d16f4841ebc3ad3"
+  },
+  "at18-b05-c-gam-018": {
+    "path": "questions/C/shared/images/at18-b05-c-gam-018.webp",
+    "image_id": "at18-b05-c-gam-018",
+    "question_ids": [
+      "C-GAM-052",
+      "C-GAM-053",
+      "C-GAM-054"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 53614,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Fahrzeugwahl · Betriebsgewichte. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "5d36d23c169d0b5d9f8c9113927afeab4e793972563503fa4a5781dea8aeb5be",
+      "batch": "389698eb-6c91-480e-a50a-057478b05869",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "S · zwei Achsen",
+        "value": "17,9 t"
+      },
+      {
+        "label": "T · drei Achsen",
+        "value": "25,6 t"
+      },
+      {
+        "label": "U · vier Achsen",
+        "value": "32,4 t"
+      }
+    ],
+    "sha256": "f5cef97f4372d528e5af5b91ea75ef0feba333ef8c831e50c5d456b2d64d88ed"
+  },
+  "at18-b08-c-ak-log": {
+    "path": "questions/C/shared/images/at18-b08-c-ak-log.webp",
+    "image_id": "at18-b08-c-ak-log",
+    "question_ids": [
+      "C-AK-023"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 55388,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "JSK 37 · Auszug aus dem Bordbuch. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "8949c487f0c68612f87eda7e7c7f36e8e35c49dd7e8621e27dfa6a39c1e54f64",
+      "batch": "049b89c0-8e9a-457b-b2cd-ce910a1755f5",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Gestern, 16.00 Uhr",
+        "value": "Verschluss kontrolliert"
+      },
+      {
+        "label": "Heute, vor Abfahrt",
+        "value": "kein Eintrag"
+      }
+    ],
+    "sha256": "8031f6673cac4fb8cde0f79390a766631cab30e363314d9a4e2175160267986f"
+  },
+  "at18-b12-c-bra-s04": {
+    "path": "questions/C/shared/images/at18-b12-c-bra-s04.webp",
+    "image_id": "at18-b12-c-bra-s04",
+    "question_ids": [
+      "C-BRA-010",
+      "C-BRA-011",
+      "C-BRA-012"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 27992,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Druckkontrolle vor der Abfahrt. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036",
+      "batch": "61722d6e-e8ea-4433-aaf5-4a383ac46472",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Freigabewert laut Anleitung",
+        "value": "je 7,0 bar"
+      },
+      {
+        "label": "Bremskreis I",
+        "value": "7,6 bar"
+      },
+      {
+        "label": "Bremskreis II",
+        "value": "6,4 bar"
+      }
+    ],
+    "sha256": "07bfc6e084a9905f1c2182a664edbfc2e706963321565dfa20b716ffc253a2c6"
+  },
+  "at18-b10-c-fzw-log": {
+    "path": "questions/C/shared/images/at18-b10-c-fzw-log.webp",
+    "image_id": "at18-b10-c-fzw-log",
+    "question_ids": [
+      "C-FZW-011",
+      "C-FZW-012"
+    ],
+    "categories": [
+      "fahrzeugwartung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 36598,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Werkstattfoto mit dem Kontrollblatt. Originale Spaltenfolge und Häkchen beibehalten.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036",
+      "batch": "61722d6e-e8ea-4433-aaf5-4a383ac46472",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "24",
+        "value": "Mangel"
+      },
+      {
+        "label": "25",
+        "value": "Mangel + Reparatur"
+      },
+      {
+        "label": "26",
+        "value": "Mangel + Reparatur + Nachkontrolle"
+      }
+    ],
+    "sha256": "4cc0949880b1f66a1d9d7fcb47326d96f4eb3d74b84bf0cda9c6c669034e66c7"
+  },
+  "at18-b03-c-uv-kiste": {
+    "path": "questions/C/shared/images/at18-b03-c-uv-kiste.webp",
+    "image_id": "at18-b03-c-uv-kiste",
+    "question_ids": [
+      "C-UV-001",
+      "C-UV-002",
+      "C-UV-003"
+    ],
+    "categories": [
+      "unfallverhalten"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 58396,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt",
+    "production_instruction": "Zwei verlorene Kisten in der eigenen Fahrspur hinter der Kurve, aus Fahrerperspektive. Keine Antwortmarkierung.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "5d36d23c169d0b5d9f8c9113927afeab4e793972563503fa4a5781dea8aeb5be",
+      "batch": "389698eb-6c91-480e-a50a-057478b05869",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [],
+    "sha256": "c1b8c2b9351d7b8ea8f392876d7ee9bb0f70652a6ca2d7681c2983e0ddf27039"
+  },
+  "at18-b14-ls14-05": {
+    "path": "questions/C/shared/images/at18-b14-ls14-05.webp",
+    "image_id": "at18-b14-ls14-05",
+    "question_ids": [
+      "C-LS14-017",
+      "C-LS14-018",
+      "C-LS14-019",
+      "C-LS14-020"
+    ],
+    "categories": [
+      "ladungssicherung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 56284,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Je 800 daN · Kontaktflächen sauber und trocken",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2d5b7bc46993f1697dfc716af29000bba0466a0822e1a8a2815439c85079c35a",
+      "batch": "863fe1ed-53a6-4040-91e7-4a7ce6d53326",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "200",
+        "value": "A · μ = 0,30"
+      },
+      {
+        "label": "600",
+        "value": "B · μ = 0,60"
+      }
+    ],
+    "sha256": "8e6d925ea89651d25b724d2dcac95cfa8d7bc3f933f6fc11ea4df52af6af1fd1"
+  },
+  "at18-b11-c-ags-016": {
+    "path": "questions/C/shared/images/at18-b11-c-ags-016.webp",
+    "image_id": "at18-b11-c-ags-016",
+    "question_ids": [
+      "C-AGS-046",
+      "C-AGS-047",
+      "C-AGS-048",
+      "C-AGS-079"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 29258,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei Batterien: Pluspol linksseitiger Batterie mit Minuspol rechtsseitiger Batterie verbunden. Beide äusseren Anschlüsse frei.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2d5b7bc46993f1697dfc716af29000bba0466a0822e1a8a2815439c85079c35a",
+      "batch": "863fe1ed-53a6-4040-91e7-4a7ce6d53326",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "linke Batterie",
+        "value": "12 V · 100 Ah"
+      },
+      {
+        "label": "rechte Batterie",
+        "value": "12 V · 100 Ah"
+      },
+      {
+        "label": "Verbindung",
+        "value": "innerer Pluspol → innerer Minuspol"
+      }
+    ],
+    "sha256": "dff7012271a6111bfe41f58f667700067cd22702b67cb6dd7069fe927d3d0376"
+  },
+  "at18-b13-c-vs-dienst": {
+    "path": "questions/C/shared/images/at18-b13-c-vs-dienst.webp",
+    "image_id": "at18-b13-c-vs-dienst",
+    "question_ids": [
+      "C-VS-003",
+      "C-VS-004"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 73356,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext, amtliche Signalflächen gemäss SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Amtliches Signal am fotografischen Standort, exakte fallbezogene Kennzeichnung.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d",
+      "batch": "bdb54064-e790-43a8-b338-60409345f43c",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "SSV",
+        "value": "2.07"
+      },
+      {
+        "label": "Zusatztafel",
+        "value": "Zubringerdienst gestattet"
+      }
+    ],
+    "sha256": "d160c8138b18931a725313e9bfed5d8007613b2b3f51c6619681b621bd27e580",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB.",
+    "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=104"
+  },
+  "at18-b13-c-vs-zeit": {
+    "path": "questions/C/shared/images/at18-b13-c-vs-zeit.webp",
+    "image_id": "at18-b13-c-vs-zeit",
+    "question_ids": [
+      "C-VS-005"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 72244,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext, amtliche Signalflächen gemäss SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Amtliches Signal am fotografischen Standort, exakte fallbezogene Kennzeichnung.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d",
+      "batch": "bdb54064-e790-43a8-b338-60409345f43c",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "SSV",
+        "value": "2.07"
+      },
+      {
+        "label": "Zusatztafel",
+        "value": "Mo–Fr 07.00–09.00"
+      }
+    ],
+    "sha256": "0a6ef57bde300ab501e0bfab373fc3a1074bd863242a26866ea49c62d4297781",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB.",
+    "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=104"
+  },
+  "at18-b13-c-vs-grenze": {
+    "path": "questions/C/shared/images/at18-b13-c-vs-grenze.webp",
+    "image_id": "at18-b13-c-vs-grenze",
+    "question_ids": [
+      "C-VS-007"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 72088,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext, amtliche Signalflächen gemäss SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Amtliches Signal am fotografischen Standort, exakte fallbezogene Kennzeichnung.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d",
+      "batch": "bdb54064-e790-43a8-b338-60409345f43c",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "SSV",
+        "value": "2.09"
+      },
+      {
+        "label": "Zusatztafel",
+        "value": "0,5 t"
+      }
+    ],
+    "sha256": "2ff7056c18f3ada663370c0c504eb0ad5a3f39f60797b368b111df8862c97a4b",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB.",
+    "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=104"
+  },
+  "at18-b13-c-vs-laenge": {
+    "path": "questions/C/shared/images/at18-b13-c-vs-laenge.webp",
+    "image_id": "at18-b13-c-vs-laenge",
+    "question_ids": [
+      "C-VS-014"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 73228,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext, amtliche Signalflächen gemäss SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Amtliches Signal am fotografischen Standort, exakte fallbezogene Kennzeichnung.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d",
+      "batch": "bdb54064-e790-43a8-b338-60409345f43c",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "SSV",
+        "value": "2.20"
+      }
+    ],
+    "sha256": "4bbf4f3b060b682c22ef5d16bbd1db5300b386bafc63ecc1599e27e2659cfdd3",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB.",
+    "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=105"
+  },
+  "at18-b13-c-vs-minimum": {
+    "path": "questions/C/shared/images/at18-b13-c-vs-minimum.webp",
+    "image_id": "at18-b13-c-vs-minimum",
+    "question_ids": [
+      "C-VS-027"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 72686,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext, amtliche Signalflächen gemäss SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Amtliches Signal am fotografischen Standort, exakte fallbezogene Kennzeichnung.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d",
+      "batch": "bdb54064-e790-43a8-b338-60409345f43c",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "SSV",
+        "value": "2.31"
+      }
+    ],
+    "sha256": "7e748eadacab36a803222c7d84b6e698150f394990475620398bdb68387a0439",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB.",
+    "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=106"
+  },
+  "at18-b13-c-vs-ende": {
+    "path": "questions/C/shared/images/at18-b13-c-vs-ende.webp",
+    "image_id": "at18-b13-c-vs-ende",
+    "question_ids": [
+      "C-VS-020"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 73240,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext, amtliche Signalflächen gemäss SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Amtliches Signal am fotografischen Standort, exakte fallbezogene Kennzeichnung.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d",
+      "batch": "bdb54064-e790-43a8-b338-60409345f43c",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "SSV",
+        "value": "2.56"
+      }
+    ],
+    "sha256": "f50b7e87550395c9d361e13d14db4cde5aa02241d97b15b49eac897c9dc964d0",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB.",
+    "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=108"
+  },
+  "at18-b13-c-vs-tempo": {
+    "path": "questions/C/shared/images/at18-b13-c-vs-tempo.webp",
+    "image_id": "at18-b13-c-vs-tempo",
+    "question_ids": [
+      "C-VS-026",
+      "C-VS-046"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 55674,
+    "quality": 80,
+    "rights": "KI-generierter Fotokontext, amtliche Signalflächen gemäss SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Amtliches Signal am fotografischen Standort, exakte fallbezogene Kennzeichnung.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "5d36d23c169d0b5d9f8c9113927afeab4e793972563503fa4a5781dea8aeb5be",
+      "batch": "389698eb-6c91-480e-a50a-057478b05869",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "SSV",
+        "value": "2.30"
+      },
+      {
+        "label": "Höchstgeschwindigkeit",
+        "value": "60 km/h"
+      }
+    ],
+    "sha256": "25a2d5db4715bd0c79d94248760201866e49b293f40144455c5a96e6116694b9",
+    "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=106"
+  },
+  "at18-b13-c-vs-ketten": {
+    "path": "questions/C/shared/images/at18-b13-c-vs-ketten.webp",
+    "image_id": "at18-b13-c-vs-ketten",
+    "question_ids": [
+      "C-VS-023",
+      "C-VS-024"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 71024,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext, amtliche Signalflächen gemäss SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Amtliches Signal am fotografischen Standort, exakte fallbezogene Kennzeichnung.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "8949c487f0c68612f87eda7e7c7f36e8e35c49dd7e8621e27dfa6a39c1e54f64",
+      "batch": "049b89c0-8e9a-457b-b2cd-ce910a1755f5",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "SSV",
+        "value": "2.48"
+      }
+    ],
+    "sha256": "2d3cec4abce5837b82b5765668351a073590254f33549e186491f5d49e2fd0b4",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB.",
+    "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=108"
+  },
+  "at18-b13-c-vs-typen": {
+    "path": "questions/C/shared/images/at18-b13-c-vs-typen.webp",
+    "image_id": "at18-b13-c-vs-typen",
+    "question_ids": [
+      "C-VS-002"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 65982,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext, amtliche Signalflächen gemäss SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei getrennte fotografische Beispiele A und B mit den amtlichen Signalflächen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d",
+      "batch": "bdb54064-e790-43a8-b338-60409345f43c",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "2.07"
+      },
+      {
+        "label": "B",
+        "value": "2.08"
+      }
+    ],
+    "sha256": "db9765fb04ccb79c4a5a19c38f48eb912df235c2c7717e6a97637387fd7c7635",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB.",
+    "official_marking_source": [
+      "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=104",
+      "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=104"
+    ]
+  },
+  "at18-b13-c-vs-vergleich": {
+    "path": "questions/C/shared/images/at18-b13-c-vs-vergleich.webp",
+    "image_id": "at18-b13-c-vs-vergleich",
+    "question_ids": [
+      "C-VS-019"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 65792,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext, amtliche Signalflächen gemäss SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei getrennte fotografische Beispiele A und B mit den amtlichen Signalflächen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d",
+      "batch": "bdb54064-e790-43a8-b338-60409345f43c",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "2.44"
+      },
+      {
+        "label": "B",
+        "value": "2.45"
+      }
+    ],
+    "sha256": "f5e90ec32b88f3abf842ec3de3ebe8d2b1cbc83137d0611ccaebb7e07182ccce",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB.",
+    "official_marking_source": [
+      "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=107",
+      "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=107"
+    ]
+  },
+  "at18-b13-c-vs-paar": {
+    "path": "questions/C/shared/images/at18-b13-c-vs-paar.webp",
+    "image_id": "at18-b13-c-vs-paar",
+    "question_ids": [
+      "C-VS-036"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 65752,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext, amtliche Signalflächen gemäss SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei getrennte fotografische Beispiele A und B mit den amtlichen Signalflächen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d",
+      "batch": "bdb54064-e790-43a8-b338-60409345f43c",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "2.07"
+      },
+      {
+        "label": "B",
+        "value": "2.16"
+      }
+    ],
+    "sha256": "9e3de6ba21e4c77a9ca440bef2ff05ee55adca897e68ef6a3719a64832261ea9",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB.",
+    "official_marking_source": [
+      "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=104",
+      "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=105"
+    ]
+  },
+  "at18-b13-c-vs-kettenende": {
+    "path": "questions/C/shared/images/at18-b13-c-vs-kettenende.webp",
+    "image_id": "at18-b13-c-vs-kettenende",
+    "question_ids": [
+      "C-VS-025"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 60838,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext, amtliche Signalflächen gemäss SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei getrennte fotografische Beispiele A und B mit den amtlichen Signalflächen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "8949c487f0c68612f87eda7e7c7f36e8e35c49dd7e8621e27dfa6a39c1e54f64",
+      "batch": "049b89c0-8e9a-457b-b2cd-ce910a1755f5",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "2.48"
+      },
+      {
+        "label": "B",
+        "value": "2.57"
+      }
+    ],
+    "sha256": "f0e15b02f24c05b7374c7310ce6758b3838c48999836f8fcc48a95984e2bfc6b",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB.",
+    "official_marking_source": [
+      "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=108",
+      "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=108"
+    ]
   }
 }
