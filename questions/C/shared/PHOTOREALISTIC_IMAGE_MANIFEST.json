@@ -3464,5 +3464,962 @@
       }
     ],
     "sha256": "2ea95a1cbf0de9b38c01dfdaeb006d96a72918ac6866e22aa4db6426e7fa7842"
+  },
+  "at18-e04-c-rad-006": {
+    "path": "questions/C/shared/images/at18-e04-c-rad-006.webp",
+    "image_id": "at18-e04-c-rad-006",
+    "question_ids": [
+      "C-RAD-006"
+    ],
+    "categories": [
+      "radwechsel"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 44470,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Ablösender Rost an der markierten Anlagefläche des Nabenflanschs. Blick von aussen bei demontiertem Rad.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "8a487907f2f526b2eff6089e81e8b20836567962aed56634616950884d0b47af",
+      "batch": "c2cff30d-7f5e-46b5-8845-1a780562eb93",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Markierung",
+        "value": "Rost an der Anlagefläche"
+      }
+    ],
+    "sha256": "72ed02be0ee35c8d3df1d681c98f9c1bfeda78355e99026c5332709f93e8daff"
+  },
+  "at18-e04-c-rad-007": {
+    "path": "questions/C/shared/images/at18-e04-c-rad-007.webp",
+    "image_id": "at18-e04-c-rad-007",
+    "question_ids": [
+      "C-RAD-007"
+    ],
+    "categories": [
+      "radwechsel"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 48586,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt",
+    "production_instruction": "Ausgebrochene Gewindespitzen im mittleren Gewindebereich des Radbolzens.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "8a487907f2f526b2eff6089e81e8b20836567962aed56634616950884d0b47af",
+      "batch": "c2cff30d-7f5e-46b5-8845-1a780562eb93",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [],
+    "sha256": "edf3a50281e372d2a6fc00d92c9e14c3ea45a7475615f81e59353dfeaa8b763f"
+  },
+  "at18-e04-c-rad-008": {
+    "path": "questions/C/shared/images/at18-e04-c-rad-008.webp",
+    "image_id": "at18-e04-c-rad-008",
+    "question_ids": [
+      "C-RAD-008"
+    ],
+    "categories": [
+      "radwechsel"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 41604,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Radmutter in Seitenansicht. Hinweis auf den getrennten Druckteller am Ende der Radmutter.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "8a487907f2f526b2eff6089e81e8b20836567962aed56634616950884d0b47af",
+      "batch": "c2cff30d-7f5e-46b5-8845-1a780562eb93",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Markierung",
+        "value": "Druckteller"
+      }
+    ],
+    "sha256": "ddfdb44e02c05555282e1b1d7559c93d0cec0a8b44fa33a56cf75d176b03d4d2"
+  },
+  "at18-e04-c-rad-005": {
+    "path": "questions/C/shared/images/at18-e04-c-rad-005.webp",
+    "image_id": "at18-e04-c-rad-005",
+    "question_ids": [
+      "C-RAD-005"
+    ],
+    "categories": [
+      "radwechsel"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 37148,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Acht Radmuttern in Frontansicht. P oben, Q rechts oben, R unten, S links.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "8a487907f2f526b2eff6089e81e8b20836567962aed56634616950884d0b47af",
+      "batch": "c2cff30d-7f5e-46b5-8845-1a780562eb93",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "P",
+        "value": "oben"
+      },
+      {
+        "label": "Q",
+        "value": "rechts oben"
+      },
+      {
+        "label": "R",
+        "value": "unten"
+      },
+      {
+        "label": "S",
+        "value": "links"
+      }
+    ],
+    "sha256": "659858c13c1063b476ae29ae47f2301f598fcaa9b6084d1486d07a605fd5fd4f"
+  },
+  "at18-e04-c-rad-009": {
+    "path": "questions/C/shared/images/at18-e04-c-rad-009.webp",
+    "image_id": "at18-e04-c-rad-009",
+    "question_ids": [
+      "C-RAD-009"
+    ],
+    "categories": [
+      "radwechsel"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 25608,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Drei Fotodetails desselben Achtloch-Rads. Die markierten Reihenfolgen aus der Vorlage sind unverändert.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "8a487907f2f526b2eff6089e81e8b20836567962aed56634616950884d0b47af",
+      "batch": "c2cff30d-7f5e-46b5-8845-1a780562eb93",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "oben, rechts oben"
+      },
+      {
+        "label": "II",
+        "value": "oben, unten"
+      },
+      {
+        "label": "III",
+        "value": "oben, rechts"
+      }
+    ],
+    "sha256": "d1b6c11eeff4c60f50f242e63f42e0b9e18bd51a1f55af605d44670c35c441cd"
+  },
+  "at18-e04-c-rad-010": {
+    "path": "questions/C/shared/images/at18-e04-c-rad-010.webp",
+    "image_id": "at18-e04-c-rad-010",
+    "question_ids": [
+      "C-RAD-010"
+    ],
+    "categories": [
+      "radwechsel"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 44764,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "MAN · Endanzug gemäss Aufgabenbeispiel. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "8a487907f2f526b2eff6089e81e8b20836567962aed56634616950884d0b47af",
+      "batch": "c2cff30d-7f5e-46b5-8845-1a780562eb93",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Lochzahl 6 · SW 27 mm",
+        "value": "400 Nm"
+      },
+      {
+        "label": "Lochzahl 8 · SW 30 mm",
+        "value": "500 Nm"
+      },
+      {
+        "label": "Lochzahl 10 · SW 32 mm",
+        "value": "600 Nm"
+      }
+    ],
+    "sha256": "548e4537ae3295e91608d4a2f486919dd92e9c6543ed35c95fc05233d1bb380d"
+  },
+  "at18-e07-c-rf-date": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-date.webp",
+    "image_id": "at18-e07-c-rf-date",
+    "question_ids": [
+      "C-RF-004"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 36452,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Fertigungskennzeichnung. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "31cc708aed51d125b2d72f2c0d588ab536f6db446c5dcd0c7023cab714e6b561",
+      "batch": "6bcf07ef-d737-4870-999d-6e3a1be19f23",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Reifen A",
+        "value": "4824"
+      },
+      {
+        "label": "Reifen B",
+        "value": "0225"
+      }
+    ],
+    "sha256": "2893e022f776d0eef2603a0f2fec64661c33b016c662b599d9812b67d9766a22"
+  },
+  "at18-e07-c-rf-speed": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-speed.webp",
+    "image_id": "at18-e07-c-rf-speed",
+    "question_ids": [
+      "C-RF-007"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 34248,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Betriebskennung · 154/150 L. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "31cc708aed51d125b2d72f2c0d588ab536f6db446c5dcd0c7023cab714e6b561",
+      "batch": "6bcf07ef-d737-4870-999d-6e3a1be19f23",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "K",
+        "value": "110 km/h"
+      },
+      {
+        "label": "L",
+        "value": "120 km/h"
+      },
+      {
+        "label": "M",
+        "value": "130 km/h"
+      }
+    ],
+    "sha256": "b2378d60b437d28a4132839c5c58a1167e2b05c93fdc430baa0b492bc50329af"
+  },
+  "at18-e07-c-rf-labels": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-labels.webp",
+    "image_id": "at18-e07-c-rf-labels",
+    "question_ids": [
+      "C-RF-008"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 35506,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Ausschnitte aus Reifenflanken. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "31cc708aed51d125b2d72f2c0d588ab536f6db446c5dcd0c7023cab714e6b561",
+      "batch": "6bcf07ef-d737-4870-999d-6e3a1be19f23",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "TUBELESS"
+      },
+      {
+        "label": "II",
+        "value": "REGROOVABLE"
+      },
+      {
+        "label": "III",
+        "value": "RADIAL"
+      }
+    ],
+    "sha256": "655a44bc68aa46f3a864a467a8e1edb8a94ad394cb9b7e8b1f90fef45b5f0691"
+  },
+  "at18-e07-c-rf-depth": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-depth.webp",
+    "image_id": "at18-e07-c-rf-depth",
+    "question_ids": [
+      "C-RF-010"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 44878,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Profiltiefe über die Reifenbreite. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f56e1bd0ef9cd23ad759c7de7ed8073b5eb53a875bdbf78952b735b57f005540",
+      "batch": "543e781a-05bd-4ef4-80f2-2ab2f11acb01",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Innen",
+        "value": "1,4 mm"
+      },
+      {
+        "label": "Mitte",
+        "value": "3,8 mm"
+      },
+      {
+        "label": "Aussen",
+        "value": "3,6 mm"
+      }
+    ],
+    "sha256": "b15f791a1e733893f575b6969b2c9e19b7b1217bbf4c32b447dcf019bd504454"
+  },
+  "at18-e07-c-rf-policy": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-policy.webp",
+    "image_id": "at18-e07-c-rf-policy",
+    "question_ids": [
+      "C-RF-011"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 50670,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Einsatzkontrolle · Sommerreifen. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f56e1bd0ef9cd23ad759c7de7ed8073b5eb53a875bdbf78952b735b57f005540",
+      "batch": "543e781a-05bd-4ef4-80f2-2ab2f11acb01",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Kleinste Profiltiefe",
+        "value": "2,3 mm"
+      },
+      {
+        "label": "Betriebliches Minimum",
+        "value": "3,0 mm"
+      }
+    ],
+    "sha256": "3a777636316fa659b0ebba9f00738819101d120599c3a66b5132a82f6e2ddaae"
+  },
+  "at18-e07-c-rf-wear": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-wear.webp",
+    "image_id": "at18-e07-c-rf-wear",
+    "question_ids": [
+      "C-RF-013"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 52322,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Vorderachse · Profiltiefe innen / Mitte / aussen. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f56e1bd0ef9cd23ad759c7de7ed8073b5eb53a875bdbf78952b735b57f005540",
+      "batch": "543e781a-05bd-4ef4-80f2-2ab2f11acb01",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Links",
+        "value": "6,0 / 6,1 / 6,0 mm"
+      },
+      {
+        "label": "Rechts",
+        "value": "2,2 / 4,8 / 6,0 mm"
+      }
+    ],
+    "sha256": "f1c5f735acb92a23bf07a2a674b073e18b0e719900011e8e993632c2d9998534"
+  },
+  "at18-e07-c-rf-cold": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-cold.webp",
+    "image_id": "at18-e07-c-rf-cold",
+    "question_ids": [
+      "C-RF-014"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 49870,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Druckmessreihe · gleicher Reifen. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f56e1bd0ef9cd23ad759c7de7ed8073b5eb53a875bdbf78952b735b57f005540",
+      "batch": "543e781a-05bd-4ef4-80f2-2ab2f11acb01",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "06.00 · über Nacht parkiert",
+        "value": "7,5 bar"
+      },
+      {
+        "label": "08.00 · nach 120 km Fahrt",
+        "value": "8,2 bar"
+      }
+    ],
+    "sha256": "cd104ef243498d41ffe2bdf9911a6f8a4815ba892d3dcfeff0212615ce4dccc5"
+  },
+  "at18-e07-c-rf-plan": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-plan.webp",
+    "image_id": "at18-e07-c-rf-plan",
+    "question_ids": [
+      "C-RF-015"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 49010,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Kontrollkarte · heutige Beladung. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f56e1bd0ef9cd23ad759c7de7ed8073b5eb53a875bdbf78952b735b57f005540",
+      "batch": "543e781a-05bd-4ef4-80f2-2ab2f11acb01",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Lenkachse · Kalt-Soll",
+        "value": "8,0 bar"
+      },
+      {
+        "label": "Antriebsachse · Kalt-Soll",
+        "value": "7,5 bar"
+      }
+    ],
+    "sha256": "8f1c5cd484dc305fa41e95a78874d9ca25d5d79ab4f6bb53a9b37c3e349af6af"
+  },
+  "at18-e07-c-rf-delta": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-delta.webp",
+    "image_id": "at18-e07-c-rf-delta",
+    "question_ids": [
+      "C-RF-016"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 45454,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Vorderachse · vor der Abfahrt. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f56e1bd0ef9cd23ad759c7de7ed8073b5eb53a875bdbf78952b735b57f005540",
+      "batch": "543e781a-05bd-4ef4-80f2-2ab2f11acb01",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Vorgabe",
+        "value": "8,0 bar"
+      },
+      {
+        "label": "Links gemessen",
+        "value": "7,8 bar"
+      },
+      {
+        "label": "Rechts gemessen",
+        "value": "7,4 bar"
+      }
+    ],
+    "sha256": "7ae063d7b72801842a7f9d382438bf7ba60051f3fc281ae19b1e6e34cc9e5bf0"
+  },
+  "at18-e07-c-rf-trend": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-trend.webp",
+    "image_id": "at18-e07-c-rf-trend",
+    "question_ids": [
+      "C-RF-017"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 44880,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Kalt gemessen / nach Korrektur. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f56e1bd0ef9cd23ad759c7de7ed8073b5eb53a875bdbf78952b735b57f005540",
+      "batch": "543e781a-05bd-4ef4-80f2-2ab2f11acb01",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Montag",
+        "value": "7,1 / 7,5 bar"
+      },
+      {
+        "label": "Dienstag",
+        "value": "7,1 / 7,5 bar"
+      },
+      {
+        "label": "Mittwoch",
+        "value": "7,0 bar / –"
+      }
+    ],
+    "sha256": "ecf2a9fc182697e7201f7286dd01d9e0ec3aaf7a5498e2ffded7da84c083e1f9"
+  },
+  "at18-e07-c-rf-twin": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-twin.webp",
+    "image_id": "at18-e07-c-rf-twin",
+    "question_ids": [
+      "C-RF-018"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 39268,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Hinterachse · rechte Radseite. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "31cc708aed51d125b2d72f2c0d588ab536f6db446c5dcd0c7023cab714e6b561",
+      "batch": "6bcf07ef-d737-4870-999d-6e3a1be19f23",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Aussen kalt gemessen",
+        "value": "7,2 bar"
+      },
+      {
+        "label": "Innen kalt gemessen",
+        "value": "–"
+      }
+    ],
+    "sha256": "9edfca54af8d12c378ef9d3ae194e8797d34b8e50678b2c946e989d7debe79d4"
+  },
+  "at18-e07-c-rf-cut": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-cut.webp",
+    "image_id": "at18-e07-c-rf-cut",
+    "question_ids": [
+      "C-RF-019"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 49358,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Sichtkontrolle · Reifenflanke. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f56e1bd0ef9cd23ad759c7de7ed8073b5eb53a875bdbf78952b735b57f005540",
+      "batch": "543e781a-05bd-4ef4-80f2-2ab2f11acb01",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Kleinste Profiltiefe",
+        "value": "6,0 mm"
+      },
+      {
+        "label": "Flankenschnitt",
+        "value": "Gewebefäden sichtbar"
+      }
+    ],
+    "sha256": "ebc8517ea0e8d8d84fc4094526ecc06e15d2c6ca338d8ef5b79f75d834f0a8ff"
+  },
+  "at18-e07-c-rf-fit": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-fit.webp",
+    "image_id": "at18-e07-c-rf-fit",
+    "question_ids": [
+      "C-RF-021"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 36232,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Freigabe · 315/70 R 22.5. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "31cc708aed51d125b2d72f2c0d588ab536f6db446c5dcd0c7023cab714e6b561",
+      "batch": "6bcf07ef-d737-4870-999d-6e3a1be19f23",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "315/80 R 22.5"
+      },
+      {
+        "label": "B",
+        "value": "315/70 R 22.5"
+      },
+      {
+        "label": "C",
+        "value": "295/70 R 22.5"
+      }
+    ],
+    "sha256": "9b00205a435f0091e902c7476a56c9fe383f57f5a081da7ffcce3ace9716d1c5"
+  },
+  "at18-e07-c-rf-axle": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-axle.webp",
+    "image_id": "at18-e07-c-rf-axle",
+    "question_ids": [
+      "C-RF-022"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 51496,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Radlastwaage · Einzelbereifung. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036",
+      "batch": "61722d6e-e8ea-4433-aaf5-4a383ac46472",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Links",
+        "value": "3450 kg"
+      },
+      {
+        "label": "Rechts",
+        "value": "3850 kg"
+      },
+      {
+        "label": "Summe",
+        "value": "7300 kg"
+      }
+    ],
+    "sha256": "a0476d5fbeb730a2d3134194ec0cbc791deab6acf17e82d95798680f2868aea2"
+  },
+  "at18-e07-c-rf-schedule": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-schedule.webp",
+    "image_id": "at18-e07-c-rf-schedule",
+    "question_ids": [
+      "C-RF-023"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 47920,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Messreihe · eine Profilrille. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f56e1bd0ef9cd23ad759c7de7ed8073b5eb53a875bdbf78952b735b57f005540",
+      "batch": "543e781a-05bd-4ef4-80f2-2ab2f11acb01",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "162 000 km",
+        "value": "6,4 mm"
+      },
+      {
+        "label": "182 000 km",
+        "value": "4,8 mm"
+      }
+    ],
+    "sha256": "ed43b2d2c6ecd020005449a9dc25bd44b0b15b76bba7b95e749a8b9b022228e8"
+  },
+  "at18-e07-c-rf-units": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-units.webp",
+    "image_id": "at18-e07-c-rf-units",
+    "question_ids": [
+      "C-RF-024"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 45978,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Druckkontrolle · Messgerät. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f56e1bd0ef9cd23ad759c7de7ed8073b5eb53a875bdbf78952b735b57f005540",
+      "batch": "543e781a-05bd-4ef4-80f2-2ab2f11acb01",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Kalt-Sollwert",
+        "value": "7,5 bar"
+      },
+      {
+        "label": "Einheit am Gerät",
+        "value": "kPa"
+      }
+    ],
+    "sha256": "7df0d3a8768657e235e8268ad8de501e7b43d04b3fb09031e32d533752b26d9e"
+  },
+  "at18-e07-c-rf-puncture": {
+    "path": "questions/C/shared/images/at18-e07-c-rf-puncture.webp",
+    "image_id": "at18-e07-c-rf-puncture",
+    "question_ids": [
+      "C-RF-020"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 40772,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt",
+    "production_instruction": "Ein einzelner Schraubenkopf liegt in einem Profilblock. Eindringtiefe bleibt von aussen unbeurteilbar.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f56e1bd0ef9cd23ad759c7de7ed8073b5eb53a875bdbf78952b735b57f005540",
+      "batch": "543e781a-05bd-4ef4-80f2-2ab2f11acb01",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [],
+    "sha256": "84b46dede78cdece6ac70c9e863c9aa3d6009ad897f733ef69b73c7fbfe631e7"
+  },
+  "at18-e09-c-sto-003": {
+    "path": "questions/C/shared/images/at18-e09-c-sto-003.webp",
+    "image_id": "at18-e09-c-sto-003",
+    "question_ids": [
+      "C-STO-005",
+      "C-STO-006"
+    ],
+    "categories": [
+      "stoerungssuche"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 40180,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei Tests am identischen Fahrzeugheck. I zeigt links dunkel und rechts Licht. II zeigt beide Leuchten rot.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "384e071cdf9039670fbab21cdc3892667aa86c0764e56ae13e36c9d2b3f590c0",
+      "batch": "5e2ed3b2-a76b-4b59-bbf6-ae44941f188e",
+      "quadrant": 1,
+      "quadrants": [
+        1,
+        2
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "links aus, rechts ein"
+      },
+      {
+        "label": "II",
+        "value": "links ein, rechts ein"
+      }
+    ],
+    "sha256": "7a3a8f8936db63d9ee1dea05da18a59c82c51dc6fc944fc9a2287b18daaad227"
+  },
+  "at18-e09-c-sto-008": {
+    "path": "questions/C/shared/images/at18-e09-c-sto-008.webp",
+    "image_id": "at18-e09-c-sto-008",
+    "question_ids": [
+      "C-STO-015",
+      "C-STO-016"
+    ],
+    "categories": [
+      "stoerungssuche"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 31644,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Fahrprotokoll · Test I und II. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036",
+      "batch": "61722d6e-e8ea-4433-aaf5-4a383ac46472",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I · Motordrehzahl",
+        "value": "1250 → 1750 min⁻¹"
+      },
+      {
+        "label": "I · Fahrtempo",
+        "value": "48 → 48 km/h"
+      },
+      {
+        "label": "II · Motordrehzahl",
+        "value": "1250 → 1550 min⁻¹"
+      },
+      {
+        "label": "II · Fahrtempo, Geräusch",
+        "value": "48 km/h, Takt gleich"
+      }
+    ],
+    "sha256": "395bfc7ebf80d832ac317a0d18f983ea3d3bea482bde99e56d13757a15410fa5"
   }
 }
