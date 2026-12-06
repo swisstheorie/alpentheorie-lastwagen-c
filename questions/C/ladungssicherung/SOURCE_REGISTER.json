@@ -1,0 +1,183 @@
+{
+  "LS14-VZV": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+    "title": "Verkehrszulassungsverordnung (VZV), SR 741.51",
+    "provision": "Art. 21 Abs. 1 und Anhang 11 Ziff. II.2.14",
+    "version": "2026-01-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Amtlicher Erlass, Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending",
+    "scope_note": "Verbindlicher Prüfungsbezug: Grundlagen der Ladungssicherung. Lastverteilung wird nur für die Stabilität, Lage und Sicherung der Ladung behandelt."
+  },
+  "LS14-ASA-ABGRENZUNG": {
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=38",
+    "title": "asa Katalog der Handlungskompetenzen und Lernziele",
+    "provision": "Übersicht Kapitel 4, insbesondere 4.2 und 4.4",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending",
+    "scope_note": "Die Übersicht ordnet 4.2 und 4.4 dem CZV zu. Dieser Eintrag dokumentiert die Abgrenzung. Prüfungsziel der Fragen ist VZV Anhang 11 II.2.14. Vertiefte CZV-Aufgaben, Sondertransporte und Berechnungen zulässiger Achslasten sind ausgeschlossen."
+  },
+  "LS14-SVG-30": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1959/679_705_685/de",
+    "title": "Strassenverkehrsgesetz (SVG), SR 741.01",
+    "provision": "Art. 30 Abs. 2",
+    "version": "2026-07-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Amtlicher Erlass, Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "LS14-VRV-57": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de",
+    "title": "Verkehrsregelnverordnung (VRV), SR 741.11",
+    "provision": "Art. 57 Abs. 1–2",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Amtlicher Erlass, Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "LS14-ASTAG-VERTEIL": {
+    "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=24",
+    "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+    "provision": "S. 22–25 und 30–31: Schwerpunkt und Lastverteilung",
+    "version": "2014, deutsche PDF-Ausgabe",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "LS14-ASTAG-STABIL": {
+    "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=24",
+    "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+    "provision": "S. 22–25: Ladungsschwerpunkt, Standsicherheit und Kipplinie",
+    "version": "2014, deutsche PDF-Ausgabe",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "LS14-ASTAG-DYNAMIK": {
+    "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=8",
+    "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+    "provision": "S. 6–11: Kräfte beim Anfahren, Bremsen und in Kurven",
+    "version": "2014, deutsche PDF-Ausgabe",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "LS14-ASTAG-KRAFT": {
+    "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=14",
+    "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+    "provision": "S. 12–13: Sicherungsanforderungen gegen Rutschen für Fahrzeuge über 3,5 t",
+    "version": "2014, deutsche PDF-Ausgabe",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending",
+    "scope_note": "Technischer Leitfaden. Rechenbeispiele nutzen explizit vereinfachte Annahmen und sind keine Freigabe einer konkreten Verzurrung."
+  },
+  "LS14-ASTAG-REIB": {
+    "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=10",
+    "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+    "provision": "S. 8–9 und 42–43: Reibkraft, Reibbeiwert, Zustand der Kontaktflächen",
+    "version": "2014, deutsche PDF-Ausgabe",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending",
+    "scope_note": "Technischer Leitfaden. Rechenbeispiele nutzen explizit vereinfachte Annahmen und sind keine Freigabe einer konkreten Verzurrung."
+  },
+  "LS14-ASTAG-FORM": {
+    "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=40",
+    "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+    "provision": "S. 20–21, 32–39 und 52–53: Aufbau, Formschluss und kombinierte Methoden",
+    "version": "2014, deutsche PDF-Ausgabe",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "LS14-ASTAG-METHOD": {
+    "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=42",
+    "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+    "provision": "S. 40–41, 46–49 und 52–53: Niederzurren, Direktzurren, Kombinationen",
+    "version": "2014, deutsche PDF-Ausgabe",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "LS14-ASTAG-ETIKETT": {
+    "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=46",
+    "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+    "provision": "S. 44–48: STF, SHF, LC und Belastbarkeit des Zurrpunkts",
+    "version": "2014, deutsche PDF-Ausgabe",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "LS14-ASTAG-WINKEL": {
+    "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=42",
+    "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+    "provision": "S. 40–41 und 44–45: Winkel zum Ladeboden, wirksame Kraft und Vorspannung",
+    "version": "2014, deutsche PDF-Ausgabe",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending",
+    "scope_note": "Technischer Leitfaden. Rechenbeispiele nutzen explizit vereinfachte Annahmen und sind keine Freigabe einer konkreten Verzurrung."
+  },
+  "LS14-ASTAG-MITTEL": {
+    "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=37",
+    "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+    "provision": "S. 35–37, 44–45 und 47–49: Zurr- und Hilfsmittel, Zustand, Kanten und Zurrpunkte",
+    "version": "2014, deutsche PDF-Ausgabe",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "LS14-ASTAG-UNTERWEGS": {
+    "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=56",
+    "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+    "provision": "S. 36 und 54–55: Ladungssicherung bei Teilentladung und Kontrolle unterwegs",
+    "version": "2014, deutsche PDF-Ausgabe",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "LS14-SPANSET-GURT": {
+    "url": "https://www.spanset.com/ch-de/section/ladungssicherung-landing/haeufige-fragen-zurrgurten",
+    "title": "SpanSet Schweiz: Häufige Fragen zu Zurrgurten",
+    "provision": "Kennzeichnung und Ablegereife von Zurrgurten",
+    "version": "Webfassung, Abruf 2026-12-05",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  }
+}

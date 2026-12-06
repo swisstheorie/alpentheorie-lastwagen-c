@@ -1,0 +1,1969 @@
+[
+  {
+    "id": "C-LS14-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Lastverteilung",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Die zwei Kisten sind gleich schwer. Welche Anordnung begünstigt eine gleichmässige Belastung links und rechts?",
+    "options": [
+      "B",
+      "C",
+      "A"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Kisten liegen symmetrisch zur Fahrzeuglängsachse.",
+    "option_explanations": [
+      "Beide Kisten liegen auf derselben Fahrzeugseite.",
+      "Der Längsversatz gleicht den seitlichen Versatz nicht aus.",
+      "Die Kisten liegen symmetrisch zur Fahrzeuglängsachse."
+    ],
+    "image_id": "ls14-01",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-VERTEIL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Lastverteilung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Die linke Kiste in A wird abgeladen. Was prüfen Sie vor der Weiterfahrt an der verbleibenden Kiste?",
+    "options": [
+      "Nur die Lastverteilung",
+      "Lastverteilung und Sicherung",
+      "Nur die Sicherung"
+    ],
+    "correct_index": 1,
+    "explanation": "Mit einer Kiste ändern sich Lastverteilung und gegebenenfalls der Halt durch Nachbarladung.",
+    "option_explanations": [
+      "Die Sicherung muss auch für die einzelne Restladung wirksam sein.",
+      "Mit einer Kiste ändern sich Lastverteilung und gegebenenfalls der Halt durch Nachbarladung.",
+      "Auch fest gesicherte Restladung kann ungünstig verteilt sein."
+    ],
+    "image_id": "ls14-01",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-VERTEIL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Lastverteilung",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Welche Linie dient als Bezug, um seitlichen Versatz der Ladung zu erkennen?",
+    "options": [
+      "Die vordere Kante der Ladefläche",
+      "Die hintere Kante der Ladefläche",
+      "Die gestrichelte Linie in Fahrtrichtung"
+    ],
+    "correct_index": 2,
+    "explanation": "Sie bezeichnet die Fahrzeuglängsachse. Der seitliche Versatz wird quer dazu beurteilt.",
+    "option_explanations": [
+      "Die Stirnseite dient als Bezug für die Längslage.",
+      "Der Abstand zum Heck zeigt die Längslage.",
+      "Sie bezeichnet die Fahrzeuglängsachse. Der seitliche Versatz wird quer dazu beurteilt."
+    ],
+    "image_id": "ls14-01",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-VERTEIL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Lastverteilung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Bei C soll der seitliche Versatz kleiner werden. Welche Änderung erhält die Längsposition?",
+    "options": [
+      "Die Kisten auf derselben Seite dichter hintereinander stellen",
+      "Die Kisten quer zur Fahrzeugmitte verschieben",
+      "Die Kisten in Fahrtrichtung verschieben"
+    ],
+    "correct_index": 1,
+    "explanation": "So verringert sich der Abstand zur Längsachse.",
+    "option_explanations": [
+      "Weniger Längsabstand bringt die Ladung seitlich nicht zur Mitte.",
+      "So verringert sich der Abstand zur Längsachse.",
+      "Das ändert nur ihre Längsposition."
+    ],
+    "image_id": "ls14-01",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-VERTEIL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Schwerpunkt und Kippstabilität",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Die Lasten haben dieselbe Masse und Standfläche. Welche hat den tieferen Schwerpunkt?",
+    "options": [
+      "Last B",
+      "Last A",
+      "Beide gleich"
+    ],
+    "correct_index": 1,
+    "explanation": "Der markierte Schwerpunkt von A liegt näher an der Auflagefläche.",
+    "option_explanations": [
+      "Der Schwerpunkt B liegt höher.",
+      "Der markierte Schwerpunkt von A liegt näher an der Auflagefläche.",
+      "Gleiche Masse und Standfläche legen die Schwerpunkthöhe nicht fest."
+    ],
+    "image_id": "ls14-02",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-STABIL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Schwerpunkt und Kippstabilität",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Beide Lasten stehen ungesichert auf derselben ebenen Fläche. Welche ist bei gleicher seitlicher Beschleunigung stärker kippgefährdet?",
+    "options": [
+      "Last B",
+      "Beide gleich",
+      "Last A"
+    ],
+    "correct_index": 0,
+    "explanation": "Der höhere Schwerpunkt vergrössert bei gleicher Seitenkraft das Kippmoment um die Standkante.",
+    "option_explanations": [
+      "Der höhere Schwerpunkt vergrössert bei gleicher Seitenkraft das Kippmoment um die Standkante.",
+      "Trotz gleicher Masse unterscheiden sich die Hebelarme der Seitenkraft.",
+      "Der tiefere Schwerpunkt verkleinert unter diesen Bedingungen das Kippmoment."
+    ],
+    "image_id": "ls14-02",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-STABIL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Schwerpunkt und Kippstabilität",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Sie können Teile in Last B umpacken. Welche Anordnung senkt bei unveränderter Geometrie den Schwerpunkt?",
+    "options": [
+      "Schwere Teile oben, leichte unten",
+      "Schwere Teile seitlich, leichte auf derselben Höhe gegenüber",
+      "Schwere Teile unten, leichte oben"
+    ],
+    "correct_index": 2,
+    "explanation": "Schwere Teile nahe am Boden senken den Gesamtschwerpunkt.",
+    "option_explanations": [
+      "Dadurch verlagert sich der Schwerpunkt nach oben.",
+      "Eine rein seitliche Verschiebung senkt den Schwerpunkt nicht.",
+      "Schwere Teile nahe am Boden senken den Gesamtschwerpunkt."
+    ],
+    "image_id": "ls14-02",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-STABIL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Schwerpunkt und Kippstabilität",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Last B wird wirksam gegen seitliches Rutschen blockiert. Welche seitliche Bewegung bleibt zu prüfen?",
+    "options": [
+      "Kippen um eine Standkante",
+      "Kippen erst nach seitlichem Rutschen",
+      "Nur seitliches Rutschen ohne Kippen"
+    ],
+    "correct_index": 0,
+    "explanation": "Eine blockierte Last kann um die Standkante drehen.",
+    "option_explanations": [
+      "Eine blockierte Last kann um die Standkante drehen.",
+      "Die Last kann auch ohne vorheriges Rutschen kippen.",
+      "Das seitliche Rutschen ist laut Aufgabe blockiert."
+    ],
+    "image_id": "ls14-02",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-STABIL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Fahrdynamik",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Der Lastwagen bremst stark. In welche Richtung neigt die ungesicherte Kiste relativ zur Ladefläche zuerst zu rutschen?",
+    "options": [
+      "A",
+      "B",
+      "C"
+    ],
+    "correct_index": 0,
+    "explanation": "Durch ihre Trägheit bewegt sich die Kiste relativ zum Fahrzeug nach vorne.",
+    "option_explanations": [
+      "Durch ihre Trägheit bewegt sich die Kiste relativ zum Fahrzeug nach vorne.",
+      "Eine Bewegung zum Heck ist beim Anfahren zu erwarten.",
+      "Seitliche Beanspruchung tritt etwa in Kurven auf."
+    ],
+    "image_id": "ls14-03",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-DYNAMIK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Fahrdynamik",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Das Fahrzeug beschleunigt aus dem Stand, ohne zu lenken. Welcher Pfeil zeigt die mögliche Bewegung der Kiste auf der Ladebrücke?",
+    "options": [
+      "C",
+      "A",
+      "B"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Kiste bleibt durch ihre Trägheit relativ zum beschleunigenden Fahrzeug zurück.",
+    "option_explanations": [
+      "Gerades Anfahren verursacht keine seitliche Beschleunigung.",
+      "Die Bewegung zur Stirnwand ist typisch für starkes Bremsen.",
+      "Die Kiste bleibt durch ihre Trägheit relativ zum beschleunigenden Fahrzeug zurück."
+    ],
+    "image_id": "ls14-03",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-DYNAMIK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Fahrdynamik",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Der Lastwagen fährt mit gleichbleibender Geschwindigkeit durch eine Linkskurve. Wohin kann die Kiste relativ zum Fahrzeug rutschen?",
+    "options": [
+      "Nach links, zur Kurveninnenseite",
+      "Nach rechts, zur Kurvenaussenseite",
+      "Nach hinten, entgegen der Fahrtrichtung"
+    ],
+    "correct_index": 1,
+    "explanation": "In der Linkskurve liegt die Kurvenaussenseite rechts.",
+    "option_explanations": [
+      "Die seitliche Beanspruchung aus Fahrzeugsicht wirkt nach aussen.",
+      "In der Linkskurve liegt die Kurvenaussenseite rechts.",
+      "Bei gleichbleibender Geschwindigkeit ist hier die seitliche Beanspruchung entscheidend."
+    ],
+    "image_id": "ls14-03",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-DYNAMIK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Fahrdynamik",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Die Ladung ist nur in Richtung A wirksam abgestützt. Weshalb reicht das für die Fahrt nicht aus?",
+    "options": [
+      "Es braucht nur eine zusätzliche seitliche Sicherung.",
+      "Es braucht nur eine zusätzliche Sicherung zum Heck.",
+      "Auch quer und zum Heck muss die Ladung gesichert sein."
+    ],
+    "correct_index": 2,
+    "explanation": "Kurven und Anfahren belasten die Ladung anders als Bremsen.",
+    "option_explanations": [
+      "Damit bliebe die Sicherung zum Heck offen.",
+      "Damit bliebe die seitliche Sicherung offen.",
+      "Kurven und Anfahren belasten die Ladung anders als Bremsen."
+    ],
+    "image_id": "ls14-03",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-DYNAMIK"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Sicherungskräfte",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Welche horizontale Sicherungskraft ist für Ladung A auf einem Lastwagen über 3,5 t nach vorne anzusetzen, bevor die Reibung angerechnet wird?",
+    "options": [
+      "960 daN",
+      "600 daN",
+      "1200 daN"
+    ],
+    "correct_index": 0,
+    "explanation": "Für die Vorwärtsrichtung gilt hier 0,8 × 1200 daN = 960 daN.",
+    "option_explanations": [
+      "Für die Vorwärtsrichtung gilt hier 0,8 × 1200 daN = 960 daN.",
+      "Das ergibt sich für die seitliche oder rückwärtige Richtung mit dem Faktor 0,5.",
+      "Dies ist die Gewichtskraft ohne Anwendung des Vorwärtsfaktors."
+    ],
+    "image_id": "ls14-04",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-KRAFT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Sicherungskräfte",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "A und B bilden eine Einheit auf einem Lastwagen über 3,5 t. Welche Sicherungskraft ist nach hinten anzusetzen, bevor die Reibung angerechnet wird?",
+    "options": [
+      "1440 daN",
+      "900 daN",
+      "600 daN"
+    ],
+    "correct_index": 1,
+    "explanation": "1200 + 600 = 1800 daN. Nach hinten sind davon 50 Prozent anzusetzen.",
+    "option_explanations": [
+      "Das ergibt sich für die Einheit mit dem Vorwärtsfaktor 0,8.",
+      "1200 + 600 = 1800 daN. Nach hinten sind davon 50 Prozent anzusetzen.",
+      "Das entspricht 50 Prozent von A allein."
+    ],
+    "image_id": "ls14-04",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-KRAFT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Sicherungskräfte",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "A wird vom Lastwagen über 3,5 t abgeladen. Um wie viel sinkt die seitliche Sicherungsanforderung gegen Rutschen, bevor die Reibung angerechnet wird?",
+    "options": [
+      "300 daN",
+      "960 daN",
+      "600 daN"
+    ],
+    "correct_index": 2,
+    "explanation": "Für A entfallen seitlich 0,5 × 1200 daN = 600 daN.",
+    "option_explanations": [
+      "Das ist die seitliche Anforderung für die verbleibende Ladung B.",
+      "Dieser Wert ergibt sich für A nach vorne.",
+      "Für A entfallen seitlich 0,5 × 1200 daN = 600 daN."
+    ],
+    "image_id": "ls14-04",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-KRAFT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-016",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Sicherungskräfte",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Welche physikalische Grösse geben die Werte in daN bei A und B an?",
+    "options": [
+      "Reibbeiwerte",
+      "Massen",
+      "Gewichtskräfte"
+    ],
+    "correct_index": 2,
+    "explanation": "Das Dekanewton ist eine Krafteinheit. Die Pfeile bezeichnen die Gewichtskräfte.",
+    "option_explanations": [
+      "Reibbeiwerte sind dimensionslose Zahlen.",
+      "Eine Masse wird zum Beispiel in kg angegeben.",
+      "Das Dekanewton ist eine Krafteinheit. Die Pfeile bezeichnen die Gewichtskräfte."
+    ],
+    "image_id": "ls14-04",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-KRAFT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-017",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Reibung",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Für A gilt im vereinfachten Modell ohne zusätzliche Vorspannung: Reibkraft = Reibbeiwert × Gewichtskraft. Wie gross ist die anrechenbare Reibkraft?",
+    "options": [
+      "480 daN",
+      "240 daN",
+      "560 daN"
+    ],
+    "correct_index": 1,
+    "explanation": "0,30 × 800 daN = 240 daN.",
+    "option_explanations": [
+      "480 daN ergeben sich mit dem Reibbeiwert von B.",
+      "0,30 × 800 daN = 240 daN.",
+      "560 daN sind die Differenz zwischen Gewichtskraft und Reibkraft."
+    ],
+    "image_id": "ls14-05",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-REIB"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-018",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Reibung",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Für B sind nach vorne 0,8 × Gewichtskraft anzusetzen. Die Reibung wirkt dagegen mit 0,60 × Gewichtskraft. Welche Kraft bleibt in diesem vereinfachten Modell zusätzlich zu sichern?",
+    "options": [
+      "640 daN",
+      "480 daN",
+      "160 daN"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Differenz beträgt (0,80 − 0,60) × 800 daN = 160 daN.",
+    "option_explanations": [
+      "Das ist die Anforderung vor Abzug der Reibung.",
+      "Das ist der Beitrag der Reibung, nicht die verbleibende Kraft.",
+      "Die Differenz beträgt (0,80 − 0,60) × 800 daN = 160 daN."
+    ],
+    "image_id": "ls14-05",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-REIB",
+      "LS14-ASTAG-KRAFT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-019",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Reibung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Ein Teil der Kiste B steht neben der Antirutschmatte direkt auf dem Boden. Darf der Reibbeiwert 0,60 pauschal für die ganze Kiste angesetzt werden?",
+    "options": [
+      "Nein, die wirksamen Auflageflächen sind zu berücksichtigen.",
+      "Ja, sofern mindestens eine Kistenecke auf der Matte steht.",
+      "Ja, sofern die Kiste weiterhin 800 daN Gewichtskraft hat."
+    ],
+    "correct_index": 0,
+    "explanation": "Der höhere Wert gilt nur für die passenden, tatsächlich belasteten Kontaktflächen.",
+    "option_explanations": [
+      "Der höhere Wert gilt nur für die passenden, tatsächlich belasteten Kontaktflächen.",
+      "Eine einzelne Ecke belegt keine entsprechende Wirkung auf der ganzen Auflage.",
+      "Gleiche Gewichtskraft ersetzt die Prüfung der Kontaktflächen nicht."
+    ],
+    "image_id": "ls14-05",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-REIB"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-020",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Reibung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Beim nächsten Einsatz ist der Boden unter A ölig. Was tun Sie vor der Sicherung?",
+    "options": [
+      "Kontaktflächen reinigen und den anwendbaren Reibbeiwert prüfen",
+      "Die Sicherung unverändert lassen, wenn die Kiste gleich schwer ist",
+      "Den bisherigen Wert verwenden und nur die Kiste trocknen"
+    ],
+    "correct_index": 0,
+    "explanation": "Öl verändert die Reibbedingungen. Der Bildwert gilt für saubere, trockene Flächen.",
+    "option_explanations": [
+      "Öl verändert die Reibbedingungen. Der Bildwert gilt für saubere, trockene Flächen.",
+      "Gleiche Gewichtskraft stellt die ursprüngliche Reibkraft nicht wieder her.",
+      "Auch der Zustand der Ladefläche bestimmt den Reibbeiwert."
+    ],
+    "image_id": "ls14-05",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-REIB"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-021",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Formschluss",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Die Stirnwand ist für die auftretenden Kräfte ausgelegt. In welcher Skizze liegt die Kiste bereits an der Stirnwand an?",
+    "options": [
+      "B",
+      "A",
+      "C"
+    ],
+    "correct_index": 1,
+    "explanation": "Die Kiste ist vorne unmittelbar an der Stirnwand angeordnet.",
+    "option_explanations": [
+      "Der Abstand lässt eine Bewegung nach vorne zu.",
+      "Die Kiste ist vorne unmittelbar an der Stirnwand angeordnet.",
+      "Der Seitenkontakt ersetzt die vordere Abstützung nicht."
+    ],
+    "image_id": "ls14-06",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-FORM"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-022",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Formschluss",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Bei B darf die Kiste wegen der Lastverteilung nicht nach vorne versetzt werden. Welche Lösung kann die Lücke formschlüssig überbrücken?",
+    "options": [
+      "Ein loses Kantholz quer vor die Kiste legen.",
+      "Eine Antirutschmatte in die freie Lücke vor der Kiste legen.",
+      "Ein dafür ausgelegtes, gesichertes Füllstück zwischen Kiste und Stirnwand einsetzen."
+    ],
+    "correct_index": 2,
+    "explanation": "Das geeignete Füllstück leitet die Kräfte ohne freien Weg in die belastbare Stirnwand.",
+    "option_explanations": [
+      "Ein loses Holz ohne geeignete Abstützung kann mit der Ladung verrutschen.",
+      "Eine Matte wirkt an der Auflagefläche und bildet in der Lücke keine druckfeste Abstützung.",
+      "Das geeignete Füllstück leitet die Kräfte ohne freien Weg in die belastbare Stirnwand."
+    ],
+    "image_id": "ls14-06",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-FORM"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-023",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Formschluss",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Bei C soll die Seitenwand als Abstützung dienen. Welche Voraussetzung muss der Aufbau erfüllen?",
+    "options": [
+      "Die Seitenwand muss in dieser Richtung genügend belastbar sein.",
+      "Die Seitenwand muss nur über die Kistenmitte hinausragen.",
+      "Die Seitenwand muss nur fest geschlossen sein."
+    ],
+    "correct_index": 0,
+    "explanation": "Die Wand muss die anfallenden Kräfte aufnehmen können.",
+    "option_explanations": [
+      "Die Wand muss die anfallenden Kräfte aufnehmen können.",
+      "Die Höhe allein belegt ihre Belastbarkeit nicht.",
+      "Eine geschlossene Wand ist nicht automatisch als Lastabstützung geeignet."
+    ],
+    "image_id": "ls14-06",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-FORM"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-024",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Formschluss",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Bei A besteht Formschluss zur Stirnwand. Die Reibung reicht für den Halt nach hinten nicht aus. Welche Aussage trifft zu?",
+    "options": [
+      "Der rückwärtige Halt ergibt sich aus der Belastbarkeit derselben Stirnwand.",
+      "Der vordere Formschluss hält die Kiste auch beim Anfahren nach hinten.",
+      "Dafür braucht es eine weitere wirksame Sicherung."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Stirnwand begrenzt die Bewegung nach vorne.",
+    "option_explanations": [
+      "Die Belastbarkeit ändert die Wirkungsrichtung des Formschlusses nicht.",
+      "Die Kiste kann sich von der Stirnwand wegbewegen.",
+      "Die Stirnwand begrenzt die Bewegung nach vorne."
+    ],
+    "image_id": "ls14-06",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-FORM"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-025",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Zurrverfahren",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Welche Skizze zeigt ein Niederzurren?",
+    "options": [
+      "B",
+      "Beide",
+      "A"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Gurt wird über die Last geführt und presst sie auf die Ladefläche.",
+    "option_explanations": [
+      "Die Verbindung vom Lastanschlagpunkt zum Fahrzeug ist ein Direktzurrstrang.",
+      "Die dargestellten Verfahren haben unterschiedliche Wirkungsweisen.",
+      "Der Gurt wird über die Last geführt und presst sie auf die Ladefläche."
+    ],
+    "image_id": "ls14-07",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-METHOD"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-026",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Zurrverfahren",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Wie erhöht der Gurt in A den Widerstand gegen horizontales Rutschen?",
+    "options": [
+      "Er ersetzt den Reibschluss durch einen starren Anschlag.",
+      "Er erhöht die Anpresskraft und damit die Reibkraft.",
+      "Er vergrössert den Reibbeiwert des Bodens."
+    ],
+    "correct_index": 1,
+    "explanation": "Beim Niederzurren wirkt die zusätzliche Reibkraft gegen das Rutschen.",
+    "option_explanations": [
+      "Der Gurt über der Last bildet keine starre Abstützung.",
+      "Beim Niederzurren wirkt die zusätzliche Reibkraft gegen das Rutschen.",
+      "Der Reibbeiwert der Kontaktpaarung ändert sich dadurch nicht."
+    ],
+    "image_id": "ls14-07",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-METHOD"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-027",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Zurrverfahren",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Der in B gezeigte Direktzurrstrang ist gespannt. Welche seitliche Bewegung der Last spannt ihn stärker?",
+    "options": [
+      "Bewegung nach links",
+      "Beide gleich",
+      "Bewegung nach rechts"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Last entfernt sich vom linken Fahrzeugzurrpunkt. Der Strang wirkt dieser Bewegung entgegen.",
+    "option_explanations": [
+      "Die Last nähert sich dem linken Zurrpunkt. Der Strang wird nicht stärker gespannt.",
+      "Der einzelne Strang kann nur in seiner Zugrichtung wirken.",
+      "Die Last entfernt sich vom linken Fahrzeugzurrpunkt. Der Strang wirkt dieser Bewegung entgegen."
+    ],
+    "image_id": "ls14-07",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-METHOD"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-028",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Zurrverfahren",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Welche beiden Verbindungen müssen für den Zug in B geeignet sein?",
+    "options": [
+      "Anschlagpunkt an der Last und Bordwand",
+      "Zurrpunkt am Fahrzeug und Kistenauflage",
+      "Anschlagpunkt an der Last und Zurrpunkt am Fahrzeug"
+    ],
+    "correct_index": 2,
+    "explanation": "Beide nehmen die Kraft des Zurrstrangs auf.",
+    "option_explanations": [
+      "Eine Bordwand ohne Freigabe ist kein Ersatz für einen Fahrzeugzurrpunkt.",
+      "Die Auflage ersetzt den ausreichend belastbaren Anschlagpunkt an der Last nicht.",
+      "Beide nehmen die Kraft des Zurrstrangs auf."
+    ],
+    "image_id": "ls14-07",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-METHOD"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-029",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Kennwerte der Zurrmittel",
+    "type": "Dokumentanwendung",
+    "difficulty": "Grundlagen",
+    "question": "Welche Etikettangabe ist beim Direktzurren im geraden Zug für die zulässige Zugkraft des Gurts massgebend?",
+    "options": [
+      "STF 350 daN",
+      "LC 2500 daN",
+      "SHF 50 daN"
+    ],
+    "correct_index": 1,
+    "explanation": "LC bezeichnet die zulässige Zurrkraft. Die Sicherungswirkung hängt zusätzlich von Winkeln und Anschlüssen ab.",
+    "option_explanations": [
+      "STF bezeichnet die Standard-Vorspannkraft.",
+      "LC bezeichnet die zulässige Zurrkraft. Die Sicherungswirkung hängt zusätzlich von Winkeln und Anschlüssen ab.",
+      "SHF bezeichnet die Standard-Handkraft am Spannelement."
+    ],
+    "image_id": "ls14-08",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-ETIKETT",
+      "LS14-SPANSET-GURT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-030",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Kennwerte der Zurrmittel",
+    "type": "Dokumentanwendung",
+    "difficulty": "Anwendung",
+    "question": "Sie beurteilen den Gurt zum Niederzurren. Welche Etikettangabe dient als Grundlage für die Vorspannung?",
+    "options": [
+      "SHF 50 daN",
+      "STF 350 daN",
+      "LC 2500 daN"
+    ],
+    "correct_index": 1,
+    "explanation": "STF ist die Standard-Vorspannkraft bei der angegebenen Standard-Handkraft.",
+    "option_explanations": [
+      "Die Handkraft am Hebel und die erzeugte Vorspannkraft unterscheiden sich.",
+      "STF ist die Standard-Vorspannkraft bei der angegebenen Standard-Handkraft.",
+      "Die zulässige Zugkraft ist keine Angabe zur erzeugten Vorspannung."
+    ],
+    "image_id": "ls14-08",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-ETIKETT",
+      "LS14-SPANSET-GURT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-031",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Kennwerte der Zurrmittel",
+    "type": "Dokumentanwendung",
+    "difficulty": "Anwendung",
+    "question": "Auf welche Kraft bezieht sich SHF 50 daN?",
+    "options": [
+      "Auf die Standard-Handkraft am Spannelement",
+      "Auf die Standard-Vorspannkraft im Gurt",
+      "Auf die zulässige Belastung des Fahrzeugzurrpunkts"
+    ],
+    "correct_index": 0,
+    "explanation": "SHF bezeichnet die Handkraft unter den vorgesehenen Bedingungen.",
+    "option_explanations": [
+      "SHF bezeichnet die Handkraft unter den vorgesehenen Bedingungen.",
+      "Diese Kraft ist mit STF gekennzeichnet.",
+      "Die Belastbarkeit des Zurrpunkts ist eine getrennte Angabe."
+    ],
+    "image_id": "ls14-08",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-ETIKETT",
+      "LS14-SPANSET-GURT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-032",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Kennwerte der Zurrmittel",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Der Gurt soll gerade ziehen. Der Fahrzeugzurrpunkt ist dafür bis 1500 daN freigegeben. Wo liegt die Obergrenze für einen einzelnen Strang, wenn die übrigen Teile mindestens 2500 daN zulassen?",
+    "options": [
+      "1000 daN",
+      "1500 daN",
+      "2500 daN"
+    ],
+    "correct_index": 1,
+    "explanation": "Der schwächere Zurrpunkt begrenzt den Strang auf 1500 daN.",
+    "option_explanations": [
+      "Die Differenz beider Grenzwerte ergibt keine Belastbarkeitsangabe.",
+      "Der schwächere Zurrpunkt begrenzt den Strang auf 1500 daN.",
+      "Die LC des Gurts erlaubt kein Überschreiten der Zurrpunktgrenze."
+    ],
+    "image_id": "ls14-08",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-ETIKETT",
+      "LS14-ASTAG-WINKEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-033",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Zurrwinkel und Vorspannung",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Zwischen welchen Linien wird der dargestellte Winkel beim Niederzurren gemessen?",
+    "options": [
+      "Zwischen Gurtstrang und Ladefläche",
+      "Zwischen Gurtstrang und senkrechter Kistenwand",
+      "Zwischen den beiden seitlichen Gurtsträngen"
+    ],
+    "correct_index": 0,
+    "explanation": "Die waagrechte Ladefläche ist die Bezugsfläche.",
+    "option_explanations": [
+      "Die waagrechte Ladefläche ist die Bezugsfläche.",
+      "Das wäre der Ergänzungswinkel zur Senkrechten.",
+      "Der Vergleich der beiden Stränge ergibt einen anderen Winkel."
+    ],
+    "image_id": "ls14-09",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-WINKEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-034",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Zurrwinkel und Vorspannung",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Die Zugkraft im jeweiligen Gurtstrang ist gleich. Welcher Winkel erzeugt die grössere Kraftkomponente nach unten?",
+    "options": [
+      "75°",
+      "Beide gleich",
+      "30°"
+    ],
+    "correct_index": 0,
+    "explanation": "Der steilere Strang erzeugt bei gleicher Zugkraft eine grössere vertikale Komponente.",
+    "option_explanations": [
+      "Der steilere Strang erzeugt bei gleicher Zugkraft eine grössere vertikale Komponente.",
+      "Gleiche Zugkraft ergibt bei unterschiedlichen Winkeln verschiedene vertikale Komponenten.",
+      "Beim flacheren Strang wirkt ein grösserer Anteil parallel zur Ladefläche."
+    ],
+    "image_id": "ls14-09",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-WINKEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-035",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Zurrwinkel und Vorspannung",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "In A beträgt die Zugkraft im gezeigten Strang 400 daN. Bei 30° ist die Kraftkomponente nach unten halb so gross. Wie gross ist sie für diesen einen Strang?",
+    "options": [
+      "400 daN",
+      "200 daN",
+      "800 daN"
+    ],
+    "correct_index": 1,
+    "explanation": "400 daN × 0,5 = 200 daN. Gefragt ist nur der gezeigte Strang.",
+    "option_explanations": [
+      "Das ist die ganze Kraft entlang des Strangs.",
+      "400 daN × 0,5 = 200 daN. Gefragt ist nur der gezeigte Strang.",
+      "Dieser Wert verdoppelt die Zugkraft statt den vertikalen Anteil zu bestimmen."
+    ],
+    "image_id": "ls14-09",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-WINKEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-036",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Zurrwinkel und Vorspannung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Bei unveränderter Zurrgeometrie ist eine höhere Vorspannung nötig. Welche Massnahme ist fachgerecht?",
+    "options": [
+      "Ein geeignetes Zurrmittel mit höherer ausgewiesener STF wählen.",
+      "Einen Gurt allein nach einer höheren LC wählen.",
+      "Den vorhandenen Ratschenhebel mit einem Rohr verlängern."
+    ],
+    "correct_index": 0,
+    "explanation": "Ein geeignetes Zurrmittel liefert die höhere Standard-Vorspannung bei bestimmungsgemässer Bedienung.",
+    "option_explanations": [
+      "Ein geeignetes Zurrmittel liefert die höhere Standard-Vorspannung bei bestimmungsgemässer Bedienung.",
+      "Eine höhere LC garantiert keine höhere STF.",
+      "Eine improvisierte Verlängerung kann das Spannelement unzulässig belasten."
+    ],
+    "image_id": "ls14-09",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-WINKEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-037",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Kontrolle der Zurrmittel",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Bei A ist das tragende Gurtband deutlich eingeschnitten. Was tun Sie?",
+    "options": [
+      "Den Gurt aussondern und durch einen geeigneten unbeschädigten Gurt ersetzen.",
+      "Die Schnittstelle mit Kantenschutz abdecken und den Gurt weiterverwenden.",
+      "Den Einschnitt ausserhalb der scharfen Kante positionieren und den Gurt weiterverwenden."
+    ],
+    "correct_index": 0,
+    "explanation": "Ein deutlicher Einschnitt beeinträchtigt die Belastbarkeit des Gurtbands.",
+    "option_explanations": [
+      "Ein deutlicher Einschnitt beeinträchtigt die Belastbarkeit des Gurtbands.",
+      "Kantenschutz stellt die Tragfähigkeit nicht wieder her.",
+      "Die geschädigte Stelle bleibt unter Zug."
+    ],
+    "image_id": "ls14-10",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-MITTEL",
+      "LS14-SPANSET-GURT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-038",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Kontrolle der Zurrmittel",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Bei B lässt sich die zulässige Belastbarkeit nicht zuverlässig feststellen. Wie gehen Sie vor?",
+    "options": [
+      "Den Wert eines gleichfarbigen Gurts übernehmen.",
+      "Einen Gurt mit lesbarer Kennzeichnung verwenden.",
+      "Den Wert eines gleich breiten Gurts übernehmen."
+    ],
+    "correct_index": 1,
+    "explanation": "Die zulässige Verwendung muss anhand der Kennzeichnung nachvollziehbar sein.",
+    "option_explanations": [
+      "Die Farbe des Gurtbands ersetzt die Kennzeichnung nicht.",
+      "Die zulässige Verwendung muss anhand der Kennzeichnung nachvollziehbar sein.",
+      "Gleiche Breite belegt keine gleiche Belastbarkeit."
+    ],
+    "image_id": "ls14-10",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-MITTEL",
+      "LS14-SPANSET-GURT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-039",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Kontrolle der Zurrmittel",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Bei C ist das Gurtband vor dem Spannen verdreht. Wie verlegen Sie es?",
+    "options": [
+      "Die Verdrehung bis direkt an die Kante schieben.",
+      "Die Verdrehung entfernen und das Band flach führen.",
+      "Die Verdrehung an der Ratsche stärker anziehen."
+    ],
+    "correct_index": 1,
+    "explanation": "Ein flach geführtes Band liegt gleichmässig auf und lässt sich bestimmungsgemäss spannen.",
+    "option_explanations": [
+      "An der Kante kann die verdrehte Stelle zusätzlich beansprucht werden.",
+      "Ein flach geführtes Band liegt gleichmässig auf und lässt sich bestimmungsgemäss spannen.",
+      "Mehr Vorspannung korrigiert die verdrehte Führung nicht."
+    ],
+    "image_id": "ls14-10",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-MITTEL",
+      "LS14-SPANSET-GURT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-040",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Kontrolle der Zurrmittel",
+    "type": "Anwendung",
+    "difficulty": "Grundlagen",
+    "question": "Sie ersetzen den eingeschnittenen Gurt. Welche Teile am neuen Zurrmittel prüfen Sie zusätzlich zum Gurtband?",
+    "options": [
+      "Ratsche und Endbeschläge",
+      "Nur die Gurtenden ohne die Ratsche",
+      "Nur das Etikett des Gurts"
+    ],
+    "correct_index": 0,
+    "explanation": "Auch Spann- und Verbindungsteile müssen unbeschädigt und funktionsfähig sein.",
+    "option_explanations": [
+      "Auch Spann- und Verbindungsteile müssen unbeschädigt und funktionsfähig sein.",
+      "Auch das Spannelement muss funktionieren.",
+      "Das Etikett bestätigt keine Funktionsfähigkeit der Beschläge."
+    ],
+    "image_id": "ls14-10",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-MITTEL",
+      "LS14-SPANSET-GURT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-041",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Sichern unterschiedlicher Lastformen",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Die Rolle A liegt mit ihrer Achse quer zur Fahrtrichtung. Wo müssen geeignete befestigte Keile ansetzen, um Rollen in Längsrichtung zu blockieren?",
+    "options": [
+      "Vor und hinter der Rolle",
+      "Links und rechts an den Stirnseiten der Rolle",
+      "Nur vorne an der Rolle"
+    ],
+    "correct_index": 0,
+    "explanation": "Die Rolle kann um ihre Querachse nach vorne oder hinten abrollen. Dort muss der Rollweg gesperrt werden.",
+    "option_explanations": [
+      "Die Rolle kann um ihre Querachse nach vorne oder hinten abrollen. Dort muss der Rollweg gesperrt werden.",
+      "Das kann eine Verschiebung längs der Rollenachse begrenzen, lässt das Abrollen aber zu.",
+      "Damit bleibt der Rollweg nach hinten frei."
+    ],
+    "image_id": "ls14-11",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-FORM",
+      "LS14-ASTAG-METHOD",
+      "LS14-ASTAG-MITTEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-042",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Sichern unterschiedlicher Lastformen",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "A ist gegen Rollen blockiert. Welche weitere Sicherungswirkung muss geprüft werden?",
+    "options": [
+      "Nur die Haltbarkeit der Rollenoberfläche",
+      "Sicherung gegen seitliches Verschieben und weitere Bewegungen",
+      "Nur die Sicherung gegen Rollen nach vorne"
+    ],
+    "correct_index": 1,
+    "explanation": "In Fahrzeuglängsrichtung wirkende Keile allein decken andere Bewegungsrichtungen nicht ab.",
+    "option_explanations": [
+      "Eine intakte Oberfläche verhindert keine seitliche Verschiebung.",
+      "In Fahrzeuglängsrichtung wirkende Keile allein decken andere Bewegungsrichtungen nicht ab.",
+      "Diese Bewegungsrichtung ist laut Aufgabe schon blockiert."
+    ],
+    "image_id": "ls14-11",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-FORM",
+      "LS14-ASTAG-METHOD",
+      "LS14-ASTAG-MITTEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-043",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Sichern unterschiedlicher Lastformen",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "B hat eine scharfe Oberkante. Ein dafür vorgesehenes Niederzurrverfahren führt den Gurt darüber. Was schützt den Gurt an der Kante?",
+    "options": [
+      "Eine Antirutschmatte unter der Kiste allein",
+      "Ein Gurt mit höherer LC ohne Kantenschutz",
+      "Ein geeigneter Kantenschutz an der Kontaktstelle"
+    ],
+    "correct_index": 2,
+    "explanation": "Der Kantenschutz trennt den belasteten Gurt von der scharfen Kante.",
+    "option_explanations": [
+      "Sie erhöht die Bodenreibung, schützt den Gurt an der Oberkante aber nicht.",
+      "Auch ein stärkerer Gurt kann an einer scharfen Kante beschädigt werden.",
+      "Der Kantenschutz trennt den belasteten Gurt von der scharfen Kante."
+    ],
+    "image_id": "ls14-11",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-FORM",
+      "LS14-ASTAG-METHOD",
+      "LS14-ASTAG-MITTEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-044",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Sichern unterschiedlicher Lastformen",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Die Verpackung von B ist druckempfindlich. Welche Planung ist geeignet?",
+    "options": [
+      "Ein wirksames Verfahren wählen, das die zulässige Verpackungsbelastung einhält.",
+      "Eine lose Plane verwenden und als alleinige Sicherung anrechnen.",
+      "Die Vorspannung erhöhen, bis sich die Verpackung sichtbar setzt."
+    ],
+    "correct_index": 0,
+    "explanation": "Eine Überlastung der Verpackung kann die Stabilität und die Sicherungswirkung beeinträchtigen.",
+    "option_explanations": [
+      "Eine Überlastung der Verpackung kann die Stabilität und die Sicherungswirkung beeinträchtigen.",
+      "Eine lose Plane hält die Kiste nicht wirksam in Position.",
+      "Eine verformte Verpackung kann die Vorspannung verlieren."
+    ],
+    "image_id": "ls14-11",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-FORM",
+      "LS14-ASTAG-METHOD",
+      "LS14-ASTAG-MITTEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-045",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Kontrollen bei Teilentladung",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Paletten 1 und 2 waren zwischen zwei ausreichend belastbaren Querabsperrungen lückenlos gestaut. Sie haben Palette 2 entladen. Was ändert sich für Palette 1?",
+    "options": [
+      "Der Formschluss nach vorne geht verloren.",
+      "Der Formschluss bleibt bestehen, weil beide Absperrungen am Fahrzeug verbleiben.",
+      "Der Formschluss zum Heck ist durch die Lücke unterbrochen."
+    ],
+    "correct_index": 2,
+    "explanation": "Die hintere Absperrung liegt nicht mehr direkt an der verbleibenden Palette an.",
+    "option_explanations": [
+      "Der vordere Kontakt bleibt auf der Skizze bestehen.",
+      "Ohne rückwärtigen Kontakt kann sich Palette 1 in die Lücke verschieben.",
+      "Die hintere Absperrung liegt nicht mehr direkt an der verbleibenden Palette an."
+    ],
+    "image_id": "ls14-12",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-UNTERWEGS",
+      "LS14-ASTAG-FORM",
+      "LS14-VRV-57"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-046",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Kontrollen bei Teilentladung",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Die Lastverteilung nach der Teilentladung ist zulässig. Wie stellen Sie den rückwärtigen Formschluss wieder her?",
+    "options": [
+      "Eine dafür ausgelegte Querabsperrung unmittelbar hinter Palette 1 wirksam befestigen.",
+      "Eine dafür ausgelegte Querabsperrung unmittelbar vor Palette 1 befestigen.",
+      "Die hintere Absperrung in ihrer ursprünglichen Lage belassen und nur verriegeln."
+    ],
+    "correct_index": 0,
+    "explanation": "Die Absperrung schliesst die Lücke und kann die Last nach hinten aufnehmen.",
+    "option_explanations": [
+      "Die Absperrung schliesst die Lücke und kann die Last nach hinten aufnehmen.",
+      "Das ändert den freien Weg nach hinten nicht.",
+      "Die Verriegelung schliesst die Lücke zur Palette nicht."
+    ],
+    "image_id": "ls14-12",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-UNTERWEGS",
+      "LS14-ASTAG-FORM",
+      "LS14-VRV-57"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-047",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Kontrollen bei Teilentladung",
+    "type": "Anwendung",
+    "difficulty": "Anwendung",
+    "question": "Sie verwenden nach der Teilentladung eine neu bemessene Zurrsicherung. Was ist vor dem Losfahren zu prüfen?",
+    "options": [
+      "Dass dieselben Zurrpunkte wie zuvor benutzt werden.",
+      "Dass nur die grösste vorgesehene Belastung nach vorne berücksichtigt wird.",
+      "Dass die verbleibende Last in allen relevanten Richtungen ausreichend gesichert ist."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Sicherung muss zur Restladung und ihrer tatsächlichen Lage passen.",
+    "option_explanations": [
+      "Eignung und Anordnung der Punkte zählen, auch wenn andere Punkte verwendet werden.",
+      "Auch die übrigen Richtungen sind für die Restladung zu beurteilen.",
+      "Die Sicherung muss zur Restladung und ihrer tatsächlichen Lage passen."
+    ],
+    "image_id": "ls14-12",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-UNTERWEGS",
+      "LS14-ASTAG-FORM",
+      "LS14-VRV-57"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-048",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Kontrollen bei Teilentladung",
+    "type": "Anwendung",
+    "difficulty": "Prüfungstraining",
+    "question": "Sie verschieben Palette 1 nach der Teilentladung seitlich aus der Mitte und sichern sie erneut. Welche Kontrolle ist zusätzlich nötig?",
+    "options": [
+      "Die Lastverteilung an der neuen Position prüfen.",
+      "Nur den aufrechten Stand der Palette prüfen.",
+      "Nur das ursprüngliche Gesamtgewicht erneut ablesen."
+    ],
+    "correct_index": 0,
+    "explanation": "Feste Sicherung und ausgewogene Belastung des Fahrzeugs sind getrennt zu beurteilen.",
+    "option_explanations": [
+      "Feste Sicherung und ausgewogene Belastung des Fahrzeugs sind getrennt zu beurteilen.",
+      "Der aufrechte Stand zeigt noch keine günstige Verteilung auf dem Fahrzeug.",
+      "Die Verteilung kann sich unabhängig vom Gesamtgewicht ändern."
+    ],
+    "image_id": "ls14-12",
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-UNTERWEGS",
+      "LS14-ASTAG-FORM",
+      "LS14-VRV-57"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-049",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Pflichten und Verkehrssicherheit",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Das Lagerteam hat den Lastwagen beladen. Wer muss sich vor dem Losfahren vom vorschriftsgemässen Zustand der Ladung vergewissern?",
+    "options": [
+      "Ausschliesslich das zuständige Lagerteam",
+      "Die Person, die den Lastwagen fährt",
+      "Ausschliesslich die Person, die den Transport geplant hat"
+    ],
+    "correct_index": 1,
+    "explanation": "Das gilt auch, wenn andere Personen das Fahrzeug beladen haben.",
+    "option_explanations": [
+      "Das Lagerteam ersetzt die Kontrolle durch die fahrzeugführende Person nicht.",
+      "Das gilt auch, wenn andere Personen das Fahrzeug beladen haben.",
+      "Die Planung ersetzt die gesetzliche Kontrolle vor der Fahrt nicht."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-SVG-30",
+      "LS14-VRV-57"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-050",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Pflichten und Verkehrssicherheit",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Ein gut gesichertes Ladungsteil verdeckt ein Rücklicht. Was gilt für die Abfahrt?",
+    "options": [
+      "Die Abfahrt ist zulässig, wenn das andere Rücklicht sichtbar ist.",
+      "Die Abfahrt ist tagsüber mit verdecktem Rücklicht möglich.",
+      "Die Beleuchtung muss vor der Abfahrt wieder sichtbar sein."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Ladung darf die Beleuchtungsvorrichtungen nicht verdecken.",
+    "option_explanations": [
+      "Ein sichtbares Rücklicht hebt die Anforderung an das andere nicht auf.",
+      "Das Verbot gilt auch bei Tageslicht.",
+      "Die Ladung darf die Beleuchtungsvorrichtungen nicht verdecken."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-SVG-30",
+      "LS14-VRV-57"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-051",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Pflichten und Verkehrssicherheit",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Auf einer fest verzurrten Grundladung liegen leichte lose Teile, die der Fahrtwind mitreissen kann. Was verlangt die Ladungssicherung?",
+    "options": [
+      "Nur leichte Teile oberhalb der Bordwand sichern.",
+      "Nur die Grundladung weiterhin gegen Rutschen sichern.",
+      "Auch die leichten Teile gegen Verlust sichern."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Ladung ist so anzubringen, dass keine Teile herunterfallen können.",
+    "option_explanations": [
+      "Auch tiefer liegende Teile können bei Fahrtwind verloren gehen.",
+      "Die Sicherung der Grundladung verhindert den Verlust loser Teile nicht.",
+      "Die Ladung ist so anzubringen, dass keine Teile herunterfallen können."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-SVG-30",
+      "LS14-VRV-57"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-052",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Pflichten und Verkehrssicherheit",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "An einem sicheren Halteplatz stellen Sie fest, dass eine Kiste verrutscht und nicht mehr ausreichend gesichert ist. Was tun Sie?",
+    "options": [
+      "Die Ladung vor der Weiterfahrt wirksam sichern.",
+      "Die Disposition informieren und unter Beobachtung weiterfahren.",
+      "Mit tieferem Tempo zur nächsten Lieferstelle fahren."
+    ],
+    "correct_index": 0,
+    "explanation": "Die Fahrt setzt eine ausreichende Sicherung voraus.",
+    "option_explanations": [
+      "Die Fahrt setzt eine ausreichende Sicherung voraus.",
+      "Eine Meldung und Beobachtung sichern die Ladung nicht.",
+      "Langsamer fahren ersetzt die fehlende Sicherung nicht."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-SVG-30",
+      "LS14-VRV-57"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-053",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Hilfsmittel und Aufbau",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Eine gewöhnliche, nicht für Ladungssicherung ausgewiesene Seitenplane ist geschlossen. Darf sie schwere Kisten seitlich abstützen?",
+    "options": [
+      "Ja, wenn alle Planenverschlüsse gespannt sind.",
+      "Nein, dafür braucht es eine für diese Kräfte ausgelegte Sicherung.",
+      "Ja, wenn die Kisten an der Plane anliegen."
+    ],
+    "correct_index": 1,
+    "explanation": "Die tragende Wirkung muss für den Aufbau und den Einsatz nachgewiesen sein.",
+    "option_explanations": [
+      "Geschlossene Verschlüsse belegen keine ausreichende Festigkeit des Aufbaus.",
+      "Die tragende Wirkung muss für den Aufbau und den Einsatz nachgewiesen sein.",
+      "Kontakt allein macht die Plane nicht zu einer belastbaren Abstützung."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-MITTEL",
+      "LS14-ASTAG-FORM",
+      "LS14-SVG-30"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-054",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Hilfsmittel und Aufbau",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Auf einer offenen Ladebrücke deckt ein geeignetes Netz leichte Teile ab. Unter demselben Netz steht eine schwere Kiste. Wie sichern Sie die Kiste?",
+    "options": [
+      "Die Kiste an die losen Teile anstellen und nur das Netz spannen.",
+      "Die Kiste unabhängig von der Abdeckung wirksam sichern.",
+      "Die Kiste unter dem Abdecknetz lassen, sofern dieses an den Rändern befestigt ist."
+    ],
+    "correct_index": 1,
+    "explanation": "Das Abdecknetz gegen den Verlust leichter Teile ersetzt keine auf die Kiste ausgelegte Sicherung.",
+    "option_explanations": [
+      "Lose Teile bilden keine belastbare Abstützung für die schwere Last.",
+      "Das Abdecknetz gegen den Verlust leichter Teile ersetzt keine auf die Kiste ausgelegte Sicherung.",
+      "Die Befestigung des Netzes belegt keine ausreichende Sicherungswirkung für die Kiste."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-MITTEL",
+      "LS14-ASTAG-FORM",
+      "LS14-SVG-30"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-055",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Hilfsmittel und Aufbau",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Bei einer Maschine ist eine Öse nur für das Heben gekennzeichnet. Was tun Sie, bevor Sie sie zum Direktzurren verwenden?",
+    "options": [
+      "Die Tragfähigkeit zum Heben unverändert als LC übernehmen.",
+      "Die Öse verwenden, wenn der Haken ohne Spiel hineinpasst.",
+      "Die Eignung als Anschlagpunkt für die vorgesehene Zugrichtung abklären."
+    ],
+    "correct_index": 2,
+    "explanation": "Eine Freigabe zum Heben weist die Eignung für den vorgesehenen Zurrzug nicht automatisch nach.",
+    "option_explanations": [
+      "Die Angaben betreffen unterschiedliche Belastungen und Anwendungen.",
+      "Passform allein belegt keine ausreichende Belastbarkeit in Zugrichtung.",
+      "Eine Freigabe zum Heben weist die Eignung für den vorgesehenen Zurrzug nicht automatisch nach."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-MITTEL",
+      "LS14-ASTAG-FORM",
+      "LS14-SVG-30"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-056",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Hilfsmittel und Aufbau",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Zwei unabhängige Gurte sollen am selben Zurrpunkt eingehängt werden. Was muss geprüft werden?",
+    "options": [
+      "Ob Anschlussart und gemeinsame Beanspruchung des Zurrpunkts zulässig sind.",
+      "Ob beide Gurte dieselbe LC aufweisen.",
+      "Ob jeder Gurt einzeln unter der Zurrpunktgrenze liegt."
+    ],
+    "correct_index": 0,
+    "explanation": "Beide Gurte können den Zurrpunkt gleichzeitig belasten.",
+    "option_explanations": [
+      "Beide Gurte können den Zurrpunkt gleichzeitig belasten.",
+      "Gleiche Gurtkennwerte belegen keine ausreichende Zurrpunktfestigkeit.",
+      "Die Einzelwerte genügen nicht zur Beurteilung der gemeinsamen Beanspruchung."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-MITTEL",
+      "LS14-ASTAG-FORM",
+      "LS14-SVG-30",
+      "LS14-ASTAG-ETIKETT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-057",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Abfahrts- und Nachkontrollen",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Warum kann eine Nachkontrolle nach den ersten gefahrenen Kilometern nötig sein?",
+    "options": [
+      "Die LC des Gurts sinkt nach wenigen Kilometern automatisch.",
+      "Der Reibbeiwert nimmt nach wenigen Kilometern generell zu.",
+      "Die Ladung kann sich setzen und die Vorspannung nachlassen."
+    ],
+    "correct_index": 2,
+    "explanation": "Setzen oder Verdichten kann die Gurtspannung reduzieren.",
+    "option_explanations": [
+      "Die ausgewiesene LC ändert sich nicht durch wenige Kilometer bestimmungsgemässe Nutzung.",
+      "Die Strecke allein bewirkt keine verlässlich höhere Reibung.",
+      "Setzen oder Verdichten kann die Gurtspannung reduzieren."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-UNTERWEGS",
+      "LS14-ASTAG-MITTEL",
+      "LS14-VRV-57"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-058",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Abfahrts- und Nachkontrollen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Bei einer Nachkontrolle trägt ein Zurrhaken nur auf der Spitze statt im vorgesehenen Hakengrund. Was tun Sie?",
+    "options": [
+      "Den Gurt entlasten und den Haken bestimmungsgemäss neu einsetzen.",
+      "Die Lage belassen, sofern die Ratsche verriegelt ist.",
+      "Den Haken in dieser Lage durch stärkeres Spannen fixieren."
+    ],
+    "correct_index": 0,
+    "explanation": "Die Spitzenbelastung entspricht in diesem Fall nicht der vorgesehenen Kraftaufnahme.",
+    "option_explanations": [
+      "Die Spitzenbelastung entspricht in diesem Fall nicht der vorgesehenen Kraftaufnahme.",
+      "Die Verriegelung korrigiert den falschen Hakensitz nicht.",
+      "Mehr Spannung beseitigt die Fehlbelastung des Hakens nicht."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-UNTERWEGS",
+      "LS14-ASTAG-MITTEL",
+      "LS14-VRV-57",
+      "LS14-SPANSET-GURT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-059",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Abfahrts- und Nachkontrollen",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Sie haben unterwegs stark gebremst. Was prüfen Sie bei der nächsten sicheren Gelegenheit vor der Weiterfahrt?",
+    "options": [
+      "Nur die sichtbare Lage der Ladung.",
+      "Die Lage der Ladung und den Zustand ihrer Sicherung.",
+      "Nur den Sitz der hinteren Querabsperrung."
+    ],
+    "correct_index": 1,
+    "explanation": "Eine starke Bremsung kann die Ladung verschieben und Sicherungselemente belasten.",
+    "option_explanations": [
+      "Auch bei scheinbar unveränderter Ladungslage können Elemente der Sicherung belastet oder gelockert sein.",
+      "Eine starke Bremsung kann die Ladung verschieben und Sicherungselemente belasten.",
+      "Bei einer starken Bremsung werden auch andere Teile der Sicherung beansprucht."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-UNTERWEGS",
+      "LS14-ASTAG-MITTEL",
+      "LS14-VRV-57"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-LS14-060",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Abfahrts- und Nachkontrollen",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Eine verzurrte Verpackung ist eingedrückt. Die Gurtvorspannung nimmt erneut ab. Was ist die richtige Massnahme?",
+    "options": [
+      "Den betroffenen Gurt lockern und die übrigen unverändert belassen.",
+      "Am sicheren Ort anhalten und die Verpackung sowie die Sicherung instand setzen oder neu planen.",
+      "Den Gurt nachspannen und die unveränderte Anordnung weiterverwenden."
+    ],
+    "correct_index": 1,
+    "explanation": "Wiederholter Spannungsverlust zeigt, dass die bisherige Anordnung ihre Wirkung nicht zuverlässig hält.",
+    "option_explanations": [
+      "Die verbleibenden Mittel sind ohne neue Beurteilung keine nachgewiesene Sicherung.",
+      "Wiederholter Spannungsverlust zeigt, dass die bisherige Anordnung ihre Wirkung nicht zuverlässig hält.",
+      "Solange die Verpackung nachgibt, kann die Vorspannung erneut verloren gehen."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "LS14-VZV",
+      "LS14-ASTAG-UNTERWEGS",
+      "LS14-ASTAG-MITTEL",
+      "LS14-VRV-57"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]
