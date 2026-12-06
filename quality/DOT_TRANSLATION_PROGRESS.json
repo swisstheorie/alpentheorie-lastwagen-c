@@ -5,21 +5,22 @@
  "locales": {
   "fr-CH": {
    "reused": 258,
-   "new": 267,
+   "new": 342,
    "changed_text": 60,
-   "captions": 226,
-   "questions": 525,
-   "options": 1575,
-   "option_explanations": 1575,
+   "captions": 246,
+   "questions": 600,
+   "options": 1800,
+   "option_explanations": 1800,
    "correct_positions": {
-    "A": 175,
-    "B": 175,
-    "C": 175
+    "A": 200,
+    "B": 200,
+    "C": 200
    },
    "categories": [
     "aggregate-und-systeme",
     "anhaengerkupplungen",
     "arbeits-und-ruhezeit",
+    "bremsanlagen",
     "fahrzeugwartung",
     "gewichte-und-abmessungen",
     "ladungssicherung",
@@ -34,16 +35,16 @@
   },
   "it-CH": {
    "reused": 258,
-   "new": 281,
+   "new": 342,
    "changed_text": 30,
-   "captions": 233,
-   "questions": 539,
-   "options": 1617,
-   "option_explanations": 1617,
+   "captions": 246,
+   "questions": 600,
+   "options": 1800,
+   "option_explanations": 1800,
    "correct_positions": {
-    "A": 180,
-    "B": 179,
-    "C": 180
+    "A": 200,
+    "B": 200,
+    "C": 200
    },
    "categories": [
     "aggregate-und-systeme",
@@ -52,6 +53,7 @@
     "bremsanlagen",
     "fahrzeugwartung",
     "gewichte-und-abmessungen",
+    "ladungssicherung",
     "radwechsel",
     "reifen",
     "sichtbehinderungen",
@@ -92,18 +94,19 @@
   },
   "sq": {
    "reused": 258,
-   "new": 263,
+   "new": 342,
    "changed_text": 75,
-   "captions": 225,
-   "questions": 521,
-   "options": 1563,
-   "option_explanations": 1563,
+   "captions": 246,
+   "questions": 600,
+   "options": 1800,
+   "option_explanations": 1800,
    "correct_positions": {
-    "A": 174,
-    "B": 174,
-    "C": 173
+    "A": 200,
+    "B": 200,
+    "C": 200
    },
    "categories": [
+    "aggregate-und-systeme",
     "anhaengerkupplungen",
     "arbeits-und-ruhezeit",
     "bremsanlagen",

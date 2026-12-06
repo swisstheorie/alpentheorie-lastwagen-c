@@ -1,0 +1,23 @@
+{
+ "c-ags-001": "Fazat I deri IV në tabelë, me drejtimin e pistonit dhe pozicionet e valvulave.",
+ "c-ags-002": "I tregon pistonin, II bjellën, III boshtin e rrotullimit të boshtit të motorit. Qafa ku lidhet bjella është e zhvendosur nga aksi.",
+ "c-ags-003": "Filtri i ajrit, kompresori dhe ftohësi i ajrit të kompresuar çojnë te cilindri. Gazrat e shkarkimit rrjedhin nga cilindri te turbina. Vija e ndërprerë tregon boshtin e përbashkët.",
+ "c-ags-004": "Majtas I me një linjë deri te II. Nga II dalin tri linja për te tri pjesët e shënuara me III.",
+ "c-ags-005": "Karburanti rrjedh nga e majta nëpër materialin filtrues I drejt pompës me presion të lartë. Një rrjedhë e ndarë shkon në dhomën e poshtme të grumbullimit II.",
+ "c-ags-006": "Pompa, motori dhe termostati. Rruga e sipërme e kthimit kalon nëpër radiator; rruga e poshtme nëpër qarkun anashkalues.",
+ "c-ags-007": "Rrjet tubash me fletëza. Lëngu ftohës në hyrje 90 °C, në dalje 82 °C; rryma anësore e ajrit hyn me 20 °C.",
+ "c-ags-008": "Karteri i vajit, pompa, filtri dhe kushineta formojnë një qark me drejtim të shënuar; nga kushineta vaji kthehet në karter.",
+ "c-ags-009": "Dy kanale të ndara me rrjedhje në drejtime të kundërta: vaji i motorit 105 °C dhe lëngu ftohës 80 °C në hyrjet përkatëse.",
+ "c-ags-010": "Matjet nga ana e motorit/ana e kutisë së shpejtësive, rrot/min: I 800/0, II 1100/600, III 1200/1200.",
+ "c-ags-011": "Motori, I, kutia e shpejtësive, II dhe III janë në radhë. Nga III del nga një degë drejt rrotës së majtë dhe asaj të djathtë.",
+ "c-ags-012": "Rrota e vogël drejtuese I ka 20 dhëmbë, rrota e madhe e drejtuar II ka 60 dhëmbë; dhëmbët e jashtëm kapen drejtpërdrejt.",
+ "c-ags-013": "Shkallët I deri III: katër, dy ose një rrotullim në hyrje për çdo rrotullim në dalje.",
+ "c-ags-014": "Aksi në fillim të një kthese majtas, me qendrën e kthesës majtas. Dy trajektore bashkëqendrore; ajo djathtas është e jashtmja.",
+ "c-ags-015": "Njësia e komandimit me sinjale të rrotullimeve dhe dy aktuatorë. I vepron në mekanizmin e shkëputjes së friksionit, II në mekanizmin e ndërrimit të marsheve.",
+ "c-ags-016": "Dy bateri, secila 12 V dhe 100 Ah. Poli pozitiv i së majtës është lidhur me polin negativ të së djathtës.",
+ "c-ags-017": "Dy rreshta të veçantë tregojnë pjesët gjatë ndezjes dhe karikimit. Në rreshtin e sipërm, motorinoja lidhet me boshtin e motorit.",
+ "c-ags-018": "Dy degë paralele llambash ndërmjet polit pozitiv dhe masës. Secila ka çelësin e vet në pozicion të mbyllur.",
+ "c-ags-019": "Sipër, rruga e lëngut shkon nga rezervuari përmes pompës deri te gryka. Poshtë, mekanizmi shkon nga motori i fshirëses te fleta e fshirëses.",
+ "c-ags-020": "Vlerat shembull I, II dhe III: 900, 1200, 1800 rrot/min dhe çiftet rrotulluese 1400, 1800, 1500 Nm.",
+ "c-res-impuls": "Impulsi i shkurtër dhe i vogël I ndodh para impulsit kryesor II, i cili është më i madh."
+}

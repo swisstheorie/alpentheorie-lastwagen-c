@@ -1784,11 +1784,11 @@
    "24 V."
   ],
   "correct_index": 2,
-  "explanation": "Dans un montage en série de même polarité, les tensions s’additionnent : 12 V + 12 V = 24 V.",
+  "explanation": "Lorsque les batteries sont montées en série dans le même sens, les tensions s’additionnent : 12 V + 12 V = 24 V.",
   "option_explanations": [
    "C’est la tension nominale d’une seule batterie.",
    "Il faudrait quatre batteries de ce type en série.",
-   "Dans un montage en série de même polarité, les tensions s’additionnent : 12 V + 12 V = 24 V."
+   "Lorsque les batteries sont montées en série dans le même sens, les tensions s’additionnent : 12 V + 12 V = 24 V."
   ],
   "image_id": "c-ags-016",
   "source_refs": [

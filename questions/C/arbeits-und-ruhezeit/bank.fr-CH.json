@@ -848,11 +848,11 @@
    "Jusqu’au 15 mars inclus."
   ],
   "correct_index": 2,
-  "explanation": "Le 1er mars est le premier des 15 jours civils. Le 15 mars est le quinzième jour.",
+  "explanation": "Le 1er mars est le premier des 15 jours civils. Le 15 mars correspond au jour 15.",
   "option_explanations": [
    "Le 16 mars serait déjà le seizième jour.",
    "Les jours libres du planning comptent également.",
-   "Le 1er mars est le premier des 15 jours civils. Le 15 mars est le quinzième jour."
+   "Le 1er mars est le premier des 15 jours civils. Le 15 mars correspond au jour 15."
   ],
   "image_id": "c-res-tage",
   "source_refs": [

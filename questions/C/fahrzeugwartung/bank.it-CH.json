@@ -658,7 +658,7 @@
    "Entrambi i veicoli sono ugualmente vicini alla scadenza."
   ],
   "correct_index": 1,
-  "explanation": "Per il 31 restano 2 000 km tra il chilometraggio attuale e il prossimo controllo; per il 32 ne restano 10 000.",
+  "explanation": "Per il 31 restano 2 000 km tra il chilometraggio attuale e il prossimo controllo; per il 32 ne restano 10 000 km.",
   "option_explanations": [
    "112 000 km meno 102 000 km fanno 10 000 km.",
    "104 000 km meno 102 000 km fanno 2 000 km.",

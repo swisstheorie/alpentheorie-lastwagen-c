@@ -1,0 +1,22 @@
+{
+ "c-bra-s01": "Alimentation en air. A : air aspiré → compresseur. B : dessiccateur d’air. C : réservoir d’air.",
+ "c-bra-s02": "Régulation du débit. Exemple : mise en marche à 8,0 bar, arrêt à 10,0 bar. La pression du réservoir baisse à partir de 10,0 bar.",
+ "c-bra-s03": "Deux circuits de réserve. Alimentation commune en air. Sorties I et II protégées. Un réservoir par circuit.",
+ "c-bra-s04": "Affichage avant le départ. Seuil selon la notice : 7,0 bar dans chaque circuit. Circuit I : 7,6 bar ; circuit II : 6,4 bar.",
+ "c-bra-s05": "Freinage de service. 1 : réserve d’air. 2 : valve de frein au pied. 3 : cylindre à membrane.",
+ "c-bra-s06": "Valve relais, essieu arrière. P : conduite courte du réservoir local ; S : conduite de commande depuis la valve de frein au pied ; Z : conduite vers le cylindre de frein.",
+ "c-bra-s07": "Accumulateur à ressort, partie stationnement. Position P : chambre de desserrage mise à l’air. Position F : chambre sous pression de desserrage. Réserve de force : ressort précontraint.",
+ "c-bra-s08": "Frein à disque en coupe. X : disque en rotation ; Y : deux garnitures opposées ; Z : étrier de frein.",
+ "c-bra-s09": "Frein à tambour, came en S. A : tige de poussée et levier ; B : came en S pivotante ; C : mâchoires dans le tambour.",
+ "c-bra-s10": "Freinage en fonction de la charge, même sollicitation de la pédale. Véhicule L : essieu arrière faiblement chargé ; véhicule S : essieu arrière fortement chargé.",
+ "c-bra-s11": "ABS, freinage sur chaussée mouillée. Instant I : les deux roues tournent. II : la roue gauche ralentit rapidement. Le véhicule continue d’avancer.",
+ "c-bra-s12": "Trois blocs reliés : capteur, calculateur et modulateur. En dessous, un circuit d’air comprimé indépendant relie le réservoir au cylindre.",
+ "c-bra-s13": "Remorque, freinage à deux conduites. R : conduite d’alimentation. G : conduite de frein pneumatique. H : réservoir de la remorque.",
+ "c-bra-s14": "Trajet en pente. P : avant le sommet ; Q : longue descente ; R : virage serré à la fin.",
+ "c-bra-s15": "Ralentisseur hydrodynamique. R : rotor sur l’arbre ; S : stator solidaire du boîtier ; W : fluide de travail.",
+ "c-bra-s16": "Ralentisseur électrique. 1 : bobines magnétiques fixes ; 2 : disques métalliques tournants ; 3 : entrefer.",
+ "c-bra-s17": "Travail de freinage, comparaison sur terrain plat. Trajet A : 12 t à 40 km/h ; trajet B : 24 t à 40 km/h ; trajet C : 12 t à 80 km/h.",
+ "c-bra-s18": "Modèle de distance de freinage, chaussée horizontale. Vitesse avant le freinage : 20 m/s. Décélération constante : 4 m/s². Temps de réaction avant le freinage : 1,0 s.",
+ "c-bra-s19": "Fiche de contrôle d’étanchéité. Véhicule immobilisé, essai prescrit : 60 s. Baisse admise selon la fiche : 0,3 bar. Mesure après stabilisation : 8,2 → 7,7 bar.",
+ "c-bra-s20": "Limiteur de vitesse, N3. Camion diesel ordinaire, nouvellement immatriculé. Plaque sur le limiteur : 90 km/h. Autoroute suisse, signalisation : 100 km/h."
+}

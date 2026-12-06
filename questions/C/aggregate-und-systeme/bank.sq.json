@@ -1,0 +1,3115 @@
+[
+ {
+  "id": "C-AGS-001",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Viertaktverfahren",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Në cilën fazë motori dizel me katër kohë në figurë thith ajër të freskët?",
+  "options": [
+   "I",
+   "II",
+   "IV"
+  ],
+  "correct_index": 0,
+  "explanation": "Valvula e thithjes është e hapur dhe pistoni që zbret e zgjeron vëllimin e cilindrit.",
+  "option_explanations": [
+   "Valvula e thithjes është e hapur dhe pistoni që zbret e zgjeron vëllimin e cilindrit.",
+   "Me valvulat e mbyllura, pistoni që ngjitet ngjesh ajrin e mbyllur brenda.",
+   "Valvula e shkarkimit e hapur lejon daljen e gazeve kur pistoni ngjitet."
+  ],
+  "image_id": "c-ags-001",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viertaktverfahren"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-002",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Viertaktverfahren",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Pse ajri ngrohet në fazën II përpara injektimit?",
+  "options": [
+   "Valvula e shkarkimit rikthen gazra të nxehtë.",
+   "Gjatë ngjeshjes, pistoni kryen punë mbi ajrin.",
+   "Injektori e ngroh ajrin me një shkëndijë."
+  ],
+  "correct_index": 1,
+  "explanation": "Me valvulat e mbyllura, vëllimi zvogëlohet dhe temperatura rritet.",
+  "option_explanations": [
+   "Valvula e shkarkimit është e mbyllur në fazën e ilustruar.",
+   "Me valvulat e mbyllura, vëllimi zvogëlohet dhe temperatura rritet.",
+   "Injektori dizel dozon karburantin; nuk prodhon shkëndijë ndezëse."
+  ],
+  "image_id": "c-ags-001",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viertaktverfahren"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-003",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Viertaktverfahren",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Në fazat I dhe III pistoni zbret. Çfarë e dallon fazën III nga faza I?",
+  "options": [
+   "Gazrat e djegies që zgjerohen e shtyjnë pistonin.",
+   "Pistoni tërheq ajër të freskët përmes valvulës së thithjes së hapur.",
+   "Pistoni shtyn gazrat e shkarkimit përmes valvulës së shkarkimit së hapur."
+  ],
+  "correct_index": 0,
+  "explanation": "Në kohën e punës, gazi i kalon energji mekanizmit të boshtit motorik.",
+  "option_explanations": [
+   "Në kohën e punës, gazi i kalon energji mekanizmit të boshtit motorik.",
+   "Kjo përshkruan fazën I.",
+   "Kjo ndodh gjatë lëvizjes lart të pistonit në fazën IV."
+  ],
+  "image_id": "c-ags-001",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viertaktverfahren"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-004",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kurbeltrieb",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Cila pjesë në prerje lidh kunjin e pistonit me qafën jashtë qendrës të boshtit motorik?",
+  "options": [
+   "I",
+   "III",
+   "II"
+  ],
+  "correct_index": 2,
+  "explanation": "Bjella lidh pistonin me qafën e zhvendosur të boshtit motorik.",
+  "option_explanations": [
+   "Pistoni merr presionin e gazeve, por nuk arrin deri te qafa jashtë qendrës.",
+   "Boshti motorik mban qafën jashtë qendrës dhe transmeton lëvizjen rrotulluese.",
+   "Bjella lidh pistonin me qafën e zhvendosur të boshtit motorik."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kurbeltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-005",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kurbeltrieb",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Çfarë mundëson zhvendosja anësore e qafës së boshtit nga aksi i rrotullimit III?",
+  "options": [
+   "Forca e bjellës mund të krijojë moment rrotullues në boshtin motorik.",
+   "Përcakton kohëzgjatjen e hapjes së valvulave.",
+   "Dozon sasinë e karburantit të injektuar."
+  ],
+  "correct_index": 0,
+  "explanation": "Qafa e zhvendosur i jep forcës një krah veprimi ndaj boshtit kur pistoni nuk ndodhet në pikat e vdekura.",
+  "option_explanations": [
+   "Qafa e zhvendosur i jep forcës një krah veprimi ndaj boshtit kur pistoni nuk ndodhet në pikat e vdekura.",
+   "Sistemi i komandimit të valvulave përcakton kohëzgjatjen e hapjes.",
+   "Dozimi bëhet nga sistemi i injektimit."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kurbeltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-006",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kurbeltrieb",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë bën pjesa I kur boshti motorik kryen dy rrotullime gjatë një cikli të plotë me katër kohë?",
+  "options": [
+   "Kryen dy lëvizje të plota në nga një drejtim.",
+   "Kryen tetë lëvizje të plota në nga një drejtim.",
+   "Kryen katër lëvizje të plota në nga një drejtim."
+  ],
+  "correct_index": 2,
+  "explanation": "Për çdo rrotullim të boshtit motorik, pistoni ngjitet një herë dhe zbret një herë. 2 × 2 = 4 lëvizje.",
+  "option_explanations": [
+   "Dy lëvizje të tilla përkojnë vetëm me një rrotullim të boshtit motorik.",
+   "Tetë lëvizje do të kërkonin katër rrotullime të boshtit motorik.",
+   "Për çdo rrotullim të boshtit motorik, pistoni ngjitet një herë dhe zbret një herë. 2 × 2 = 4 lëvizje."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kurbeltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-007",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Abgasturbolader und Ladeluft",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Cila rrjedhë vë në lëvizje rrotën e turbinës në skemë?",
+  "options": [
+   "Gazrat e shkarkimit nga cilindri.",
+   "Ajri i freskët nga filtri i ajrit.",
+   "Ajri i ngjeshur pas ftohësit."
+  ],
+  "correct_index": 0,
+  "explanation": "Gazi që del i kalon energji turbinës.",
+  "option_explanations": [
+   "Gazi që del i kalon energji turbinës.",
+   "Ajri rrjedh te kompresori dhe ngjeshet atje.",
+   "Ai rrjedh drejt hyrjes së motorit dhe nuk e vë në lëvizje turbinën."
+  ],
+  "image_id": "c-ags-003",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TURBO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasturbolader und Ladeluft"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-008",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Abgasturbolader und Ladeluft",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Çfarë transmeton lidhja me vijë të ndërprerë midis dy rrotave?",
+  "options": [
+   "Moment rrotullues përmes një boshti të përbashkët.",
+   "Presionin e gazeve të shkarkimit përmes një kanali lidhës.",
+   "Ajrin e ngjeshur përsëri në anën e shkarkimit."
+  ],
+  "correct_index": 0,
+  "explanation": "Turbina vë në lëvizje mekanikisht kompresorin.",
+  "option_explanations": [
+   "Turbina vë në lëvizje mekanikisht kompresorin.",
+   "Rrugët e gazeve këtu janë të ndara.",
+   "Boshti nuk është kanal ajri."
+  ],
+  "image_id": "c-ags-003",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TURBO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasturbolader und Ladeluft"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-009",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Abgasturbolader und Ladeluft",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë efekti ka ftohësi në rrugën e ajrit të shënuar në ngjyrë të bruztë, kur presioni mbetet pothuajse i njëjtë?",
+  "options": [
+   "Ftohësi zëvendëson ngjeshjen e ajrit të thithur.",
+   "Ajri i ngjeshur dhe i ftohur ka dendësi më të madhe.",
+   "Ajri i ngjeshur dhe i ftohur ka përqindje më të lartë oksigjeni."
+  ],
+  "correct_index": 1,
+  "explanation": "Kështu, në të njëjtin vëllim hyn një masë më e madhe ajri.",
+  "option_explanations": [
+   "Presionin e rrit rrota e kompresorit.",
+   "Kështu, në të njëjtin vëllim hyn një masë më e madhe ajri.",
+   "Këtu ftohja ndryshon dendësinë, jo përbërjen e ajrit të thatë."
+  ],
+  "image_id": "c-ags-003",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TURBO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasturbolader und Ladeluft"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-010",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Common-Rail-Einspritzung",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Në këtë sistem Common Rail, pjesa I nuk dërgon më karburant. Çfarë ndodh me presionin në shinën e përbashkët të karburantit ndërsa injektimi vazhdon?",
+  "options": [
+   "Rritet, sepse injektorët lëshojnë karburant.",
+   "Mbetet vazhdimisht i njëjtë falë vëllimit të rezervës.",
+   "Ulet, sepse karburanti merret, por nuk zëvendësohet."
+  ],
+  "correct_index": 2,
+  "explanation": "Kur pompa e presionit të lartë nuk furnizon më, presioni ulet ndërsa merret ende karburant.",
+  "option_explanations": [
+   "Marrja e karburantit nuk e rrit presionin në rezervën e përbashkët.",
+   "Shina zbut luhatjet e presionit, por nuk e zëvendëson furnizimin.",
+   "Kur pompa e presionit të lartë nuk furnizon më, presioni ulet ndërsa merret ende karburant."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL",
+   "AGS-PUMPE",
+   "AGS-INJEKT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Common-Rail-Einspritzung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-011",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Common-Rail-Einspritzung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Çfarë detyre ka pjesa II midis një pompe dhe disa injektorëve?",
+  "options": [
+   "Të lidhë mekanikisht çdo cilindër me një goditje të caktuar të pompës.",
+   "Të sigurojë furnizim të përbashkët me karburant nën presion.",
+   "Të shpërndajë sasinë e ajrit për çdo cilindër."
+  ],
+  "correct_index": 1,
+  "explanation": "Shina ruan karburant dhe furnizon disa dalje.",
+  "option_explanations": [
+   "Në sistemin Common Rail, krijimi i presionit dhe injektimi janë procese të ndara.",
+   "Shina ruan karburant dhe furnizon disa dalje.",
+   "Tubat në figurë përcjellin naftë."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL",
+   "AGS-PUMPE",
+   "AGS-INJEKT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Common-Rail-Einspritzung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-012",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Common-Rail-Einspritzung",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Motori duhet të injektojë në një çast tjetër, pa ndryshuar presionin në shinën e përbashkët. Koha e cilit veprim duhet ndryshuar?",
+  "options": [
+   "Hapja e injektorit përkatës.",
+   "Fillimi i furnizimit nga pompa paraprake e karburantit.",
+   "Hapja e valvulës së thithjes."
+  ],
+  "correct_index": 0,
+  "explanation": "Komanda e injektorit përcakton çastin kur nis injektimi.",
+  "option_explanations": [
+   "Komanda e injektorit përcakton çastin kur nis injektimi.",
+   "Pompa paraprake siguron furnizimin dhe nuk shkakton një injektim të veçantë.",
+   "Komanda e valvulave cakton kohët e shkëmbimit të gazeve, jo sinjalin e injektorit."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL",
+   "AGS-PUMPE",
+   "AGS-INJEKT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Common-Rail-Einspritzung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-013",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Treibstoffaufbereitung",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Çfarë mbetet në materialin filtrues te pika I?",
+  "options": [
+   "Grimcat e ngurta të papastërtisë në naftë.",
+   "I gjithë karburanti i lëngshëm.",
+   "Ajri i thithur për djegie."
+  ],
+  "correct_index": 0,
+  "explanation": "Materiali filtrues mban grimcat që përndryshe do ta ngarkonin sistemin e injektimit.",
+  "option_explanations": [
+   "Materiali filtrues mban grimcat që përndryshe do ta ngarkonin sistemin e injektimit.",
+   "Nafta e pastruar duhet të mund të kalojë përmes materialit filtrues.",
+   "Rrjedha e ajrit nuk kalon nëpër filtrin e naftës."
+  ],
+  "image_id": "c-ags-005",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FILTER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffaufbereitung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-014",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Treibstoffaufbereitung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Cili lëng duhet të mblidhet, sipas funksionit të pajisjes, në dhomën II?",
+  "options": [
+   "Uji i ndarë nga karburanti.",
+   "Nafta e pastruar për injektim.",
+   "Kondensati nga ftohësi i ajrit të ngjeshur."
+  ],
+  "correct_index": 0,
+  "explanation": "Ndarësi e nxjerr ujin nga karburanti dhe e mbledh veçmas.",
+  "option_explanations": [
+   "Ndarësi e nxjerr ujin nga karburanti dhe e mbledh veçmas.",
+   "Nafta del nga njësia filtruese përmes daljes në anën e pastër.",
+   "Dhoma bën pjesë në qarkun e karburantit."
+  ],
+  "image_id": "c-ags-005",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FILTER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffaufbereitung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-015",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Treibstoffaufbereitung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Pse ndodhet njësia e ilustruar në rrugën drejt sistemit të injektimit?",
+  "options": [
+   "Mbron pjesët e mëtejshme të precizionit nga grimcat dhe uji.",
+   "Krijon presionin e injektimit pas filtrit.",
+   "Përcakton sasinë e injektimit pas filtrit."
+  ],
+  "correct_index": 0,
+  "explanation": "Të dyja papastërtitë hiqen përpara se nafta të arrijë te këto pjesë.",
+  "option_explanations": [
+   "Të dyja papastërtitë hiqen përpara se nafta të arrijë te këto pjesë.",
+   "Për të krijuar presionin duhet pompë.",
+   "Sasia e injektuar dozohet nga sistemi i injektimit."
+  ],
+  "image_id": "c-ags-005",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FILTER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffaufbereitung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-016",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kühlmittelkreislauf",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Në sistemin e ilustruar me dy qarqe, cilën rrugë e mban termostati fillimisht kryesisht të mbyllur kur motori është i ftohtë?",
+  "options": [
+   "Gjithë rrugën nëpër motor.",
+   "Rrugën nëpër radiatorin e mjetit.",
+   "Rrugën e kthimit nga dega anashkaluese te pompa."
+  ],
+  "correct_index": 1,
+  "explanation": "Kështu, ndërsa ngrohet, motori humb më pak nxehtësi përmes radiatorit të madh.",
+  "option_explanations": [
+   "Lëngu ftohës duhet të qarkullojë edhe në qarkun e vogël.",
+   "Kështu, ndërsa ngrohet, motori humb më pak nxehtësi përmes radiatorit të madh.",
+   "Kjo rrugë këtu bën pjesë në qarkun e vogël."
+  ],
+  "image_id": "c-ags-006",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelkreislauf"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-017",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kühlmittelkreislauf",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Cila pjesë e mban lëngun në lëvizje edhe kur dega e radiatorit është e mbyllur?",
+  "options": [
+   "Pompa e lëngut ftohës.",
+   "Termostati.",
+   "Ventilatori i radiatorit."
+  ],
+  "correct_index": 0,
+  "explanation": "Ajo pompon lëngun nëpër qarkun e vogël që mbetet i hapur.",
+  "option_explanations": [
+   "Ajo pompon lëngun nëpër qarkun e vogël që mbetet i hapur.",
+   "Ai ndryshon rrugën e rrjedhës, por nuk pompon.",
+   "Ai lëviz ajrin, jo lëngun ftohës në motor."
+  ],
+  "image_id": "c-ags-006",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelkreislauf"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-018",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kühlmittelkreislauf",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Kur rritet temperatura, rregullatori hap më tej degën e sipërme. Çfarë ndryshon drejtpërdrejt?",
+  "options": [
+   "Ventilatori duhet të rrotullohet me të njëjtat xhiro si pompa.",
+   "Nëpër radiatorin e mjetit mund të kalojë më shumë lëng ftohës.",
+   "Sasia e lëngut ftohës në sistem rritet."
+  ],
+  "correct_index": 1,
+  "explanation": "Kalimi më i gjerë lejon të çlirohet më shumë nxehtësi përmes radiatorit.",
+  "option_explanations": [
+   "Hapja e rrugës së lëngut nuk i lidh shpejtësitë e rrotullimit.",
+   "Kalimi më i gjerë lejon të çlirohet më shumë nxehtësi përmes radiatorit.",
+   "Hapja e një dege nuk shton lëng në sistemin e mbyllur."
+  ],
+  "image_id": "c-ags-006",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelkreislauf"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-019",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Wärmeabgabe am Kühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Në cilin drejtim kalon nxehtësia me temperaturat hyrëse të ilustruara?",
+  "options": [
+   "Nga ajri te lëngu ftohës më i nxehtë.",
+   "Nga bërthama e radiatorit te ajri.",
+   "Nxehtësia nuk kalon për sa kohë që lëngu dhe ajri nuk përzihen."
+  ],
+  "correct_index": 1,
+  "explanation": "Lëngu më i ngrohtë i jep nxehtësi ajrit të mjedisit përmes murit të radiatorit.",
+  "option_explanations": [
+   "Ky do të ishte drejtimi i kundërt i rrjedhës së nxehtësisë.",
+   "Lëngu më i ngrohtë i jep nxehtësi ajrit të mjedisit përmes murit të radiatorit.",
+   "Nxehtësia kalon në ajër edhe përmes mureve ndarëse të tubave dhe fletëzave."
+  ],
+  "image_id": "c-ags-007",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wärmeabgabe am Kühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-020",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Wärmeabgabe am Kühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Kamioni qëndron në vend me motorin në punë. Cila pjesë mund ta mbajë rrjedhën e ilustruar të ajrit pa rrymën e ajrit që krijohet gjatë lëvizjes?",
+  "options": [
+   "Pompa e lëngut ftohës.",
+   "Ventilatori i aktivizuar.",
+   "Ena e zgjerimit."
+  ],
+  "correct_index": 1,
+  "explanation": "Rryma e ajrit nga ventilatori vepron edhe kur mjeti nuk lëviz.",
+  "option_explanations": [
+   "Ajo e lëviz lëngun në sistemin e ftohjes.",
+   "Rryma e ajrit nga ventilatori vepron edhe kur mjeti nuk lëviz.",
+   "Ena krijon hapësirë për ndryshimet e vëllimit të lëngut ftohës."
+  ],
+  "image_id": "c-ags-007",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wärmeabgabe am Kühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-021",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Wärmeabgabe am Kühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Pse duhen fletëza me sipërfaqe të madhe ndërmjet tubave të lëngut ftohës?",
+  "options": [
+   "Fletëzat rrisin në të njëjtën mënyrë sasinë e lëngut.",
+   "Veprojnë si pompë dhe rrisin presionin e lëngut ftohës.",
+   "Zmadhojnë sipërfaqen e shkëmbimit të nxehtësisë me ajrin."
+  ],
+  "correct_index": 2,
+  "explanation": "Sipërfaqja më e madhe e dobishme ndihmon në largimin e nxehtësisë.",
+  "option_explanations": [
+   "Fletëzat janë në anën e ajrit dhe nuk formojnë rezervuar shtesë për lëngun ftohës.",
+   "Fletëzat janë sipërfaqe pasive për kalimin e nxehtësisë.",
+   "Sipërfaqja më e madhe e dobishme ndihmon në largimin e nxehtësisë."
+  ],
+  "image_id": "c-ags-007",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wärmeabgabe am Kühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-022",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Druckumlaufschmierung",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Nga cila pjesë thith pompa në sistemin me karter të lagësht të paraqitur?",
+  "options": [
+   "Nga karteri i vajit.",
+   "Nga kasa e filtrit të ajrit.",
+   "Nga ena e zgjerimit e lëngut ftohës."
+  ],
+  "correct_index": 0,
+  "explanation": "Atje mblidhet vaji që kthehet nga motori.",
+  "option_explanations": [
+   "Atje mblidhet vaji që kthehet nga motori.",
+   "Filtri i ajrit është pjesë e rrugës së thithjes së ajrit.",
+   "Ena përmban lëng ftohës dhe bën pjesë në qark të veçantë."
+  ],
+  "image_id": "c-ags-008",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckumlaufschmierung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-023",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Druckumlaufschmierung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Çfarë funksioni ka filtri në rrugën e ilustruar të furnizimit?",
+  "options": [
+   "Mban grimcat e marra nga rrjedha përpara se të arrijnë te pikat e lubrifikimit.",
+   "E ndan plotësisht rrjedhën e vajit nga kushineta.",
+   "Siguron rrotullimin e pompës së vajit."
+  ],
+  "correct_index": 0,
+  "explanation": "Vaji i pastruar vazhdon përmes materialit filtrues drejt kushinetave.",
+  "option_explanations": [
+   "Vaji i pastruar vazhdon përmes materialit filtrues drejt kushinetave.",
+   "Ndërprerja e rrugës së furnizimit do të pengonte lubrifikimin.",
+   "Filtri nuk kryen punë mekanike për vënien në lëvizje të pompës."
+  ],
+  "image_id": "c-ags-008",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckumlaufschmierung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-024",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Druckumlaufschmierung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Çfarë efekti duhet të krijojë vaji që furnizohet mes sipërfaqeve të kushinetës që lëvizin ndaj njëra-tjetrës?",
+  "options": [
+   "Të kufizojë presionin e vajit në një vlerë fikse për të gjitha kushinetat.",
+   "Të formojë një shtresë lubrifikuese që të mbajë ngarkesën.",
+   "Të mbajë grimcat e konsumimit në hapësirën e kushinetës."
+  ],
+  "correct_index": 1,
+  "explanation": "Shtresa pakëson kontaktin e drejtpërdrejtë dhe konsumimin.",
+  "option_explanations": [
+   "Kufizimi i presionit bëhet në qarkun e vajit; nuk është detyra kryesore e hapësirës së lubrifikimit.",
+   "Shtresa pakëson kontaktin e drejtpërdrejtë dhe konsumimin.",
+   "Grimcat duhen nxjerrë nga aty dhe mbajtur nga filtri."
+  ],
+  "image_id": "c-ags-008",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckumlaufschmierung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-025",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorölkühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Cilat dy lëndë qarkullojnë në ftohësin e vajit të motorit në figurë?",
+  "options": [
+   "Vaj motori dhe lëng ftohës.",
+   "Vaj motori dhe ajër i thithur.",
+   "Naftë dhe lëng ftohës."
+  ],
+  "correct_index": 0,
+  "explanation": "Dy kanalet e veçanta u përkasin këtyre dy lëndëve.",
+  "option_explanations": [
+   "Dy kanalet e veçanta u përkasin këtyre dy lëndëve.",
+   "Në këtë shembull, kanali i dytë përcjell lëng nga sistemi i ftohjes.",
+   "Kanali i nxehtë lidhet me qarkun e lubrifikimit."
+  ],
+  "image_id": "c-ags-009",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TAUSCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorölkühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-026",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorölkühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Vaji hyn më i ngrohtë se lëngu ftohës. Në cilin drejtim kalon nxehtësia përmes murit ndarës?",
+  "options": [
+   "Nga lëngu ftohës te vaji më i ngrohtë.",
+   "Nga vaji te lëngu ftohës.",
+   "Vetëm në drejtimin e rrjedhës së vajit."
+  ],
+  "correct_index": 1,
+  "explanation": "Ndryshimi i temperaturës bën që nxehtësia të kalojë nga lënda më e ngrohtë tek ajo më e ftohtë.",
+  "option_explanations": [
+   "Kjo do të binte ndesh me ndryshimin e shënuar të temperaturës.",
+   "Ndryshimi i temperaturës bën që nxehtësia të kalojë nga lënda më e ngrohtë tek ajo më e ftohtë.",
+   "Nxehtësia mund të kalojë përmes murit edhe tërthorazi me rrjedhën."
+  ],
+  "image_id": "c-ags-009",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TAUSCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorölkühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-027",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorölkühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë nënkupton muri ndarës i pandërprerë për punën normale të ftohësit?",
+  "options": [
+   "Nxehtësia mund të kalojë, por të dy lëndët mbeten të ndara.",
+   "Vaji duhet të kalojë në kanal të lëngut ftohës në sasi të vogla.",
+   "Të dy lëndët duhet të kenë të njëjtin presion pune."
+  ],
+  "correct_index": 0,
+  "explanation": "Për shkëmbimin e nxehtësisë nuk është e nevojshme që lëndët të përzihen.",
+  "option_explanations": [
+   "Për shkëmbimin e nxehtësisë nuk është e nevojshme që lëndët të përzihen.",
+   "Këtu nuk parashikohet kalim i lëndës nga njëra anë në tjetrën.",
+   "Qarqet e ndara mund të kenë presione të ndryshme."
+  ],
+  "image_id": "c-ags-009",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TAUSCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorölkühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-028",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Reibkupplung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Në cilën fazë të matjes, gjatë transmetimit të ngarkesës, nuk ka ndryshim të xhirove ndërmjet dy anëve të friksionit me fërkim?",
+  "options": [
+   "I",
+   "III",
+   "II"
+  ],
+  "correct_index": 1,
+  "explanation": "Në III të dyja anët rrotullohen me 1200 rrot/min. Sipas provës, friksioni është i bashkuar.",
+  "option_explanations": [
+   "Ana e motorit rrotullohet ndërsa ana e kutisë së shpejtësive qëndron në vend.",
+   "Në III të dyja anët rrotullohen me 1200 rrot/min. Sipas provës, friksioni është i bashkuar.",
+   "Midis 1100 dhe 600 rrot/min ende ka rrëshqitje."
+  ],
+  "image_id": "c-ags-010",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Reibkupplung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-029",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Reibkupplung",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Në fazën II friksioni transmeton moment rrotullues. Ku shndërrohet një pjesë e energjisë në nxehtësi për shkak të xhirove të ndryshme?",
+  "options": [
+   "Vetëm te dhëmbët e ingranazheve që janë në kontakt.",
+   "Vetëm në volantin e motorit, si energji shtesë rrotullimi.",
+   "Te sipërfaqet e fërkimit që rrëshqasin kundrejt njëra-tjetrës."
+  ],
+  "correct_index": 2,
+  "explanation": "Rrëshqitja nën ngarkesë prodhon nxehtësi nga fërkimi.",
+  "option_explanations": [
+   "Dallimi i matur i xhirove ekziston tashmë mes dy anëve të friksionit.",
+   "Volanti ruan energji në formën e lëvizjes rrotulluese. Nxehtësia nga fërkimi krijohet atje ku sipërfaqet e friksionit rrëshqasin kundrejt njëra-tjetrës nën ngarkesë.",
+   "Rrëshqitja nën ngarkesë prodhon nxehtësi nga fërkimi."
+  ],
+  "image_id": "c-ags-010",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Reibkupplung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-030",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Reibkupplung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Në fazën I friksioni është shkëputur plotësisht. Është futur një marsh lëvizjeje dhe motori punon. Pse mund të qëndrojë mjeti megjithatë në vend?",
+  "options": [
+   "Raporti i reduktimit në aks i ul në zero xhirot në rrotë.",
+   "Friksioni frenon boshtin motorik duke ia ulur xhirot në zero.",
+   "Nuk transmetohet moment lëvizës ndërmjet motorit dhe hyrjes së kutisë së shpejtësive."
+  ],
+  "correct_index": 2,
+  "explanation": "Sipërfaqet e ndara të fërkimit lejojnë motorin të punojë pavarësisht se transmisioni qëndron në vend.",
+  "option_explanations": [
+   "Raporti fiks i aksit nuk e shkëput transmisionin.",
+   "Motori vijon të punojë. Friksioni i shkëputur nuk e ndal boshtin motorik.",
+   "Sipërfaqet e ndara të fërkimit lejojnë motorin të punojë pavarësisht se transmisioni qëndron në vend."
+  ],
+  "image_id": "c-ags-010",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Reibkupplung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-031",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Mechanischer Kraftweg",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Në cilën pikë të transmisionit drejt rrotave të pasme ndodhet lidhja e shkëputshme menjëherë para kutisë së shpejtësive?",
+  "options": [
+   "Te II",
+   "Te I",
+   "Te III"
+  ],
+  "correct_index": 1,
+  "explanation": "I tregon friksionin ndërmjet motorit dhe kutisë së shpejtësive.",
+  "option_explanations": [
+   "II shtrihet ndërmjet kutisë së shpejtësive dhe transmisionit në aks.",
+   "I tregon friksionin ndërmjet motorit dhe kutisë së shpejtësive.",
+   "III është në zonën e transmisionit në aks."
+  ],
+  "image_id": "c-ags-011",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WELLE",
+   "AGS-DIFF",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Mechanischer Kraftweg"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-032",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Mechanischer Kraftweg",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Cila pjesë e përcjell momentin rrotullues për së gjati në segmentin II drejt transmisionit në aksin e pasmë?",
+  "options": [
+   "Boshti me gunga.",
+   "Boshti kardan.",
+   "Gjysmëboshti anësor."
+  ],
+  "correct_index": 1,
+  "explanation": "Ai lidh daljen e kutisë së shpejtësive me transmisionin në aksin që ndodhet më larg.",
+  "option_explanations": [
+   "Ai bën pjesë në komandimin e valvulave të motorit.",
+   "Ai lidh daljen e kutisë së shpejtësive me transmisionin në aksin që ndodhet më larg.",
+   "Ky shkon nga diferenciali i aksit te rrota."
+  ],
+  "image_id": "c-ags-011",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WELLE",
+   "AGS-DIFF",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Mechanischer Kraftweg"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-033",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Mechanischer Kraftweg",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Pas III, rruga e transmetimit të forcës degëzohet. Cilat pjesë përcjellin prej andej momentin rrotullues te të dyja rrotat?",
+  "options": [
+   "Boshti hyrës dhe ai dalës i kutisë së shpejtësive.",
+   "Boshti me gunga i thithjes dhe ai i shkarkimit.",
+   "Gjysmëboshti i majtë dhe ai i djathtë."
+  ],
+  "correct_index": 2,
+  "explanation": "Çdo rrotë lëvizëse lidhet me diferencialin nëpërmjet gjysmëboshtit të vet.",
+  "option_explanations": [
+   "Këto boshte janë para boshtit kardan.",
+   "Këto boshte komandojnë valvulat dhe nuk vënë në lëvizje rrotat.",
+   "Çdo rrotë lëvizëse lidhet me diferencialin nëpërmjet gjysmëboshtit të vet."
+  ],
+  "image_id": "c-ags-011",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WELLE",
+   "AGS-DIFF",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Mechanischer Kraftweg"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-034",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Zahnradpaar",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Sa xhiro bën rrota II nëse rrota më e vogël I e vë në lëvizje me 1200 rrot/min?",
+  "options": [
+   "400 rrot/min",
+   "600 rrot/min",
+   "3600 rrot/min"
+  ],
+  "correct_index": 0,
+  "explanation": "Raporti është 60 : 20 = 3. Në dalje, rrota rrotullohet me 1200 ÷ 3 = 400 rrot/min.",
+  "option_explanations": [
+   "Raporti është 60 : 20 = 3. Në dalje, rrota rrotullohet me 1200 ÷ 3 = 400 rrot/min.",
+   "Kjo do të kërkonte një reduktim me raport 2 në vend të 3.",
+   "Kjo vlerë del nëse ndërrohen rolet e hyrjes dhe daljes."
+  ],
+  "image_id": "c-ags-012",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Zahnradpaar"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-035",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Zahnradpaar",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Në kushte ideale, çfarë momenti rrotullues jep rrota II nëse te rrota I zbatohen 150 Nm?",
+  "options": [
+   "50 Nm",
+   "150 Nm",
+   "450 Nm"
+  ],
+  "correct_index": 2,
+  "explanation": "Pa humbje, momenti rritet me faktorin 60 ÷ 20 = 3. Prandaj 150 × 3 = 450 Nm.",
+  "option_explanations": [
+   "Pjesëtimi me tre përshkruan raportin e kundërt të transmetimit.",
+   "I njëjti moment pritet këtu për një raport 1 : 1 pa humbje.",
+   "Pa humbje, momenti rritet me faktorin 60 ÷ 20 = 3. Prandaj 150 × 3 = 450 Nm."
+  ],
+  "image_id": "c-ags-012",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Zahnradpaar"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-036",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Zahnradpaar",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Në ç’drejtime rrotullohen dy ingranazhet e ilustruara me dhëmbëzim të jashtëm kur kapen drejtpërdrejt?",
+  "options": [
+   "Në drejtime të kundërta.",
+   "Në të njëjtin drejtim, me xhiro të ndryshme.",
+   "Me radhë, ndërsa njëri qëndron në vend."
+  ],
+  "correct_index": 0,
+  "explanation": "Dhëmbi e shtyn ingranazhin tjetër në pikën e përbashkët të kontaktit, duke e rrotulluar në drejtim të kundërt.",
+  "option_explanations": [
+   "Dhëmbi e shtyn ingranazhin tjetër në pikën e përbashkët të kontaktit, duke e rrotulluar në drejtim të kundërt.",
+   "Xhirot janë vërtet të ndryshme, por drejtimet e rrotullimit janë të kundërta.",
+   "Gjatë transmetimit, të dy ingranazhet lëvizin njëkohësisht."
+  ],
+  "image_id": "c-ags-012",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Zahnradpaar"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-037",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Getriebestufen",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Cila shkallë jep në kushte ideale momentin më të madh në dalje kur momenti hyrës është i njëjtë?",
+  "options": [
+   "Shkalla I",
+   "Shkalla II",
+   "Shkalla III"
+  ],
+  "correct_index": 0,
+  "explanation": "Raporti më i madh i reduktimit e shumëfishon më së shumti momentin rrotullues.",
+  "option_explanations": [
+   "Raporti më i madh i reduktimit e shumëfishon më së shumti momentin rrotullues.",
+   "Raporti i mesëm jep shumëfishim më të vogël të momentit se shkalla I.",
+   "Me raport 1 : 1, momenti teorikisht transmetohet pa ndryshim."
+  ],
+  "image_id": "c-ags-013",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Getriebestufen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-038",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Getriebestufen",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Kur kaloni në marsh më të lartë nga II në III, xhirot në dalje nuk ndryshojnë. Si ndryshojnë xhirot e nevojshme në hyrje?",
+  "options": [
+   "Dyfishohen.",
+   "Mbeten të njëjta.",
+   "Përgjysmohen."
+  ],
+  "correct_index": 2,
+  "explanation": "Raporti bie nga 2 : 1 në 1 : 1. Për të njëjtat xhiro në dalje nevojitet gjysma e xhirove në hyrje.",
+  "option_explanations": [
+   "Kjo do të vlente në kalimin e kundërt, nga III në II.",
+   "Ndryshimi i raportit kërkon xhiro të tjera në hyrje për të njëjtat xhiro në dalje.",
+   "Raporti bie nga 2 : 1 në 1 : 1. Për të njëjtat xhiro në dalje nevojitet gjysma e xhirove në hyrje."
+  ],
+  "image_id": "c-ags-013",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Getriebestufen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-039",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Getriebestufen",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Cila shkallë lejon që boshti hyrës dhe ai dalës të rrotullohen me të njëjtat xhiro?",
+  "options": [
+   "III",
+   "II",
+   "I"
+  ],
+  "correct_index": 0,
+  "explanation": "Tabela jep për III raportin 1 : 1.",
+  "option_explanations": [
+   "Tabela jep për III raportin 1 : 1.",
+   "Me 2 : 1, hyrja rrotullohet dy herë më shpejt se dalja.",
+   "Me 4 : 1, hyrja rrotullohet katër herë më shpejt."
+  ],
+  "image_id": "c-ags-013",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Getriebestufen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-040",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Achsdifferenzial",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Cila rrotë e aksit lëvizës përshkon rrugë më të gjatë në kthesën majtas në figurë?",
+  "options": [
+   "Rrota e majtë.",
+   "Të dyja përshkojnë rrugë me gjatësi të njëjtë.",
+   "Rrota e djathtë."
+  ],
+  "correct_index": 2,
+  "explanation": "Ajo ndjek harkun e jashtëm, që ka rreze më të madhe.",
+  "option_explanations": [
+   "Rrota e majtë ndodhet më afër qendrës së kthesës.",
+   "Koha e njëjtë e lëvizjes nuk jep gjatësi të njëjta kur rrezet janë të ndryshme.",
+   "Ajo ndjek harkun e jashtëm, që ka rreze më të madhe."
+  ],
+  "image_id": "c-ags-014",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-DIFF"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Achsdifferenzial"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-041",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Achsdifferenzial",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Si e mundëson diferenciali i hapur i aksit kthesën e ilustruar kur gomat kanë madhësi të njëjtë dhe rrotullohen pa rrëshqitur?",
+  "options": [
+   "I detyron të dyja rrotat të bëjnë të njëjtat xhiro.",
+   "Lejon që rrotat të bëjnë xhiro të ndryshme.",
+   "E shkëput plotësisht nga transmisioni rrotën në anën e brendshme të kthesës."
+  ],
+  "correct_index": 1,
+  "explanation": "Rrota e jashtme mund të bëjë më shumë rrotullime në të njëjtën kohë.",
+  "option_explanations": [
+   "Në këtë rast dy rrugët e ilustruara nuk do të përshkoheshin pa rrëshqitje.",
+   "Rrota e jashtme mund të bëjë më shumë rrotullime në të njëjtën kohë.",
+   "Kompensimi i ndryshimit të xhirove nuk kërkon shkëputje të tillë."
+  ],
+  "image_id": "c-ags-014",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-DIFF"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Achsdifferenzial"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-042",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Achsdifferenzial",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë pasoje do të kishte bllokimi i ngurtë i diferencialit të aksit në të njëjtën kthesë, kur rruga ka kapje të mirë?",
+  "options": [
+   "Rrota e jashtme mund të rrotullohej në mënyrë të pavarur edhe më shpejt.",
+   "Rrezet e gjurmëve të të dyja rrotave do të bëheshin të njëjta.",
+   "Do të pengohej diferenca e nevojshme ndërmjet xhirove të rrotave."
+  ],
+  "correct_index": 2,
+  "explanation": "Rrugët me gjatësi të ndryshme do të kompensoheshin me rrëshqitje të gomave ose me tendosje të transmisionit.",
+  "option_explanations": [
+   "Bllokimi i detyron të dy gjysmëboshtet të rrotullohen me të njëjtat xhiro.",
+   "Gjerësia e gjurmës së rrotave mbetet e njëjtë edhe me diferencial të bllokuar.",
+   "Rrugët me gjatësi të ndryshme do të kompensoheshin me rrëshqitje të gomave ose me tendosje të transmisionit."
+  ],
+  "image_id": "c-ags-014",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-DIFF"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Achsdifferenzial"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-043",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Automatisiertes Schaltgetriebe",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Cila pjesë në skemën e kutisë së shpejtësive të automatizuar vendos, në bazë të të dhënave të punës, nëse duhet ndërruar marshi?",
+  "options": [
+   "Aktuatori i friksionit.",
+   "Njësia e kontrollit.",
+   "Piruni i ndërrimit të marshit."
+  ],
+  "correct_index": 1,
+  "explanation": "Ajo përpunon sinjalet hyrëse dhe komandon aktuatorët.",
+  "option_explanations": [
+   "Ai zbaton komandën e lëvizjes për friksionin.",
+   "Ajo përpunon sinjalet hyrëse dhe komandon aktuatorët.",
+   "Ai kryen lëvizjen mekanike brenda kutisë së shpejtësive."
+  ],
+  "image_id": "c-ags-015",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-AMT",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Automatisiertes Schaltgetriebe"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-044",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Automatisiertes Schaltgetriebe",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Cili element veprues e lëviz mekanizmin komandues të friksionit në këtë sistem?",
+  "options": [
+   "Aktuatori II.",
+   "Sensori i xhirove.",
+   "Aktuatori I."
+  ],
+  "correct_index": 2,
+  "explanation": "I lidhet me mekanizmin e shkëputjes së friksionit.",
+  "option_explanations": [
+   "II lidhet me mekanizmin e aktivizimit të marsheve.",
+   "Sensori raporton një matje dhe nuk lëviz friksionin.",
+   "I lidhet me mekanizmin e shkëputjes së friksionit."
+  ],
+  "image_id": "c-ags-015",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-AMT",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Automatisiertes Schaltgetriebe"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-045",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Automatisiertes Schaltgetriebe",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Pse i duhet friksioni kësaj kutie shpejtësish të automatizuar, edhe pse nuk ka pedal friksioni?",
+  "options": [
+   "Për të përcaktuar përgjithmonë raportin e aksit.",
+   "Për të zëvendësuar të gjitha shkallët e ndërrueshme të ingranazheve.",
+   "Për të shkëputur e rivendosur transmetimin e forcës gjatë nisjes dhe ndërrimit të marshit."
+  ],
+  "correct_index": 2,
+  "explanation": "Në nisje, friksioni e krijon lidhjen gradualisht. Gjatë ndërrimit të marshit, aktuatori mund ta ndërpresë dhe ta rivendosë transmetimin e forcës.",
+  "option_explanations": [
+   "Raporti krijohet nga dhëmbëzimet.",
+   "Shkallët e ndërrueshme mbeten pjesë e kutisë së shpejtësive.",
+   "Në nisje, friksioni e krijon lidhjen gradualisht. Gjatë ndërrimit të marshit, aktuatori mund ta ndërpresë dhe ta rivendosë transmetimin e forcës."
+  ],
+  "image_id": "c-ags-015",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-AMT",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Automatisiertes Schaltgetriebe"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-046",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Batteriesatz",
+  "type": "Berechnung",
+  "difficulty": "Grundlagen",
+  "question": "Çfarë tensioni nominal ka ndërmjet dy poleve të jashtme të lidhjes në seri në figurë?",
+  "options": [
+   "12 V",
+   "48 V",
+   "24 V"
+  ],
+  "correct_index": 2,
+  "explanation": "Kur bateritë lidhen në seri në të njëjtin drejtim, 12 V + 12 V = 24 V.",
+  "option_explanations": [
+   "Ky është tensioni nominal i vetëm një baterie.",
+   "Për këtë do të duheshin katër bateri të tilla në seri.",
+   "Kur bateritë lidhen në seri në të njëjtin drejtim, 12 V + 12 V = 24 V."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Batteriesatz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-047",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Batteriesatz",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë kapaciteti nominal në Ah ka paketa në figurë, e përbërë nga dy bateri të njëjta?",
+  "options": [
+   "200 Ah",
+   "100 Ah",
+   "50 Ah"
+  ],
+  "correct_index": 1,
+  "explanation": "Në seri, në të dy bateritë kalon e njëjta rrymë. Kapaciteti në Ah mbetet 100 Ah.",
+  "option_explanations": [
+   "Vlerat në Ah do të mblidheshin në lidhje paralele.",
+   "Në seri, në të dy bateritë kalon e njëjta rrymë. Kapaciteti në Ah mbetet 100 Ah.",
+   "Lidhja në seri nuk e përgjysmon kapacitetin në Ah."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Batteriesatz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-048",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Batteriesatz",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Sa është energjia nominale e llogaritur për të gjithë paketën e ilustruar?",
+  "options": [
+   "1,2 kWh",
+   "4,8 kWh",
+   "2,4 kWh"
+  ],
+  "correct_index": 2,
+  "explanation": "24 V × 100 Ah = 2400 Wh = 2,4 kWh.",
+  "option_explanations": [
+   "12 V × 100 Ah përshkruan vetëm njërën nga dy bateritë.",
+   "Llogaritja me 24 V dhe 200 Ah do të dyfishonte njëkohësisht tensionin dhe kapacitetin.",
+   "24 V × 100 Ah = 2400 Wh = 2,4 kWh."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Batteriesatz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-049",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Start- und Ladesystem",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Motori dizel nuk punon. Kur provoni ta ndizni, motorinoja rrotullon boshtin motorik. Çfarë shndërrimi energjie bëhet në motorino?",
+  "options": [
+   "Energjia mekanike rrotulluese shndërrohet në energji elektrike.",
+   "Energjia kimike e naftës shndërrohet në energji rrotulluese.",
+   "Energjia elektrike shndërrohet në energji mekanike rrotulluese."
+  ],
+  "correct_index": 2,
+  "explanation": "Motori elektrik i motorinos furnizohet nga bateria dhe prodhon moment rrotullues.",
+  "option_explanations": [
+   "Ky është drejtimi tipik i shndërrimit në gjenerator.",
+   "Motorinoja nuk djeg karburant.",
+   "Motori elektrik i motorinos furnizohet nga bateria dhe prodhon moment rrotullues."
+  ],
+  "image_id": "c-ags-017",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-GEN",
+   "AGS-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Start- und Ladesystem"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-050",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Start- und Ladesystem",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Çfarë ndodh në gjeneratorin e sistemit të karikimit në figurë?",
+  "options": [
+   "Fuqia elektrike përdoret për të nisur rrotullimin e boshtit motorik.",
+   "Energjia elektrike ruhet në formë kimike për ndezjen tjetër.",
+   "Fuqia mekanike e lëvizjes shndërrohet në fuqi elektrike."
+  ],
+  "correct_index": 2,
+  "explanation": "Boshti motorik vë në lëvizje gjeneratorin, i cili furnizon rrjetin elektrik të mjetit.",
+  "option_explanations": [
+   "Këtë detyrë e kryen motorinoja.",
+   "Kjo është detyra e baterisë gjatë karikimit.",
+   "Boshti motorik vë në lëvizje gjeneratorin, i cili furnizon rrjetin elektrik të mjetit."
+  ],
+  "image_id": "c-ags-017",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-GEN",
+   "AGS-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Start- und Ladesystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-051",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Start- und Ladesystem",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Motori punon dhe gjeneratori jep më shumë rrymë nga sa u duhet pajisjeve të tjera. Ku mund të kalojë teprica kur bateria mund të marrë ngarkesë?",
+  "options": [
+   "Në ingranazhin e vogël të motorinos që rrotullohet vazhdimisht.",
+   "Në bateri si rrymë karikimi.",
+   "Në lidhjen me masën, si rezervë e energjisë elektrike."
+  ],
+  "correct_index": 1,
+  "explanation": "Bateria mund ta ruajë energjinë e dhënë në formë kimike.",
+  "option_explanations": [
+   "Pas ndezjes, motorinoja shkëputet nga transmisioni i ndezjes.",
+   "Bateria mund ta ruajë energjinë e dhënë në formë kimike.",
+   "Lidhja me masën shërben si rrugë kthimi e rrymës dhe nuk ruan energji karikimi."
+  ],
+  "image_id": "c-ags-017",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-GEN",
+   "AGS-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Start- und Ladesystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-052",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Verbraucher am Bordnetz",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Sa është tensioni në secilën prej dy dritave të ndezura nëse përçuesit merren si idealë?",
+  "options": [
+   "Nga 12 V.",
+   "Nga 48 V.",
+   "Nga 24 V."
+  ],
+  "correct_index": 2,
+  "explanation": "Të dyja degët lidhen drejtpërdrejt ndërmjet të njëjtave shina furnizimi.",
+  "option_explanations": [
+   "Ndarja e tensionit do të pritej te dy pajisje të njëjta të lidhura në seri.",
+   "Pajisjet paralele nuk e rrisin tensionin e furnizimit.",
+   "Të dyja degët lidhen drejtpërdrejt ndërmjet të njëjtave shina furnizimi."
+  ],
+  "image_id": "c-ags-018",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-STROM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Verbraucher am Bordnetz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-053",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Verbraucher am Bordnetz",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Çelësi I hapet dhe çelësi II mbetet i mbyllur. Çfarë ndodh në qarkun e ilustruar?",
+  "options": [
+   "Të dyja dritat shuhen.",
+   "Drita II ndizet tani me tension dyfish.",
+   "Vetëm drita II mbetet e ndezur."
+  ],
+  "correct_index": 2,
+  "explanation": "Dega paralele e dritës II ende ka një rrugë të mbyllur të rrymës.",
+  "option_explanations": [
+   "Çelësi I ndërpret vetëm degën e vet.",
+   "Tensioni ndërmjet shinave të furnizimit nuk ndryshon.",
+   "Dega paralele e dritës II ende ka një rrugë të mbyllur të rrymës."
+  ],
+  "image_id": "c-ags-018",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-STROM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Verbraucher am Bordnetz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-054",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Verbraucher am Bordnetz",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë intensiteti rryme përcjell kablloja e përbashkët e furnizimit kur dega I merr 2 A dhe dega II merr 3 A?",
+  "options": [
+   "5 A",
+   "3 A",
+   "1 A"
+  ],
+  "correct_index": 0,
+  "explanation": "Rrymat e degëve mblidhen: 2 + 3 = 5 A.",
+  "option_explanations": [
+   "Rrymat e degëve mblidhen: 2 + 3 = 5 A.",
+   "Vetëm rryma më e madhe nuk përfshin konsumin e të dyja degëve.",
+   "Rrymat shkojnë te pajisjet dhe nuk zbriten nga njëra-tjetra."
+  ],
+  "image_id": "c-ags-018",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-STROM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Verbraucher am Bordnetz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-055",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Scheibenwaschanlage",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Cila pjesë në skemë çon lëngun nga rezervuari te xhami i përparmë?",
+  "options": [
+   "Pompa elektrike e larësit.",
+   "Motori i fshirëseve.",
+   "Spërkatësi."
+  ],
+  "correct_index": 0,
+  "explanation": "Ajo krijon rrjedhën nga rezervuari te spërkatësit.",
+  "option_explanations": [
+   "Ajo krijon rrjedhën nga rezervuari te spërkatësit.",
+   "Ai lëviz mekanizmin e fshirëseve dhe nuk përcjell lëng.",
+   "Spërkatësi i jep formë rrymës së lëngut që del, por nuk krijon rrjedhën."
+  ],
+  "image_id": "c-ags-019",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-WASCH",
+   "AGS-WISCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-056",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Scheibenwaschanlage",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Çfarë funksioni ka pjesa e fundit në rrugën e lëngut?",
+  "options": [
+   "Drejton dhe shpërndan lëngun larës mbi xham.",
+   "Lëviz fshirësen mbi xham.",
+   "Mbledh përsëri lëngun larës pas përdorimit."
+  ],
+  "correct_index": 0,
+  "explanation": "Spërkatësi përcakton formën e spërkatjes në dalje.",
+  "option_explanations": [
+   "Spërkatësi përcakton formën e spërkatjes në dalje.",
+   "Këtë funksion e kryen mekanizmi i veçantë lëvizës.",
+   "Rruga e paraqitur përfundon te xhami."
+  ],
+  "image_id": "c-ags-019",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-WASCH",
+   "AGS-WISCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-057",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Scheibenwaschanlage",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Pse skema paraqet dy rrugë drejt xhamit, megjithëse pastrimi aktivizohet me një komandë të përbashkët?",
+  "options": [
+   "Fshirësja lëviz nga presioni i lëngut larës.",
+   "Spërkatësi merr lëng përmes mekanizmit të fshirëseve.",
+   "Lëngu pompohet, ndërsa fshirësja lëviz mekanikisht."
+  ],
+  "correct_index": 2,
+  "explanation": "Të dy funksionet ndihmojnë njëri-tjetrin, por kërkojnë mekanizma të ndryshëm veprimi.",
+  "option_explanations": [
+   "Në skemë, lëvizja e fshirëses vjen nga motori i fshirëseve.",
+   "Tubi që vjen nga pompa përcjell lëngun.",
+   "Të dy funksionet ndihmojnë njëri-tjetrin, por kërkojnë mekanizma të ndryshëm veprimi."
+  ],
+  "image_id": "c-ags-019",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-WASCH",
+   "AGS-WISCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-058",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorcharakteristik",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Në cilën pikë pune jep motori momentin rrotullues më të madh sipas tabelës së vlerave karakteristike?",
+  "options": [
+   "Te I.",
+   "Te II.",
+   "Te III."
+  ],
+  "correct_index": 1,
+  "explanation": "1800 Nm janë më shumë se 1400 dhe 1500 Nm.",
+  "option_explanations": [
+   "1400 Nm janë më pak se 1800 Nm te II.",
+   "1800 Nm janë më shumë se 1400 dhe 1500 Nm.",
+   "Xhirot më të larta nuk nënkuptojnë automatikisht moment rrotullues më të madh."
+  ],
+  "image_id": "c-ags-020",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ASA34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorcharakteristik"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-059",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorcharakteristik",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Si krahasohet fuqia e motorit te III me atë te II? Krahasoni momentin rrotullues × xhirot.",
+  "options": [
+   "Fuqia te III është më e vogël.",
+   "Fuqia te III është më e madhe.",
+   "Fuqia është e njëjtë."
+  ],
+  "correct_index": 1,
+  "explanation": "1500 × 1800 = 2 700 000 kundrejt 1800 × 1200 = 2 160 000. Faktori i konvertimit është i njëjtë.",
+  "option_explanations": [
+   "Rritja e xhirove e kompenson më se plotësisht momentin rrotullues më të vogël.",
+   "1500 × 1800 = 2 700 000 kundrejt 1800 × 1200 = 2 160 000. Faktori i konvertimit është i njëjtë.",
+   "Prodhimet e momentit dhe të xhirove janë të ndryshme."
+  ],
+  "image_id": "c-ags-020",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ASA34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorcharakteristik"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-060",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorcharakteristik",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Në cilën pikë pune jep motori më shumë punë mekanike për një rrotullim të boshtit motorik? Në të dyja rastet, momenti rrotullues mbetet konstant gjatë një rrotullimi.",
+  "options": [
+   "Në të dyja pikat njësoj.",
+   "Te I më shumë se te II.",
+   "Te II më shumë se te I."
+  ],
+  "correct_index": 2,
+  "explanation": "Për të njëjtin kënd rrotullimi, puna rritet me momentin rrotullues. 1800 Nm janë më shumë se 1400 Nm.",
+  "option_explanations": [
+   "Vetëm këndi i njëjtë i rrotullimit nuk e përcakton punën.",
+   "Momenti më i vogël te I jep punë më të vogël për të njëjtin kënd.",
+   "Për të njëjtin kënd rrotullimi, puna rritet me momentin rrotullues. 1800 Nm janë më shumë se 1400 Nm."
+  ],
+  "image_id": "c-ags-020",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ASA34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorcharakteristik"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-061",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Selbstzündung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Në çastin e nisjes, një motor dizel fillimisht ngjesh vetëm ajrin. Çfarë shkakton më pas djegien e naftës së injektuar?",
+  "options": [
+   "Një shkëndijë në injektor.",
+   "Presioni në rezervuarin e karburantit.",
+   "Temperatura e lartë e ajrit të ngjeshur."
+  ],
+  "correct_index": 2,
+  "explanation": "Nafta e injektuar në pika të imëta ndizet pas një vonese të shkurtër në ajrin e nxehtë.",
+  "option_explanations": [
+   "Injektori e shpërndan karburantin në pika të imëta dhe nuk krijon shkëndijë.",
+   "Presioni i rezervuarit nuk e ngroh ajrin në cilindër deri në temperaturën e ndezjes.",
+   "Nafta e injektuar në pika të imëta ndizet pas një vonese të shkurtër në ajrin e nxehtë."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR",
+   "AGS-GLUEH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Selbstzündung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-062",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Glühkerze",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundlagen",
+  "question": "Çfarë funksioni ka kandela ngrohëse në një motor dizel të pajisur me të, gjatë ndezjes së ftohtë?",
+  "options": [
+   "Ndez çdo sasi të injektuar me një shkëndijë.",
+   "Siguron nxehtësi shtesë për vetëndezjen.",
+   "Injekton një sasi të vogël nafte për ndezjen."
+  ],
+  "correct_index": 1,
+  "explanation": "Elementi ngrohës e lehtëson djegien gjatë ndezjes në të ftohtë.",
+  "option_explanations": [
+   "Kandela ngroh sipërfaqen e saj dhe nuk prodhon shkëndija të kohëzuara.",
+   "Elementi ngrohës e lehtëson djegien gjatë ndezjes në të ftohtë.",
+   "Dozimin dhe injektimin i kryen injektori."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-GLUEH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Glühkerze"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-063",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Fremdzündung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Sipas përshkrimit të mjetit, një kamion me gaz ka motor me cikël Otto dhe me ndezje me shkëndijë. Çfarë e nis djegien normale në këtë motor?",
+  "options": [
+   "Kandela ngrohëse, si flakë e hapur e vazhdueshme.",
+   "Vetëndezja e gazit vetëm nga ngjeshja.",
+   "Një shkëndijë e kohëzuar në kandelën e ndezjes."
+  ],
+  "correct_index": 2,
+  "explanation": "Shkëndija ndez përzierjen e djegshme të gazit me ajrin.",
+  "option_explanations": [
+   "Skuqja nga nxehja nuk është flakë e hapur dhe këtu nuk përbën mënyrën e parashikuar të ndezjes.",
+   "Motori i përshkruar përdor ndezje me shkëndijë të komanduar.",
+   "Shkëndija ndez përzierjen e djegshme të gazit me ajrin."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FUNK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Fremdzündung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-064",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Schwungrad",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Ndërmjet dy kohëve të punës, cilindri nuk jep punë të re nga djegia. Çfarë ndihmon që boshti motorik të vazhdojë të rrotullohet më njëtrajtshëm?",
+  "options": [
+   "Karburanti i ruajtur në shinën e përbashkët.",
+   "Energjia e lëvizjes e ruajtur në volant.",
+   "Vetëm paratensionimi i sustave të valvulave."
+  ],
+  "correct_index": 1,
+  "explanation": "Masa rrotulluese merr energji dhe ia rikthen mekanizmit gjatë ciklit.",
+  "option_explanations": [
+   "Shina ruan karburant nën presion, jo lëvizjen rrotulluese të boshtit motorik.",
+   "Masa rrotulluese merr energji dhe ia rikthen mekanizmit gjatë ciklit.",
+   "Sustat mbyllin valvulat dhe nuk e zëvendësojnë masën rrotulluese të volantit."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-SCHWUNG"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Schwungrad"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-065",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Ventiltrieb",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Me çfarë e sinkronizon një mekanizëm mekanik komandues hapjen e valvulave me lëvizjen e pistonit?",
+  "options": [
+   "Me boshtin kardan të sinkronizuar me xhirot e rrotave.",
+   "Me boshtin me gunga të sinkronizuar me boshtin motorik.",
+   "Me xhirot e ventilatorit të radiatorit."
+  ],
+  "correct_index": 1,
+  "explanation": "Pozicioni i gungave përcakton veprimin e valvulave gjatë ciklit.",
+  "option_explanations": [
+   "Xhirot e rrotave mund të ndryshojnë me zgjedhjen e marshit, pa ndryshuar kohëzimin e motorit.",
+   "Pozicioni i gungave përcakton veprimin e valvulave gjatë ciklit.",
+   "Nevoja për ajër ftohës nuk përcakton kohëzimin e valvulave."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Ventiltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-066",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Viskosität",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundlagen",
+  "question": "Cilës veti i referohet viskoziteti i vajit të motorit?",
+  "options": [
+   "Kapacitetit termik për kilogram.",
+   "Rezistencës së tij ndaj rrjedhjes.",
+   "Masës së tij për litër."
+  ],
+  "correct_index": 1,
+  "explanation": "Viskoziteti përshkruan si rrjedh lëngu në një temperaturë të caktuar.",
+  "option_explanations": [
+   "Kapaciteti termik përshkruan nxehtësinë që duhet për të ndryshuar temperaturën.",
+   "Viskoziteti përshkruan si rrjedh lëngu në një temperaturë të caktuar.",
+   "Masa për njësi vëllimi është dendësia."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-VISKO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viskosität"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-067",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Ausgleichsbehälter",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Pse ka një sistem i mbyllur ftohjeje një enë zgjerimi me hapësirë të lirë për zgjerim?",
+  "options": [
+   "Ena duhet të japë në ajër gjithë nxehtësinë e motorit.",
+   "Ena përcakton kur hapen valvulat e motorit.",
+   "Vëllimi i lëngut ftohës mund të rritet ndërsa ai ngrohet."
+  ],
+  "correct_index": 2,
+  "explanation": "Hapësira e zgjerimit përballon ndryshimin e vëllimit të lëngut në qark.",
+  "option_explanations": [
+   "Pjesa kryesore e nxehtësisë kalon në ajër përmes radiatorit.",
+   "Këtë kohë e cakton mekanizmi komandues i valvulave.",
+   "Hapësira e zgjerimit përballon ndryshimin e vëllimit të lëngut në qark."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Ausgleichsbehälter"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-068",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kühlmittelzusätze",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Përveç transportit të nxehtësisë nga përzierja, cilat dy funksione kryen një shtesë e miratuar për lëngun ftohës?",
+  "options": [
+   "Mbron nga ngrirja dhe korrozioni.",
+   "Rregullon xhirot e pompës dhe presionin në sistem.",
+   "Komandon ventilatorin dhe termostatin."
+  ],
+  "correct_index": 0,
+  "explanation": "Një përzierje e përshtatshme mbron nga ngrirja dhe mbron materialet në qarkun e ftohjes.",
+  "option_explanations": [
+   "Një përzierje e përshtatshme mbron nga ngrirja dhe mbron materialet në qarkun e ftohjes.",
+   "Vënia e pompës në lëvizje dhe rregullimi i presionit janë detyra të komponentëve.",
+   "Temperatura rregullohet nga pjesët e parashikuara për këtë detyrë."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelzusätze"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-069",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Drehmomentwandler",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Si ndryshon funksioni i rrotës së pompës së konvertuesit të momentit nga ai i një disku të thatë fërkimi?",
+  "options": [
+   "Rrota e pompës përshpejton vajin dhe kështu transmeton fuqi te rrota e turbinës.",
+   "Rrota e pompës shtyp shtresa të thata fërkimi mbi rrotën e turbinës.",
+   "Rrota e pompës përzgjedh një çift ingranazhesh duke u zhvendosur."
+  ],
+  "correct_index": 0,
+  "explanation": "Në konvertuesin ku lidhja mekanike nuk është e mbyllur, transmetimi bëhet përmes lëngut në lëvizje.",
+  "option_explanations": [
+   "Në konvertuesin ku lidhja mekanike nuk është e mbyllur, transmetimi bëhet përmes lëngut në lëvizje.",
+   "Ky nuk është parimi hidrodinamik i funksionimit.",
+   "Zgjedhja e marshit është detyrë tjetër nga transmetimi i fuqisë në konvertues."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WANDLER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Drehmomentwandler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-070",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Wandlerüberbrückung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë efekti ka friksioni i bllokimit i një konvertuesi momenti kur është plotësisht i bashkuar?",
+  "options": [
+   "Shton rrëshqitjen ndërmjet rrotës së pompës dhe asaj të turbinës.",
+   "Lidh mekanikisht hyrjen me daljen dhe shmang rrëshqitjen në konvertues.",
+   "E shkëput plotësisht motorin nga kutia e shpejtësive."
+  ],
+  "correct_index": 1,
+  "explanation": "Forca mund të transmetohet pa kaluar në rrugën hidrodinamike.",
+  "option_explanations": [
+   "Lidhja mekanike e mbyllur barazon xhirot.",
+   "Forca mund të transmetohet pa kaluar në rrugën hidrodinamike.",
+   "Bllokimi i konvertuesit pikërisht krijon një lidhje mekanike."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WANDLER",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wandlerüberbrückung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-071",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Neutralstellung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Motori punon, friksioni është i bashkuar dhe kutia e shpejtësive është në neutral. Pse nuk transmetohet lëvizja deri te rrotat?",
+  "options": [
+   "Në neutral, diferenciali shkëput të dy gjysmëboshtet.",
+   "Asnjë marsh lëvizjeje nuk e lidh boshtin hyrës të kutisë me daljen e saj.",
+   "Boshti motorik ndalon ndërsa motori vazhdon të punojë."
+  ],
+  "correct_index": 1,
+  "explanation": "Boshti hyrës rrotullohet bashkë me motorin. Në neutral, asnjë marsh nuk e përcjell momentin e tij në boshtin dalës.",
+  "option_explanations": [
+   "Ndërprerja ndodh që në kutinë e shpejtësive.",
+   "Boshti hyrës rrotullohet bashkë me motorin. Në neutral, asnjë marsh nuk e përcjell momentin e tij në boshtin dalës.",
+   "Në një motor me pistona në punë, boshti motorik rrotullohet."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Neutralstellung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-072",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Leitungsschutz",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Për çfarë shërben një siguresë me shkrirje, e zgjedhur siç duhet, në degën që furnizon një pajisje elektrike?",
+  "options": [
+   "Kufizon vazhdimisht tensionin në vlerën e amperëve të shënuar.",
+   "Ruan për pak kohë rrymë për ndezjen.",
+   "Ndërpret qarkun kur mbirryma është mjaftueshëm e madhe dhe zgjat mjaftueshëm."
+  ],
+  "correct_index": 2,
+  "explanation": "Kjo mbron përçuesin nga nxehja e tepërt.",
+  "option_explanations": [
+   "Amperi është njësi e intensitetit të rrymës. Siguresa nuk është rregullator tensioni.",
+   "Siguresa nuk ruan energji.",
+   "Kjo mbron përçuesin nga nxehja e tepërt."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-SICH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Leitungsschutz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-073",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Spannungsregelung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Cilën madhësi ndryshon rregullatori i gjeneratorit për ta mbajtur të përshtatshëm furnizimin elektrik kur ndryshojnë xhirot e motorit?",
+  "options": [
+   "Eksitimin e gjeneratorit dhe kështu tensionin e tij të daljes.",
+   "Raportin e transmetimit të marshit të futur.",
+   "Raportin e transmetimit të ingranazhit të vogël të motorinos."
+  ],
+  "correct_index": 0,
+  "explanation": "Rregullatori përshtat fuqinë e gjeneratorit me kushtet e punës.",
+  "option_explanations": [
+   "Rregullatori përshtat fuqinë e gjeneratorit me kushtet e punës.",
+   "Kjo është detyrë e kutisë së shpejtësive.",
+   "Motorinoja nuk është e ingranuar gjatë drejtimit normal."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-REGLER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Spannungsregelung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-074",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Masseverbindung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Në një kamion me polin negativ të lidhur me masën, te një dritë shkon vetëm një kabllo pozitive. Si mbyllet rruga e rrymës?",
+  "options": [
+   "Përmes një lidhjeje përçuese me masën, që kthehet te poli negativ.",
+   "Përmes gomave te rruga dhe prej andej te bateria.",
+   "Vetëm përmes kabllos pozitive, pa lidhje me terminalin tjetër të baterisë."
+  ],
+  "correct_index": 0,
+  "explanation": "Masa e mjetit dhe përçuesi i masës shërbejnë si rrugë kthimi.",
+  "option_explanations": [
+   "Masa e mjetit dhe përçuesi i masës shërbejnë si rrugë kthimi.",
+   "Në rrjetin elektrik të mjetit nuk parashikohet kthim i rrymës përmes rrugës.",
+   "Një lidhje e vetme pa rrugë kthimi nuk e mbyll qarkun."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-MASSE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Masseverbindung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-075",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Gesamtübersetzung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Një marsh ka raport reduktimi 3 : 1 dhe transmisioni vijues në aks 4 : 1. Në ecje drejt, sa rrotullime bën hyrja e kutisë së shpejtësive për çdo rrotullim të rrotës?",
+  "options": [
+   "7 rrotullime.",
+   "12 rrotullime.",
+   "4 rrotullime."
+  ],
+  "correct_index": 1,
+  "explanation": "Reduktimet veprojnë njëri pas tjetrit: 3 × 4 = 12 rrotullime në hyrje për një rrotullim të rrotës.",
+  "option_explanations": [
+   "Raportet e shkallëve shumëzohen. Shuma 3 + 4 nuk përshkruan rrugën e transmetimit.",
+   "Reduktimet veprojnë njëri pas tjetrit: 3 × 4 = 12 rrotullime në hyrje për një rrotullim të rrotës.",
+   "Kjo merr parasysh vetëm transmisionin në aks dhe lë jashtë marshin e futur."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Gesamtübersetzung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-076",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Druckrückmeldung beim Common Rail",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Njësia e kontrollit duhet të krahasojë presionin faktik të shinës së përbashkët me vlerën e synuar. Në cilën pjesë të shënuar e mat këtë vlerë sensori i presionit të shinës?",
+  "options": [
+   "Në pikën e matjes I.",
+   "Në pikën e matjes II.",
+   "Në pikën e matjes III."
+  ],
+  "correct_index": 1,
+  "explanation": "II tregon shinën e përbashkët. Presioni i matur aty shërben si sinjal kthimi për rregullimin.",
+  "option_explanations": [
+   "Hyrja e pompës ndodhet përpara se të krijohet presioni i lartë.",
+   "II tregon shinën e përbashkët. Presioni i matur aty shërben si sinjal kthimi për rregullimin.",
+   "Dalja e injektorit nuk është pika ku matet presioni në shinën e përbashkët."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckrückmeldung beim Common Rail"
+  ]
+ },
+ {
+  "id": "C-AGS-077",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Voreinspritzung im Dieselmotor",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Diagrami tregon dy impulse injektimi nga i njëjti injektor gjatë një cikli. Për çfarë shërben sasia e vogël e impulsit I para sasisë kryesore?",
+  "options": [
+   "Për të rritur temperaturën e gazeve të shkarkimit pasi të ketë mbaruar djegia kryesore.",
+   "Për të injektuar që në fillim gjithë naftën e parashikuar për atë kohë.",
+   "Për ta bërë më gradual fillimin e djegies së sasisë kryesore."
+  ],
+  "correct_index": 2,
+  "explanation": "Një injektim i vogël paraprak mund të zbusë rritjen e presionit në djegien kryesore dhe të zvogëlojë zhurmën e djegies.",
+  "option_explanations": [
+   "Një injektim pasues do të bëhej pas sasisë kryesore.",
+   "Në diagram, pjesën më të madhe e jep vetëm impulsi II.",
+   "Një injektim i vogël paraprak mund të zbusë rritjen e presionit në djegien kryesore dhe të zvogëlojë zhurmën e djegies."
+  ],
+  "image_id": "c-res-impuls",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "RES-PILOT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Voreinspritzung im Dieselmotor"
+  ]
+ },
+ {
+  "id": "C-AGS-078",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Ölkühlung des Kolbens",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Një rrymë vaji godet pjesën I nga poshtë. Pse dërgohet vaj atje?",
+  "options": [
+   "Mbyll dhomën e djegies ndaj kanalit të thithjes.",
+   "Rregullon presionin e injektimit në dhomën e djegies.",
+   "Merr nxehtësi nga pjesa e poshtme e pistonit."
+  ],
+  "correct_index": 2,
+  "explanation": "Vaji merr nxehtësi nga pistoni i nxehtë dhe kthehet në qarkun e lubrifikimit.",
+  "option_explanations": [
+   "Rryma e vajit nuk kryen izolimin e valvulave.",
+   "Presionin e injektimit e krijon sistemi i karburantit.",
+   "Vaji merr nxehtësi nga pistoni i nxehtë dhe kthehet në qarkun e lubrifikimit."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "RES-KOLBEN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Ölkühlung des Kolbens"
+  ]
+ },
+ {
+  "id": "C-AGS-079",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Unsymmetrische Belastung der Starterbatterien",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Për një pajisje 12 V propozohet lidhja vetëm te bateria e majtë e paketës së ilustruar. Pse duhet parapëlqyer furnizimi 24/12 V i parashikuar nga mjeti?",
+  "options": [
+   "Marrja e rrymës nga njëra bateri i shkarkon dy bateritë në mënyrë të pabarabartë.",
+   "Marrja e rrymës nga njëra bateri i jep pajisjes 12 V tensionin e plotë 24 V.",
+   "Marrja e rrymës nga njëra bateri i lidh të dyja bateritë në paralel për të gjitha pajisjet."
+  ],
+  "correct_index": 0,
+  "explanation": "Vetëm bateria e majtë do të furnizonte rrymën shtesë. Konvertuesi përkatës përdor gjithë paketën.",
+  "option_explanations": [
+   "Vetëm bateria e majtë do të furnizonte rrymën shtesë. Konvertuesi përkatës përdor gjithë paketën.",
+   "Te polet e një baterie të vetme këtu ka tensionin e saj nominal prej 12 V.",
+   "Një pajisje shtesë te njëra bateri nuk e ndryshon lidhjen e baterive në lidhje paralele."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "RES-BATT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Unsymmetrische Belastung der Starterbatterien"
+  ]
+ }
+]

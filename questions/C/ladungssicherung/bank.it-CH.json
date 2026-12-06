@@ -1,0 +1,2128 @@
+[
+ {
+  "id": "C-LS14-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Lastverteilung",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Le due casse hanno lo stesso peso. Quale disposizione favorisce una distribuzione uniforme del carico a sinistra e a destra?",
+  "options": [
+   "B",
+   "C",
+   "A"
+  ],
+  "correct_index": 2,
+  "explanation": "Le casse sono simmetriche rispetto all’asse longitudinale del veicolo.",
+  "option_explanations": [
+   "Entrambe le casse sono sullo stesso lato del veicolo.",
+   "Lo sfalsamento longitudinale non compensa quello laterale.",
+   "Le casse sono simmetriche rispetto all’asse longitudinale del veicolo."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Lastverteilung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "La cassa sinistra in A viene scaricata. Che cosa controllate per la cassa rimasta prima di ripartire?",
+  "options": [
+   "Solo la distribuzione del carico",
+   "La distribuzione e il fissaggio del carico",
+   "Solo il fissaggio"
+  ],
+  "correct_index": 1,
+  "explanation": "Con una sola cassa cambiano la distribuzione del carico ed eventualmente il sostegno offerto dal carico adiacente.",
+  "option_explanations": [
+   "Il fissaggio deve funzionare anche per l’unica cassa ancora presente.",
+   "Con una sola cassa cambiano la distribuzione del carico ed eventualmente il sostegno offerto dal carico adiacente.",
+   "Il carico residuo può essere disposto male anche se è ben fissato."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Lastverteilung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Quale linea serve come riferimento per riconoscere lo spostamento laterale del carico rispetto al centro?",
+  "options": [
+   "Il bordo anteriore del piano di carico",
+   "Il bordo posteriore del piano di carico",
+   "La linea tratteggiata nel senso di marcia"
+  ],
+  "correct_index": 2,
+  "explanation": "Indica l’asse longitudinale del veicolo. Lo scostamento laterale si valuta in direzione trasversale rispetto a tale asse.",
+  "option_explanations": [
+   "Il bordo anteriore serve da riferimento per la posizione longitudinale.",
+   "La distanza dalla parte posteriore indica la posizione longitudinale.",
+   "Indica l’asse longitudinale del veicolo. Lo scostamento laterale si valuta in direzione trasversale rispetto a tale asse."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Lastverteilung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "In C si vuole ridurre lo scostamento laterale. Quale modifica lascia invariata la posizione longitudinale?",
+  "options": [
+   "Avvicinare le casse una dietro l’altra sullo stesso lato",
+   "Spostare trasversalmente le casse verso il centro del veicolo",
+   "Spostare le casse nel senso di marcia"
+  ],
+  "correct_index": 1,
+  "explanation": "Si riduce così la distanza dall’asse longitudinale.",
+  "option_explanations": [
+   "Ridurre la distanza longitudinale non avvicina lateralmente il carico al centro.",
+   "Si riduce così la distanza dall’asse longitudinale.",
+   "Questo cambia soltanto la loro posizione longitudinale."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Schwerpunkt und Kippstabilität",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "I carichi hanno la stessa massa e la stessa superficie d’appoggio. Quale ha il baricentro più basso?",
+  "options": [
+   "Carico B",
+   "Carico A",
+   "I baricentri sono alla stessa altezza"
+  ],
+  "correct_index": 1,
+  "explanation": "Il baricentro indicato di A è più vicino alla superficie d’appoggio.",
+  "option_explanations": [
+   "Il baricentro di B è più alto.",
+   "Il baricentro indicato di A è più vicino alla superficie d’appoggio.",
+   "Massa e superficie di appoggio uguali non determinano l’altezza del baricentro."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Schwerpunkt und Kippstabilität",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Entrambi i carichi si trovano senza fissaggio sulla stessa superficie piana. Quale è più esposto al ribaltamento a parità di accelerazione laterale?",
+  "options": [
+   "Carico B",
+   "Entrambi allo stesso modo",
+   "Carico A"
+  ],
+  "correct_index": 0,
+  "explanation": "A parità di forza laterale, il baricentro più alto aumenta il momento ribaltante attorno al bordo d’appoggio.",
+  "option_explanations": [
+   "A parità di forza laterale, il baricentro più alto aumenta il momento ribaltante attorno al bordo d’appoggio.",
+   "Nonostante la stessa massa, i bracci di leva della forza laterale sono diversi.",
+   "In queste condizioni il baricentro più basso riduce il momento ribaltante."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Schwerpunkt und Kippstabilität",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Potete ridisporre gli elementi all’interno del carico B. A parità di geometria, quale disposizione abbassa il baricentro?",
+  "options": [
+   "Elementi pesanti in alto, leggeri in basso",
+   "Elementi pesanti su un lato, leggeri alla stessa altezza sul lato opposto",
+   "Elementi pesanti in basso, leggeri in alto"
+  ],
+  "correct_index": 2,
+  "explanation": "Gli elementi pesanti vicini alla base abbassano il baricentro complessivo.",
+  "option_explanations": [
+   "In tal modo il baricentro si sposta verso l’alto.",
+   "Uno spostamento soltanto laterale non abbassa il baricentro.",
+   "Gli elementi pesanti vicini alla base abbassano il baricentro complessivo."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Schwerpunkt und Kippstabilität",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Il carico B è bloccato efficacemente contro lo scorrimento laterale. Quale altro movimento laterale resta da verificare?",
+  "options": [
+   "Il ribaltamento attorno a un bordo d’appoggio",
+   "Il ribaltamento solo dopo uno scorrimento laterale",
+   "Il solo scorrimento laterale, senza ribaltamento"
+  ],
+  "correct_index": 0,
+  "explanation": "Un carico bloccato può ruotare attorno a un bordo d’appoggio.",
+  "option_explanations": [
+   "Un carico bloccato può ruotare attorno a un bordo d’appoggio.",
+   "Il carico può ribaltarsi anche senza scorrere prima.",
+   "Nel quesito lo scorrimento laterale è già impedito."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Fahrdynamik",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "L’autocarro frena bruscamente. In quale direzione tende inizialmente a scorrere la cassa non fissata rispetto al piano di carico?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "correct_index": 0,
+  "explanation": "Per inerzia, la cassa si sposta in avanti rispetto al veicolo.",
+  "option_explanations": [
+   "Per inerzia, la cassa si sposta in avanti rispetto al veicolo.",
+   "Uno spostamento verso la parte posteriore è da attendersi alla partenza.",
+   "Una sollecitazione laterale si verifica per esempio in curva."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Fahrdynamik",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Il veicolo accelera da fermo senza sterzare. Quale freccia mostra il possibile spostamento della cassa sul pianale?",
+  "options": [
+   "C",
+   "A",
+   "B"
+  ],
+  "correct_index": 2,
+  "explanation": "Per inerzia la cassa rimane indietro rispetto al veicolo in accelerazione.",
+  "option_explanations": [
+   "Una partenza in rettilineo non provoca accelerazione laterale.",
+   "Lo spostamento verso la parete anteriore è tipico di una frenata intensa.",
+   "Per inerzia la cassa rimane indietro rispetto al veicolo in accelerazione."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Fahrdynamik",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "L’autocarro percorre una curva a sinistra a velocità costante. Dove può scorrere la cassa rispetto al veicolo?",
+  "options": [
+   "A sinistra, verso l’interno della curva",
+   "A destra, verso l’esterno della curva",
+   "Indietro, in direzione opposta al senso di marcia"
+  ],
+  "correct_index": 1,
+  "explanation": "In una curva a sinistra, l’esterno della curva è a destra.",
+  "option_explanations": [
+   "Rispetto al veicolo, la sollecitazione laterale agisce verso l’esterno.",
+   "In una curva a sinistra, l’esterno della curva è a destra.",
+   "A velocità costante, qui è determinante la sollecitazione laterale."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Fahrdynamik",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Il carico è sostenuto efficacemente soltanto nella direzione A. Perché non basta per il viaggio?",
+  "options": [
+   "Serve soltanto un fissaggio laterale supplementare.",
+   "Serve soltanto un fissaggio supplementare verso il retro.",
+   "Il carico va fissato anche in senso trasversale e verso il retro."
+  ],
+  "correct_index": 2,
+  "explanation": "Le curve e la partenza sollecitano il carico diversamente dalla frenata.",
+  "option_explanations": [
+   "Rimarrebbe senza fissaggio verso il retro.",
+   "Rimarrebbe senza fissaggio laterale.",
+   "Le curve e la partenza sollecitano il carico diversamente dalla frenata."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sicherungskräfte",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Quale forza orizzontale di fissaggio verso l’avanti va considerata per il carico A su un autocarro di oltre 3,5 t, prima di tenere conto dell’attrito?",
+  "options": [
+   "960 daN",
+   "600 daN",
+   "1200 daN"
+  ],
+  "correct_index": 0,
+  "explanation": "Verso l’avanti, in questo caso vale 0,8 × 1200 daN = 960 daN.",
+  "option_explanations": [
+   "Verso l’avanti, in questo caso vale 0,8 × 1200 daN = 960 daN.",
+   "Questo è il risultato per la direzione laterale o posteriore con il fattore 0,5.",
+   "È la forza peso senza applicare il fattore per la direzione in avanti."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sicherungskräfte",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "A e B formano un’unità su un autocarro di oltre 3,5 t. Quale forza di fissaggio va considerata verso il retro, prima di tenere conto dell’attrito?",
+  "options": [
+   "1440 daN",
+   "900 daN",
+   "600 daN"
+  ],
+  "correct_index": 1,
+  "explanation": "1200 + 600 = 1800 daN. Verso il retro si considera il 50 per cento.",
+  "option_explanations": [
+   "Questo è il risultato per l’unità applicando il fattore 0,8 per la direzione in avanti.",
+   "1200 + 600 = 1800 daN. Verso il retro si considera il 50 per cento.",
+   "Corrisponde al 50 per cento del solo carico A."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sicherungskräfte",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "A viene scaricato dall’autocarro di oltre 3,5 t. Di quanto diminuisce la forza di fissaggio laterale necessaria contro lo scorrimento, prima di tenere conto dell’attrito?",
+  "options": [
+   "300 daN",
+   "960 daN",
+   "600 daN"
+  ],
+  "correct_index": 2,
+  "explanation": "Per A vengono meno lateralmente 0,5 × 1200 daN = 600 daN.",
+  "option_explanations": [
+   "È la forza di fissaggio laterale richiesta per il carico B rimanente.",
+   "È il valore che si ottiene per A in avanti.",
+   "Per A vengono meno lateralmente 0,5 × 1200 daN = 600 daN."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sicherungskräfte",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Per B è indicata una forza peso di 600 daN. Come si rapporta a questa quella di A?",
+  "options": [
+   "È la metà.",
+   "È uguale.",
+   "È il doppio."
+  ],
+  "correct_index": 2,
+  "explanation": "1200 daN divisi per 600 daN danno 2.",
+  "option_explanations": [
+   "La metà è il valore del confronto di B con A, non il contrario.",
+   "Le due frecce riportano valori diversi.",
+   "1200 daN divisi per 600 daN danno 2."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Reibung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Nel modello semplificato senza pretensionamento supplementare, per A vale: forza d’attrito = coefficiente d’attrito × forza peso. Quanto vale la forza d’attrito di cui si può tenere conto?",
+  "options": [
+   "480 daN",
+   "240 daN",
+   "560 daN"
+  ],
+  "correct_index": 1,
+  "explanation": "0,30 × 800 daN = 240 daN.",
+  "option_explanations": [
+   "480 daN si ottengono usando il coefficiente d’attrito di B.",
+   "0,30 × 800 daN = 240 daN.",
+   "560 daN è la differenza tra la forza peso e quella d’attrito."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Reibung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Per B verso l’avanti si deve considerare 0,8 × la forza peso. L’attrito si oppone con 0,60 × la forza peso. In questo modello semplificato, quale forza resta da contrastare con un fissaggio aggiuntivo?",
+  "options": [
+   "640 daN",
+   "480 daN",
+   "160 daN"
+  ],
+  "correct_index": 2,
+  "explanation": "La differenza è (0,80 − 0,60) × 800 daN = 160 daN.",
+  "option_explanations": [
+   "È il requisito prima di sottrarre l’attrito.",
+   "È il contributo dell’attrito, non la forza restante.",
+   "La differenza è (0,80 − 0,60) × 800 daN = 160 daN."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Reibung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Una parte della cassa B poggia direttamente sul pianale, accanto al tappetino antiscivolo. È lecito usare indistintamente il coefficiente d’attrito 0,60 per tutta la cassa?",
+  "options": [
+   "No, si devono considerare le superfici d’appoggio effettive.",
+   "Sì, purché almeno un angolo della cassa poggi sul tappetino.",
+   "Sì, purché la forza peso della cassa rimanga di 800 daN."
+  ],
+  "correct_index": 0,
+  "explanation": "Il valore superiore vale soltanto per le superfici di contatto idonee ed effettivamente caricate.",
+  "option_explanations": [
+   "Il valore superiore vale soltanto per le superfici di contatto idonee ed effettivamente caricate.",
+   "Un singolo angolo non dimostra lo stesso effetto su tutto l’appoggio.",
+   "Una forza peso invariata non sostituisce il controllo delle superfici di contatto."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Reibung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Al successivo impiego il pianale sotto A è unto d’olio. Che cosa fate prima di fissare il carico?",
+  "options": [
+   "Pulire le superfici di contatto e verificare il coefficiente d’attrito applicabile",
+   "Lasciare il fissaggio invariato se la cassa ha lo stesso peso",
+   "Usare il valore precedente e asciugare solo la cassa"
+  ],
+  "correct_index": 0,
+  "explanation": "L’olio modifica le condizioni d’attrito. Il valore nell’immagine vale per superfici pulite e asciutte.",
+  "option_explanations": [
+   "L’olio modifica le condizioni d’attrito. Il valore nell’immagine vale per superfici pulite e asciutte.",
+   "Mantenere la stessa forza peso non ripristina la forza d’attrito originaria.",
+   "Anche lo stato del piano di carico determina il coefficiente d’attrito."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Formschluss",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "La parete anteriore è progettata per le forze in gioco. In quale schema la cassa è già a contatto con la parete anteriore?",
+  "options": [
+   "B",
+   "A",
+   "C"
+  ],
+  "correct_index": 1,
+  "explanation": "La parte anteriore della cassa è direttamente a contatto con la parete anteriore.",
+  "option_explanations": [
+   "Lo spazio libero consente uno spostamento in avanti.",
+   "La parte anteriore della cassa è direttamente a contatto con la parete anteriore.",
+   "Il contatto laterale non sostituisce il sostegno anteriore."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Formschluss",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "In B la cassa non può essere spostata in avanti per via della distribuzione dei pesi. Quale soluzione può colmare lo spazio libero mediante bloccaggio per forma?",
+  "options": [
+   "Posare un travetto squadrato sciolto di traverso davanti alla cassa.",
+   "Disporre un tappetino antiscivolo nello spazio libero davanti alla cassa.",
+   "Inserire tra la cassa e la parete anteriore un elemento di riempimento apposito e fissato."
+  ],
+  "correct_index": 2,
+  "explanation": "L’elemento di riempimento idoneo trasmette le forze direttamente alla parete anteriore resistente, senza gioco.",
+  "option_explanations": [
+   "Un travetto sciolto senza un sostegno adatto può scorrere insieme al carico.",
+   "Il tappetino agisce sulla superficie di appoggio e non costituisce un sostegno resistente alla compressione nello spazio libero.",
+   "L’elemento di riempimento idoneo trasmette le forze direttamente alla parete anteriore resistente, senza gioco."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Formschluss",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "In C la parete laterale deve fungere da sostegno. Quale condizione deve soddisfare la carrozzeria?",
+  "options": [
+   "La parete laterale deve avere capacità di carico sufficiente in questa direzione.",
+   "La parete laterale deve soltanto superare la metà dell’altezza della cassa.",
+   "La parete laterale deve soltanto essere chiusa saldamente."
+  ],
+  "correct_index": 0,
+  "explanation": "La parete deve poter assorbire le forze in gioco.",
+  "option_explanations": [
+   "La parete deve poter assorbire le forze in gioco.",
+   "L’altezza da sola non dimostra la capacità di carico.",
+   "Una parete chiusa non è automaticamente idonea a sostenere il carico."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Formschluss",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "In A il carico è bloccato per forma contro la parete anteriore. L’attrito non basta a trattenerlo verso il retro. Quale affermazione è corretta?",
+  "options": [
+   "La tenuta verso il retro deriva dalla resistenza della stessa parete anteriore.",
+   "Il bloccaggio anteriore trattiene la cassa verso il retro anche alla partenza.",
+   "Occorre un altro fissaggio efficace."
+  ],
+  "correct_index": 2,
+  "explanation": "La parete anteriore limita il movimento in avanti.",
+  "option_explanations": [
+   "La resistenza non cambia la direzione in cui agisce il bloccaggio per forma.",
+   "La cassa può allontanarsi dalla parete anteriore.",
+   "La parete anteriore limita il movimento in avanti."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrverfahren",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Quale schema mostra un ancoraggio per attrito mediante cinghia passante sopra il carico?",
+  "options": [
+   "B",
+   "Entrambi",
+   "A"
+  ],
+  "correct_index": 2,
+  "explanation": "La cinghia passa sopra il carico e lo preme contro il piano di carico.",
+  "option_explanations": [
+   "Il collegamento fra l’attacco sul carico e quello sul veicolo è un tirante di ancoraggio diretto.",
+   "I sistemi raffigurati funzionano in modi diversi.",
+   "La cinghia passa sopra il carico e lo preme contro il piano di carico."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrverfahren",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "In che modo la cinghia in A aumenta la resistenza allo scorrimento orizzontale?",
+  "options": [
+   "Sostituisce il fissaggio per attrito con un arresto rigido.",
+   "Aumenta la forza di compressione sul pianale e quindi la forza d’attrito.",
+   "Aumenta il coefficiente d’attrito del pianale."
+  ],
+  "correct_index": 1,
+  "explanation": "Con l’ancoraggio per attrito, la forza d’attrito supplementare contrasta lo scorrimento.",
+  "option_explanations": [
+   "Una cinghia passante sopra il carico non costituisce un sostegno rigido.",
+   "Con l’ancoraggio per attrito, la forza d’attrito supplementare contrasta lo scorrimento.",
+   "Il coefficiente d’attrito delle superfici a contatto non cambia."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrverfahren",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Il tirante di ancoraggio diretto mostrato in B è teso. Quale movimento laterale del carico lo tende maggiormente?",
+  "options": [
+   "Movimento verso sinistra",
+   "Entrambi allo stesso modo",
+   "Movimento verso destra"
+  ],
+  "correct_index": 2,
+  "explanation": "Il carico si allontana dal punto di ancoraggio sinistro del veicolo. Il tirante si oppone a questo movimento.",
+  "option_explanations": [
+   "Il carico si avvicina al punto di ancoraggio sinistro. Il tirante non si tende di più.",
+   "Il singolo tirante può agire solo nella propria direzione di trazione.",
+   "Il carico si allontana dal punto di ancoraggio sinistro del veicolo. Il tirante si oppone a questo movimento."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrverfahren",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Quali due collegamenti devono essere idonei alla trazione in B?",
+  "options": [
+   "Il punto di attacco sul carico e la sponda",
+   "Il punto di ancoraggio sul veicolo e la superficie di appoggio della cassa",
+   "Il punto di attacco sul carico e il punto di ancoraggio sul veicolo"
+  ],
+  "correct_index": 2,
+  "explanation": "Entrambi assorbono la forza del tirante di ancoraggio.",
+  "option_explanations": [
+   "Una sponda non approvata non sostituisce il punto di ancoraggio sul veicolo.",
+   "L’appoggio non sostituisce un punto di attacco sufficientemente resistente sul carico.",
+   "Entrambi assorbono la forza del tirante di ancoraggio."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrgurt und Anschlagmittel",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Volete usare la cinghia di ancoraggio raffigurata per sollevare una cassa da terra al pianale. Che cosa scegliete?",
+  "options": [
+   "La cinghia di ancoraggio se la cassa pesa meno della cifra indicata in kg.",
+   "Un accessorio di sollevamento approvato per sollevare questo carico.",
+   "La cinghia di ancoraggio se la fate passare due volte attorno alla cassa."
+  ],
+  "correct_index": 1,
+  "explanation": "Una cinghia di ancoraggio serve al fissaggio del carico. Per sollevarlo occorre un accessorio di sollevamento idoneo.",
+  "option_explanations": [
+   "Una forza di ancoraggio non indica la portata per il sollevamento.",
+   "Una cinghia di ancoraggio serve al fissaggio del carico. Per sollevarlo occorre un accessorio di sollevamento idoneo.",
+   "Raddoppiare i passaggi della cinghia non la rende approvata per il sollevamento."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kantenschutz",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "La cinghia raffigurata deve assicurare una cassa con un bordo metallico affilato. Dove fate passare il nastro teso?",
+  "options": [
+   "Direttamente sul bordo se l’etichetta è ben leggibile.",
+   "Su una protezione per spigoli idonea alla cinghia e al bordo metallico.",
+   "Direttamente sul bordo se il cricchetto è sul lato opposto."
+  ],
+  "correct_index": 1,
+  "explanation": "Una protezione per spigoli idonea impedisce il contatto diretto fra il nastro teso e il bordo affilato.",
+  "option_explanations": [
+   "L’etichetta non protegge il tessuto dal taglio.",
+   "Una protezione per spigoli idonea impedisce il contatto diretto fra il nastro teso e il bordo affilato.",
+   "La posizione del cricchetto non cambia la sollecitazione sul bordo."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-031",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Freies Gurtende",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "La cinghia raffigurata è più lunga del necessario. Il carico è fissato correttamente. Che cosa fate con l’estremità libera della cinghia prima di partire?",
+  "options": [
+   "Arrotolarla e fissarla in modo che non possa sciogliersi durante il viaggio.",
+   "Lasciarla pendere libera oltre il bordo laterale del pianale.",
+   "Far scendere l’estremità libera vicino alla ruota posteriore."
+  ],
+  "correct_index": 0,
+  "explanation": "Un’estremità fissata non può sferzare lateralmente né entrare in parti mobili.",
+  "option_explanations": [
+   "Un’estremità fissata non può sferzare lateralmente né entrare in parti mobili.",
+   "Il vento di marcia può scagliare l’estremità libera contro altri utenti della strada.",
+   "Vicino alla ruota la cinghia può impigliarsi ed essere trascinata."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-032",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kennwerte der Zurrmittel",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "La cinghia deve tirare in linea retta. Il punto di ancoraggio del veicolo è approvato a questo scopo fino a 1500 daN. Qual è il limite superiore per un solo tirante se le altre parti ammettono almeno 2500 daN?",
+  "options": [
+   "1000 daN",
+   "1500 daN",
+   "2500 daN"
+  ],
+  "correct_index": 1,
+  "explanation": "Il punto di ancoraggio più debole limita il tirante a 1500 daN.",
+  "option_explanations": [
+   "La differenza fra i due limiti non fornisce un valore di capacità di carico.",
+   "Il punto di ancoraggio più debole limita il tirante a 1500 daN.",
+   "La LC della cinghia non consente di superare il limite del punto di ancoraggio."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-ETIKETT",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-033",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrwinkel und Vorspannung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Fra quali linee si misura l’angolo illustrato nell’ancoraggio per attrito?",
+  "options": [
+   "Fra il ramo della cinghia e il piano di carico",
+   "Fra il ramo della cinghia e la parete verticale della cassa",
+   "Fra i due rami laterali della cinghia"
+  ],
+  "correct_index": 0,
+  "explanation": "Il piano di carico orizzontale è la superficie di riferimento.",
+  "option_explanations": [
+   "Il piano di carico orizzontale è la superficie di riferimento.",
+   "Quello sarebbe l’angolo rispetto alla verticale, complementare a quello richiesto.",
+   "Il confronto fra i due rami dà un angolo diverso."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-034",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrwinkel und Vorspannung",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "La forza di trazione del relativo ramo della cinghia è uguale. Quale angolo genera la componente di forza maggiore verso il basso?",
+  "options": [
+   "75°",
+   "Entrambi allo stesso modo",
+   "30°"
+  ],
+  "correct_index": 0,
+  "explanation": "A parità di trazione, il ramo più inclinato genera una componente verticale maggiore.",
+  "option_explanations": [
+   "A parità di trazione, il ramo più inclinato genera una componente verticale maggiore.",
+   "La stessa forza di trazione produce componenti verticali diverse se cambiano gli angoli.",
+   "Con il ramo meno inclinato, una parte maggiore della forza agisce parallelamente al piano di carico."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-035",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Wahl eines geeigneten Zurrpunkts",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Con il percorso della cinghia illustrato dovreste agganciare il gancio a uno squadretto in lamiera non contrassegnato. Non sapete se è idoneo. Come procedete?",
+  "options": [
+   "Usare lo squadretto se la cinghia è poco inclinata.",
+   "Scegliere un punto di ancoraggio idoneo e rivalutare il percorso della cinghia.",
+   "Usare lo squadretto se la cinghia è molto inclinata."
+  ],
+  "correct_index": 1,
+  "explanation": "Il fissaggio richiede un punto di collegamento resistente. Una volta spostato il gancio, va verificata la nuova direzione di trazione.",
+  "option_explanations": [
+   "Un percorso poco inclinato non dimostra la resistenza del punto di fissaggio.",
+   "Il fissaggio richiede un punto di collegamento resistente. Una volta spostato il gancio, va verificata la nuova direzione di trazione.",
+   "Anche con un andamento più ripido, il punto di collegamento deve assorbire le forze in gioco."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-036",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrwinkel und Vorspannung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Mantenendo la stessa geometria di ancoraggio, serve un pretensionamento maggiore. Quale misura è corretta?",
+  "options": [
+   "Scegliere un dispositivo di ancoraggio idoneo con STF dichiarata più alta.",
+   "Scegliere una cinghia solo perché ha una LC più alta.",
+   "Prolungare con un tubo la leva del cricchetto esistente."
+  ],
+  "correct_index": 0,
+  "explanation": "Un dispositivo idoneo fornisce una forza di pretensionamento standard maggiore se usato secondo le istruzioni.",
+  "option_explanations": [
+   "Un dispositivo idoneo fornisce una forza di pretensionamento standard maggiore se usato secondo le istruzioni.",
+   "Una LC più alta non garantisce una STF maggiore.",
+   "Una prolunga improvvisata può sovraccaricare in modo inammissibile l’elemento di tensionamento."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-037",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrolle der Zurrmittel",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "In A il nastro portante della cinghia ha un taglio evidente. Che cosa fate?",
+  "options": [
+   "Mettere fuori servizio la cinghia e sostituirla con una adatta e integra.",
+   "Coprire il punto tagliato con una protezione per spigoli e continuare a usare la cinghia.",
+   "Tenere il taglio lontano dallo spigolo affilato e continuare a usare la cinghia."
+  ],
+  "correct_index": 0,
+  "explanation": "Un taglio evidente compromette la capacità di carico del nastro.",
+  "option_explanations": [
+   "Un taglio evidente compromette la capacità di carico del nastro.",
+   "La protezione per spigoli non ripristina la capacità di carico.",
+   "Il punto danneggiato rimane sotto trazione."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-038",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrolle der Zurrmittel",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "In B non è possibile stabilire in modo affidabile la capacità di carico ammessa. Come procedete?",
+  "options": [
+   "Usare il valore di una cinghia dello stesso colore.",
+   "Usare una cinghia con contrassegno leggibile.",
+   "Usare il valore di una cinghia della stessa larghezza."
+  ],
+  "correct_index": 1,
+  "explanation": "L’uso ammesso deve poter essere stabilito dal contrassegno.",
+  "option_explanations": [
+   "Il colore del nastro non sostituisce il contrassegno.",
+   "L’uso ammesso deve poter essere stabilito dal contrassegno.",
+   "La stessa larghezza non dimostra la stessa capacità di carico."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-039",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrolle der Zurrmittel",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "In C il nastro della cinghia è attorcigliato prima del tensionamento. Come lo disponete?",
+  "options": [
+   "Far scorrere la torsione fino allo spigolo.",
+   "Eliminare la torsione e far passare il nastro piatto.",
+   "Tendere di più la torsione al cricchetto."
+  ],
+  "correct_index": 1,
+  "explanation": "Un nastro piatto poggia uniformemente e può essere teso secondo le istruzioni.",
+  "option_explanations": [
+   "Sullo spigolo, il punto attorcigliato può essere ulteriormente sollecitato.",
+   "Un nastro piatto poggia uniformemente e può essere teso secondo le istruzioni.",
+   "Un pretensionamento maggiore non corregge il percorso attorcigliato."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-040",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrolle der Zurrmittel",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Sostituite la cinghia tagliata. Quali elementi controllate sul nuovo dispositivo di ancoraggio oltre al nastro?",
+  "options": [
+   "Il cricchetto e i terminali",
+   "Solo le estremità della cinghia, non il cricchetto",
+   "Solo l’etichetta della cinghia"
+  ],
+  "correct_index": 0,
+  "explanation": "Anche i dispositivi di tensionamento e di collegamento devono essere integri e funzionanti.",
+  "option_explanations": [
+   "Anche i dispositivi di tensionamento e di collegamento devono essere integri e funzionanti.",
+   "Anche il dispositivo di tensionamento deve funzionare.",
+   "L’etichetta non conferma la funzionalità dei terminali."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-041",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sichern unterschiedlicher Lastformen",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Il rotolo A è disposto con l’asse trasversale al senso di marcia. Dove devono agire cunei idonei e fissati per impedirgli di rotolare longitudinalmente?",
+  "options": [
+   "Davanti e dietro il rotolo",
+   "A sinistra e a destra, sulle facce del rotolo",
+   "Solo davanti al rotolo"
+  ],
+  "correct_index": 0,
+  "explanation": "Il rotolo può ruotare attorno al suo asse trasversale e rotolare avanti o indietro. Il percorso di rotolamento va bloccato in quei punti.",
+  "option_explanations": [
+   "Il rotolo può ruotare attorno al suo asse trasversale e rotolare avanti o indietro. Il percorso di rotolamento va bloccato in quei punti.",
+   "Ciò può limitare uno spostamento lungo l’asse del rotolo ma non gli impedisce di rotolare.",
+   "Così il percorso di rotolamento verso il retro rimane libero."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-042",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sichern unterschiedlicher Lastformen",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "A è bloccato contro il rotolamento. Quale ulteriore effetto del fissaggio va verificato?",
+  "options": [
+   "Solo la resistenza della superficie del rotolo",
+   "Il fissaggio contro lo spostamento laterale e gli altri movimenti",
+   "Solo il fissaggio contro il rotolamento in avanti"
+  ],
+  "correct_index": 1,
+  "explanation": "I soli cunei che agiscono nel senso longitudinale del veicolo non coprono le altre direzioni di movimento.",
+  "option_explanations": [
+   "Una superficie integra non impedisce lo spostamento laterale.",
+   "I soli cunei che agiscono nel senso longitudinale del veicolo non coprono le altre direzioni di movimento.",
+   "Nel quesito è già impedito il movimento in questa direzione."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-043",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sichern unterschiedlicher Lastformen",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "B ha uno spigolo superiore affilato. In un metodo di ancoraggio per attrito previsto a questo scopo, la cinghia passa su quello spigolo. Che cosa la protegge nel punto di contatto?",
+  "options": [
+   "Il solo tappetino antiscivolo sotto la cassa",
+   "Una cinghia con una LC più alta, senza protezione per spigoli",
+   "Una protezione per spigoli idonea nel punto di contatto"
+  ],
+  "correct_index": 2,
+  "explanation": "La protezione separa la cinghia sotto tensione dallo spigolo affilato.",
+  "option_explanations": [
+   "Aumenta l’attrito con il pianale, ma non protegge la cinghia sullo spigolo superiore.",
+   "Anche una cinghia più resistente può essere danneggiata da uno spigolo affilato.",
+   "La protezione separa la cinghia sotto tensione dallo spigolo affilato."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-044",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sichern unterschiedlicher Lastformen",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "L’imballaggio di B è sensibile alla pressione. Quale modo di procedere è adatto?",
+  "options": [
+   "Scegliere un metodo efficace che rispetti il carico ammesso sull’imballaggio.",
+   "Usare un telone non teso e considerarlo come unico fissaggio.",
+   "Aumentare il pretensionamento finché l’imballaggio non cede in modo visibile."
+  ],
+  "correct_index": 0,
+  "explanation": "Sovraccaricare l’imballaggio può compromettere la stabilità e l’efficacia del fissaggio.",
+  "option_explanations": [
+   "Sovraccaricare l’imballaggio può compromettere la stabilità e l’efficacia del fissaggio.",
+   "Un telone non teso non mantiene la cassa in posizione in modo efficace.",
+   "Quando l’imballaggio si deforma, il pretensionamento può diminuire."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-045",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrollen bei Teilentladung",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "I pallet 1 e 2 erano stivati senza spazi tra due barriere trasversali sufficientemente resistenti. Avete scaricato il pallet 2. Che cosa cambia per il pallet 1?",
+  "options": [
+   "Si perde il bloccaggio per forma verso l’avanti.",
+   "Il bloccaggio per forma rimane perché entrambe le barriere restano sul veicolo.",
+   "Il bloccaggio per forma verso il retro è interrotto dallo spazio libero."
+  ],
+  "correct_index": 2,
+  "explanation": "La barriera posteriore non è più direttamente a contatto con il pallet rimasto.",
+  "option_explanations": [
+   "Nello schema permane il contatto anteriore.",
+   "Senza contatto posteriore il pallet 1 può spostarsi nello spazio libero.",
+   "La barriera posteriore non è più direttamente a contatto con il pallet rimasto."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-046",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrollen bei Teilentladung",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Dopo lo scarico parziale la distribuzione del carico è ammessa. Come ripristinate il bloccaggio per forma verso il retro?",
+  "options": [
+   "Fissare efficacemente una barriera trasversale apposita subito dietro il pallet 1.",
+   "Fissare una barriera trasversale apposita subito davanti al pallet 1.",
+   "Lasciare la barriera posteriore nella posizione originaria e limitarvi a bloccarla."
+  ],
+  "correct_index": 0,
+  "explanation": "La barriera chiude lo spazio libero e può assorbire la spinta del carico verso il retro.",
+  "option_explanations": [
+   "La barriera chiude lo spazio libero e può assorbire la spinta del carico verso il retro.",
+   "Lo spazio libero verso il retro rimane invariato.",
+   "Bloccare la barriera non chiude lo spazio fra essa e il pallet."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-047",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrollen bei Teilentladung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Dopo lo scarico parziale usate un sistema di ancoraggio ridimensionato. Che cosa va verificato prima di partire?",
+  "options": [
+   "Che si utilizzino gli stessi punti di ancoraggio di prima.",
+   "Che si tenga conto soltanto della maggiore sollecitazione prevista verso l’avanti.",
+   "Che il carico rimasto sia sufficientemente fissato in tutte le direzioni rilevanti."
+  ],
+  "correct_index": 2,
+  "explanation": "Il fissaggio deve essere adatto al carico residuo e alla sua posizione effettiva.",
+  "option_explanations": [
+   "Contano l’idoneità e la disposizione dei punti, anche quando se ne usano di diversi.",
+   "Per il carico residuo vanno esaminate anche le altre direzioni.",
+   "Il fissaggio deve essere adatto al carico residuo e alla sua posizione effettiva."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-048",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrollen bei Teilentladung",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Dopo lo scarico parziale spostate il pallet 1 lateralmente fuori dal centro e lo fissate di nuovo. Quale controllo supplementare è necessario?",
+  "options": [
+   "Controllare la distribuzione del carico nella nuova posizione.",
+   "Verificare soltanto che il pallet rimanga in verticale.",
+   "Rileggere soltanto il peso totale iniziale."
+  ],
+  "correct_index": 0,
+  "explanation": "Il fissaggio e la distribuzione equilibrata del carico sul veicolo si valutano separatamente.",
+  "option_explanations": [
+   "Il fissaggio e la distribuzione equilibrata del carico sul veicolo si valutano separatamente.",
+   "La posizione verticale del pallet non dimostra che il carico sia ben distribuito sul veicolo.",
+   "La distribuzione può cambiare senza che cambi il peso complessivo."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-049",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Pflichten und Verkehrssicherheit",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Il personale del magazzino ha caricato l’autocarro. Chi deve accertarsi prima della partenza che il carico sia conforme alle prescrizioni?",
+  "options": [
+   "Esclusivamente il personale responsabile del magazzino",
+   "Chi conduce l’autocarro",
+   "Esclusivamente chi ha pianificato il trasporto"
+  ],
+  "correct_index": 1,
+  "explanation": "Questo vale anche quando altre persone hanno caricato il veicolo.",
+  "option_explanations": [
+   "Il personale del magazzino non sostituisce il controllo di chi conduce il veicolo.",
+   "Questo vale anche quando altre persone hanno caricato il veicolo.",
+   "La pianificazione non sostituisce il controllo previsto dalla legge prima del viaggio."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-050",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Pflichten und Verkehrssicherheit",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Una parte del carico, ben fissata, copre una luce posteriore. Che cosa vale per la partenza?",
+  "options": [
+   "È permesso partire se l’altra luce posteriore è visibile.",
+   "Di giorno si può partire con una luce posteriore coperta.",
+   "Prima di partire si deve ripristinare la visibilità della luce."
+  ],
+  "correct_index": 2,
+  "explanation": "Il carico non deve coprire i dispositivi di illuminazione.",
+  "option_explanations": [
+   "La visibilità di una luce posteriore non annulla il requisito per l’altra.",
+   "Il divieto vale anche di giorno.",
+   "Il carico non deve coprire i dispositivi di illuminazione."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-051",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Pflichten und Verkehrssicherheit",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sopra un carico di base ben ancorato ci sono elementi leggeri e sciolti che il vento di marcia potrebbe trascinare via. Che cosa richiede il fissaggio del carico?",
+  "options": [
+   "Fissare soltanto gli elementi leggeri sopra il bordo della sponda.",
+   "Continuare a fissare contro lo scorrimento soltanto il carico di base.",
+   "Fissare anche gli elementi leggeri affinché non vadano persi."
+  ],
+  "correct_index": 2,
+  "explanation": "Il carico va sistemato in modo che non possano cadere elementi.",
+  "option_explanations": [
+   "Il vento di marcia può trascinare via anche gli elementi più in basso.",
+   "Assicurare il carico di base non impedisce che si perdano gli elementi sciolti.",
+   "Il carico va sistemato in modo che non possano cadere elementi."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-052",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Pflichten und Verkehrssicherheit",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "In un punto di sosta sicuro constatate che una cassa si è spostata e non è più fissata a sufficienza. Che cosa fate?",
+  "options": [
+   "Fissare efficacemente il carico prima di ripartire.",
+   "Informare la centrale operativa e proseguire tenendo d’occhio la cassa.",
+   "Procedere a velocità ridotta fino al prossimo punto di consegna."
+  ],
+  "correct_index": 0,
+  "explanation": "Per proseguire occorre un fissaggio sufficiente.",
+  "option_explanations": [
+   "Per proseguire occorre un fissaggio sufficiente.",
+   "Segnalare e osservare non mette in sicurezza il carico.",
+   "Andare più piano non sostituisce il fissaggio mancante."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-053",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Hilfsmittel und Aufbau",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Un normale telone laterale, non classificato per il fissaggio del carico, è chiuso. Può sostenere lateralmente casse pesanti?",
+  "options": [
+   "Sì, se tutte le chiusure del telone sono tese.",
+   "No, per questo serve un fissaggio progettato per le forze in gioco.",
+   "Sì, se le casse sono a contatto con il telone."
+  ],
+  "correct_index": 1,
+  "explanation": "La funzione portante deve essere dimostrata per la carrozzeria e per l’impiego specifico.",
+  "option_explanations": [
+   "Avere tutte le chiusure chiuse non dimostra che la carrozzeria sia sufficientemente resistente.",
+   "La funzione portante deve essere dimostrata per la carrozzeria e per l’impiego specifico.",
+   "Il contatto da solo non rende il telone un sostegno resistente."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-054",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Hilfsmittel und Aufbau",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Su un pianale aperto una rete idonea copre elementi leggeri. Sotto la stessa rete è collocata una cassa pesante. Come fissate la cassa?",
+  "options": [
+   "Appoggiare la cassa contro gli elementi sciolti e tendere solo la rete.",
+   "Fissare efficacemente la cassa, indipendentemente dalla copertura.",
+   "Lasciare la cassa sotto la rete di copertura se questa è fissata ai bordi."
+  ],
+  "correct_index": 1,
+  "explanation": "La rete di copertura che impedisce la dispersione di elementi leggeri non sostituisce un fissaggio dimensionato per la cassa.",
+  "option_explanations": [
+   "Gli elementi sciolti non costituiscono un sostegno resistente per il carico pesante.",
+   "La rete di copertura che impedisce la dispersione di elementi leggeri non sostituisce un fissaggio dimensionato per la cassa.",
+   "Il fatto che la rete sia fissata non dimostra che trattenga adeguatamente la cassa."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-055",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Hilfsmittel und Aufbau",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Su una macchina un occhiello è contrassegnato soltanto per il sollevamento. Che cosa fate prima di usarlo per l’ancoraggio diretto?",
+  "options": [
+   "Usare invariata come LC la portata di sollevamento.",
+   "Usare l’occhiello se il gancio vi entra senza gioco.",
+   "Accertare che l’occhiello sia idoneo come punto di attacco per la direzione di trazione prevista."
+  ],
+  "correct_index": 2,
+  "explanation": "L’approvazione per il sollevamento non dimostra automaticamente l’idoneità alla trazione prevista per l’ancoraggio.",
+  "option_explanations": [
+   "I dati riguardano sollecitazioni e impieghi diversi.",
+   "Il solo accoppiamento geometrico non dimostra una resistenza sufficiente nella direzione di trazione.",
+   "L’approvazione per il sollevamento non dimostra automaticamente l’idoneità alla trazione prevista per l’ancoraggio."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-056",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Hilfsmittel und Aufbau",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Si intendono agganciare due cinghie indipendenti allo stesso punto di ancoraggio. Che cosa va verificato?",
+  "options": [
+   "Se il tipo di collegamento e la sollecitazione complessiva sul punto di ancoraggio sono ammessi.",
+   "Se le due cinghie hanno la stessa LC.",
+   "Se ciascuna cinghia, presa singolarmente, resta sotto il limite del punto di ancoraggio."
+  ],
+  "correct_index": 0,
+  "explanation": "Entrambe le cinghie possono sollecitare il punto di ancoraggio nello stesso momento.",
+  "option_explanations": [
+   "Entrambe le cinghie possono sollecitare il punto di ancoraggio nello stesso momento.",
+   "Caratteristiche uguali delle cinghie non dimostrano una resistenza sufficiente del punto di ancoraggio.",
+   "I valori singoli non bastano per valutare la sollecitazione complessiva."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30",
+   "LS14-ASTAG-ETIKETT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-057",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Abfahrts- und Nachkontrollen",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Perché può essere necessario un ricontrollo dopo i primi chilometri percorsi?",
+  "options": [
+   "La LC della cinghia diminuisce automaticamente dopo pochi chilometri.",
+   "In genere il coefficiente d’attrito aumenta dopo pochi chilometri.",
+   "Il carico può assestarsi e il pretensionamento può diminuire."
+  ],
+  "correct_index": 2,
+  "explanation": "L’assestamento o la compattazione possono ridurre la tensione della cinghia.",
+  "option_explanations": [
+   "La LC dichiarata non cambia dopo pochi chilometri di utilizzo conforme.",
+   "La sola distanza percorsa non aumenta l’attrito in modo affidabile.",
+   "L’assestamento o la compattazione possono ridurre la tensione della cinghia."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-058",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Abfahrts- und Nachkontrollen",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Durante un controllo successivo constatate che un gancio di ancoraggio carica soltanto sulla punta e non nella gola prevista. Che cosa fate?",
+  "options": [
+   "Allentare la cinghia e reinserire correttamente il gancio.",
+   "Lasciare il gancio in quella posizione se il cricchetto è bloccato.",
+   "Fissare il gancio in quella posizione aumentando la tensione."
+  ],
+  "correct_index": 0,
+  "explanation": "In questo caso, applicare la forza sulla punta non corrisponde al modo in cui il gancio è progettato per assorbirla.",
+  "option_explanations": [
+   "In questo caso, applicare la forza sulla punta non corrisponde al modo in cui il gancio è progettato per assorbirla.",
+   "Bloccare il cricchetto non corregge il posizionamento del gancio.",
+   "Aumentare la tensione non elimina la sollecitazione scorretta del gancio."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-059",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Abfahrts- und Nachkontrollen",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Durante il viaggio avete frenato bruscamente. Che cosa controllate alla prima occasione sicura prima di proseguire?",
+  "options": [
+   "Soltanto la posizione visibile del carico.",
+   "La posizione del carico e le condizioni del suo fissaggio.",
+   "Soltanto il posizionamento della barriera trasversale posteriore."
+  ],
+  "correct_index": 1,
+  "explanation": "Una frenata brusca può spostare il carico e sollecitare gli elementi di fissaggio.",
+  "option_explanations": [
+   "Anche se il carico sembra non essersi mosso, gli elementi di fissaggio possono essere stati sollecitati o allentati.",
+   "Una frenata brusca può spostare il carico e sollecitare gli elementi di fissaggio.",
+   "In una frenata brusca vengono sollecitate anche altre parti del fissaggio."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-060",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Abfahrts- und Nachkontrollen",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Un imballaggio ancorato è deformato per compressione. La forza di pretensionamento della cinghia diminuisce di nuovo. Qual è la misura corretta?",
+  "options": [
+   "Allentare la cinghia interessata e lasciare inalterate le altre.",
+   "Fermarsi in un punto sicuro e ripristinare o riprogettare l’imballaggio e il fissaggio.",
+   "Ritendere la cinghia e continuare a usare la disposizione invariata."
+  ],
+  "correct_index": 1,
+  "explanation": "La perdita ripetuta di tensione mostra che la configurazione attuale non mantiene in modo affidabile la sua efficacia.",
+  "option_explanations": [
+   "Senza una nuova valutazione non si può dimostrare che i dispositivi restanti fissino adeguatamente il carico.",
+   "La perdita ripetuta di tensione mostra che la configurazione attuale non mantiene in modo affidabile la sua efficacia.",
+   "Finché l’imballaggio cede, il pretensionamento può diminuire di nuovo."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-LS14-061",
+  "category": "C",
+  "category_code": "2.14",
+  "category_path": "questions/C/ladungssicherung",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Schwerpunkt am Zentralachsanhänger",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Le croci indicano il baricentro complessivo di rimorchio e carico in tre varianti di carico. Quale posizione soddisfa la prescrizione per il rimorchio ad asse centrale? Tutti gli altri limiti di carico vanno verificati separatamente.",
+  "options": [
+   "II.",
+   "I.",
+   "III."
+  ],
+  "correct_index": 1,
+  "explanation": "I si trova davanti all’asse, dal lato del timone.",
+  "option_explanations": [
+   "II si trova esattamente sopra l’asse. È richiesta una posizione davanti all’asse.",
+   "I si trova davanti all’asse, dal lato del timone.",
+   "III è dietro l’asse e può ridurre il carico d’appoggio sul timone."
+  ],
+  "image_id": "c-res-achse",
+  "source_refs": [
+   "LS14-VZV",
+   "TRV-ASA-15",
+   "LS14-ASA-ABGRENZUNG",
+   "RES-V73"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Schwerpunkt am Zentralachsanhänger"
+  ]
+ }
+]

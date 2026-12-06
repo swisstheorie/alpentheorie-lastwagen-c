@@ -1,0 +1,15 @@
+{
+ "ls14-01": "Vista dall’alto di tre disposizioni di casse identiche. A simmetrica, B a destra e C a sinistra dell’asse longitudinale tratteggiato.",
+ "ls14-02": "Due casse di uguale altezza sulla stessa linea di base. Il punto è a circa un terzo dell’altezza in A e a circa tre quarti in B.",
+ "ls14-03": "Vista dall’alto con cabina davanti. A indica il senso di marcia, B il retro e C la destra.",
+ "ls14-04": "Due frecce verticali rivolte verso il basso. A riporta 1200 daN, B 600 daN.",
+ "ls14-05": "Due superfici di appoggio con forza peso di 800 daN ciascuna. A: μ 0,30; B: μ 0,60. Entrambe le superfici di contatto sono pulite e asciutte.",
+ "ls14-06": "Vista dall’alto con cabina in alto. In A il bordo superiore della cassa coincide con il bordo superiore del piano di carico. In B e C tra i due bordi si vede una parte libera del piano.",
+ "ls14-07": "Sezione A: cinghia sopra la cassa. Sezione B: un solo tratto di ancoraggio diretto a sinistra. Viste parziali, non piani completi di fissaggio.",
+ "ls14-08": "Parte schematica di un’etichetta: LC 2500 daN, STF 350 daN e SHF 50 daN.",
+ "ls14-09": "Un tratto di cinghia per ciascun caso. A forma 30 gradi e B 75 gradi rispetto al piano di carico orizzontale.",
+ "ls14-10": "Tre condizioni della cinghia. A: nastro inciso; B: etichetta mancante; C: nastro attorcigliato.",
+ "ls14-11": "Viste laterali schematiche di un rullo con asse trasversale e di una cassa con spigolo superiore vivo evidenziato. Direzione di marcia verso destra.",
+ "ls14-12": "Pallet tra due barriere trasversali. In alto entrambi i pallet; in basso, dopo lo scarico del pallet 2, uno spazio vuoto dietro il pallet 1.",
+ "c-res-achse": "Tre varianti con il baricentro davanti, sopra o dietro lo stesso asse."
+}
