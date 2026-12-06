@@ -2748,5 +2748,345 @@
       "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=108",
       "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=108"
     ]
+  },
+  "at18-c10-c-fzw-oil": {
+    "path": "questions/C/shared/images/at18-c10-c-fzw-oil.webp",
+    "image_id": "at18-c10-c-fzw-oil",
+    "question_ids": [
+      "C-FZW-001",
+      "C-FZW-002"
+    ],
+    "categories": [
+      "fahrzeugwartung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 32370,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Drei gleich aufgebaute Peilstäbe. A mit Ölspur unter der unteren Marke, B zwischen beiden Marken, C oberhalb der oberen Marke.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "6b1780bb3757bfd56c9a930b3c5d1a93c58713942c50a54d5984d7c6200d84a2",
+      "batch": "848bd020-95cf-4bd6-82b1-30e52afe55a1",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "Position 1"
+      },
+      {
+        "label": "B",
+        "value": "Position 2"
+      },
+      {
+        "label": "C",
+        "value": "Position 3"
+      }
+    ],
+    "sha256": "ec9fd58b84c7dad0eea9bd84501bc9c17e7beab50d62229f585f68a7f8949042"
+  },
+  "at18-c10-c-fzw-cool": {
+    "path": "questions/C/shared/images/at18-c10-c-fzw-cool.webp",
+    "image_id": "at18-c10-c-fzw-cool",
+    "question_ids": [
+      "C-FZW-003",
+      "C-FZW-004"
+    ],
+    "categories": [
+      "fahrzeugwartung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 25148,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Derselbe Kühlmittelausgleichsbehälter in drei Kontrollen. Die sichtbare Flüssigkeit liegt bei 3 unter dem unteren Strich.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "6b1780bb3757bfd56c9a930b3c5d1a93c58713942c50a54d5984d7c6200d84a2",
+      "batch": "848bd020-95cf-4bd6-82b1-30e52afe55a1",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "1",
+        "value": "Position 1"
+      },
+      {
+        "label": "2",
+        "value": "Position 2"
+      },
+      {
+        "label": "3",
+        "value": "Position 3"
+      }
+    ],
+    "sha256": "7480cb0b40cf0ea0b6525e20c18326bc95509ff1e7e509dccb050b558c9cbcd0"
+  },
+  "at18-c14-ls14-10": {
+    "path": "questions/C/shared/images/at18-c14-ls14-10.webp",
+    "image_id": "at18-c14-ls14-10",
+    "question_ids": [
+      "C-LS14-037",
+      "C-LS14-038",
+      "C-LS14-039",
+      "C-LS14-040"
+    ],
+    "categories": [
+      "ladungssicherung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 54910,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "A: Schnitt im tragenden Band, B: kein Etikett, C: verdreht geführter Gurt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "58b9765ab74e94451535a9704008c6ac0415075893941c065bc59845c800ee49",
+      "batch": "1e7e1238-e956-4ee3-b5e1-d291d38e3d3a",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "Position 1"
+      },
+      {
+        "label": "B",
+        "value": "Position 2"
+      },
+      {
+        "label": "C",
+        "value": "Position 3"
+      }
+    ],
+    "sha256": "3d27b536a1bb8b32e74d46682a519185dcef630e70735a38ac9b5d8c399ab995"
+  },
+  "at18-c04-c-rad-001": {
+    "path": "questions/C/shared/images/at18-c04-c-rad-001.webp",
+    "image_id": "at18-c04-c-rad-001",
+    "question_ids": [
+      "C-RAD-001"
+    ],
+    "categories": [
+      "radwechsel"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 35976,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt",
+    "production_instruction": "Stehender Lastwagen auf deutlich ansteigender befestigter Zufahrt. Keine Hebearbeiten im Bild.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "6b1780bb3757bfd56c9a930b3c5d1a93c58713942c50a54d5984d7c6200d84a2",
+      "batch": "848bd020-95cf-4bd6-82b1-30e52afe55a1",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [],
+    "sha256": "65a81afb4454071c92a12bc24f1f405759cdd663739518d5cb33b6051aaf30ad"
+  },
+  "at18-c14-ls14-01": {
+    "path": "questions/C/shared/images/at18-c14-ls14-01.webp",
+    "image_id": "at18-c14-ls14-01",
+    "question_ids": [
+      "C-LS14-001",
+      "C-LS14-002",
+      "C-LS14-003",
+      "C-LS14-004"
+    ],
+    "categories": [
+      "ladungssicherung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 59706,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Drei statische Ladepositionen mit je zwei gleich grossen Kisten. Gestrichelte Fahrzeuglängsachsen und neutrale IDs.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "024f1e643f3f3f942214c96cf8e176085dc9c61c6e5b68d8f2ad8cf28c8cf996",
+      "batch": "0186f737-b6e1-4d2f-9653-14bdc8cdf1ad",
+      "quadrant": 1,
+      "quadrants": [
+        1,
+        2,
+        3
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "symmetrisch"
+      },
+      {
+        "label": "B",
+        "value": "beide rechts"
+      },
+      {
+        "label": "C",
+        "value": "beide links"
+      }
+    ],
+    "sha256": "b7f62b4487fee840a4d788082a7cfcaae960bd6862e24c942f8f8ea125167c6e"
+  },
+  "at18-c14-ls14-11": {
+    "path": "questions/C/shared/images/at18-c14-ls14-11.webp",
+    "image_id": "at18-c14-ls14-11",
+    "question_ids": [
+      "C-LS14-041",
+      "C-LS14-042",
+      "C-LS14-043",
+      "C-LS14-044"
+    ],
+    "categories": [
+      "ladungssicherung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 46338,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Eine Papierrolle mit quer liegender Achse und ein kantiger Kistenkörper auf statischer Ladefläche. Fahrtrichtung nach rechts.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "58b9765ab74e94451535a9704008c6ac0415075893941c065bc59845c800ee49",
+      "batch": "1e7e1238-e956-4ee3-b5e1-d291d38e3d3a",
+      "quadrant": 2,
+      "quadrants": [
+        2,
+        3
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "Rolle"
+      },
+      {
+        "label": "B",
+        "value": "Kiste"
+      },
+      {
+        "label": "Fahrtrichtung",
+        "value": "→"
+      }
+    ],
+    "sha256": "3c00d7cb036fa70b7e2fbe29eec73eaee9710e69b8a15f7369947e611f2c6d6a"
+  },
+  "at18-c11-c-ags-002": {
+    "path": "questions/C/shared/images/at18-c11-c-ags-002.webp",
+    "image_id": "at18-c11-c-ags-002",
+    "question_ids": [
+      "C-AGS-004",
+      "C-AGS-005",
+      "C-AGS-006",
+      "C-AGS-078"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 43544,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Fotorealistisches physisches Schnittmodell. Kolben, Pleuel und Drehachse sind eindeutig markiert.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "88fb75acb18679760f6768a516370a77d5023a4aa4de1c752a0844a07be4115e",
+      "batch": "65bfbb38-b2d5-41c7-a040-8e04a9155154",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "Kolben"
+      },
+      {
+        "label": "II",
+        "value": "Pleuel"
+      },
+      {
+        "label": "III",
+        "value": "Drehachse der Kurbelwelle"
+      }
+    ],
+    "sha256": "d8c2390f6c9a1b0f81a57444ccf2ee66bd60b3cb17d093064adc9232ceecd27b"
+  },
+  "at18-c12-c-bra-s18": {
+    "path": "questions/C/shared/images/at18-c12-c-bra-s18.webp",
+    "image_id": "at18-c12-c-bra-s18",
+    "question_ids": [
+      "C-BRA-052",
+      "C-BRA-053",
+      "C-BRA-054"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 32868,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Bremswegmodell · ebene Fahrbahn. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "88fb8f4bfac6bf33d24e61a4b3177012b1f45325d1fe79ae7726962615d49294",
+      "batch": "4a25aa1a-247b-49a6-8a62-027d44bd2025",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Vor Bremsbeginn",
+        "value": "20 m/s"
+      },
+      {
+        "label": "Konstante Verzögerung",
+        "value": "4 m/s²"
+      },
+      {
+        "label": "Reaktionszeit",
+        "value": "1,0 s"
+      }
+    ],
+    "sha256": "c361e1a7f9fe93ba9d0f60b75e0e32eb3815dc56412a1c1b1279e54d0c9ebbb8"
   }
 }

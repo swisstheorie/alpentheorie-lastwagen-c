@@ -3,8 +3,8 @@
   "source_question_total": 600,
   "legacy_illustrated": 487,
   "photorealistic_target_minimum": 480,
-  "photorealistic_mapped": 138,
-  "missing_to_target": 342,
+  "photorealistic_mapped": 162,
+  "missing_to_target": 318,
   "by_category": [
     {
       "category": "arbeits-und-ruhezeit",
@@ -28,7 +28,7 @@
       "category": "radwechsel",
       "german_questions": 15,
       "legacy_illustrated": 12,
-      "photo_mapped": 3
+      "photo_mapped": 4
     },
     {
       "category": "gewichte-und-abmessungen",
@@ -64,19 +64,19 @@
       "category": "fahrzeugwartung",
       "german_questions": 30,
       "legacy_illustrated": 24,
-      "photo_mapped": 10
+      "photo_mapped": 14
     },
     {
       "category": "aggregate-und-systeme",
       "german_questions": 79,
       "legacy_illustrated": 64,
-      "photo_mapped": 7
+      "photo_mapped": 11
     },
     {
       "category": "bremsanlagen",
       "german_questions": 75,
       "legacy_illustrated": 60,
-      "photo_mapped": 12
+      "photo_mapped": 15
     },
     {
       "category": "verkehrsregeln-und-signale",
@@ -88,7 +88,7 @@
       "category": "ladungssicherung",
       "german_questions": 61,
       "legacy_illustrated": 49,
-      "photo_mapped": 12
+      "photo_mapped": 24
     }
   ],
   "pending_groups": [
@@ -314,14 +314,6 @@
       "question_ids": [
         "C-UV-022",
         "C-UV-023"
-      ]
-    },
-    {
-      "category": "radwechsel",
-      "source_task": 4,
-      "original_image_id": "c-rad-001",
-      "question_ids": [
-        "C-RAD-001"
       ]
     },
     {
@@ -950,24 +942,6 @@
     {
       "category": "fahrzeugwartung",
       "source_task": 10,
-      "original_image_id": "c-fzw-oil",
-      "question_ids": [
-        "C-FZW-001",
-        "C-FZW-002"
-      ]
-    },
-    {
-      "category": "fahrzeugwartung",
-      "source_task": 10,
-      "original_image_id": "c-fzw-cool",
-      "question_ids": [
-        "C-FZW-003",
-        "C-FZW-004"
-      ]
-    },
-    {
-      "category": "fahrzeugwartung",
-      "source_task": 10,
       "original_image_id": "c-fzw-wiper",
       "question_ids": [
         "C-FZW-007",
@@ -1002,15 +976,6 @@
       ]
     },
     {
-      "category": "fahrzeugwartung",
-      "source_task": 10,
-      "original_image_id": "c-fzw-latch",
-      "question_ids": [
-        "C-FZW-023",
-        "C-FZW-024"
-      ]
-    },
-    {
       "category": "aggregate-und-systeme",
       "source_task": 11,
       "original_image_id": "c-ags-001",
@@ -1018,16 +983,6 @@
         "C-AGS-001",
         "C-AGS-002",
         "C-AGS-003"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
-      "original_image_id": "c-ags-002",
-      "question_ids": [
-        "C-AGS-004",
-        "C-AGS-005",
-        "C-AGS-006"
       ]
     },
     {
@@ -1341,16 +1296,6 @@
       ]
     },
     {
-      "category": "bremsanlagen",
-      "source_task": 12,
-      "original_image_id": "c-bra-s18",
-      "question_ids": [
-        "C-BRA-052",
-        "C-BRA-053",
-        "C-BRA-054"
-      ]
-    },
-    {
       "category": "verkehrsregeln-und-signale",
       "source_task": 13,
       "original_image_id": "c-vs-arten",
@@ -1467,17 +1412,6 @@
     {
       "category": "ladungssicherung",
       "source_task": 14,
-      "original_image_id": "ls14-01",
-      "question_ids": [
-        "C-LS14-001",
-        "C-LS14-002",
-        "C-LS14-003",
-        "C-LS14-004"
-      ]
-    },
-    {
-      "category": "ladungssicherung",
-      "source_task": 14,
       "original_image_id": "ls14-02",
       "question_ids": [
         "C-LS14-005",
@@ -1528,28 +1462,6 @@
         "C-LS14-034",
         "C-LS14-035",
         "C-LS14-036"
-      ]
-    },
-    {
-      "category": "ladungssicherung",
-      "source_task": 14,
-      "original_image_id": "ls14-10",
-      "question_ids": [
-        "C-LS14-037",
-        "C-LS14-038",
-        "C-LS14-039",
-        "C-LS14-040"
-      ]
-    },
-    {
-      "category": "ladungssicherung",
-      "source_task": 14,
-      "original_image_id": "ls14-11",
-      "question_ids": [
-        "C-LS14-041",
-        "C-LS14-042",
-        "C-LS14-043",
-        "C-LS14-044"
       ]
     },
     {
@@ -1679,19 +1591,20 @@
       ]
     },
     {
-      "category": "aggregate-und-systeme",
-      "source_task": 15,
-      "original_image_id": "c-ags-002",
-      "question_ids": [
-        "C-AGS-078"
-      ]
-    },
-    {
       "category": "anhaengerkupplungen",
       "source_task": 8,
       "original_image_id": "c-ak-lock",
       "question_ids": [
         "C-AK-014"
+      ]
+    },
+    {
+      "category": "fahrzeugwartung",
+      "source_task": 10,
+      "original_image_id": "c-fzw-latch",
+      "question_ids": [
+        "C-FZW-023",
+        "C-FZW-024"
       ]
     }
   ],
@@ -1703,6 +1616,10 @@
     {
       "question_id": "C-AK-014",
       "reason_de": "Eine Aufnahme der ungekuppelten Sattelkupplung zeigt keine flächig aufliegende Aufliegerplatte. Erforderlich ist ein neues Foto der gekuppelten Situation mit unveränderten Befunden aus dem Kontrollbericht."
+    },
+    {
+      "question_id": "C-FZW-023",
+      "reason_de": "Bei Variante A muss der Riegel erkennbar am Halter anliegen. Das geprüfte KI-Motiv zeigte einen kleinen Abstand und wurde verworfen."
     }
   ],
   "integration_de": "Nur zugeordnete Originalbilder durch die angegebene Foto-ID ersetzen. Die Quellbanken bleiben auf ihren unveränderten Referenzständen. Für die übrigen IDs gelten weiterhin die bisherigen Entwurfsbilder. Die Warteschlange ist keine Freigabe."
