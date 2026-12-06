@@ -1,0 +1,1702 @@
+[
+ {
+  "id": "C-VS-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Drejtoni një kamion të zbrazët për transport mallrash. Në lejen e qarkullimit shënohet pesha totale e lejuar 7,5 t. A mund të hyni te sinjali i ilustruar pa leje përjashtimore?",
+  "options": [
+   "Po, nëse pesha faktike është nën 3,5 t.",
+   "Jo, ndalimi vlen për kamionin edhe kur është bosh.",
+   "Po, nëse nuk bëni një dërgesë tregtare."
+  ],
+  "correct_index": 1,
+  "explanation": "Vendimtar është lloji i mjetit. Udhëtimi pa ngarkesë nuk e ndryshon klasifikimin.",
+  "option_explanations": [
+   "Sinjali nuk cakton kufi për peshën faktike të çastit.",
+   "Vendimtar është lloji i mjetit. Udhëtimi pa ngarkesë nuk e ndryshon klasifikimin.",
+   "Qëllimi i një udhëtimi të vetëm nuk e heq ndalimin."
+  ],
+  "image_id": "c-vs-verbot",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Në degëzimin e parë është sinjali A dhe në të dytin sinjali B. Cili vlen për një mjet motorik 12 t të autorizuar vetëm për transport mallrash?",
+  "options": [
+   "Vetëm A.",
+   "Vetëm B.",
+   "Të dy."
+  ],
+  "correct_index": 0,
+  "explanation": "A ndalon kalimin e kamionëve.",
+  "option_explanations": [
+   "A ndalon kalimin e kamionëve.",
+   "B vlen për autobusët turistikë.",
+   "Pesha më e lartë e mjetit nuk e bën kamionin autobus turistik."
+  ],
+  "image_id": "c-vs-typen",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Zubringerdienst",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Adresa e dërgesës ndodhet brenda segmentit të ndaluar. Cili udhëtim lejohet sipas tabelës shtesë?",
+  "options": [
+   "Kalimi përsëri pas dërgesës për ta përdorur rrugën si shkurtore.",
+   "Kalimi pa u ndalur rrugës drejt një klienti jashtë zonës.",
+   "Dorëzimi i mallrave të porositura në atë adresë."
+  ],
+  "correct_index": 2,
+  "explanation": "Dërgesa në një pronë që ka dalje në atë rrugë përbën shërbim hyrjeje lokale.",
+  "option_explanations": [
+   "Kalimi i mëvonshëm, pa një ndalesë për shërbim, nuk lidhet me adresën e dërgesës.",
+   "Vetëm një porosi jashtë zonës nuk përbën shërbim hyrjeje lokale.",
+   "Dërgesa në një pronë që ka dalje në atë rrugë përbën shërbim hyrjeje lokale."
+  ],
+  "image_id": "c-vs-dienst",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S17",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Zubringerdienst",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Me kamion çoni një montuese në vendin e punës në një pronë pranë rrugës. Atje nuk dorëzoni mallra. Çfarë lejon tabela shtesë?",
+  "options": [
+   "Vetëm transportimin e veglave pa montuesen.",
+   "Udhëtimin vetëm nëse montuesja edhe banon atje.",
+   "Transportimin e montueses deri në vendin e punës."
+  ],
+  "correct_index": 2,
+  "explanation": "Përfshihet transportimi i një personi që punon në një pronë me dalje në atë rrugë.",
+  "option_explanations": [
+   "Përjashtimi përfshin edhe personin që po çohet në punë.",
+   "Për punën atje nuk kërkohet që personi të banojë në atë pronë.",
+   "Përfshihet transportimi i një personi që punon në një pronë me dalje në atë rrugë."
+  ],
+  "image_id": "c-vs-dienst",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S17",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Geltungsbereich",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Kamioni juaj 18 t mbërrin te sinjali të martën në orën 08.30. Është ditë e zakonshme pune. Çfarë vlen në hyrje?",
+  "options": [
+   "Ndalimi lokal vlen tani.",
+   "Orari tregon intervalin e lejuar për dërgesa.",
+   "Orari vlen vetëm për kamionët e parkuar."
+  ],
+  "correct_index": 0,
+  "explanation": "E marta dhe ora bien brenda intervalit të shënuar.",
+  "option_explanations": [
+   "E marta dhe ora bien brenda intervalit të shënuar.",
+   "Tabela kufizon kohën kur vlen ndalimi i shënuar sipër saj.",
+   "Sinjali kryesor rregullon hyrjen, jo parkimin."
+  ],
+  "image_id": "c-vs-zeit",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S16",
+   "VS13-S17",
+   "VS13-ASTRA",
+   "VS13-S19",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Kamioni juaj tërheq një rimorkio tregtare me peshë totale të lejuar 650 kg. Nuk ka tabelë shtesë. Çfarë nënkupton sinjali për këtë udhëtim?",
+  "options": [
+   "Hyrja lejohet, sepse rimorkioja mbetet nën 750 kg.",
+   "Hyrja me këtë rimorkio ndalohet.",
+   "Hyrja lejohet nëse rimorkioja nuk ka ngarkesë."
+  ],
+  "correct_index": 1,
+  "explanation": "Ndalimi i përgjithshëm i rimorkiove vlen edhe për rimorkiot e lehta tregtare.",
+  "option_explanations": [
+   "Kufiri i shënuar në lejen e qarkullimit nuk është përjashtim nga ky sinjal.",
+   "Ndalimi i përgjithshëm i rimorkiove vlen edhe për rimorkiot e lehta tregtare.",
+   "Gjendja e ngarkesës nuk e ndryshon faktin që mjeti tërheq rimorkio."
+  ],
+  "image_id": "c-vs-anhaenger",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Një rimorkio tregtare peshon sot 480 kg. Në lejen e qarkullimit figuron pesha totale e lejuar 700 kg. A mund ta tërheqë këtu një kamion?",
+  "options": [
+   "Po, pesha faktike e rimorkios është nën vlerën në tabelën shtesë.",
+   "Jo, pesha totale e regjistruar e rimorkios e tejkalon vlerën në tabelën shtesë.",
+   "Po, sepse pesha bosh e mjetit tërheqës nuk merret parasysh."
+  ],
+  "correct_index": 1,
+  "explanation": "Për këtë tabelë shtesë vlen pesha totale e lejuar e rimorkios në lejen e qarkullimit.",
+  "option_explanations": [
+   "Pesha e tanishme nuk është vlera që duhet krahasuar këtu.",
+   "Për këtë tabelë shtesë vlen pesha totale e lejuar e rimorkios në lejen e qarkullimit.",
+   "Pesha e mjetit tërheqës nuk është vendimtare. Vetë rimorkioja e tejkalon vlerën."
+  ],
+  "image_id": "c-vs-grenze",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Tërhiqni një rimorkio të lehtë tregtare me aks qendror. Cili nga dy variantet e sinjalit e përjashton shprehimisht këtë konstruksion?",
+  "options": [
+   "Sinjali A.",
+   "Sinjali B.",
+   "Të dy sinjalet."
+  ],
+  "correct_index": 1,
+  "explanation": "2.09.1 përjashton rimorkiot me aks qendror dhe gjysmërimorkiot.",
+  "option_explanations": [
+   "Ndalimi i përgjithshëm i rimorkiove nuk parashikon përjashtim vetëm sepse aksi është qendror.",
+   "2.09.1 përjashton rimorkiot me aks qendror dhe gjysmërimorkiot.",
+   "Dy sinjalet kanë fushë zbatimi të ndryshme."
+  ],
+  "image_id": "c-vs-arten",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Për udhëtimin e sotëm, kamioni juaj duhet shënuar sipas SDR-së. Në cilën hyrje ndalohet të hyjë vetëm për shkak të këtij detyrimi për shënjim? Të dyja hyrjet janë në ambient të hapur.",
+  "options": [
+   "Hyrja A.",
+   "Hyrja B.",
+   "Domosdo të dyja hyrjet."
+  ],
+  "correct_index": 0,
+  "explanation": "A ndalon mjetet që transportojnë ngarkesa të rrezikshme.",
+  "option_explanations": [
+   "A ndalon mjetet që transportojnë ngarkesa të rrezikshme.",
+   "B vlen për një grup të caktuar ngarkesash që rrezikojnë ujërat. Vetëm detyrimi për shënjim nuk mjafton.",
+   "Nëse vlen B, varet nga ngarkesa konkrete."
+  ],
+  "image_id": "c-vs-gefahr",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Transportoni mallra që përfshihen shprehimisht në aneksin 2, pikën 2.2 të SDR-së. Cili sinjal tregon kufizimin përkatës për mbrojtjen e ujërave?",
+  "options": [
+   "Sinjali A.",
+   "Sinjali B.",
+   "Asnjëri."
+  ],
+  "correct_index": 1,
+  "explanation": "Simboli me valë shënon ndalimin e mjeteve me ngarkesë që rrezikon ujërat.",
+  "option_explanations": [
+   "A është sinjali i përgjithshëm për mallrat e rrezikshme dhe nuk shënon mbrojtjen specifike të ujërave.",
+   "Simboli me valë shënon ndalimin e mjeteve me ngarkesë që rrezikon ujërat.",
+   "Për këto mallra, SSV parashikon sinjalin me valë."
+  ],
+  "image_id": "c-vs-gefahr",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Gewichtssignalisation",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Pesha totale e lejuar në lejen e qarkullimit është 7,5 t, kurse pesha faktike sot është 5,3 t. A mund të kalojë kamioni juaj, duke marrë parasysh vetëm sinjalin e ilustruar?",
+  "options": [
+   "Po, vlera faktike është nën 5,5 t.",
+   "Jo, vlera në lejen e qarkullimit është mbi 5,5 t.",
+   "Vetëm bosh, pavarësisht nga pesha e sotme."
+  ],
+  "correct_index": 0,
+  "explanation": "Te sinjali për peshën maksimale merret parasysh pesha faktike.",
+  "option_explanations": [
+   "Te sinjali për peshën maksimale merret parasysh pesha faktike.",
+   "Këtu nuk krahasohet me sinjalin kufiri i shënuar në dokument.",
+   "Sinjali nuk kërkon që udhëtimi të kryhet pa ngarkesë."
+  ],
+  "image_id": "c-vs-gewicht",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S20",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Gewichtssignalisation",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Peshimi tregon 2,1 t përpara dhe 2,6 t prapa. Cila e dhënë e pengon kalimin mbi këtë urë?",
+  "options": [
+   "Mesatarja e ngarkesës së dy akseve.",
+   "Ngarkesa në aksin e pasmë.",
+   "Shuma e ngarkesave të të dy akseve."
+  ],
+  "correct_index": 1,
+  "explanation": "2,6 t tejkalojnë 2,4 t e shënuara për secilin aks.",
+  "option_explanations": [
+   "Një mesatare e lejuar nuk e kompenson ngarkesën e tepërt në aksin e pasmë.",
+   "2,6 t tejkalojnë 2,4 t e shënuara për secilin aks.",
+   "Simboli vlen për çdo aks më vete."
+  ],
+  "image_id": "c-vs-achse",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S20",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Streckenbezogene Fahrzeugmasse",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Kabina e fiksuar është e lartë 3,2 m. Superstruktura që transportoni arrin në 3,6 m mbi rrugë. Çfarë kërkon sinjali në tunel?",
+  "options": [
+   "Hyni, sepse kabina e drejtuesit është më e ulët.",
+   "Kaloni ngadalë nën pikën më të lartë të harkut.",
+   "Zgjidhni itinerar tjetër."
+  ],
+  "correct_index": 2,
+  "explanation": "Me ngarkesën, kamioni i tejkalon 3,5 m e shënuara.",
+  "option_explanations": [
+   "Vetëm lartësia e kabinës nuk mjafton.",
+   "Një hapësirë e supozuar shtesë në hark nuk e ndryshon kufirin e shënuar.",
+   "Me ngarkesën, kamioni i tejkalon 3,5 m e shënuara."
+  ],
+  "image_id": "c-vs-hoehe",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S21",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Streckenbezogene Fahrzeugmasse",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Kamioni juaj pa rimorkio është i gjatë 10,4 m me ngarkesën që del prapa dhe 9,2 m pa ngarkesë. Si e vlerësoni hyrjen?",
+  "options": [
+   "Hyrja lejohet, sepse vlen gjatësia e mjetit pa ngarkesë.",
+   "Sinjali vlen vetëm për kombinimet me rimorkio.",
+   "Gjatësia e shënuar tejkalohet."
+  ],
+  "correct_index": 2,
+  "explanation": "Gjatësia që merret parasysh përfshin ngarkesën.",
+  "option_explanations": [
+   "Ngarkesa nuk mund të zbritet nga gjatësia gjatë krahasimit.",
+   "Rregulli vlen edhe për mjete të vetme.",
+   "Gjatësia që merret parasysh përfshin ngarkesën."
+  ],
+  "image_id": "c-vs-laenge",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S21",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Përpara kamionit tuaj lëviz një veturë me 25 km/h. Ajo mund të ecë më shpejt. A lejohet ta parakaloni këtu nëse ana e kundërt është e lirë?",
+  "options": [
+   "Po, sepse për momentin lëviz me më pak se 30 km/h.",
+   "Po, sepse ndalohet vetëm parakalimi i kamionëve të tjerë.",
+   "Jo, shpejtësia e çastit nuk krijon përjashtim."
+  ],
+  "correct_index": 2,
+  "explanation": "Përjashtimi vlen për mjete motorike që nuk mund të ecin më shpejt se 30 km/h.",
+  "option_explanations": [
+   "Vetëm ecja ngadalë nuk mjafton.",
+   "Ndalimi përfshin edhe një veturë në lëvizje që lë gjurmë të shumëfishta.",
+   "Përjashtimi vlen për mjete motorike që nuk mund të ecin më shpejt se 30 km/h."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Një mjet pune përpara jush mund të arrijë, nga konstruksioni, jo më shumë se 30 km/h. Segmenti ka pamje të mirë dhe nuk ka kufizime të tjera. Çfarë mund të bëni?",
+  "options": [
+   "Ta parakaloni pa rrezik.",
+   "Ta parakaloni vetëm pasi mjeti i punës të ndalojë.",
+   "Ta parakaloni vetëm kur mjeti i punës ecën me më pak se 20 km/h."
+  ],
+  "correct_index": 0,
+  "explanation": "Përjashtimi i shprehur vlen për mjete motorike që nuk mund të ecin më shpejt se 30 km/h.",
+  "option_explanations": [
+   "Përjashtimi i shprehur vlen për mjete motorike që nuk mund të ecin më shpejt se 30 km/h.",
+   "Përjashtimi lejon parakalimin e mjetit edhe kur ai lëviz.",
+   "Përjashtimi lidhet me shpejtësinë që mjeti mund të arrijë, jo me shpejtësinë e çastit."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Kamioni juaj po i afrohet një biçiklete. Cili pohim për sinjalin është i saktë, nëse keni pamje, largësi anësore dhe hapësirë të mjaftueshme?",
+  "options": [
+   "Vetëm ky sinjal nuk e ndalon parakalimin e biçikletës.",
+   "Sinjali ndalon kalimin pranë çdo mjeti në lëvizje.",
+   "Kamioni mund të kalojë vetëm kur biçiklisti ka zbritur."
+  ],
+  "correct_index": 0,
+  "explanation": "Biçikleta nuk është as mjet motorik me gjurmë të shumëfishta, as tramvaj.",
+  "option_explanations": [
+   "Biçikleta nuk është as mjet motorik me gjurmë të shumëfishta, as tramvaj.",
+   "Grupi i mjeteve që nuk lejohen të parakalohen është më i kufizuar.",
+   "Rregulli nuk parashikon këtë kusht."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Përpara kamionit tuaj lëviz një tramvaj. Në të djathtë të tij ka një korsi të lirë ku ju lejohet të lëvizni. Çfarë lejon sinjali nëse manovra bëhet pa rrezik?",
+  "options": [
+   "Parakaloni tramvajin nga e majta, sepse lëviz mbi shina.",
+   "Kaloni djathtas pranë tramvajit në lëvizje.",
+   "Kaloni djathtas vetëm nëse tramvaji mund të arrijë nga konstruksioni jo më shumë se 30 km/h."
+  ],
+  "correct_index": 1,
+  "explanation": "Ky kalim nga e djathta lejohet shprehimisht.",
+  "option_explanations": [
+   "Tramvajet në lëvizje përfshihen shprehimisht në ndalimin e parakalimit.",
+   "Ky kalim nga e djathta lejohet shprehimisht.",
+   "Rregulli për kalimin nga e djathta nuk varet nga ky kufi konstruktiv."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Një makineri pune vetëlëvizëse me peshë totale të lejuar 8 t është regjistruar si mjet i rëndë motorik pune. Cili nga ndalimet e ilustruara të parakalimit vlen për të?",
+  "options": [
+   "Vetëm ndalimi i përgjithshëm A.",
+   "Të dy.",
+   "Vetëm ndalimi i posaçëm B."
+  ],
+  "correct_index": 1,
+  "explanation": "Ndalimi i përgjithshëm vlen për mjetet motorike; ndalimi i posaçëm përfshin edhe mjetet e rënda motorike të punës.",
+  "option_explanations": [
+   "Edhe ndalimi B vlen për mjetet e rënda motorike të punës.",
+   "Ndalimi i përgjithshëm vlen për mjetet motorike; ndalimi i posaçëm përfshin edhe mjetet e rënda motorike të punës.",
+   "Një mjet motorik pune mbulohet edhe nga ndalimi i përgjithshëm."
+  ],
+  "image_id": "c-vs-vergleich",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Pas një segmenti ku kamionëve u ndalohet parakalimi, mbërrini te ky sinjal. Çfarë ndryshon këtu?",
+  "options": [
+   "Përfundon edhe kufiri i shpejtësisë së kamionit.",
+   "Që këtu vetëm kamionët lejohen të parakalojnë.",
+   "Përfundon ndalimi i posaçëm i parakalimit."
+  ],
+  "correct_index": 2,
+  "explanation": "Kushtet e zakonshme për parakalim të sigurt dhe të lejuar vazhdojnë të zbatohen.",
+  "option_explanations": [
+   "Sinjali i përfundimit i referohet ndalimit të parakalimit.",
+   "Sinjali nuk krijon të drejtë përparësie.",
+   "Kushtet e zakonshme për parakalim të sigurt dhe të lejuar vazhdojnë të zbatohen."
+  ],
+  "image_id": "c-vs-ende",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-S32",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Signalisierter Abstand",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Në tunel lëviz përpara jush një kamion tjetër i rëndë. Të dyja lejet e qarkullimit shënojnë peshën totale të lejuar 18 t. Largësia juaj është 40 m. Si e vlerësoni atë?",
+  "options": [
+   "Është të paktën 10 m më e vogël nga sa duhet.",
+   "Mjafton nëse kamioni përpara është pa ngarkesë.",
+   "Mjafton nëse të dy mjetet ecin me të njëjtën shpejtësi."
+  ],
+  "correct_index": 0,
+  "explanation": "Sinjali tregon 50 m. Me 40 m mungojnë që te kufiri minimal 10 m.",
+  "option_explanations": [
+   "Sinjali tregon 50 m. Me 40 m mungojnë që te kufiri minimal 10 m.",
+   "Vendimtar është klasifikimi sipas peshës totale të lejuar në lejen e qarkullimit.",
+   "Shpejtësia e pandryshuar nuk e shfuqizon largësinë minimale."
+  ],
+  "image_id": "c-vs-abstand",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S28",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Signalisierter Abstand",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Përpara kamionit tuaj lëviz një veturë e lehtë me peshë totale të lejuar 2 t. Çfarë vlen për largësinë ndaj veturës?",
+  "options": [
+   "Vlera numerike vlen detyrimisht ndaj çdo mjeti që lëviz përpara.",
+   "Duhet ruajtur largësia e përgjithshme e sigurisë.",
+   "Kur mjeti përpara është i lehtë nuk ka as detyrim të përgjithshëm për largësi."
+  ],
+  "correct_index": 1,
+  "explanation": "Sinjali cakton vlerën numerike për largësinë ndërmjet mjeteve të rënda të përcaktuara.",
+  "option_explanations": [
+   "Vetura e lehtë nuk përfshihet në grupin e mjeteve të përcaktuara.",
+   "Sinjali cakton vlerën numerike për largësinë ndërmjet mjeteve të rënda të përcaktuara.",
+   "Detyrimi për të ruajtur largësi të sigurt mbetet."
+  ],
+  "image_id": "c-vs-abstand",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S28",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Schneekettensignalisation",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Kamioni ka prapa një aks lëvizës me rrota dyshe. Cila vendosje e zinxhirëve metalikë plotëson kërkesën minimale të sinjalit?",
+  "options": [
+   "Zinxhirë në të dyja rrotat e çiftit të majtë.",
+   "Nga një rrotë me zinxhir në secilën anë të aksit të përparmë, që nuk është lëvizës.",
+   "Nga një rrotë me zinxhir në secilën anë të aksit lëvizës."
+  ],
+  "correct_index": 2,
+  "explanation": "Për rrotat dyshe mjafton nga një rrotë lëvizëse në secilën anë të të njëjtit aks.",
+  "option_explanations": [
+   "Në anën e djathtë mungon zinxhiri.",
+   "Kërkesa parashikon pajisjen e rrotave lëvizëse.",
+   "Për rrotat dyshe mjafton nga një rrotë lëvizëse në secilën anë të të njëjtit aks."
+  ],
+  "image_id": "c-vs-ketten",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Schneekettensignalisation",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Kamioni ka tërheqje në të gjitha rrotat dhe goma dimërore. Sinjali nuk ka tabelë shtesë. Çfarë vlen?",
+  "options": [
+   "Detyrimi i shënuar për zinxhirë vlen edhe për këtë kamion.",
+   "Tërheqja në të gjitha rrotat e përjashton gjithmonë kamionin nga detyrimi.",
+   "Detyrimi vlen vetëm kur rrotat tashmë rrotullohen bosh."
+  ],
+  "correct_index": 0,
+  "explanation": "Vetëm tërheqja në të gjitha rrotat dhe gomat dimërore nuk e zëvendësojnë pajisjen e kërkuar.",
+  "option_explanations": [
+   "Vetëm tërheqja në të gjitha rrotat dhe gomat dimërore nuk e zëvendësojnë pajisjen e kërkuar.",
+   "Lloji i tërheqjes nuk krijon përjashtim të përgjithshëm nga sinjali.",
+   "Detyrimi vlen duke filluar nga sinjali dhe nuk varet nga humbja e kapjes së gomave."
+  ],
+  "image_id": "c-vs-ketten",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Schneekettensignalisation",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Cili nga dy sinjalet shënon mbarimin e detyrimit për zinxhirë dëbore?",
+  "options": [
+   "Sinjali A.",
+   "Të dy, sapo asfalti të jetë pa dëborë.",
+   "Sinjali B."
+  ],
+  "correct_index": 2,
+  "explanation": "Vija e kuqe e pjerrët heq detyrimin e treguar më parë.",
+  "option_explanations": [
+   "A shënon fillimin e detyrimit.",
+   "Figurat tregojnë urdhra të ndryshëm; gjendja e sipërfaqes së rrugës nuk ua ndryshon kuptimin.",
+   "Vija e kuqe e pjerrët heq detyrimin e treguar më parë."
+  ],
+  "image_id": "c-vs-kettenende",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29",
+   "VS13-S32",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Fahrzeugbezogene Geschwindigkeit",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Në autostradë mbërrini me kamionin 18 t te tabela e ilustruar e punimeve. Cila është shpejtësia maksimale në kushte të favorshme?",
+  "options": [
+   "80 km/h",
+   "100 km/h",
+   "60 km/h"
+  ],
+  "correct_index": 2,
+  "explanation": "Kufiri më i ulët i shënuar vlen edhe për kamionin.",
+  "option_explanations": [
+   "Kufiri maksimal i llojit të mjetit nuk e anulon kufirin më të ulët të segmentit.",
+   "As sinjali, as lloji i mjetit nuk lejon këtu 100 km/h.",
+   "Kufiri më i ulët i shënuar vlen edhe për kamionin."
+  ],
+  "image_id": "c-vs-tempo",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V5",
+   "VS13-S22",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Mindestgeschwindigkeit",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Sipas lejes së qarkullimit, një mjet i rëndë motorik pune lejohet të ecë me jo më shumë se 25 km/h. A mund të hyjë në segmentin e ilustruar në kushte të favorshme?",
+  "options": [
+   "Po, nëse lejon trafikun ta kalojë nga e djathta.",
+   "Po, numri tregon një shpejtësi maksimale.",
+   "Jo, shpejtësia e lejuar për të është nën vlerën minimale."
+  ],
+  "correct_index": 2,
+  "explanation": "Mjeti që nuk lejohet të arrijë shpejtësinë minimale nuk mund të hyjë në segment.",
+  "option_explanations": [
+   "Sinjali nuk parashikon një kusht të tillë zëvendësues.",
+   "Numri i bardhë në fushë blu tregon shpejtësi minimale.",
+   "Mjeti që nuk lejohet të arrijë shpejtësinë minimale nuk mund të hyjë në segment."
+  ],
+  "image_id": "c-vs-minimum",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S23",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Fahrstreifen auf Autobahnen",
+  "type": "Verkehrssituation",
+  "difficulty": "Grundlagen",
+  "question": "Skica tregon tri korsi të vazhdueshme autostrade në të njëjtin drejtim. Cilën nuk mund ta përdorni, as për parakalim, me një kamion të kufizuar në 80 km/h?",
+  "options": [
+   "Korsinë B.",
+   "Korsinë A.",
+   "Korsinë C."
+  ],
+  "correct_index": 1,
+  "explanation": "Korsia skajore majtas u rezervohet mjeteve që lejohen të ecin me më shumë se 100 km/h.",
+  "option_explanations": [
+   "B është korsia e mesit dhe nuk mbulohet nga ky ndalim i posaçëm.",
+   "Korsia skajore majtas u rezervohet mjeteve që lejohen të ecin me më shumë se 100 km/h.",
+   "C është korsia e zakonshme djathtas."
+  ],
+  "image_id": "c-vs-streifen",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V36"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Fahrstreifen auf Autobahnen",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Në autostradën e ilustruar, trafiku ngadalësohet deri në shpejtësinë e ecjes në këmbë. Ju jeni me kamion në B. Ku zhvendoseni për të krijuar korridorin e emergjencës?",
+  "options": [
+   "Majtas, drejt vijës ndërmjet A dhe B.",
+   "Kaloni në A dhe ndaloni në të djathtë të saj.",
+   "Djathtas, brenda hapësirës në dispozicion."
+  ],
+  "correct_index": 2,
+  "explanation": "Korridori krijohet ndërmjet A dhe B. Mjetet në B mbahen djathtas.",
+  "option_explanations": [
+   "Kështu do ta ngushtonit korridorin e parashikuar.",
+   "Kalimi në korsinë e majtë nuk krijon korridor në këtë rast.",
+   "Korridori krijohet ndërmjet A dhe B. Mjetet në B mbahen djathtas."
+  ],
+  "image_id": "c-vs-gasse",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V36"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Kreuzen auf schmalen Strassen",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Në ngushticën e rrafshët pa sinjale përparësie, mjetet e ilustruara takohen përballë dhe nuk mund të kalojnë pranë njëra-tjetrës. Cili ka përparësi sipas llojit të mjetit?",
+  "options": [
+   "Kamioni.",
+   "Mjeti me peshën faktike më të lartë sot.",
+   "Autobusi turistik."
+  ],
+  "correct_index": 2,
+  "explanation": "Kur mjetet nuk mund të shkëmbehen në rrugën e ngushtë, autobusi turistik ka përparësi ndaj kamionit.",
+  "option_explanations": [
+   "Karroceria për mallra nuk i jep kamionit përparësi ndaj autobusit turistik.",
+   "Këtu vendos lloji i mjetit, jo vlera e sotme e peshimit.",
+   "Kur mjetet nuk mund të shkëmbehen në rrugën e ngushtë, autobusi turistik ka përparësi ndaj kamionit."
+  ],
+  "image_id": "c-vs-eng",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-031",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Kreuzen auf schmalen Strassen",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Dy kamionë pa rimorkio të të njëjtit lloj nuk mund të kalojnë pranë njëri-tjetrit në rrugën e rrafshët. Të dy kanë prapa një vend të përshtatshëm për t’u mënjanuar. Cili bën mbrapsht?",
+  "options": [
+   "Kamioni A.",
+   "Kamioni B.",
+   "Kamioni pa ngarkesë, pavarësisht largësisë."
+  ],
+  "correct_index": 0,
+  "explanation": "A është më pranë vendit të vet të mënjanimit se B.",
+  "option_explanations": [
+   "A është më pranë vendit të vet të mënjanimit se B.",
+   "B do të duhej të përshkonte rrugë më të gjatë mbrapsht.",
+   "Kur mjetet janë të të njëjtit lloj, këtu vendos afërsia me vendin e mënjanimit."
+  ],
+  "image_id": "c-vs-bucht",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-032",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Bergstrassen",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Dy kamionë të të njëjtit lloj takohen në një ngushticë me pjerrësi të madhe. Asnjëri nuk është pranë një vendi për t’u mënjanuar. Cili si rregull duhet të bëjë mbrapsht?",
+  "options": [
+   "Kamioni që zbret.",
+   "Kamioni që ngjitet.",
+   "Kamioni me fuqi më të vogël motori."
+  ],
+  "correct_index": 0,
+  "explanation": "Në rrugë me pjerrësi të madhe, ky është rregulli i përgjithshëm për mjete të të njëjtit lloj.",
+  "option_explanations": [
+   "Në rrugë me pjerrësi të madhe, ky është rregulli i përgjithshëm për mjete të të njëjtit lloj.",
+   "Për të nuk zbatohet këtu përjashtimi për një vend të afërt mënjanimi.",
+   "Fuqia e motorit nuk vendos për zgjidhjen e takimit."
+  ],
+  "image_id": "c-vs-berg",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V38"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-033",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Bergstrassen",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Kamioni A që ngjitet ndodhet menjëherë përpara një vendi të përshtatshëm për t’u mënjanuar. Kamioni B i të njëjtit lloj që zbret do të duhej të bënte shumë rrugë mbrapsht. Si e zgjidhni takimin?",
+  "options": [
+   "B duhet të bëjë shumë rrugë mbrapsht, pavarësisht pozitës së A.",
+   "A mënjanohet në vendin e afërt.",
+   "Të dy afrohen deri sa të jenë krah për krah."
+  ],
+  "correct_index": 1,
+  "explanation": "Afërsia me vendin e mënjanimit është përjashtim nga rregulli i përgjithshëm për mjetin që zbret.",
+  "option_explanations": [
+   "Këtu plotësohen kushtet e përjashtimit për përdorimin e vendit të afërt.",
+   "Afërsia me vendin e mënjanimit është përjashtim nga rregulli i përgjithshëm për mjetin që zbret.",
+   "Pikërisht atje nuk ka hapësirë që dy mjetet të kalojnë pranë njëri-tjetrit."
+  ],
+  "image_id": "c-vs-berg2",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V38"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-034",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Fahren auf Sicht",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Në një segment të ngushtë, kamioni juaj e ka të vështirë të kalojë pranë mjeteve që vijnë përballë. Nga kthesa keni pamje për 64 m. Brenda çfarë distance duhet të jeni në gjendje të ndaloni?",
+  "options": [
+   "64 m",
+   "32 m",
+   "16 m"
+  ],
+  "correct_index": 1,
+  "explanation": "Kur shkëmbimi i mjeteve është i vështirë, vlen gjysma e largësisë së dukshme. 64 m ÷ 2 = 32 m.",
+  "option_explanations": [
+   "Kjo është e gjithë largësia që shihni.",
+   "Kur shkëmbimi i mjeteve është i vështirë, vlen gjysma e largësisë së dukshme. 64 m ÷ 2 = 32 m.",
+   "Një e katërta e largësisë së dukshme nuk është kriteri i kërkuar."
+  ],
+  "image_id": "c-vs-sicht",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-035",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Zubringerdienst",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Destinacioni ndodhet në rrugën kryesore pas fshatit. Itinerari dytësor përmes lagjes është sinjalizuar si në figurë. Nga kaloni me kamionin 18 t?",
+  "options": [
+   "Nga rruga kryesore e hapur.",
+   "Nga lagjja, sepse më vonë do të dorëzoni mallra.",
+   "Nga lagjja, nëse marrësi kërkon rrugën më të shkurtër."
+  ],
+  "correct_index": 0,
+  "explanation": "Në lagje nuk keni as destinacion, as shërbim lokal që e lejon hyrjen.",
+  "option_explanations": [
+   "Në lagje nuk keni as destinacion, as shërbim lokal që e lejon hyrjen.",
+   "Dërgesa jashtë lagjes nuk jep të drejtën të kaloni përmes saj.",
+   "Kërkesa e klientit nuk e ndryshon kufizimin e shënuar."
+  ],
+  "image_id": "c-vs-lieferweg",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S17",
+   "VS13-S19",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-036",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Drejtoni një kamion 6 t për transport mallrash. Sot ai peshon 5,0 t. Cila nga dy hyrjet e veçanta është e hapur sipas sinjalit përkatës?",
+  "options": [
+   "Hyrja A.",
+   "Hyrja B.",
+   "Të dyja hyrjet."
+  ],
+  "correct_index": 1,
+  "explanation": "5,0 t janë nën kufirin e peshës prej 5,5 t.",
+  "option_explanations": [
+   "Ndalimi i kamionëve bazohet në llojin e mjetit.",
+   "5,0 t janë nën kufirin e peshës prej 5,5 t.",
+   "Pesha e tanishme më e ulët nuk e heq ndalimin te A."
+  ],
+  "image_id": "c-vs-paar",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-S20",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-037",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Fahrzeugbezogene Geschwindigkeit",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Para punimeve në autostradë është vendosur sinjali 60 km/h. Me çfarë shpejtësie maksimale mund të ecni atje me një kamion të zakonshëm të rëndë në kushte të mira?",
+  "options": [
+   "80 km/h sipas llojit të mjetit.",
+   "120 km/h sipas llojit të rrugës.",
+   "60 km/h sipas sinjalit."
+  ],
+  "correct_index": 2,
+  "explanation": "Këtu kufiri i shënuar është më i ulët se kufiri i mjetit prej 80 km/h.",
+  "option_explanations": [
+   "Shpejtësia maksimale e mjetit nuk lejon tejkalimin e një kufiri të shënuar më të ulët.",
+   "Kufiri i përgjithshëm i autostradës nuk zbatohet në vend të kufirit më të ulët të shënuar.",
+   "Këtu kufiri i shënuar është më i ulët se kufiri i mjetit prej 80 km/h."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V5",
+   "VS13-S22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-038",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholen erleichtern",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Jashtë zonës së banuar, disa kamionë të rëndë ecin njëri pas tjetrit në një rrugë të zakonshme me dy korsi. Mjetet më të shpejta duhet të mund t’i parakalojnë një nga një. Çfarë largësie minimale duhet të ruajnë kamionët ndërmjet tyre për këtë qëllim?",
+  "options": [
+   "100 m",
+   "50 m",
+   "Sa gjatësia e një kamioni"
+  ],
+  "correct_index": 0,
+  "explanation": "Kjo largësi u krijon mjeteve më të shpejta mundësi të kthehen në korsi ndërmjet kamionëve.",
+  "option_explanations": [
+   "Kjo largësi u krijon mjeteve më të shpejta mundësi të kthehen në korsi ndërmjet kamionëve.",
+   "Kjo është nën largësinë e kërkuar për këtë situatë.",
+   "Një gjatësi mjeti nuk e plotëson këtë kërkesë të posaçme."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V10"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-039",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholen erleichtern",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Në një segment me kthesa jashtë zonës së banuar formohet një kolonë pas kamionit tuaj të ngadaltë. Djathtas ka një vend të lirë e të përshtatshëm për t’u mënjanuar. Çfarë mund të duhet të bëni për të lehtësuar parakalimin?",
+  "options": [
+   "Ndaloni në vendin e mënjanimit dhe lëreni kolonën të kalojë.",
+   "Në kthesa ecni drejt mesit të rrugës që kolona të shohë më mirë.",
+   "Përshpejtoni në rrugë sapo dikush të dalë nga korsia për t’ju parakaluar."
+  ],
+  "correct_index": 0,
+  "explanation": "Jashtë zonës së banuar, mjetet e rënda motorike duhet t’ua lehtësojnë në mënyrë të përshtatshme parakalimin mjeteve më të shpejta.",
+  "option_explanations": [
+   "Jashtë zonës së banuar, mjetet e rënda motorike duhet t’ua lehtësojnë në mënyrë të përshtatshme parakalimin mjeteve më të shpejta.",
+   "Kjo kufizon hapësirën për trafikun përballë dhe për parakalim.",
+   "Përshpejtimi e vështirëson parakalimin që ka filluar."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V10"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-040",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Kreuzen auf schmalen Strassen",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Në një rrugë të ngushtë dhe të rrafshët, një kamion i rëndë pa rimorkio dhe një veturë e lehtë pa rimorkio nuk mund të kalojnë pranë njëri-tjetrit. Nuk ka sinjale të tjera që përcaktojnë ndryshe. Cili rregull vlen?",
+  "options": [
+   "Vetura e lehtë ka përparësi, sepse manovron më lehtë.",
+   "Mjeti i rëndë motorik ka përparësi ndaj të lehtit.",
+   "Përparësi ka gjithmonë mjeti më pranë një vendi për t’u mënjanuar."
+  ],
+  "correct_index": 1,
+  "explanation": "Rregulli për këtë takim u jep përparësi mjeteve të rënda motorike ndaj atyre të lehta.",
+  "option_explanations": [
+   "Manovrueshmëria nuk jep përparësi në këtë rast.",
+   "Rregulli për këtë takim u jep përparësi mjeteve të rënda motorike ndaj atyre të lehta.",
+   "Rregulli për vendin më të afërt të mënjanimit vlen për mjete të të njëjtit lloj dhe përcakton se cili bën mbrapsht."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-041",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Kreuzen auf schmalen Strassen",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Në një rrugë të rrafshët pa sinjal përparësie, kamioni juaj pa rimorkio nuk mund të kalojë pranë një kombinimi kamion-rimorkio që vjen përballë. Çfarë vlen?",
+  "options": [
+   "Kamioni pa rimorkio ka përparësi nëse është i ngarkuar më rëndë.",
+   "Kamioni pa rimorkio ka përparësi sepse zë më pak gjatësi rruge.",
+   "Kombinimi kamion-rimorkio ka përparësi."
+  ],
+  "correct_index": 2,
+  "explanation": "Në rrugën e ngushtë kombinimi kamion-rimorkio ka përparësi ndaj mjeteve të tjera.",
+  "option_explanations": [
+   "Ngarkesa e tanishme nuk e ndryshon rendin e përparësisë.",
+   "Konstruksioni më i shkurtër nuk jep përparësi këtu.",
+   "Në rrugën e ngushtë kombinimi kamion-rimorkio ka përparësi ndaj mjeteve të tjera."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-042",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Geltungsbereich",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Para një kryqëzimi vlente ndalimi i parakalimit për kamionët. Keni kaluar fundin e kryqëzimit. Ndalimi nuk është përsëritur dhe nuk ka kufizim tjetër. Çfarë vlen më tej?",
+  "options": [
+   "Ndalimi vazhdon deri në fund të zonës së banuar.",
+   "Vazhdon derisa një veturë të ketë parakaluar.",
+   "Ndalimi i mëparshëm i sinjalizuar i parakalimit nuk vazhdon të zbatohet këtu."
+  ],
+  "correct_index": 2,
+  "explanation": "Ai vlen deri në fund të kryqëzimit vijues, por jo më tej. Rregullat e përgjithshme të parakalimit vazhdojnë të zbatohen.",
+  "option_explanations": [
+   "Fundi i zonës së banuar nuk përcakton fundin e këtij ndalimi.",
+   "Sjellja e drejtuesve të tjerë nuk e ndryshon gjatësinë e segmentit ku vlen ndalimi.",
+   "Ai vlen deri në fund të kryqëzimit vijues, por jo më tej. Rregullat e përgjithshme të parakalimit vazhdojnë të zbatohen."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S16",
+   "VS13-S26"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-043",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Schneekettensignalisation",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Në kamion dëshironi të përdorni pajisje tekstile për kapje në vend të zinxhirëve metalikë. Me çfarë kushti mund ta përmbushin ato detyrimin e shënuar për zinxhirë?",
+  "options": [
+   "Nëse shitësi i rekomandon përgjithësisht për dëborë.",
+   "Nëse pajisja përkatëse, e bërë nga material tjetër, është miratuar nga ASTRA.",
+   "Nëse drejtuesi i ka përdorur më parë në të njëjtin segment."
+  ],
+  "correct_index": 1,
+  "explanation": "SSV lejon pajisje të tilla të barasvlershme dhe të miratuara.",
+  "option_explanations": [
+   "Rekomandimi i shitësit nuk zëvendëson miratimin.",
+   "SSV lejon pajisje të tilla të barasvlershme dhe të miratuara.",
+   "Përdorimi i mëparshëm nuk dëshmon miratimin."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-044",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Për rimorkion vlen një ndalim i përgjithshëm i sinjalizuar pa tabelë shtesë. Cilin lloj konstruksioni ose përdorimi e përmend shprehimisht ky rregull si përjashtim?",
+  "options": [
+   "Rimorkiot bujqësore.",
+   "Të gjitha rimorkiot tregtare me një aks.",
+   "Të gjitha rimorkiot bosh për transport mallrash."
+  ],
+  "correct_index": 0,
+  "explanation": "Ndalimi i përgjithshëm 2.09 përjashton rimorkiot bujqësore.",
+  "option_explanations": [
+   "Ndalimi i përgjithshëm 2.09 përjashton rimorkiot bujqësore.",
+   "Numri i akseve nuk krijon këtë përjashtim.",
+   "Vetëm udhëtimi pa ngarkesë nuk është përjashtim."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-045",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Markierte Parkfelder",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Kërkoni vend parkimi për kamionin pa rimorkio në figurë. Sipas shënjimit, cili nga vendet e lira është i përshtatshëm?",
+  "options": [
+   "Vendi B.",
+   "Të dyja vendet A së bashku.",
+   "Vendi i shënuar C për autobusë turistikë."
+  ],
+  "correct_index": 0,
+  "explanation": "Kamioni mund të parkohet tërësisht brenda vendit B, që u përshtatet përmasave të tij.",
+  "option_explanations": [
+   "Kamioni mund të parkohet tërësisht brenda vendit B, që u përshtatet përmasave të tij.",
+   "Dy vende me përmasa për vetura nuk bëhen vend për kamion thjesht duke i përdorur së bashku.",
+   "Rezervimi i shprehur vetëm për autobusët turistikë e përjashton kamionin."
+  ],
+  "image_id": "c-vs-park",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S79"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-VS-046",
+  "category": "C",
+  "category_code": "2.13",
+  "category_path": "questions/C/verkehrsregeln-und-signale",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Einziehbare aerodynamische Heckelemente",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Elementet aerodinamike të pasme të shpalosura dalin 600 mm përtej gjatësisë maksimale të lejuar të mjetit. Pas segmentit të ilustruar vjen një segment me sinjal 50 km/h. Ku kërkon rregulli i posaçëm që elementet të tërhiqen?",
+  "options": [
+   "Që në segmentin e ilustruar vetëm për shkak të 600 mm.",
+   "Në segmentin vijues me 50 km/h.",
+   "Vetëm në segment me më pak se 50 km/h."
+  ],
+  "correct_index": 1,
+  "explanation": "Pikërisht atje bashkohen dy kushtet: dalja mbi 500 mm dhe shpejtësia maksimale e shënuar jo më e madhe se 50 km/h.",
+  "option_explanations": [
+   "60 km/h e ilustruara janë mbi pragun e shpejtësisë të këtij rregulli.",
+   "Pikërisht atje bashkohen dy kushtet: dalja mbi 500 mm dhe shpejtësia maksimale e shënuar jo më e madhe se 50 km/h.",
+   "Në kufi përfshihen pikërisht 50 km/h."
+  ],
+  "image_id": "c-vs-tempo",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "RES-V58"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Einziehbare aerodynamische Heckelemente"
+  ]
+ },
+ {
+  "id": "C-VS-047",
+  "category": "C",
+  "category_code": "2.13",
+  "category_path": "questions/C/verkehrsregeln-und-signale",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Parkieren eines schweren Motorwagens im Gefälle",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Parkoni një kamion të rëndë në një rrugë me pjerrësi të lehtë. Frena e parkimit është aktivizuar dhe është futur marshi më i ulët. Kur duhet të përdorni edhe mjetin e sigurimit të ilustruar?",
+  "options": [
+   "Që në këtë pjerrësi të lehtë.",
+   "Vetëm në pjerrësi të madhe.",
+   "Vetëm kur nuk mund të futet një marsh."
+  ],
+  "correct_index": 0,
+  "explanation": "Për mjetet e rënda motorike, pykat bllokuese kërkohen edhe në pjerrësi më të lehta.",
+  "option_explanations": [
+   "Për mjetet e rënda motorike, pykat bllokuese kërkohen edhe në pjerrësi më të lehta.",
+   "Rregulli i posaçëm për mjetet e rënda motorike zbatohet që në pjerrësi më të vogël.",
+   "Marshi i futur nuk zëvendëson pykën shtesë që kërkohet për këtë lloj mjeti."
+  ],
+  "image_id": "c-rad-002",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "RES-V22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Parkieren eines schweren Motorwagens im Gefälle"
+  ]
+ }
+]

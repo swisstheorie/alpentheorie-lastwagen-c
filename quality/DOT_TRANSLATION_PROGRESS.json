@@ -4,86 +4,115 @@
  "complete": false,
  "locales": {
   "fr-CH": {
-   "reused": 228,
-   "new": 79,
-   "changed_text": 52,
-   "captions": 46,
-   "questions": 307,
-   "options": 921,
-   "option_explanations": 921,
+   "reused": 258,
+   "new": 188,
+   "changed_text": 60,
+   "captions": 205,
+   "questions": 446,
+   "options": 1338,
+   "option_explanations": 1338,
    "correct_positions": {
-    "A": 103,
-    "B": 102,
-    "C": 102
+    "A": 149,
+    "B": 149,
+    "C": 148
    },
    "categories": [
     "anhaengerkupplungen",
     "arbeits-und-ruhezeit",
     "fahrzeugwartung",
     "gewichte-und-abmessungen",
+    "ladungssicherung",
     "radwechsel",
     "reifen",
+    "sichtbehinderungen",
+    "stoerungssuche",
+    "transportvorschriften",
+    "unfallverhalten",
+    "verkehrsregeln-und-signale"
+   ]
+  },
+  "it-CH": {
+   "reused": 258,
+   "new": 234,
+   "changed_text": 30,
+   "captions": 202,
+   "questions": 492,
+   "options": 1476,
+   "option_explanations": 1476,
+   "correct_positions": {
+    "A": 164,
+    "B": 163,
+    "C": 165
+   },
+   "categories": [
+    "aggregate-und-systeme",
+    "anhaengerkupplungen",
+    "arbeits-und-ruhezeit",
+    "bremsanlagen",
+    "fahrzeugwartung",
+    "gewichte-und-abmessungen",
+    "radwechsel",
+    "reifen",
+    "sichtbehinderungen",
     "stoerungssuche",
     "transportvorschriften",
     "unfallverhalten"
    ]
   },
-  "it-CH": {
-   "reused": 75,
-   "new": 60,
-   "changed_text": 9,
-   "captions": 36,
-   "questions": 135,
-   "options": 405,
-   "option_explanations": 405,
+  "tr": {
+   "reused": 258,
+   "new": 188,
+   "changed_text": 51,
+   "captions": 161,
+   "questions": 446,
+   "options": 1338,
+   "option_explanations": 1338,
    "correct_positions": {
-    "A": 45,
-    "B": 45,
-    "C": 45
+    "A": 149,
+    "B": 149,
+    "C": 148
    },
    "categories": [
     "anhaengerkupplungen",
+    "arbeits-und-ruhezeit",
     "fahrzeugwartung",
+    "gewichte-und-abmessungen",
+    "ladungssicherung",
     "radwechsel",
     "reifen",
-    "stoerungssuche"
-   ]
-  },
-  "tr": {
-   "reused": 30,
-   "new": 60,
-   "changed_text": 9,
-   "captions": 24,
-   "questions": 90,
-   "options": 270,
-   "option_explanations": 270,
-   "correct_positions": {
-    "A": 30,
-    "B": 30,
-    "C": 30
-   },
-   "categories": [
-    "anhaengerkupplungen",
-    "fahrzeugwartung",
-    "stoerungssuche"
+    "sichtbehinderungen",
+    "stoerungssuche",
+    "transportvorschriften",
+    "unfallverhalten",
+    "verkehrsregeln-und-signale"
    ]
   },
   "sq": {
-   "reused": 30,
-   "new": 30,
-   "changed_text": 13,
-   "captions": 12,
-   "questions": 60,
-   "options": 180,
-   "option_explanations": 180,
+   "reused": 258,
+   "new": 188,
+   "changed_text": 75,
+   "captions": 161,
+   "questions": 446,
+   "options": 1338,
+   "option_explanations": 1338,
    "correct_positions": {
-    "A": 20,
-    "B": 20,
-    "C": 20
+    "A": 149,
+    "B": 149,
+    "C": 148
    },
    "categories": [
     "anhaengerkupplungen",
-    "stoerungssuche"
+    "arbeits-und-ruhezeit",
+    "fahrzeugwartung",
+    "gewichte-und-abmessungen",
+    "ladungssicherung",
+    "radwechsel",
+    "reifen",
+    "sichtbehinderungen",
+    "stoerungssuche",
+    "transportvorschriften",
+    "unfallverhalten",
+    "verkehrsregeln-und-signale"
    ]
   }
  }

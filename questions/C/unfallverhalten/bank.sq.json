@@ -1,0 +1,1042 @@
+[
+ {
+  "id": "C-UV-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Warnung während der Fahrt",
+  "type": "Szenario",
+  "difficulty": "Grundlagen",
+  "question": "Pas kthesës shihni kutitë në korsinë tuaj. Një furgon ju ndjek nga afër. Si e paralajmëroni gjatë frenimit?",
+  "options": [
+   "Ndez sinjalin e drejtimit djathtas.",
+   "Ndez dritat paralajmëruese të emergjencës.",
+   "Kaloj për pak çaste në dritat e gjata."
+  ],
+  "correct_index": 1,
+  "explanation": "Kështu paralajmëroni trafikun pas jush për pengesën e papritur.",
+  "option_explanations": [
+   "Kjo njofton një ndryshim drejtimi dhe nuk e tregon qartë rrezikun.",
+   "Kështu paralajmëroni trafikun pas jush për pengesën e papritur.",
+   "Drita drejtohet përpara dhe nuk e paralajmëron në mënyrë të besueshme drejtuesin pas jush."
+  ],
+  "image_id": "c-uv-kiste",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V23"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Gefahr auf der Gegenfahrbahn",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Ngarkesa ka rënë nga kamioni juaj. Dy kuti janë tepër të rënda për t'i larguar menjëherë nga pjesa e rrugës ku qarkullojnë mjetet. Kë njoftoni pa vonesë, pasi të keni marrë masat e para të sigurisë?",
+  "options": [
+   "Policinë.",
+   "Marrësin e ngarkesës.",
+   "Siguruesin e transportit."
+  ],
+  "correct_index": 0,
+  "explanation": "Rreziku për trafikun nuk mund të mënjanohet menjëherë.",
+  "option_explanations": [
+   "Rreziku për trafikun nuk mund të mënjanohet menjëherë.",
+   "Marrësi nuk mund ta menaxhojë në vend rrezikun që vazhdon të kërcënojë trafikun.",
+   "Njoftimi për dëmin nuk e zëvendëson raportimin e menjëhershëm të rrezikut për trafikun."
+  ],
+  "image_id": "c-uv-kiste",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V54"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Aufgabe des Mitfahrers",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Ndaloni pasi ju ka rënë ngarkesa. Pasagjeri juaj nuk është lënduar dhe nga skaji i sigurt i rrugës mund ta paralajmërojë trafikun para kthesës. Cila detyrë ka përparësi?",
+  "options": [
+   "Të numërojë kutitë e dëmtuara.",
+   "Të fotografojë dëmet e dukshme në karroceri.",
+   "Të paralajmërojë nga aty trafikun që po afrohet."
+  ],
+  "correct_index": 2,
+  "explanation": "Kur trafiku rrezikohet, edhe pasagjerët duhet të marrin menjëherë masat e sigurisë që mund të priten në mënyrë të arsyeshme prej tyre.",
+  "option_explanations": [
+   "Inventarizimi mund të presë derisa vendi të jetë siguruar.",
+   "Fotot nuk parandalojnë përplasjen me ngarkesën.",
+   "Kur trafiku rrezikohet, edhe pasagjerët duhet të marrin menjëherë masat e sigurisë që mund të priten në mënyrë të arsyeshme prej tyre."
+  ],
+  "image_id": "c-uv-kiste",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V54"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Abstand des Pannensignals",
+  "type": "Szenario",
+  "difficulty": "Grundlagen",
+  "question": "Kamioni i aksidentuar ndodhet në korsinë e emergjencës. Mjetet në pjesën e rrugës për qarkullim lëvizin shpejt. Cila është largësia minimale pas mjetit për të vendosur trekëndëshin paralajmërues?",
+  "options": [
+   "50 m",
+   "150 m",
+   "100 m"
+  ],
+  "correct_index": 2,
+  "explanation": "Kur trafiku lëviz shpejt, largësia minimale është 100 m.",
+  "option_explanations": [
+   "50 m është largësia minimale e përgjithshme. Kur trafiku lëviz shpejt, zbatohet largësia më e madhe.",
+   "Një largësi më e madhe mund të jetë e arsyeshme, por këtu kërkohen të paktën 100 m.",
+   "Kur trafiku lëviz shpejt, largësia minimale është 100 m."
+  ],
+  "image_id": "c-uv-autobahn",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V23"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Position quer zur Fahrbahn",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "E vendosni trekëndëshin paralajmërues në largësinë e kërkuar pas kamionit. Ku duhet ta vendosni sipas profilit tërthor të rrugës në figurë?",
+  "options": [
+   "Në vijën ndërmjet korsisë normale dhe korsisë së emergjencës.",
+   "Në skajin e djathtë të korsisë së emergjencës.",
+   "Në brezin ndarës ndërmjet drejtimeve të qarkullimit."
+  ],
+  "correct_index": 1,
+  "explanation": "Në korsinë e emergjencës, trekëndëshi vendoset pikërisht aty.",
+  "option_explanations": [
+   "Vija ndodhet në skajin e majtë të korsisë së emergjencës.",
+   "Në korsinë e emergjencës, trekëndëshi vendoset pikërisht aty.",
+   "Brezi ndarës ndodhet në anën tjetër të pjesës ku qarkullojnë mjetet."
+  ],
+  "image_id": "c-uv-autobahn",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V23"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Notruf auf getrennter Fahrbahn",
+  "type": "Szenario",
+  "difficulty": "Prüfungstraining",
+  "question": "Qendra e urgjencës e di tashmë numrin e autostradës dhe kilometrin. Cili informacion shtesë nga skica e ndihmon të zgjedhë rrugën e hyrjes?",
+  "options": [
+   "Aksidenti është në pjesën e autostradës ku qarkullohet në drejtim të Bernës.",
+   "Aksidenti është midis Bernës dhe Zyrihut.",
+   "Në të dyja pjesët e autostradës ka trafik."
+  ],
+  "correct_index": 0,
+  "explanation": "Drejtimi i lëvizjes dallon dy pjesët e autostradës për qarkullim, të ndara fizikisht nga njëra-tjetra.",
+  "option_explanations": [
+   "Drejtimi i lëvizjes dallon dy pjesët e autostradës për qarkullim, të ndara fizikisht nga njëra-tjetra.",
+   "Informacioni nuk tregon në cilin drejtim nevojitet ndihma.",
+   "Gjendja e trafikut nuk tregon se cila pjesë e autostradës për qarkullim është prekur nga aksidenti."
+  ],
+  "image_id": "c-uv-autobahn",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Gewässerschutz nach einer Kollision",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Pas përplasjes nga kamioni juaj rrjedh naftë. Gjurma po i afrohet përroit. Kur duhet ta njoftoni policinë?",
+  "options": [
+   "Sapo mbi ujë të shihet një shtresë vaji.",
+   "Menjëherë, sepse nafta mund të hyjë në ujë.",
+   "Sapo të jetë përcaktuar sasia e rrjedhur."
+  ],
+  "correct_index": 1,
+  "explanation": "Vetëm mundësia e ndotjes krijon detyrimin për njoftim të menjëhershëm.",
+  "option_explanations": [
+   "Njoftimi do të ishte tepër vonë nëse lëngu e ka arritur tashmë ujin.",
+   "Vetëm mundësia e ndotjes krijon detyrimin për njoftim të menjëhershëm.",
+   "Përcaktimi i sasisë nuk është kusht për njoftimin."
+  ],
+  "image_id": "c-uv-bach",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V54"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Beobachtungen im Notruf",
+  "type": "Szenario",
+  "difficulty": "Prüfungstraining",
+  "question": "Qendra e urgjencës pyet për rreziqe të tjera. Cili informacion përshkruan atë që mund të dallohet?",
+  "options": [
+   "Përroi është ndotur tashmë përgjatë gjithë pjesës së dukshme.",
+   "Nafta mbetet tërësisht në sheshin para objektit.",
+   "Nafta po rrjedh në drejtim të përroit. Nuk është e qartë nëse e ka arritur ujin."
+  ],
+  "correct_index": 2,
+  "explanation": "Kështu tregoni se çfarë keni vëzhguar dhe lini të hapur atë që ende nuk është sqaruar.",
+  "option_explanations": [
+   "Skica nuk vërteton që uji është ndotur.",
+   "Gjurma e dukshme shtrihet përtej sheshit para objektit.",
+   "Kështu tregoni se çfarë keni vëzhguar dhe lini të hapur atë që ende nuk është sqaruar."
+  ],
+  "image_id": "c-uv-bach",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Meldung bei behindertem Bahnbetrieb",
+  "type": "Szenario",
+  "difficulty": "Prüfungstraining",
+  "question": "Pas përplasjes, platforma e ngarkesës zë një pjesë të binarit. Policia është njoftuar. Cili institucion duhet njoftuar menjëherë për pengesën?",
+  "options": [
+   "Administrata e hekurudhës.",
+   "Shërbimi që mirëmban rrugën kantonale.",
+   "Servisi përgjegjës për kamionin."
+  ],
+  "correct_index": 0,
+  "explanation": "Pengimi i qarkullimit hekurudhor kërkon njoftimin e menjëhershëm të administratës së hekurudhës.",
+  "option_explanations": [
+   "Pengimi i qarkullimit hekurudhor kërkon njoftimin e menjëhershëm të administratës së hekurudhës.",
+   "Shërbimi i mirëmbajtjes rrugore nuk mund ta sigurojë qarkullimin hekurudhor.",
+   "Servisi organizon riparimet dhe nuk siguron qarkullimin hekurudhor."
+  ],
+  "image_id": "c-uv-gleis",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V54"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Sicherer Standort zum Alarmieren",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Mbërrini në këmbë në vendin e aksidentit. Në të tria pikat e shënuara ka sinjal celular. Nga cila pikë mund të telefononi për ndihmë pa hyrë në pjesën e rrugës ku qarkullojnë mjetet dhe pa hyrë në binar?",
+  "options": [
+   "Nga pika 2.",
+   "Nga pika 1.",
+   "Nga pika 3."
+  ],
+  "correct_index": 0,
+  "explanation": "Pika 2 është në sheshin para objektit, jashtë pjesës së rrugës ku qarkullojnë mjetet dhe jashtë binarit.",
+  "option_explanations": [
+   "Pika 2 është në sheshin para objektit, jashtë pjesës së rrugës ku qarkullojnë mjetet dhe jashtë binarit.",
+   "Pika 1 është brenda zonës së binarit.",
+   "Pika 3 është në rrugën ku po qarkullojnë mjetet."
+  ],
+  "image_id": "c-uv-gleis",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Hilfe durch Unbeteiligte",
+  "type": "Szenario",
+  "difficulty": "Grundlagen",
+  "question": "Mbërrini me kamion, por nuk jeni përfshirë në aksident. Dikush po kujdeset për çiklistin e lënduar. Askush nuk ka telefonuar për ndihmë. Çfarë mund të pritet në mënyrë të arsyeshme të bëni nga një vend i sigurt?",
+  "options": [
+   "T'ia lini telefonatën e urgjencës drejtuesit të përfshirë dhe të vazhdoni rrugën.",
+   "Të prisni derisa të mbërrijë një person me formim mjekësor.",
+   "Të njoftoni shërbimet e shpëtimit dhe të tregoni vendin e aksidentit."
+  ],
+  "correct_index": 2,
+  "explanation": "Edhe personat e papërfshirë duhet të ndihmojnë brenda mundësive të arsyeshme. Telefonata, që ende nuk është bërë, është ndihmë konkrete.",
+  "option_explanations": [
+   "Drejtuesi i përfshirë tashmë po kujdeset për të lënduarin. Telefonata ende nuk është bërë.",
+   "Për të bërë telefonatën nuk nevojitet formim mjekësor.",
+   "Edhe personat e papërfshirë duhet të ndihmojnë brenda mundësive të arsyeshme. Telefonata, që ende nuk është bërë, është ndihmë konkrete."
+  ],
+  "image_id": "c-uv-velo",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-SVG"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Verdacht auf innere Verletzungen",
+  "type": "Szenario",
+  "difficulty": "Prüfungstraining",
+  "question": "Pas goditjes, çiklisti ankohet për dhimbje të forta barku. Nuk shihni plagë të jashtme. Përveç thirrjes për ndihmë mjekësore, çfarë duhet bërë për njoftimin e policisë?",
+  "options": [
+   "Të prisni kontrollin në spital.",
+   "Ta njoftoni menjëherë policinë.",
+   "Ta njoftoni vetëm nëse çiklisti e kërkon shprehimisht."
+  ],
+  "correct_index": 1,
+  "explanation": "Kur mund të ketë dëmtime të brendshme, policia duhet njoftuar menjëherë.",
+  "option_explanations": [
+   "Për njoftimin mjafton që të dyshohet për dëmtime të brendshme.",
+   "Kur mund të ketë dëmtime të brendshme, policia duhet njoftuar menjëherë.",
+   "Kur dyshohet për dëmtime të brendshme, njoftimi nuk varet nga dëshira e çiklistit."
+  ],
+  "image_id": "c-uv-velo",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V55"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Veränderung der Unfallstelle",
+  "type": "Szenario",
+  "difficulty": "Prüfungstraining",
+  "question": "Policia është rrugës. Biçikleta bllokon të vetmin kalim të sigurt për te i lënduari. Në çfarë kushti lejohet ta lëvizni biçikletën?",
+  "options": [
+   "Sapo të doni t'ia lehtësoni drejtuesit shkëmbimin e të dhënave personale.",
+   "Sapo të dy të përfshirët të bien dakord për mënyrën si ndodhi aksidenti.",
+   "Kur kjo është e nevojshme për mbrojtjen e të lënduarit."
+  ],
+  "correct_index": 2,
+  "explanation": "Mbrojtja e të lënduarve e justifikon lëvizjen. Nëse është e mundur, pozicioni fillestar duhet shënuar më parë.",
+  "option_explanations": [
+   "Lehtësimi i bisedës nuk e justifikon lëvizjen.",
+   "Vetëm marrëveshja mes palëve nuk lejon lëvizjen para mbërritjes së policisë.",
+   "Mbrojtja e të lënduarve e justifikon lëvizjen. Nëse është e mundur, pozicioni fillestar duhet shënuar më parë."
+  ],
+  "image_id": "c-uv-velo",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V56"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Standortbezogener Tunnelnotruf",
+  "type": "Szenario",
+  "difficulty": "Grundlagen",
+  "question": "Pas një aksidenti në tunel, mund të arrini në mënyrë të sigurt te kthina SOS e shënuar. Cila është mënyra më e përshtatshme për ta njoftuar qendrën e urgjencës?",
+  "options": [
+   "Përmes telefonit SOS në kthinë.",
+   "Me celular, vetëm pasi të keni arritur te hyrja ose dalja e tunelit.",
+   "Përmes pajisjes pa duar, duke njoftuar qendrën e koordinimit të ndërmarrjes."
+  ],
+  "correct_index": 0,
+  "explanation": "Qendra e urgjencës e di vendndodhjen e telefonit të tunelit.",
+  "option_explanations": [
+   "Qendra e urgjencës e di vendndodhjen e telefonit të tunelit.",
+   "Rruga deri te hyrja ose dalja e tunelit e vonon pa nevojë njoftimin.",
+   "Njoftimi nëpërmjet ndërmarrjes kalon përmes një ndërmjetësi shtesë."
+  ],
+  "image_id": "c-uv-tunnel",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-TUN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Anhalten hinter einer Unfallstelle",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Përpara jush, një mjet i aksidentuar bllokon korsinë e djathtë të tunelit. Ku e ndaloni kamionin nëse duhet të qëndroni pas vendit të aksidentit?",
+  "options": [
+   "Menjëherë pas mjetit të aksidentuar, në mes të pjesës së rrugës ku qarkullojnë mjetet.",
+   "Sa më djathtas që të jetë e mundur, duke ruajtur një largësi të sigurt.",
+   "Pranë mjetit të aksidentuar, në korsinë e majtë."
+  ],
+  "correct_index": 1,
+  "explanation": "Kështu ruani largësinë nga vendi i aksidentit dhe lini hapësirë për ndërhyrje.",
+  "option_explanations": [
+   "Mungesa e largësisë e vështirëson afrimin te vendi i aksidentit.",
+   "Kështu ruani largësinë nga vendi i aksidentit dhe lini hapësirë për ndërhyrje.",
+   "Kamioni do të bllokonte kalimin e mbetur."
+  ],
+  "image_id": "c-uv-tunnel",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-TUN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Flucht mit einem Mitfahrer",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Përpara kamionit tuaj po digjet një mjet. Ju dhe pasagjeri mund të zbrisni. Cilin drejtim merrni pasi ta fikni motorin?",
+  "options": [
+   "Rrugën e shënuar të evakuimit, duke u larguar nga zjarri.",
+   "Korsinë deri te mjeti përpara resë së tymit.",
+   "Brezin anësor deri te kthina SOS për të pritur ndihmën aty."
+  ],
+  "correct_index": 0,
+  "explanation": "Shenjat e evakuimit ju drejtojnë te një dalje e mbrojtur.",
+  "option_explanations": [
+   "Shenjat e evakuimit ju drejtojnë te një dalje e mbrojtur.",
+   "Kjo rrugë ju afron me vatrën e zjarrit.",
+   "Kthina SOS shërben për njoftim; nuk është strehë e mbrojtur evakuimi."
+  ],
+  "image_id": "c-uv-brand",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-BR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Zugang zum abgestellten Fahrzeug",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Për shkak të zjarrit, kamioni juaj ka ndaluar anash në tunel. Ai ka një bravë të zakonshme ndezjeje. Çfarë bëni me çelësin para se të evakuoheni?",
+  "options": [
+   "E fik motorin dhe e marr çelësin te pika e njoftimit.",
+   "E fik motorin dhe e lë çelësin në bravën e ndezjes.",
+   "E fik motorin dhe e vendos çelësin në hapësirën e ngarkesës."
+  ],
+  "correct_index": 1,
+  "explanation": "Kështu ekipet e ndërhyrjes mund ta lëvizin mjetin nëse duhet.",
+  "option_explanations": [
+   "Në këtë rast çelësi nuk mbetet te mjeti.",
+   "Kështu ekipet e ndërhyrjes mund ta lëvizin mjetin nëse duhet.",
+   "Në hapësirën e ngarkesës, ekipet e ndërhyrjes e kanë të vështirë ta gjejnë çelësin."
+  ],
+  "image_id": "c-uv-brand",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-BR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Abstand zur Brandstelle",
+  "type": "Szenario",
+  "difficulty": "Prüfungstraining",
+  "question": "Mjeti që digjet ndodhet përpara jush. Në të djathtë ka vend për të ndaluar. Ku ndaloni para se të evakuoheni me pasagjerin?",
+  "options": [
+   "Në skaj të pjesës së rrugës ku qarkullojnë mjetet, sa më afër mjetit që digjet.",
+   "Tërthorazi në të dyja korsitë, menjëherë para kufirit të tymit.",
+   "Në skaj të pjesës së rrugës ku qarkullojnë mjetet, në largësinë më të madhe të mundshme nga zjarri."
+  ],
+  "correct_index": 2,
+  "explanation": "Largësia zvogëlon rrezikun e menjëhershëm nga nxehtësia dhe tymi.",
+  "option_explanations": [
+   "Kur të zbrisnit, do të ishit pa nevojë afër vatrës së zjarrit.",
+   "Ky vend është afër zjarrit dhe u bllokon rrugën ekipeve të ndërhyrjes.",
+   "Largësia zvogëlon rrezikun e menjëhershëm nga nxehtësia dhe tymi."
+  ],
+  "image_id": "c-uv-brand",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-BR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Sachschaden bei Abwesenheit",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Duke lëvizur mbrapsht dëmtoni makinën e parkuar. Askush nuk është lënduar. Nuk mund ta kontaktoni menjëherë personin e dëmtuar. Çfarë bëni?",
+  "options": [
+   "Lë një letër me emrin dhe adresën nën fshirësen e xhamit dhe largohem.",
+   "Njoftoj policinë pa vonesë.",
+   "Njoftoj siguruesin për dëmin dhe pres të më telefonojë."
+  ],
+  "correct_index": 1,
+  "explanation": "Nëse personi i dëmtuar nuk mund të njoftohet menjëherë, duhet njoftuar policia.",
+  "option_explanations": [
+   "Letra nuk e zëvendëson njoftimin e detyrueshëm.",
+   "Nëse personi i dëmtuar nuk mund të njoftohet menjëherë, duhet njoftuar policia.",
+   "Siguruesi nuk e merr përsipër njoftimin e menjëhershëm të policisë."
+  ],
+  "image_id": "c-uv-park",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-SVG"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Personalien bei reinem Sachschaden",
+  "type": "Szenario",
+  "difficulty": "Grundlagen",
+  "question": "Pronarja e makinës së dëmtuar është e pranishme. Ka vetëm dëme materiale. Si shkaktar, çfarë të dhënash duhet t'i jepni kur e njoftoni menjëherë?",
+  "options": [
+   "Emrin dhe adresën time.",
+   "Numrin e targës sime dhe adresën e servisit.",
+   "Numrin tim të sigurimit dhe telefonin e qendrës së koordinimit."
+  ],
+  "correct_index": 0,
+  "explanation": "Personi që ka shkaktuar dëmin duhet t'ia japë këto të dhëna personit të dëmtuar.",
+  "option_explanations": [
+   "Personi që ka shkaktuar dëmin duhet t'ia japë këto të dhëna personit të dëmtuar.",
+   "Kështu mungojnë të dhënat personale të detyrueshme.",
+   "Këto të dhëna mund të ndihmojnë në trajtimin e dëmit, por nuk mjaftojnë për të përmbushur detyrimin ligjor."
+  ],
+  "image_id": "c-uv-park",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-SVG"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Polizeibeizug auf Verlangen",
+  "type": "Szenario",
+  "difficulty": "Prüfungstraining",
+  "question": "Ka vetëm dëme materiale. Pronarja e dëmtuar kërkon policinë. Ju i keni dhënë tashmë të dhënat tuaja personale. Si veproni?",
+  "options": [
+   "Vazhdoj rrugën pasi të shkëmbejmë të dhënat e sigurimit.",
+   "Pres vetëm sa ta përfundojë pronarja telefonatën.",
+   "Ndihmoj në sqarimin e rrethanave derisa policia të më lejojë të largohem."
+  ],
+  "correct_index": 2,
+  "explanation": "Kjo vlen edhe nëse fillimisht nuk kishte detyrim për njoftim.",
+  "option_explanations": [
+   "Shkëmbimi i të dhënave nuk e përfundon këtu detyrimin për të bashkëpunuar.",
+   "Vendimtare është leja e policisë për t'u larguar.",
+   "Kjo vlen edhe nëse fillimisht nuk kishte detyrim për njoftim."
+  ],
+  "image_id": "c-uv-park",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V56"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Rettungszufahrt bezeichnen",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Një kamion është aksidentuar në oborrin e ndërmarrjes. Telefoni i qendrës së urgjencës tregon vetëm adresën postare. Cilën hyrje ia tregoni ambulancës?",
+  "options": [
+   "Portën Lindore në Uferstrasse.",
+   "Urën e këmbësorëve pranë përroit.",
+   "Portën Perëndimore në Werkstrasse."
+  ],
+  "correct_index": 2,
+  "explanation": "Kjo portë e hapur të çon drejtpërdrejt nga rruga publike në vendin e aksidentit.",
+  "option_explanations": [
+   "Kjo portë është e mbyllur.",
+   "Në shtegun e këmbësorëve ambulanca nuk mund të kalojë.",
+   "Kjo portë e hapur të çon drejtpërdrejt nga rruga publike në vendin e aksidentit."
+  ],
+  "image_id": "c-uv-zufahrt",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Zahl der betroffenen Personen",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Ia keni raportuar qendrës së urgjencës situatën e paraqitur në figurë. Tani një ndihmëse po kontrollon gjendjen e personit të dytë. Çfarë bini dakord me të?",
+  "options": [
+   "Ajo njofton vetëm nëse konstaton një lëndim të rëndë.",
+   "Ajo ju njofton menjëherë për çfarë ka konstatuar, që t’ia përcillni qendrës së urgjencës.",
+   "Ajo pret të mbërrijnë ekipet e shpëtimit para se të njoftojë."
+  ],
+  "correct_index": 1,
+  "explanation": "Qendra e urgjencës ka nevojë për informacion të përditësuar dhe të verifikuar. Gjendja e personit të dytë nuk ishte vlerësuar ende në njoftimin e parë.",
+  "option_explanations": [
+   "Edhe ndryshime të tjera të gjendjes mund të ndikojnë në ndërhyrjen e ekipeve të shpëtimit.",
+   "Qendra e urgjencës ka nevojë për informacion të përditësuar dhe të verifikuar. Gjendja e personit të dytë nuk ishte vlerësuar ende në njoftimin e parë.",
+   "Pritja do ta vononte përcjelljen e një konstatimi që tashmë dihet."
+  ],
+  "image_id": "c-uv-zufahrt",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Kleine Schürfung und Personalien",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Pas një përplasjeje tjetër në këtë vend, çiklisti ka vetëm një gërvishtje të vogël. Nuk ka lëndime apo rreziqe të tjera. Askush nuk kërkon policinë. Çfarë duhet të bëni si shkaktar?",
+  "options": [
+   "I jap çiklistit emrin dhe adresën time.",
+   "Jap vetëm numrin e targës së kamionit.",
+   "Jap të dhënat personale vetëm pasi të vijë një faturë mjekësore."
+  ],
+  "correct_index": 0,
+  "explanation": "Në këto rrethana, për një gërvishtje të vogël nuk kërkohet njoftimi i policisë. Detyrimi për të dhënë të dhënat mbetet në fuqi.",
+  "option_explanations": [
+   "Në këto rrethana, për një gërvishtje të vogël nuk kërkohet njoftimi i policisë. Detyrimi për të dhënë të dhënat mbetet në fuqi.",
+   "Targa nuk zëvendëson emrin dhe adresën e shkaktarit të dëmit.",
+   "Detyrimi ekziston që kur dokumentohet aksidenti."
+  ],
+  "image_id": "c-uv-velo",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V55"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-UV-025",
+  "category": "C",
+  "category_code": "2.3",
+  "category_path": "questions/C/unfallverhalten",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Erst nachträglich bemerkter Unfall",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Pas nisjes, marrësi ju njofton se kamioni juaj mund të ketë prekur një veturë të parkuar kur u largua. Ju nuk keni vënë re asgjë. Si veproni?",
+  "options": [
+   "Në dërgesën e radhës kontrolloni fillimisht kamionin për gjurmë të freskëta.",
+   "Kërkojini marrësit fotografi dhe vazhdoni itinerarin derisa ngjarja të konfirmohet me siguri.",
+   "Kthehuni pa vonesë ose paraqituni në postën më të afërt të policisë."
+  ],
+  "correct_index": 2,
+  "explanation": "Mjafton të merrni vesh më pas se mund të jeni përfshirë në aksident që të lindë ky detyrim.",
+  "option_explanations": [
+   "Një kontroll i vonuar nga vetë drejtuesi nuk e zëvendëson kthimin ose njoftimin pa vonesë.",
+   "Nuk është e nevojshme të prisni konfirmim të padiskutueshëm me fotografi.",
+   "Mjafton të merrni vesh më pas se mund të jeni përfshirë në aksident që të lindë ky detyrim."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V56"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Erst nachträglich bemerkter Unfall"
+  ]
+ },
+ {
+  "id": "C-UV-026",
+  "category": "C",
+  "category_code": "2.3",
+  "category_path": "questions/C/unfallverhalten",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Abnormale Atmung erkennen",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Në vendin e siguruar të aksidentit po marrin ndihmë dy të rritur. Qendra e thirrjeve të urgjencës mjekësore është në telefon. Te cili person filloni menjëherë reanimimin, sipas gjendjes së ilustruar?",
+  "options": [
+   "Te personi B.",
+   "Te personi A.",
+   "Te A vetëm kur të ndalen plotësisht edhe frymëmarrjet e rralla."
+  ],
+  "correct_index": 1,
+  "explanation": "A nuk reagon dhe vetëm gulçon herë pas here. Kjo nuk është frymëmarrje normale.",
+  "option_explanations": [
+   "B reagon kur i flasin. Gjakderdhja e fortë duhet ndalur.",
+   "A nuk reagon dhe vetëm gulçon herë pas here. Kjo nuk është frymëmarrje normale.",
+   "Pritja do të vononte fillimin e kompresioneve të kraharorit te A."
+  ],
+  "image_id": "c-res-hilfe",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "RES-SRC"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abnormale Atmung erkennen"
+  ]
+ },
+ {
+  "id": "C-UV-027",
+  "category": "C",
+  "category_code": "2.3",
+  "category_path": "questions/C/unfallverhalten",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Äussere Blutung stillen",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Një ndihmëse merret me A. Ju keni doreza dhe kompresa. Çfarë ka përparësi për B ndërsa ambulanca është rrugës?",
+  "options": [
+   "Ushtroni menjëherë presion të vazhdueshëm me një kompresë drejtpërdrejt mbi vendin e gjakderdhjes.",
+   "Mbajeni parakrahun lart dhe vëzhgoni ecurinë pa ushtruar presion.",
+   "Shpëlajeni fillimisht plagën mirë dhe pastaj mbulojeni lirshëm."
+  ],
+  "correct_index": 0,
+  "explanation": "B reagon dhe gjakderdhja është e fortë. Presioni i drejtpërdrejtë ndihmon të kufizohet menjëherë humbja e gjakut.",
+  "option_explanations": [
+   "B reagon dhe gjakderdhja është e fortë. Presioni i drejtpërdrejtë ndihmon të kufizohet menjëherë humbja e gjakut.",
+   "Vetëm ngritja e krahut nuk e ndal në mënyrë të besueshme një gjakderdhje të jashtme të fortë.",
+   "Pastrimi do të vononte ndalimin e gjakderdhjes, që ka përparësi."
+  ],
+  "image_id": "c-res-hilfe",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "RES-BLUT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Äussere Blutung stillen"
+  ]
+ },
+ {
+  "id": "C-UV-028",
+  "category": "C",
+  "category_code": "2.3",
+  "category_path": "questions/C/unfallverhalten",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Wiederbelebung bei eintreffendem AED",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Te A po bëhen kompresione të kraharorit. Një ndihmës tjetër përdor AED-në. Në cilin nga tre hapat e ilustruar duhet ta lëshojnë të gjithë personin për kontrollin e ritmit?",
+  "options": [
+   "Që nga hapi I deri në fund të III.",
+   "Nga fillimi i hapit II deri në fund të III.",
+   "Në hapin III."
+  ],
+  "correct_index": 2,
+  "explanation": "Gjatë analizës, AED-së i duhet sinjal pa ndërhyrje. As gjatë goditjes elektrike nuk duhet ta prekë askush A. Ndiqni udhëzimet e pajisjes.",
+  "option_explanations": [
+   "Ndërsa ndihmësi tjetër hap pajisjen, kompresionet mund të vazhdojnë.",
+   "Ndihmësi tjetër mund t’i vendosë elektrodat, mundësisht pa i ndërprerë kompresionet.",
+   "Gjatë analizës, AED-së i duhet sinjal pa ndërhyrje. As gjatë goditjes elektrike nuk duhet ta prekë askush A. Ndiqni udhëzimet e pajisjes."
+  ],
+  "image_id": "c-res-hilfe",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "RES-SRC"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wiederbelebung bei eintreffendem AED"
+  ]
+ },
+ {
+  "id": "C-UV-029",
+  "category": "C",
+  "category_code": "2.3",
+  "category_path": "questions/C/unfallverhalten",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Brand am eigenen Fahrzeug vor dem Portal",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Kamioni juaj merr flakë në tunel. Dalja e tunelit është menjëherë përpara jush. Mund të dilni nga tuneli duke ecur përpara pa shkaktuar rrezik shtesë. Ku e drejtoni fillimisht kamionin?",
+  "options": [
+   "Deri te kthina e radhës SOS në tunel.",
+   "Përmes daljes, jashtë tunelit.",
+   "Mbrapsht, drejt hyrjes së tunelit."
+  ],
+  "correct_index": 1,
+  "explanation": "Nëse mund të bëhet pa rrezik, mjeti në flakë duhet nxjerrë nga tuneli.",
+  "option_explanations": [
+   "Ndalimi në tunel mund të shmanget në këtë rast dhe do ta linte tymin në hapësirën e trafikut.",
+   "Nëse mund të bëhet pa rrezik, mjeti në flakë duhet nxjerrë nga tuneli.",
+   "Kthimi ose ecja mbrapsht në tunel do të rrezikonte të tjerët."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "RES-TUN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Brand am eigenen Fahrzeug vor dem Portal"
+  ]
+ }
+]

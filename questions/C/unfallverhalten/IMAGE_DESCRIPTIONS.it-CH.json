@@ -1,0 +1,12 @@
+{
+ "c-uv-kiste": "Perdita di carico dopo la curva.",
+ "c-uv-autobahn": "Carreggiate separate per i due sensi di marcia.",
+ "c-uv-bach": "Fuoriuscita di liquido presso il ruscello.",
+ "c-uv-gleis": "Incidente a un passaggio a livello.",
+ "c-uv-velo": "Collisione su una pista ciclabile.",
+ "c-uv-tunnel": "Incidente in una galleria stradale.",
+ "c-uv-brand": "Incendio di un veicolo in galleria.",
+ "c-uv-park": "Urto durante una manovra.",
+ "c-uv-zufahrt": "Piazzale di servizio con due cancelli. Una persona è ferita. Le condizioni di un’altra persona sono ancora in corso di accertamento.",
+ "c-res-hilfe": "A non reagisce e presenta solo sporadici respiri agonici. B risponde chiaramente, respira regolarmente e sanguina copiosamente dall’avambraccio. DAE: I aprire il dispositivo, II applicare gli elettrodi, III analisi del ritmo."
+}

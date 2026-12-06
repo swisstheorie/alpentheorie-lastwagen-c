@@ -1,0 +1,1702 @@
+[
+ {
+  "id": "C-VS-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de circuler par catégorie",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Vous conduisez un camion à vide destiné au transport de marchandises. Son permis de circulation indique un poids total de 7,5 t. Pouvez-vous vous engager sous ce signal sans autorisation spéciale ?",
+  "options": [
+   "Oui, si le poids actuel est inférieur à 3,5 t.",
+   "Non, l’interdiction vise le camion même à vide.",
+   "Oui, si vous n’effectuez pas de livraison commerciale."
+  ],
+  "correct_index": 1,
+  "explanation": "Le type de véhicule est déterminant. Un trajet à vide ne change pas sa catégorie.",
+  "option_explanations": [
+   "Le signal n’indique aucune limite de poids effectif.",
+   "Le type de véhicule est déterminant. Un trajet à vide ne change pas sa catégorie.",
+   "Le but du trajet ne lève pas l’interdiction."
+  ],
+  "image_id": "c-vs-verbot",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de circuler par catégorie",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Le signal A se trouve au premier embranchement et le signal B au deuxième. Lequel vise une voiture automobile de 12 t admise à circuler exclusivement pour le transport de marchandises ?",
+  "options": [
+   "A uniquement.",
+   "B uniquement.",
+   "Les deux."
+  ],
+  "correct_index": 0,
+  "explanation": "A interdit le passage aux camions.",
+  "option_explanations": [
+   "A interdit le passage aux camions.",
+   "B concerne les autocars.",
+   "Un poids plus élevé ne fait pas d’un camion un autocar."
+  ],
+  "image_id": "c-vs-typen",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Accès des bordiers",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "L’adresse de livraison se trouve directement dans le tronçon barré. Quel trajet la plaque complémentaire autorise-t-elle ?",
+  "options": [
+   "Après la livraison, retraverser la rue pour prendre un raccourci.",
+   "Traverser sans s’arrêter pour se rendre chez un client extérieur au tronçon.",
+   "Livrer les marchandises commandées à cette adresse."
+  ],
+  "correct_index": 2,
+  "explanation": "Une livraison à une propriété riveraine relève de l’accès des bordiers.",
+  "option_explanations": [
+   "Une traversée ultérieure sans arrêt ne dessert pas l’adresse de livraison.",
+   "Une commande à l’extérieur ne justifie pas l’accès des bordiers.",
+   "Une livraison à une propriété riveraine relève de l’accès des bordiers."
+  ],
+  "image_id": "c-vs-dienst",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S17",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Accès des bordiers",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Vous conduisez en camion une monteuse à un chantier dans une propriété riveraine. Vous n’y livrez aucune marchandise. Qu’autorise la plaque complémentaire ?",
+  "options": [
+   "Transporter uniquement les outils, sans la monteuse.",
+   "Effectuer le trajet uniquement si la monteuse y habite aussi.",
+   "Conduire la monteuse sur le lieu de son intervention."
+  ],
+  "correct_index": 2,
+  "explanation": "L’exception comprend le transport d’une personne qui travaille dans une propriété riveraine.",
+  "option_explanations": [
+   "L’exception englobe aussi la personne amenée sur son lieu de travail.",
+   "La personne qui y intervient n’a pas besoin d’habiter dans la propriété.",
+   "L’exception comprend le transport d’une personne qui travaille dans une propriété riveraine."
+  ],
+  "image_id": "c-vs-dienst",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S17",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Champ d’application",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Votre camion de 18 t arrive au signal un mardi à 8 h 30. C’est un jour ouvrable ordinaire. Quelle règle s’applique à cette entrée ?",
+  "options": [
+   "L’interdiction locale est applicable à cet instant.",
+   "L’horaire indique une plage de livraison.",
+   "La mention ne concerne que les camions en stationnement."
+  ],
+  "correct_index": 0,
+  "explanation": "Le jour et l’heure sont compris dans la période indiquée.",
+  "option_explanations": [
+   "Le jour et l’heure sont compris dans la période indiquée.",
+   "La plaque limite le champ d’application de l’interdiction placée au-dessus.",
+   "Le signal principal réglemente l’accès, pas le stationnement."
+  ],
+  "image_id": "c-vs-zeit",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S16",
+   "VS13-S17",
+   "VS13-ASTRA",
+   "VS13-S19",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de circuler par catégorie",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Votre camion tracte une remorque à usage commercial dont le poids total est de 650 kg. Il n’y a pas de plaque complémentaire. Que signifie le signal pour vous ?",
+  "options": [
+   "L’accès est permis, car la remorque reste sous les 750 kg.",
+   "L’accès avec cette remorque est interdit.",
+   "L’accès est permis si la remorque est à vide."
+  ],
+  "correct_index": 1,
+  "explanation": "L’interdiction générale des remorques couvre aussi les remorques légères à usage commercial.",
+  "option_explanations": [
+   "Le seuil relatif au permis de circulation n’est pas une exception à ce signal.",
+   "L’interdiction générale des remorques couvre aussi les remorques légères à usage commercial.",
+   "Le fait que la remorque soit chargée ou non ne change rien à sa présence."
+  ],
+  "image_id": "c-vs-anhaenger",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de circuler par catégorie",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Une remorque à usage commercial pèse aujourd’hui 480 kg. Son permis de circulation indique un poids total de 700 kg. Un camion peut-il la tracter ici ?",
+  "options": [
+   "Oui, son poids effectif est inférieur à la valeur de la plaque complémentaire.",
+   "Non, le poids total inscrit au permis dépasse la valeur indiquée sur la plaque.",
+   "Oui, le poids à vide du véhicule tracteur n’entre pas en ligne de compte."
+  ],
+  "correct_index": 1,
+  "explanation": "Pour cette plaque complémentaire, c’est le poids total de la remorque inscrit au permis de circulation qui compte.",
+  "option_explanations": [
+   "Le poids effectif n’est pas ici la valeur à comparer.",
+   "Pour cette plaque complémentaire, c’est le poids total de la remorque inscrit au permis de circulation qui compte.",
+   "Le poids du véhicule tracteur n’est pas déterminant. C’est la remorque elle-même qui dépasse la valeur."
+  ],
+  "image_id": "c-vs-grenze",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de circuler par catégorie",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Vous tractez une remorque légère à essieu central à usage commercial. Laquelle des deux variantes du signal exempte expressément ce type de construction ?",
+  "options": [
+   "Signal A.",
+   "Signal B.",
+   "Les deux signaux."
+  ],
+  "correct_index": 1,
+  "explanation": "Le signal 2.09.1 exempte les remorques à essieu central et les semi-remorques.",
+  "option_explanations": [
+   "L’interdiction générale des remorques ne prévoit pas d’exception du seul fait de leur essieu central.",
+   "Le signal 2.09.1 exempte les remorques à essieu central et les semi-remorques.",
+   "Les deux signaux ne visent pas les mêmes catégories."
+  ],
+  "image_id": "c-vs-arten",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de circuler par catégorie",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Pour ce trajet, votre camion doit porter la signalisation prescrite par la SDR. Quel accès lui est interdit du seul fait de cette obligation de signalisation ? Les deux accès se trouvent à l’air libre.",
+  "options": [
+   "Accès A.",
+   "Accès B.",
+   "Obligatoirement les deux."
+  ],
+  "correct_index": 0,
+  "explanation": "A interdit l’accès aux véhicules transportant des marchandises dangereuses.",
+  "option_explanations": [
+   "A interdit l’accès aux véhicules transportant des marchandises dangereuses.",
+   "B concerne une catégorie particulière de chargements de nature à polluer les eaux. L’obligation de signalisation seule ne suffit pas.",
+   "L’application de B dépend des marchandises transportées."
+  ],
+  "image_id": "c-vs-gefahr",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de circuler par catégorie",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Vous transportez des marchandises qui relèvent expressément de l’appendice 2, chiffre 2.2, de la SDR. Quel signal indique la restriction correspondante destinée à protéger les eaux ?",
+  "options": [
+   "Signal A.",
+   "Signal B.",
+   "Aucun des deux."
+  ],
+  "correct_index": 1,
+  "explanation": "Le symbole avec des vagues interdit l’accès aux véhicules dont le chargement peut polluer les eaux.",
+  "option_explanations": [
+   "A est le signal général relatif aux marchandises dangereuses et ne vise pas spécifiquement la protection des eaux.",
+   "Le symbole avec des vagues interdit l’accès aux véhicules dont le chargement peut polluer les eaux.",
+   "L’OSR prévoit le signal avec les vagues pour les marchandises visées."
+  ],
+  "image_id": "c-vs-gefahr",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Signalisation du poids",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Le permis de circulation indique un poids total de 7,5 t. Le poids effectif du jour est de 5,3 t. Au regard du seul signal illustré, votre camion peut-il passer ?",
+  "options": [
+   "Oui, le poids effectif est inférieur à 5,5 t.",
+   "Non, le poids inscrit au permis dépasse 5,5 t.",
+   "À vide uniquement, quel que soit le poids du jour."
+  ],
+  "correct_index": 0,
+  "explanation": "Pour le signal « Poids maximal », le poids effectif est déterminant.",
+  "option_explanations": [
+   "Pour le signal « Poids maximal », le poids effectif est déterminant.",
+   "Le poids maximal inscrit au permis ne sert pas ici de valeur à comparer au signal.",
+   "Le signal n’impose pas de rouler à vide."
+  ],
+  "image_id": "c-vs-gewicht",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S20",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Signalisation du poids",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "La pesée indique 2,1 t à l’avant et 2,6 t à l’arrière. Quelle donnée interdit le passage sur ce pont ?",
+  "options": [
+   "La moyenne des deux charges par essieu.",
+   "La charge sur l’essieu arrière.",
+   "La somme des charges des deux essieux."
+  ],
+  "correct_index": 1,
+  "explanation": "2,6 t dépassent les 2,4 t par essieu indiquées.",
+  "option_explanations": [
+   "Une moyenne admissible ne compense pas la surcharge de l’essieu arrière.",
+   "2,6 t dépassent les 2,4 t par essieu indiquées.",
+   "Le symbole se rapporte à la charge d’un seul essieu."
+  ],
+  "image_id": "c-vs-achse",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S20",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Dimensions admises sur l’itinéraire",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "La cabine fixe mesure 3,2 m de haut. La superstructure transportée atteint 3,6 m au-dessus de la chaussée. Qu’exige le signal au tunnel ?",
+  "options": [
+   "Entrer puisque la cabine est moins haute.",
+   "Passer lentement sous le point le plus haut de la voûte.",
+   "Choisir un autre itinéraire."
+  ],
+  "correct_index": 2,
+  "explanation": "Avec son chargement, le camion dépasse les 3,5 m indiqués.",
+  "option_explanations": [
+   "La hauteur de la cabine seule n’est pas suffisante pour décider.",
+   "Une marge supposée sous la voûte ne lève pas la hauteur maximale signalée.",
+   "Avec son chargement, le camion dépasse les 3,5 m indiqués."
+  ],
+  "image_id": "c-vs-hoehe",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S21",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Dimensions admises sur l’itinéraire",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Votre camion sans remorque mesure 10,4 m avec le chargement qui dépasse à l’arrière, contre 9,2 m sans chargement. Comment jugez-vous l’accès ?",
+  "options": [
+   "L’accès est autorisé, car la longueur du véhicule se mesure sans le chargement.",
+   "Le signal vise uniquement les trains routiers.",
+   "La longueur maximale signalée est dépassée."
+  ],
+  "correct_index": 2,
+  "explanation": "Le chargement entre dans la longueur à prendre en compte.",
+  "option_explanations": [
+   "Il ne faut pas déduire le chargement de la longueur comparée à la limite.",
+   "Le signal s’applique aussi aux véhicules seuls.",
+   "Le chargement entre dans la longueur à prendre en compte."
+  ],
+  "image_id": "c-vs-laenge",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S21",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de dépasser",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Devant votre camion, une voiture de tourisme roule à 25 km/h. Elle pourrait rouler plus vite. Pouvez-vous la dépasser ici si la voie en sens inverse est libre ?",
+  "options": [
+   "Oui, car elle roule actuellement à moins de 30 km/h.",
+   "Oui, car seul le dépassement d’autres camions est interdit.",
+   "Non, sa vitesse actuelle ne crée pas d’exception."
+  ],
+  "correct_index": 2,
+  "explanation": "L’exception concerne les véhicules automobiles qui ne peuvent pas dépasser 30 km/h.",
+  "option_explanations": [
+   "Rouler lentement ne suffit pas.",
+   "Une voiture de tourisme en mouvement est également visée, car c’est un véhicule à plusieurs traces.",
+   "L’exception concerne les véhicules automobiles qui ne peuvent pas dépasser 30 km/h."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de dépasser",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Le chariot de travail devant vous ne peut, par construction, pas dépasser 30 km/h. La visibilité est bonne et aucune autre restriction ne s’applique. Que pouvez-vous faire ?",
+  "options": [
+   "Le dépasser sans danger.",
+   "Le dépasser uniquement s’il s’arrête d’abord.",
+   "Le dépasser seulement lorsqu’il roule à moins de 20 km/h."
+  ],
+  "correct_index": 0,
+  "explanation": "L’exception expresse s’applique à un véhicule automobile qui ne peut pas dépasser 30 km/h.",
+  "option_explanations": [
+   "L’exception expresse s’applique à un véhicule automobile qui ne peut pas dépasser 30 km/h.",
+   "L’exception permet de dépasser le véhicule en mouvement.",
+   "L’exception se fonde sur la vitesse qu’il peut atteindre et non sur sa vitesse instantanée."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de dépasser",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Votre camion arrive derrière un vélo. Que signifie le signal si la visibilité, la distance latérale et l’espace disponible sont suffisants ?",
+  "options": [
+   "Le signal ne suffit pas à interdire le dépassement du vélo.",
+   "Le signal interdit de passer devant tout véhicule en mouvement.",
+   "Le camion ne peut passer que si le cycliste a mis pied à terre."
+  ],
+  "correct_index": 0,
+  "explanation": "Un vélo n’est ni un véhicule automobile à plusieurs traces ni un tramway.",
+  "option_explanations": [
+   "Un vélo n’est ni un véhicule automobile à plusieurs traces ni un tramway.",
+   "Le cercle des véhicules qu’il est interdit de dépasser est plus restreint.",
+   "La réglementation ne prévoit pas cette condition."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de dépasser",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Un tramway circule devant votre camion. À sa droite, une voie libre vous est accessible. Que permet le signal si la manœuvre est sûre ?",
+  "options": [
+   "Dépasser le tramway à gauche, puisqu’il circule sur des rails.",
+   "Passer à droite du tramway en mouvement.",
+   "Passer à droite seulement si le tramway ne peut, par construction, pas dépasser 30 km/h."
+  ],
+  "correct_index": 1,
+  "explanation": "Le passage à droite est expressément autorisé.",
+  "option_explanations": [
+   "Les tramways en mouvement sont expressément visés par l’interdiction de dépasser.",
+   "Le passage à droite est expressément autorisé.",
+   "La règle autorisant le passage à droite ne dépend pas de cette limite de construction."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de dépasser",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Un engin automoteur de 8 t de poids total est admis à circuler comme voiture automobile de travail lourde. Laquelle des interdictions de dépasser illustrées lui est applicable ?",
+  "options": [
+   "Uniquement l’interdiction générale A.",
+   "Les deux.",
+   "Uniquement l’interdiction particulière B."
+  ],
+  "correct_index": 1,
+  "explanation": "L’interdiction générale vise les véhicules automobiles ; la particulière s’applique aussi aux voitures automobiles de travail lourdes.",
+  "option_explanations": [
+   "L’interdiction B s’applique aussi aux voitures automobiles de travail lourdes.",
+   "L’interdiction générale vise les véhicules automobiles ; la particulière s’applique aussi aux voitures automobiles de travail lourdes.",
+   "Une voiture automobile de travail est également soumise à l’interdiction générale."
+  ],
+  "image_id": "c-vs-vergleich",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de dépasser",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Après un tronçon où il est interdit aux camions de dépasser, vous arrivez à ce signal. Qu’est-ce qui change ?",
+  "options": [
+   "La limite de vitesse du camion prend aussi fin.",
+   "À partir d’ici, seuls les camions peuvent dépasser.",
+   "L’interdiction particulière de dépasser prend fin."
+  ],
+  "correct_index": 2,
+  "explanation": "Les conditions habituelles d’un dépassement sûr et autorisé continuent de s’appliquer.",
+  "option_explanations": [
+   "Le signal de fin ne concerne que l’interdiction de dépasser.",
+   "Le signal n’accorde aucun privilège.",
+   "Les conditions habituelles d’un dépassement sûr et autorisé continuent de s’appliquer."
+  ],
+  "image_id": "c-vs-ende",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-S32",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Distance minimale signalée",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Dans le tunnel, un autre camion lourd vous précède. Les deux permis de circulation indiquent chacun un poids total de 18 t. Vous le suivez à 40 m. Comment jugez-vous cet écart ?",
+  "options": [
+   "Il est trop court d’au moins 10 m.",
+   "Il est suffisant si le camion qui précède est à vide.",
+   "Il est suffisant si les deux véhicules roulent à la même vitesse."
+  ],
+  "correct_index": 0,
+  "explanation": "Le signal impose 50 m. Avec 40 m, il manque déjà 10 m pour atteindre le minimum.",
+  "option_explanations": [
+   "Le signal impose 50 m. Avec 40 m, il manque déjà 10 m pour atteindre le minimum.",
+   "La catégorie se détermine d’après le poids total figurant au permis de circulation.",
+   "Une vitesse identique ne supprime pas la distance minimale."
+  ],
+  "image_id": "c-vs-abstand",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S28",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Distance minimale signalée",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Une voiture de tourisme légère dont le poids total est de 2 t précède votre camion. Quelle distance faut-il garder avec cette voiture ?",
+  "options": [
+   "La valeur chiffrée s’applique obligatoirement à tout véhicule qui précède.",
+   "Il faut garder la distance de sécurité générale.",
+   "Si le véhicule qui précède est léger, il n’y a plus d’obligation générale de garder ses distances."
+  ],
+  "correct_index": 1,
+  "explanation": "Le signal fixe cette valeur entre les véhicules lourds de la catégorie indiquée.",
+  "option_explanations": [
+   "La voiture de tourisme légère n’appartient pas à la catégorie visée.",
+   "Le signal fixe cette valeur entre les véhicules lourds de la catégorie indiquée.",
+   "L’obligation de garder une distance de sécurité subsiste."
+  ],
+  "image_id": "c-vs-abstand",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S28",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Chaînes à neige obligatoires",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Votre camion a à l’arrière un essieu moteur à roues jumelées. Quelle disposition des chaînes métalliques répond à l’exigence minimale de ce signal ?",
+  "options": [
+   "Des chaînes sur les deux roues jumelées du côté gauche.",
+   "Une chaîne sur chaque côté de l’essieu avant non moteur.",
+   "Une chaîne sur une roue de chaque côté de l’essieu moteur."
+  ],
+  "correct_index": 2,
+  "explanation": "Avec des roues jumelées, il suffit d’équiper une roue motrice de chaque côté du même essieu.",
+  "option_explanations": [
+   "Il manque une chaîne du côté droit.",
+   "La règle impose d’équiper des roues motrices.",
+   "Avec des roues jumelées, il suffit d’équiper une roue motrice de chaque côté du même essieu."
+  ],
+  "image_id": "c-vs-ketten",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Chaînes à neige obligatoires",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Votre camion est à transmission intégrale et équipé de pneus d’hiver. Il n’y a pas de plaque complémentaire. Quelle règle s’applique ?",
+  "options": [
+   "L’obligation signalée de monter des chaînes vaut aussi pour ce camion.",
+   "La transmission intégrale dispense toujours le camion de cette obligation.",
+   "L’obligation ne s’applique que si les roues patinent déjà."
+  ],
+  "correct_index": 0,
+  "explanation": "La transmission intégrale et les pneus d’hiver ne remplacent pas l’équipement prescrit.",
+  "option_explanations": [
+   "La transmission intégrale et les pneus d’hiver ne remplacent pas l’équipement prescrit.",
+   "Le type de transmission ne crée pas d’exception générale au signal.",
+   "L’obligation s’applique dès le signal et ne dépend pas d’une perte d’adhérence."
+  ],
+  "image_id": "c-vs-ketten",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Chaînes à neige obligatoires",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Lequel des deux signaux marque la fin de l’obligation de monter des chaînes à neige ?",
+  "options": [
+   "Signal A.",
+   "Les deux, dès que le bitume est déneigé.",
+   "Signal B."
+  ],
+  "correct_index": 2,
+  "explanation": "La barre diagonale rouge met fin à l’obligation indiquée auparavant.",
+  "option_explanations": [
+   "A marque le début de l’obligation.",
+   "Les images représentent des prescriptions distinctes ; l’état de la chaussée ne change pas leur sens.",
+   "La barre diagonale rouge met fin à l’obligation indiquée auparavant."
+  ],
+  "image_id": "c-vs-kettenende",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29",
+   "VS13-S32",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Vitesse selon le véhicule",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Sur l’autoroute, vous arrivez avec votre camion de 18 t au panneau de chantier représenté. Quelle limite s’applique ici si les conditions sont favorables ?",
+  "options": [
+   "80 km/h.",
+   "100 km/h.",
+   "60 km/h."
+  ],
+  "correct_index": 2,
+  "explanation": "La limite signalée, plus basse, s’applique aussi au camion.",
+  "option_explanations": [
+   "La vitesse maximale propre au véhicule ne l’emporte pas sur une limite locale plus basse.",
+   "Ni la signalisation ni la catégorie du véhicule n’autorisent ici 100 km/h.",
+   "La limite signalée, plus basse, s’applique aussi au camion."
+  ],
+  "image_id": "c-vs-tempo",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V5",
+   "VS13-S22",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Vitesse minimale",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Le permis de circulation d’une voiture automobile de travail lourde l’autorise à rouler au maximum à 25 km/h. Peut-elle emprunter la route illustrée si les conditions sont bonnes ?",
+  "options": [
+   "Oui, si elle laisse les autres usagers passer à droite.",
+   "Oui, le chiffre indique une vitesse maximale.",
+   "Non, sa vitesse autorisée est inférieure à la valeur minimale."
+  ],
+  "correct_index": 2,
+  "explanation": "Un véhicule qui n’est pas autorisé à atteindre la vitesse minimale ne peut pas emprunter ce tronçon.",
+  "option_explanations": [
+   "Le signal ne prévoit pas cette condition de remplacement.",
+   "Le chiffre blanc sur fond bleu indique une vitesse minimale.",
+   "Un véhicule qui n’est pas autorisé à atteindre la vitesse minimale ne peut pas emprunter ce tronçon."
+  ],
+  "image_id": "c-vs-minimum",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S23",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Voies de circulation sur autoroute",
+  "type": "Verkehrssituation",
+  "difficulty": "Grundlagen",
+  "question": "Le schéma montre trois voies autoroutières continues dans le même sens. Laquelle ne pouvez-vous pas utiliser, même pour dépasser, avec un camion limité à 80 km/h ?",
+  "options": [
+   "Voie B.",
+   "Voie A.",
+   "Voie C."
+  ],
+  "correct_index": 1,
+  "explanation": "La voie la plus à gauche est réservée aux véhicules autorisés à rouler à plus de 100 km/h.",
+  "option_explanations": [
+   "B est la voie du milieu et n’est pas visée par cette interdiction particulière.",
+   "La voie la plus à gauche est réservée aux véhicules autorisés à rouler à plus de 100 km/h.",
+   "C est la voie normale de droite."
+  ],
+  "image_id": "c-vs-streifen",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V36"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Voies de circulation sur autoroute",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Sur l’autoroute illustrée, la circulation ralentit jusqu’à l’allure du pas. Vous conduisez votre camion sur B. De quel côté vous rangez-vous pour former le couloir de secours ?",
+  "options": [
+   "À gauche, vers la ligne séparant A de B.",
+   "Passer sur A et s’y arrêter à droite.",
+   "À droite dans l’espace disponible."
+  ],
+  "correct_index": 2,
+  "explanation": "Le couloir se forme entre A et B. Les véhicules sur B se serrent à droite.",
+  "option_explanations": [
+   "Cela rétrécirait le couloir prévu.",
+   "Passer sur la voie gauche ne crée pas le couloir de secours à cet endroit.",
+   "Le couloir se forme entre A et B. Les véhicules sur B se serrent à droite."
+  ],
+  "image_id": "c-vs-gasse",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V36"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Croisement sur chaussée étroite",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Les véhicules illustrés se rencontrent à un rétrécissement sur terrain plat, sans signal de priorité. Ils ne peuvent pas se croiser. Lequel a la priorité compte tenu de sa catégorie ?",
+  "options": [
+   "Le camion.",
+   "Le véhicule dont le poids effectif est le plus élevé aujourd’hui.",
+   "L’autocar."
+  ],
+  "correct_index": 2,
+  "explanation": "Lorsque le croisement est impossible sur une route étroite, l’autocar a la priorité sur le camion.",
+  "option_explanations": [
+   "Sa superstructure de transport de marchandises ne donne pas au camion la priorité sur l’autocar.",
+   "Le type de véhicule est déterminant, et non le poids mesuré ce jour-là.",
+   "Lorsque le croisement est impossible sur une route étroite, l’autocar a la priorité sur le camion."
+  ],
+  "image_id": "c-vs-eng",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-031",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Croisement sur chaussée étroite",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Deux camions sans remorque du même type ne peuvent pas se croiser sur une route plate. Chacun a derrière lui un emplacement adapté pour se ranger. Qui recule ?",
+  "options": [
+   "Le camion A.",
+   "Le camion B.",
+   "Le camion à vide, quelle que soit la distance."
+  ],
+  "correct_index": 0,
+  "explanation": "A est plus près de son emplacement d’évitement que B.",
+  "option_explanations": [
+   "A est plus près de son emplacement d’évitement que B.",
+   "B devrait parcourir une plus grande distance en marche arrière.",
+   "Entre véhicules du même type, c’est ici la proximité de l’emplacement d’évitement qui compte."
+  ],
+  "image_id": "c-vs-bucht",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-032",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Routes de montagne",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Deux camions du même type se rencontrent dans un passage étroit et en forte pente. Aucun n’est près d’un emplacement d’évitement. Lequel doit en principe reculer ?",
+  "options": [
+   "Le camion qui descend.",
+   "Le camion qui monte.",
+   "Le camion dont le moteur est le moins puissant."
+  ],
+  "correct_index": 0,
+  "explanation": "Sur une route à forte pente, c’est la règle de principe entre véhicules du même type.",
+  "option_explanations": [
+   "Sur une route à forte pente, c’est la règle de principe entre véhicules du même type.",
+   "Aucune exception liée à un emplacement proche ne s’applique ici en sa faveur.",
+   "La puissance du moteur ne tranche pas la situation."
+  ],
+  "image_id": "c-vs-berg",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V38"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-033",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Routes de montagne",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Le camion A monte et se trouve juste avant un emplacement d’évitement adapté. Le camion B, du même type et qui descend, devrait reculer sur une longue distance. Comment résoudre la situation ?",
+  "options": [
+   "B doit reculer sur une longue distance, quelle que soit la position de A.",
+   "A se range à l’emplacement d’évitement tout proche.",
+   "Les deux avancent jusqu’à se retrouver à la même hauteur."
+  ],
+  "correct_index": 1,
+  "explanation": "La proximité de cet emplacement fait exception à la règle imposant de reculer au véhicule qui descend.",
+  "option_explanations": [
+   "La présence d’un emplacement proche justifie l’exception.",
+   "La proximité de cet emplacement fait exception à la règle imposant de reculer au véhicule qui descend.",
+   "C’est précisément à cet endroit qu’il manque de la place pour se croiser."
+  ],
+  "image_id": "c-vs-berg2",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V38"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-034",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Conduite à vue",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Sur un tronçon étroit, il est difficile de croiser avec votre camion. À partir du virage, votre visibilité est de 64 m. Sur quelle distance devez-vous pouvoir vous arrêter ?",
+  "options": [
+   "64 m.",
+   "32 m.",
+   "16 m."
+  ],
+  "correct_index": 1,
+  "explanation": "Lorsqu’il est difficile de se croiser, la moitié de la distance visible est déterminante. 64 m ÷ 2 = 32 m.",
+  "option_explanations": [
+   "Il s’agit de la totalité de la distance visible.",
+   "Lorsqu’il est difficile de se croiser, la moitié de la distance visible est déterminante. 64 m ÷ 2 = 32 m.",
+   "Le quart de la distance visible n’est pas la valeur exigée."
+  ],
+  "image_id": "c-vs-sicht",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-035",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Accès des bordiers",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Votre destination est sur la route principale après le village. Le trajet secondaire par le quartier porte le signal illustré. Où passez-vous avec votre camion de 18 t ?",
+  "options": [
+   "Sur la route principale ouverte à la circulation.",
+   "Par le quartier, puisque vous livrez ensuite des marchandises.",
+   "Par le quartier, si le destinataire souhaite que vous preniez le chemin le plus court."
+  ],
+  "correct_index": 0,
+  "explanation": "Vous n’avez ni destination ni motif admissible de desserte dans le quartier.",
+  "option_explanations": [
+   "Vous n’avez ni destination ni motif admissible de desserte dans le quartier.",
+   "La livraison en dehors du quartier ne donne pas le droit de le traverser.",
+   "La demande d’un client ne change pas la restriction signalée."
+  ],
+  "image_id": "c-vs-lieferweg",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S17",
+   "VS13-S19",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-036",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de circuler par catégorie",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Vous conduisez un camion de 6 t destiné au transport de marchandises. Aujourd’hui il pèse 5,0 t. Au regard des signaux, lequel des deux accès distincts est ouvert à votre camion ?",
+  "options": [
+   "Accès A.",
+   "Accès B.",
+   "Les deux accès."
+  ],
+  "correct_index": 1,
+  "explanation": "5,0 t sont inférieures à la limite de poids de 5,5 t.",
+  "option_explanations": [
+   "L’interdiction visant les camions se fonde sur le type de véhicule.",
+   "5,0 t sont inférieures à la limite de poids de 5,5 t.",
+   "Un poids effectif inférieur ne lève pas l’interdiction à l’accès A."
+  ],
+  "image_id": "c-vs-paar",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-S20",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-037",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Vitesse selon le véhicule",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Sur l’autoroute, un signal impose 60 km/h avant un chantier. À quelle vitesse maximale pouvez-vous y circuler avec un camion lourd ordinaire si les conditions sont bonnes ?",
+  "options": [
+   "80 km/h, d’après la catégorie du véhicule.",
+   "120 km/h, d’après le type de route.",
+   "60 km/h, d’après la signalisation."
+  ],
+  "correct_index": 2,
+  "explanation": "La limite signalée est ici inférieure à la limite de 80 km/h propre au véhicule.",
+  "option_explanations": [
+   "La vitesse maximale de la catégorie ne permet pas de dépasser une limite inférieure indiquée par un signal.",
+   "La limite générale sur autoroute cède le pas à la limite signalée, plus basse.",
+   "La limite signalée est ici inférieure à la limite de 80 km/h propre au véhicule."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V5",
+   "VS13-S22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-038",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Faciliter le dépassement",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Hors localité, plusieurs camions lourds se suivent sur une route ordinaire à deux voies. Les véhicules plus rapides doivent pouvoir les dépasser l’un après l’autre. Quel intervalle minimal les camions doivent-ils maintenir entre eux dans ce but ?",
+  "options": [
+   "100 m.",
+   "50 m.",
+   "Une longueur de camion."
+  ],
+  "correct_index": 0,
+  "explanation": "Cet intervalle permet plus facilement aux véhicules rapides de se rabattre entre les camions.",
+  "option_explanations": [
+   "Cet intervalle permet plus facilement aux véhicules rapides de se rabattre entre les camions.",
+   "C’est inférieur à la distance prescrite dans ce cas.",
+   "Une longueur de camion ne satisfait pas à cette règle particulière."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V10"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-039",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Faciliter le dépassement",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Sur une route sinueuse hors localité, une file se forme derrière votre camion lent. Un emplacement d’évitement libre et adapté se trouve à droite. Que peut-il être nécessaire de faire pour faciliter les dépassements ?",
+  "options": [
+   "S’arrêter à cet emplacement et laisser passer la file.",
+   "Se rapprocher du milieu de la route dans les virages pour offrir une meilleure visibilité à la file.",
+   "Accélérer sur la chaussée dès que quelqu’un se déporte pour dépasser."
+  ],
+  "correct_index": 0,
+  "explanation": "Hors localité, les véhicules automobiles lourds doivent faciliter de façon appropriée le dépassement aux véhicules plus rapides.",
+  "option_explanations": [
+   "Hors localité, les véhicules automobiles lourds doivent faciliter de façon appropriée le dépassement aux véhicules plus rapides.",
+   "Cela réduit l’espace pour les véhicules venant en sens inverse et pour le dépassement.",
+   "Accélérer gêne un dépassement déjà engagé."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V10"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-040",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Croisement sur chaussée étroite",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Sur une route étroite et plate, un camion lourd sans remorque et une voiture de tourisme légère sans remorque ne peuvent pas se croiser. Aucun signal ne prévoit de règle différente. Quelle règle s’applique ?",
+  "options": [
+   "La voiture légère a la priorité, car elle est plus maniable.",
+   "La voiture automobile lourde a la priorité sur la voiture automobile légère.",
+   "Le véhicule le plus proche d’un emplacement d’évitement a toujours la priorité."
+  ],
+  "correct_index": 1,
+  "explanation": "La règle de croisement donne ici la priorité aux véhicules automobiles lourds sur les véhicules automobiles légers.",
+  "option_explanations": [
+   "La maniabilité ne donne pas la priorité dans ce cas.",
+   "La règle de croisement donne ici la priorité aux véhicules automobiles lourds sur les véhicules automobiles légers.",
+   "La règle de l’emplacement d’évitement le plus proche concerne les véhicules du même type et détermine celui qui doit reculer."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-041",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Croisement sur chaussée étroite",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Sur une route plate sans signal de priorité, votre camion sans remorque et un train routier venant en sens inverse ne peuvent pas se croiser. Quelle règle s’applique ?",
+  "options": [
+   "Le camion sans remorque a la priorité s’il est plus lourdement chargé.",
+   "Le camion sans remorque a la priorité, car il occupe moins de longueur sur la route.",
+   "Le train routier a la priorité."
+  ],
+  "correct_index": 2,
+  "explanation": "Sur la route étroite, le train routier a la priorité sur les autres véhicules.",
+  "option_explanations": [
+   "La charge utile effective ne change pas l’ordre de priorité ici.",
+   "Le fait d’être plus court ne confère pas la priorité dans cette situation.",
+   "Sur la route étroite, le train routier a la priorité sur les autres véhicules."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-042",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Champ d’application",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Avant un embranchement, un signal interdisait aux camions de dépasser. Vous avez franchi la fin de l’embranchement. L’interdiction n’est pas répétée et aucune autre restriction ne s’applique. Qu’en est-il après l’embranchement ?",
+  "options": [
+   "L’interdiction reste valable jusqu’à la fin de la localité.",
+   "Elle reste valable jusqu’à ce qu’une voiture de tourisme ait dépassé.",
+   "L’interdiction de dépasser signalée jusque-là ne s’applique plus ici."
+  ],
+  "correct_index": 2,
+  "explanation": "L’interdiction s’étend au maximum jusqu’à la fin du prochain embranchement. Les règles générales de dépassement restent applicables.",
+  "option_explanations": [
+   "Dans ce cas, la fin de la localité ne détermine pas la fin de l’interdiction.",
+   "Le comportement des autres conducteurs ne change pas la portée du signal.",
+   "L’interdiction s’étend au maximum jusqu’à la fin du prochain embranchement. Les règles générales de dépassement restent applicables."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S16",
+   "VS13-S26"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-043",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Chaînes à neige obligatoires",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Vous souhaitez utiliser des dispositifs antidérapants textiles à la place de chaînes métalliques sur le camion. À quelle condition peuvent-ils satisfaire à une obligation de chaînes signalée ?",
+  "options": [
+   "Si le vendeur les recommande de manière générale pour la neige.",
+   "Si le dispositif correspondant, fait d’une autre matière, est approuvé par l’OFROU.",
+   "Si le conducteur les a déjà utilisés sur ce même tronçon."
+  ],
+  "correct_index": 1,
+  "explanation": "L’OSR admet les dispositifs équivalents ainsi approuvés.",
+  "option_explanations": [
+   "Une recommandation commerciale ne remplace pas l’approbation.",
+   "L’OSR admet les dispositifs équivalents ainsi approuvés.",
+   "L’utilisation antérieure ne prouve pas une approbation."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-044",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Interdictions de circuler par catégorie",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "L’interdiction générale des remorques est signalée sans plaque complémentaire. Quel type ou usage de remorque la règle exempte-t-elle expressément ?",
+  "options": [
+   "Les remorques agricoles.",
+   "Toutes les remorques à usage commercial à un essieu.",
+   "Toutes les remorques à vide destinées au transport de marchandises."
+  ],
+  "correct_index": 0,
+  "explanation": "L’interdiction générale 2.09 exempte les remorques agricoles.",
+  "option_explanations": [
+   "L’interdiction générale 2.09 exempte les remorques agricoles.",
+   "Le nombre d’essieux ne constitue pas une exception de ce type.",
+   "Le seul fait de rouler à vide ne constitue pas une exception."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-045",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Cases de stationnement délimitées",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Vous cherchez une place pour stationner le camion sans remorque illustré. Parmi les surfaces libres, laquelle est adaptée d’après le marquage ?",
+  "options": [
+   "La case B.",
+   "Les deux cases A réunies.",
+   "La surface C réservée aux autocars."
+  ],
+  "correct_index": 0,
+  "explanation": "Le camion peut être stationné entièrement dans la case B, dimensionnée pour lui.",
+  "option_explanations": [
+   "Le camion peut être stationné entièrement dans la case B, dimensionnée pour lui.",
+   "Deux cases dimensionnées pour des voitures de tourisme ne deviennent pas une place pour camion si on les utilise ensemble.",
+   "La réservation expresse exclut le camion."
+  ],
+  "image_id": "c-vs-park",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S79"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-VS-046",
+  "category": "C",
+  "category_code": "2.13",
+  "category_path": "questions/C/verkehrsregeln-und-signale",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Éléments aérodynamiques arrière rétractables",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Les éléments aérodynamiques arrière déployés dépassent de 600 mm la longueur maximale autorisée du véhicule. Après le tronçon illustré se trouve un tronçon limité par signal à 50 km/h. Où la prescription particulière impose-t-elle de les rétracter ?",
+  "options": [
+   "Déjà sur le tronçon illustré, en raison des seuls 600 mm.",
+   "Sur le tronçon suivant limité à 50 km/h.",
+   "Uniquement sur un tronçon limité à moins de 50 km/h."
+  ],
+  "correct_index": 1,
+  "explanation": "Sur le tronçon suivant, il y a à la fois un dépassement de plus de 500 mm et une vitesse maximale signalée de 50 km/h au plus.",
+  "option_explanations": [
+   "Les 60 km/h illustrés dépassent le seuil de vitesse de cette prescription.",
+   "Sur le tronçon suivant, il y a à la fois un dépassement de plus de 500 mm et une vitesse maximale signalée de 50 km/h au plus.",
+   "La limite inclut exactement 50 km/h."
+  ],
+  "image_id": "c-vs-tempo",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "RES-V58"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Einziehbare aerodynamische Heckelemente"
+  ]
+ },
+ {
+  "id": "C-VS-047",
+  "category": "C",
+  "category_code": "2.13",
+  "category_path": "questions/C/verkehrsregeln-und-signale",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Stationnement d’un véhicule automobile lourd en pente",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Vous stationnez un camion lourd sur une route en légère pente. Le frein de stationnement est serré et le rapport le plus bas est engagé. Quand faut-il aussi utiliser le dispositif d’immobilisation illustré ?",
+  "options": [
+   "Déjà sur cette légère pente.",
+   "Seulement sur une forte pente.",
+   "Uniquement s’il est impossible d’engager un rapport."
+  ],
+  "correct_index": 0,
+  "explanation": "Pour les véhicules automobiles lourds, les cales de roue sont prescrites même sur une pente légère.",
+  "option_explanations": [
+   "Pour les véhicules automobiles lourds, les cales de roue sont prescrites même sur une pente légère.",
+   "La règle particulière visant les véhicules automobiles lourds s’applique dès une pente moindre.",
+   "Le rapport engagé ne remplace pas la cale supplémentaire prescrite pour cette catégorie de véhicules."
+  ],
+  "image_id": "c-rad-002",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "RES-V22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Parkieren eines schweren Motorwagens im Gefälle"
+  ]
+ }
+]

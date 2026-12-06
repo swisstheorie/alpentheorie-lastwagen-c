@@ -1,0 +1,1702 @@
+[
+ {
+  "id": "C-VS-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Belirli taşıtlara yönelik yasaklar",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Yük taşımaya mahsus boş bir kamyon sürüyorsunuz. Ruhsatta izin verilen toplam ağırlık 7,5 t. Görseldeki levhanın bulunduğu yola istisna izni olmadan girebilir misiniz?",
+  "options": [
+   "Evet, o andaki ağırlık 3,5 t’nin altında kalırsa.",
+   "Hayır, yasak kamyonu boşken de kapsar.",
+   "Evet, ticari teslimat yapılmıyorsa."
+  ],
+  "correct_index": 1,
+  "explanation": "Esas olan araç türüdür. Boş sefer, aracın sınıfını değiştirmez.",
+  "option_explanations": [
+   "Levha, o andaki fiilî ağırlık için bir sınır belirtmiyor.",
+   "Esas olan araç türüdür. Boş sefer, aracın sınıfını değiştirmez.",
+   "Tek seferin amacı yasağı kaldırmaz."
+  ],
+  "image_id": "c-vs-verbot",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Belirli taşıtlara yönelik yasaklar",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "İlk yol ayrımında A, ikinci yol ayrımında B levhası var. Yalnız yük taşımak için tescil edilmiş 12 t’lik motorlu taşıtı hangisi kapsar?",
+  "options": [
+   "Yalnız A.",
+   "Yalnız B.",
+   "İkisi de."
+  ],
+  "correct_index": 0,
+  "explanation": "A, kamyonların geçişini yasaklar.",
+  "option_explanations": [
+   "A, kamyonların geçişini yasaklar.",
+   "B, toplu yolcu taşıtlarıyla ilgilidir.",
+   "Kamyonun ağır olması tek başına onu bir toplu yolcu taşıtı yapmaz."
+  ],
+  "image_id": "c-vs-typen",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Yerel erişim trafiği",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Teslimat adresi doğrudan yasaklı yol kesiminde. Ek levhaya göre hangi yolculuğa izin verilir?",
+  "options": [
+   "Teslimattan sonra yolu yeniden kestirme olarak kullanmak.",
+   "Bölge dışındaki bir müşteriye giderken durmadan geçmek.",
+   "Sipariş edilen malı bu adrese teslim etmek."
+  ],
+  "correct_index": 2,
+  "explanation": "Yola cephesi olan bir taşınmaza teslimat, yerel erişim trafiğidir.",
+  "option_explanations": [
+   "Sonraki transit geçişin teslimat adresiyle ilgisi yoktur.",
+   "Bölge dışındaki bir iş tek başına yerel erişim hakkı sağlamaz.",
+   "Yola cephesi olan bir taşınmaza teslimat, yerel erişim trafiğidir."
+  ],
+  "image_id": "c-vs-dienst",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S17",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Yerel erişim trafiği",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Kamyonla bir montaj teknisyenini yola cephesi olan bir taşınmazdaki işe götürüyorsunuz. Oraya mal teslim etmiyorsunuz. Ek levha neye izin veriyor?",
+  "options": [
+   "Teknisyen olmadan yalnızca aletlerin taşınmasına.",
+   "Yalnızca teknisyen orada ikamet ediyorsa yolculuğa.",
+   "Teknisyenin görev yerine götürülmesine."
+  ],
+  "correct_index": 2,
+  "explanation": "Yola cephesi olan bir taşınmazda çalışan kişinin götürülmesi de kapsama girer.",
+  "option_explanations": [
+   "İstisna, işe götürülen kişiyi de kapsar.",
+   "İş için gitmek, o taşınmazda ikamet etmeyi gerektirmez.",
+   "Yola cephesi olan bir taşınmazda çalışan kişinin götürülmesi de kapsama girer."
+  ],
+  "image_id": "c-vs-dienst",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S17",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Yasağın geçerliliği",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "18 t’lik kamyonunuz salı günü saat 08.30’da levhaya ulaşıyor. Normal bir iş günü. Bu girişte ne geçerlidir?",
+  "options": [
+   "Yerel yasak şu anda geçerlidir.",
+   "Saat bilgisi bir teslimat aralığını gösterir.",
+   "Bilgi yalnızca park edilmiş kamyonları ilgilendirir."
+  ],
+  "correct_index": 0,
+  "explanation": "Salı günü ve verilen saat, belirtilen zaman aralığına giriyor.",
+  "option_explanations": [
+   "Salı günü ve verilen saat, belirtilen zaman aralığına giriyor.",
+   "Ek levha, üstündeki yasağın geçerliliğini sınırlar.",
+   "Ana levha park etmeyi değil girişi düzenler."
+  ],
+  "image_id": "c-vs-zeit",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S16",
+   "VS13-S17",
+   "VS13-ASTRA",
+   "VS13-S19",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Belirli taşıtlara yönelik yasaklar",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Kamyonunuz, izin verilen toplam ağırlığı 650 kg olan ticari bir römork çekiyor. Ek levha yok. Bu levha sefer için ne anlama geliyor?",
+  "options": [
+   "Römork 750 kg’nin altında olduğu için girişe izin verilir.",
+   "Bu römorkla giriş yasaktır.",
+   "Römork yüksüzse girişe izin verilir."
+  ],
+  "correct_index": 1,
+  "explanation": "Genel römork yasağı hafif ticari römorkları da kapsar.",
+  "option_explanations": [
+   "Ruhsattaki ağırlık sınırı bu levhaya bir istisna oluşturmaz.",
+   "Genel römork yasağı hafif ticari römorkları da kapsar.",
+   "Yük durumu römork çekildiği gerçeğini değiştirmez."
+  ],
+  "image_id": "c-vs-anhaenger",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Belirli taşıtlara yönelik yasaklar",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Ticari bir römork bugün 480 kg ağırlığında. Ruhsatta izin verilen toplam ağırlık 700 kg. Kamyon burada bu römorku çekebilir mi?",
+  "options": [
+   "Evet, fiilî ağırlığı ek levhadaki sınırın altında.",
+   "Hayır, kayıtlı toplam ağırlığı ek levhadaki sınırı aşıyor.",
+   "Evet, çeken aracın boş ağırlığı dikkate alınmadığı için."
+  ],
+  "correct_index": 1,
+  "explanation": "Bu ek levhada römorkun ruhsatındaki toplam ağırlık esas alınır.",
+  "option_explanations": [
+   "Burada karşılaştırılan değer o anki ağırlık değildir.",
+   "Bu ek levhada römorkun ruhsatındaki toplam ağırlık esas alınır.",
+   "Çeken aracın ağırlığı belirleyici değildir. Sınırı römorkun kendisi aşıyor."
+  ],
+  "image_id": "c-vs-grenze",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Belirli taşıtlara yönelik yasaklar",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Hafif, ticari bir merkez dingilli römork çekiyorsunuz. İki levhadan hangisi bu yapıya açıkça istisna tanıyor?",
+  "options": [
+   "Levha A.",
+   "Levha B.",
+   "Her iki levha da."
+  ],
+  "correct_index": 1,
+  "explanation": "2.09.1, merkez dingilli römorkları ve yarı römorkları kapsam dışında bırakır.",
+  "option_explanations": [
+   "Genel römork yasağı, sırf merkez dingilli olduğu için römorka istisna tanımaz.",
+   "2.09.1, merkez dingilli römorkları ve yarı römorkları kapsam dışında bırakır.",
+   "İki levhanın kapsamı farklıdır."
+  ],
+  "image_id": "c-vs-arten",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Belirli taşıtlara yönelik yasaklar",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Kamyonunuzun bugünkü yolculukta SDR’ye göre işaretlenmesi gerekiyor. Yalnızca bu işaretleme zorunluluğu nedeniyle hangi giriş kamyona kapalıdır? İki giriş de açık havadadır.",
+  "options": [
+   "Giriş A.",
+   "Giriş B.",
+   "Kesinlikle her ikisi de."
+  ],
+  "correct_index": 0,
+  "explanation": "A, tehlikeli yük taşıyan araçlara yönelik yasağı gösterir.",
+  "option_explanations": [
+   "A, tehlikeli yük taşıyan araçlara yönelik yasağı gösterir.",
+   "B, suya zarar verebilecek yüklerin belirli bir grubunu ilgilendirir. Tek başına işaretleme zorunluluğu yeterli değildir.",
+   "B’nin geçerliliği yükün türüne bağlıdır."
+  ],
+  "image_id": "c-vs-gefahr",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Belirli taşıtlara yönelik yasaklar",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "SDR Ek 2 madde 2.2 kapsamına açıkça giren mallar taşıyorsunuz. Suları korumaya yönelik kısıtlamayı hangi levha gösterir?",
+  "options": [
+   "Levha A.",
+   "Levha B.",
+   "Hiçbiri."
+  ],
+  "correct_index": 1,
+  "explanation": "Dalga simgesi, suya zarar verebilecek yükleri taşıyan araçların giriş yasağını gösterir.",
+  "option_explanations": [
+   "A, tehlikeli madde taşıyan araçlara ilişkin genel levhadır; özellikle suları korumaya yönelik değildir.",
+   "Dalga simgesi, suya zarar verebilecek yükleri taşıyan araçların giriş yasağını gösterir.",
+   "SSV bu mallar için dalga simgeli levhayı öngörür."
+  ],
+  "image_id": "c-vs-gefahr",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Ağırlık levhaları",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Ruhsattaki toplam ağırlık 7,5 t, bugünkü fiilî ağırlık 5,3 t. Yalnızca görseldeki levhaya göre kamyonunuz geçebilir mi?",
+  "options": [
+   "Evet, güncel değer 5,5 t’nin altında.",
+   "Hayır, ruhsattaki değer 5,5 t’nin üzerinde.",
+   "Bugünkü ağırlığa bakılmaksızın yalnızca boşken."
+  ],
+  "correct_index": 0,
+  "explanation": "Azami ağırlık levhasında fiilî ağırlık dikkate alınır.",
+  "option_explanations": [
+   "Azami ağırlık levhasında fiilî ağırlık dikkate alınır.",
+   "Burada levhayla karşılaştırılan değer ruhsattaki azami ağırlık değildir.",
+   "Levha yalnızca boş geçme şartı koymaz."
+  ],
+  "image_id": "c-vs-gewicht",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S20",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Ağırlık levhaları",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Tartıda önde 2,1 t, arkada 2,6 t ölçülüyor. Bu köprüden geçişi hangi değer engeller?",
+  "options": [
+   "İki dingilin ortalama yükü.",
+   "Arka dingilin yükü.",
+   "İki dingilin yüklerinin toplamı."
+  ],
+  "correct_index": 1,
+  "explanation": "2,6 t, levhada belirtilen dingil başına 2,4 t’yi aşıyor.",
+  "option_explanations": [
+   "Ortalamanın sınırı aşmaması, arka dingilin yükünü telafi etmez.",
+   "2,6 t, levhada belirtilen dingil başına 2,4 t’yi aşıyor.",
+   "Simge tek bir dingili gösterir."
+  ],
+  "image_id": "c-vs-achse",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S20",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Güzergâha bağlı araç ölçüleri",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Sabit sürücü kabini 3,2 m yüksekliğinde. Taşınan üstyapı yol yüzeyinden 3,6 m’ye ulaşıyor. Tüneldeki levha neyi gerektirir?",
+  "options": [
+   "Sürücü kabini daha alçak olduğundan girmek.",
+   "Tünel kemerinin en yüksek noktasının altından yavaş geçmek.",
+   "Başka bir güzergâh seçmek."
+  ],
+  "correct_index": 2,
+  "explanation": "Kamyon yüküyle birlikte levhadaki 3,5 m sınırını aşar.",
+  "option_explanations": [
+   "Yalnızca kabin yüksekliğinin uygun olması yeterli değildir.",
+   "Kemerin altında yer varmış gibi görünmesi levhadaki sınırı kaldırmaz.",
+   "Kamyon yüküyle birlikte levhadaki 3,5 m sınırını aşar."
+  ],
+  "image_id": "c-vs-hoehe",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S21",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Güzergâha bağlı araç ölçüleri",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Römorksuz kamyonunuz arkaya taşan yükle birlikte 10,4 m, yüksüzken 9,2 m uzunluğunda. Giriş için değerlendirmeniz nedir?",
+  "options": [
+   "Yüksüz araç uzunluğu esas olduğundan girişe izin verilir.",
+   "Levha yalnızca römorklu araç katarlarını kapsar.",
+   "Levhada gösterilen uzunluk sınırı aşılır."
+  ],
+  "correct_index": 2,
+  "explanation": "Ölçümde yük de toplam uzunluğa dahildir.",
+  "option_explanations": [
+   "Levhayla karşılaştırırken yükü uzunluktan çıkaramazsınız.",
+   "Levha tek başına seyreden araçları da kapsar.",
+   "Ölçümde yük de toplam uzunluğa dahildir."
+  ],
+  "image_id": "c-vs-laenge",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S21",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Sollama yasakları",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Kamyonunuzun önünde 25 km/sa hızla bir otomobil gidiyor. Daha hızlı gidebilen bir araç. Karşı yöndeki şerit boşsa burada otomobili sollayabilir misiniz?",
+  "options": [
+   "Evet, şu anda 30 km/sa hızdan daha yavaş gittiği için.",
+   "Evet, yalnızca diğer kamyonları sollamak yasak olduğu için.",
+   "Hayır, o anki hızı istisna sağlamaz."
+  ],
+  "correct_index": 2,
+  "explanation": "İstisna, 30 km/sa hızın üzerine çıkamayan motorlu taşıtlar içindir.",
+  "option_explanations": [
+   "Sadece yavaş sürmek yeterli değildir.",
+   "Hareket hâlindeki çok izli bir otomobil de kapsama girer.",
+   "İstisna, 30 km/sa hızın üzerine çıkamayan motorlu taşıtlar içindir."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Sollama yasakları",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Önünüzdeki iş aracının azami tasarım hızı 30 km/sa. Yol görüşe açık ve başka kısıtlama yok. Ne yapabilirsiniz?",
+  "options": [
+   "Tehlike oluşturmadan sollamak.",
+   "Yalnızca iş aracı önceden durursa sollamak.",
+   "İş aracı 20 km/sa hızın altına inince sollamak."
+  ],
+  "correct_index": 0,
+  "explanation": "30 km/sa hızdan daha hızlı gidemeyen motorlu taşıt, açıkça istisna kapsamındadır.",
+  "option_explanations": [
+   "30 km/sa hızdan daha hızlı gidemeyen motorlu taşıt, açıkça istisna kapsamındadır.",
+   "İstisna, hareket hâlindeki aracı da sollamaya izin verir.",
+   "İstisna aracın çıkabildiği hıza bağlıdır, o anda yaptığı hıza değil."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Sollama yasakları",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Kamyonunuz bir bisiklete yaklaşıyor. Görüş, yanal açıklık ve alan yeterliyse levha hakkında hangi ifade doğrudur?",
+  "options": [
+   "Levha tek başına bisikleti sollamayı yasaklamaz.",
+   "Levha, hareket hâlindeki her aracın yanından geçmeyi yasaklar.",
+   "Kamyon ancak bisikletli bisikletten inerse geçebilir."
+  ],
+  "correct_index": 0,
+  "explanation": "Bisiklet, çok izli bir motorlu taşıt veya tramvay değildir.",
+  "option_explanations": [
+   "Bisiklet, çok izli bir motorlu taşıt veya tramvay değildir.",
+   "Sollanması yasak araçların kapsamı daha dardır.",
+   "Kural böyle bir şart içermez."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Sollama yasakları",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Kamyonunuzun önünde bir tramvay ilerliyor. Tramvayın sağında boş ve kullanmanıza izin verilen bir şerit var. İşlem güvenle yapılabiliyorsa levha neye izin verir?",
+  "options": [
+   "Raylarda ilerlediği için tramvayı soldan sollamaya.",
+   "Hareket hâlindeki tramvayın sağından geçmeye.",
+   "Yalnızca tasarım hızı en çok 30 km/sa ise sağından geçmeye."
+  ],
+  "correct_index": 1,
+  "explanation": "Sağdan bu biçimde geçişe açıkça izin verilir.",
+  "option_explanations": [
+   "Hareket hâlindeki tramvaylar sollama yasağında açıkça kapsanır.",
+   "Sağdan bu biçimde geçişe açıkça izin verilir.",
+   "Sağdan geçme kuralı bu tasarım hızı sınırına bağlı değildir."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Sollama yasakları",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Kendi kendine hareket edebilen ve toplam ağırlığı 8 t olan bir iş makinesi, ağır motorlu iş aracı olarak tescilli. Görseldeki sollama yasaklarından hangisi bu araç için geçerlidir?",
+  "options": [
+   "Yalnızca genel yasak A.",
+   "İkisi de.",
+   "Yalnızca özel yasak B."
+  ],
+  "correct_index": 1,
+  "explanation": "Genel yasak motorlu taşıtlar için geçerlidir; özel yasak da ağır motorlu iş araçlarını kapsar.",
+  "option_explanations": [
+   "B yasağı ağır motorlu iş araçları için de geçerlidir.",
+   "Genel yasak motorlu taşıtlar için geçerlidir; özel yasak da ağır motorlu iş araçlarını kapsar.",
+   "Motorlu iş aracı genel yasağın da kapsamına girer."
+  ],
+  "image_id": "c-vs-vergleich",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Sollama yasakları",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Kamyonlara yönelik sollama yasağı bulunan bir kesimden sonra bu levhaya ulaşıyorsunuz. Burada ne değişir?",
+  "options": [
+   "Kamyonun hız sınırı da sona erer.",
+   "Buradan itibaren yalnızca kamyonlar sollayabilir.",
+   "Özel sollama yasağı sona erer."
+  ],
+  "correct_index": 2,
+  "explanation": "Güvenli ve izin verilen sollama için olağan koşullar geçerliliğini korur.",
+  "option_explanations": [
+   "Yasağın sonunu gösteren levha, sollama yasağıyla ilgilidir.",
+   "Levha herhangi bir öncelik hakkı vermez.",
+   "Güvenli ve izin verilen sollama için olağan koşullar geçerliliğini korur."
+  ],
+  "image_id": "c-vs-ende",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-S32",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Levhayla belirtilen takip mesafesi",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Tünelde önünüzde başka bir ağır kamyon ilerliyor. İki ruhsatta da toplam ağırlık 18 t. Takip mesafeniz 40 m. Nasıl değerlendirirsiniz?",
+  "options": [
+   "En az 10 m eksik.",
+   "Öndeki kamyon boşsa yeterli.",
+   "İki aracın hızı aynıysa yeterli."
+  ],
+  "correct_index": 0,
+  "explanation": "Levhada 50 m belirtilmiştir. 40 m, asgari mesafeden 10 m daha azdır.",
+  "option_explanations": [
+   "Levhada 50 m belirtilmiştir. 40 m, asgari mesafeden 10 m daha azdır.",
+   "Araç sınıfı, ruhsattaki toplam ağırlığa göre belirlenir.",
+   "Hızın sabit kalması asgari mesafe kuralını ortadan kaldırmaz."
+  ],
+  "image_id": "c-vs-abstand",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S28",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Levhayla belirtilen takip mesafesi",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Kamyonunuzun önünde toplam ağırlığı 2 t olan hafif bir otomobil ilerliyor. Otomobile olan takip mesafesi için hangi kural geçerlidir?",
+  "options": [
+   "Levhada yazan değer önde giden her araç için zorunludur.",
+   "Genel güvenli takip mesafesi korunmalıdır.",
+   "Öndeki araç hafifse genel takip mesafesi yükümlülüğü de ortadan kalkar."
+  ],
+  "correct_index": 1,
+  "explanation": "Levha sayısal mesafeyi belirtilen ağır araçların kendi aralarındaki takip için belirler.",
+  "option_explanations": [
+   "Hafif otomobil belirtilen araç grubuna girmez.",
+   "Levha sayısal mesafeyi belirtilen ağır araçların kendi aralarındaki takip için belirler.",
+   "Güvenli takip mesafesi yükümlülüğü devam eder."
+  ],
+  "image_id": "c-vs-abstand",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S28",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Kar zinciri levhaları",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Kamyonun arkasında ikiz tekerlekli bir tahrik dingili var. Metal zincirlerin hangi düzeni bu levhadaki asgari şartı sağlar?",
+  "options": [
+   "Sol taraftaki ikiz tekerleklerin ikisine de zincir takmak.",
+   "Tahriksiz ön dingilin iki tarafına birer zincir takmak.",
+   "Tahrik dingilinin her iki tarafında birer tekerleğe zincir takmak."
+  ],
+  "correct_index": 2,
+  "explanation": "İkiz tekerleklerde aynı dingilin her tarafında birer tahrik tekerleğine zincir takmak yeterlidir.",
+  "option_explanations": [
+   "Sağ tarafta zincir yok.",
+   "Kural, zincirlerin tahrik tekerleklerine takılmasını gerektirir.",
+   "İkiz tekerleklerde aynı dingilin her tarafında birer tahrik tekerleğine zincir takmak yeterlidir."
+  ],
+  "image_id": "c-vs-ketten",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Kar zinciri levhaları",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Kamyonunuz dört tekerlekten çekişli ve kış lastikli. Levhanın yanında ek levha yok. Hangi kural geçerlidir?",
+  "options": [
+   "Levhadaki zincir zorunluluğu bu kamyon için de geçerlidir.",
+   "Dört tekerlekten çekiş, kamyonu her zaman zorunluluktan muaf tutar.",
+   "Zorunluluk yalnızca tekerlekler patinaj yapıyorsa geçerlidir."
+  ],
+  "correct_index": 0,
+  "explanation": "Dört tekerlekten çekiş ve kış lastikleri tek başına zorunlu ekipmanın yerini tutmaz.",
+  "option_explanations": [
+   "Dört tekerlekten çekiş ve kış lastikleri tek başına zorunlu ekipmanın yerini tutmaz.",
+   "Çekiş sistemi genel bir istisna doğurmaz.",
+   "Zorunluluk levhadan itibaren geçerlidir ve aracın çekiş kaybetmesine bağlı değildir."
+  ],
+  "image_id": "c-vs-ketten",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Kar zinciri levhaları",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "İki levhadan hangisi kar zinciri zorunluluğunun sona erdiğini gösterir?",
+  "options": [
+   "Levha A.",
+   "Asfaltta kar kalmadığı anda ikisi de.",
+   "Levha B."
+  ],
+  "correct_index": 2,
+  "explanation": "Kırmızı eğik çizgi, önceden belirtilen zorunluluğu kaldırır.",
+  "option_explanations": [
+   "A, zorunluluğun başlangıcını gösterir.",
+   "Görseller farklı talimatları gösterir; yol yüzeyinin durumu anlamlarını değiştirmez.",
+   "Kırmızı eğik çizgi, önceden belirtilen zorunluluğu kaldırır."
+  ],
+  "image_id": "c-vs-kettenende",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29",
+   "VS13-S32",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Araca bağlı hız sınırı",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "18 t’lik kamyonunuzla otoyolda görseldeki yol çalışması levhasına ulaşıyorsunuz. Koşullar uygunsa burada üst hız sınırı nedir?",
+  "options": [
+   "80 km/sa",
+   "100 km/sa",
+   "60 km/sa"
+  ],
+  "correct_index": 2,
+  "explanation": "Levhada belirtilen daha düşük hız sınırı kamyon için de geçerlidir.",
+  "option_explanations": [
+   "Araca özgü azami hız, yoldaki daha düşük sınırı ortadan kaldırmaz.",
+   "Ne levha ne de araç türü burada 100 km/sa hıza izin verir.",
+   "Levhada belirtilen daha düşük hız sınırı kamyon için de geçerlidir."
+  ],
+  "image_id": "c-vs-tempo",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V5",
+   "VS13-S22",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Asgari hız",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Ağır bir motorlu iş aracının ruhsatına göre azami hızı 25 km/sa. Koşullar uygunsa araç görseldeki yola girebilir mi?",
+  "options": [
+   "Evet, diğer araçların sağından geçmesine izin verdiği sürece.",
+   "Evet, sayı azami hızı gösterir.",
+   "Hayır, izin verilen hızı asgari hızın altındadır."
+  ],
+  "correct_index": 2,
+  "explanation": "Asgari hıza ulaşmasına izin verilmeyen araç bu yola giremez.",
+  "option_explanations": [
+   "Levha böyle bir alternatif şart öngörmez.",
+   "Mavi zemin üzerindeki beyaz sayı asgari hızı gösterir.",
+   "Asgari hıza ulaşmasına izin verilmeyen araç bu yola giremez."
+  ],
+  "image_id": "c-vs-minimum",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S23",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Otoyol şeritleri",
+  "type": "Verkehrssituation",
+  "difficulty": "Grundlagen",
+  "question": "Çizimde aynı yönde kesintisiz üç otoyol şeridi gösteriliyor. Hızı 80 km/sa ile sınırlı kamyonla, sollama sırasında bile hangisini kullanamazsınız?",
+  "options": [
+   "B şeridini.",
+   "A şeridini.",
+   "C şeridini."
+  ],
+  "correct_index": 1,
+  "explanation": "En soldaki şerit, 100 km/sa üzerinde hızla gitmesine izin verilen araçlara ayrılmıştır.",
+  "option_explanations": [
+   "B orta şerittir ve bu özel yasağa tabi değildir.",
+   "En soldaki şerit, 100 km/sa üzerinde hızla gitmesine izin verilen araçlara ayrılmıştır.",
+   "C sağdaki normal şerittir."
+  ],
+  "image_id": "c-vs-streifen",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V36"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Otoyol şeritleri",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Görseldeki otoyolda trafik yürüme hızına kadar yavaşlıyor. Kamyonla B şeridindesiniz. Acil geçiş koridoru için hangi yöne yanaşırsınız?",
+  "options": [
+   "Sola, A ile B arasındaki çizgiye.",
+   "A’ya geçip kendi sağında dururum.",
+   "Kullanılabilir alan içinde sağa yanaşırım."
+  ],
+  "correct_index": 2,
+  "explanation": "Koridor A ile B arasında oluşur. B şeridindeki araçlar sağa yanaşır.",
+  "option_explanations": [
+   "Böylece ayrılması gereken koridor daralır.",
+   "Sol şeride geçmek burada koridor oluşturmaz.",
+   "Koridor A ile B arasında oluşur. B şeridindeki araçlar sağa yanaşır."
+  ],
+  "image_id": "c-vs-gasse",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V36"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Dar yolda karşılaşma",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Geçiş önceliğini belirleyen levha bulunmayan düz bir dar kesimde görseldeki araçlar karşılaşıyor. Yan yana geçemiyorlar. Araç türüne göre hangisinin geçiş önceliği var?",
+  "options": [
+   "Kamyonun.",
+   "Bugünkü fiilî ağırlığı daha yüksek olan aracın.",
+   "Toplu yolcu taşıtının."
+  ],
+  "correct_index": 2,
+  "explanation": "Dar bir yolda yan yana geçmek mümkün değilse toplu yolcu taşıtının kamyona göre önceliği vardır.",
+  "option_explanations": [
+   "Yük taşımaya yönelik üstyapı, toplu yolcu taşıtına karşı öncelik sağlamaz.",
+   "Bugünkü tartı değeri değil, burada araç türü belirleyicidir.",
+   "Dar bir yolda yan yana geçmek mümkün değilse toplu yolcu taşıtının kamyona göre önceliği vardır."
+  ],
+  "image_id": "c-vs-eng",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-031",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Dar yolda karşılaşma",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Aynı türden iki römorksuz kamyon düz yolda yan yana geçemiyor. Her ikisinin de arkasında uygun bir geçiş cebi var. Geriye kim gider?",
+  "options": [
+   "Kamyon A.",
+   "Kamyon B.",
+   "Mesafeye bakılmaksızın boş kamyon."
+  ],
+  "correct_index": 0,
+  "explanation": "A, kendi geçiş cebine B’den daha yakındır.",
+  "option_explanations": [
+   "A, kendi geçiş cebine B’den daha yakındır.",
+   "B’nin geri gideceği mesafe daha uzundur.",
+   "Araçlar aynı türden olduğunda burada geçiş cebine yakınlık belirleyicidir."
+  ],
+  "image_id": "c-vs-bucht",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-032",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Dağ yolları",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Aynı türden iki kamyon dik ve dar kesimde karşılaşıyor. Hiçbiri bir geçiş cebine yakın değil. Temel kurala göre kim geri gitmelidir?",
+  "options": [
+   "Yokuş aşağı giden kamyon.",
+   "Yokuş yukarı giden kamyon.",
+   "Motor gücü daha düşük kamyon."
+  ],
+  "correct_index": 0,
+  "explanation": "Dik yolda aynı türden araçlar için genel kural budur.",
+  "option_explanations": [
+   "Dik yolda aynı türden araçlar için genel kural budur.",
+   "Bu durumda yakındaki bir geçiş cebine ilişkin istisna uygulanmaz.",
+   "Karşılaşmada belirleyici olan motor gücü değildir."
+  ],
+  "image_id": "c-vs-berg",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V38"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-033",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Dağ yolları",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Yokuş yukarı giden A kamyonu uygun bir geçiş cebinin hemen önünde. Aynı türden yokuş aşağı giden B ise uzun bir mesafeyi geri gitmek zorunda kalır. Bu karşılaşmayı nasıl çözersiniz?",
+  "options": [
+   "A’nın konumu ne olursa olsun B uzun bir mesafe geri gitmelidir.",
+   "A yakındaki geçiş cebine girer.",
+   "İkisi de yan yana gelene kadar ilerler."
+  ],
+  "correct_index": 1,
+  "explanation": "Geçiş cebine yakınlık, yokuş aşağı giden aracın geri gitmesi genel kuralına istisna oluşturur.",
+  "option_explanations": [
+   "Yakında bir geçiş cebi olduğu için istisna uygulanır.",
+   "Geçiş cebine yakınlık, yokuş aşağı giden aracın geri gitmesi genel kuralına istisna oluşturur.",
+   "Tam o noktada yan yana geçmeye yetecek alan yoktur."
+  ],
+  "image_id": "c-vs-berg2",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V38"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-034",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Görüş mesafesine göre sürüş",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Dar bir kesimde kamyonunuzla karşıdan gelen araçların yan yana geçmesi zor. Virajdan itibaren 64 m ileriyi görebiliyorsunuz. Kaç metre içinde durabilecek durumda olmalısınız?",
+  "options": [
+   "64 m",
+   "32 m",
+   "16 m"
+  ],
+  "correct_index": 1,
+  "explanation": "Yan yana geçişin zor olduğu yerde görüş mesafesinin yarısı esas alınır. 64 m ÷ 2 = 32 m.",
+  "option_explanations": [
+   "Bu, görüş mesafesinin tamamıdır.",
+   "Yan yana geçişin zor olduğu yerde görüş mesafesinin yarısı esas alınır. 64 m ÷ 2 = 32 m.",
+   "Görüş mesafesinin dörtte biri aranan değer değildir."
+  ],
+  "image_id": "c-vs-sicht",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-035",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Yerel erişim trafiği",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Varış yeri köyün ilerisinde, ana yol üzerinde. Mahalle içinden geçen tali güzergahta görseldeki levha var. 18 t’lik kamyonunuzla nereden geçersiniz?",
+  "options": [
+   "Açık olan ana yoldan.",
+   "Daha ileride mal teslim edeceğim için mahallenin içinden.",
+   "Alıcı kısa yolu istiyorsa mahallenin içinden."
+  ],
+  "correct_index": 0,
+  "explanation": "Mahallede bir varış noktanız veya izinli bir yerel erişim göreviniz yok.",
+  "option_explanations": [
+   "Mahallede bir varış noktanız veya izinli bir yerel erişim göreviniz yok.",
+   "Mahalle dışında teslimat yapmak mahalleden geçme hakkı vermez.",
+   "Müşterinin isteği, levhanın koyduğu kısıtlamayı değiştirmez."
+  ],
+  "image_id": "c-vs-lieferweg",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S17",
+   "VS13-S19",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-036",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Belirli taşıtlara yönelik yasaklar",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Yük taşımaya mahsus 6 t’lik bir kamyon sürüyorsunuz. Bugünkü ağırlığı 5,0 t. Birbirinden ayrı iki girişin hangisi kendi levhasına göre açıktır?",
+  "options": [
+   "Giriş A.",
+   "Giriş B.",
+   "İki giriş de."
+  ],
+  "correct_index": 1,
+  "explanation": "5,0 t, 5,5 t ağırlık sınırının altındadır.",
+  "option_explanations": [
+   "Kamyon yasağı araç türüne bağlıdır.",
+   "5,0 t, 5,5 t ağırlık sınırının altındadır.",
+   "Aracın o anda daha hafif olması A girişindeki yasağı kaldırmaz."
+  ],
+  "image_id": "c-vs-paar",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-S20",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-037",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Araca bağlı hız sınırı",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Otoyolda yol çalışmasından önce 60 km/sa levhası var. Koşullar iyiyken standart ağır kamyonla burada en fazla ne kadar hızlı gidebilirsiniz?",
+  "options": [
+   "Araç türü nedeniyle 80 km/sa.",
+   "Yol türü nedeniyle 120 km/sa.",
+   "Levha nedeniyle 60 km/sa."
+  ],
+  "correct_index": 2,
+  "explanation": "Burada levhadaki sınır, araç için geçerli 80 km/sa sınırından düşüktür.",
+  "option_explanations": [
+   "Araca özgü azami hız, levhadaki daha düşük sınırı aşmaya izin vermez.",
+   "Genel otoyol sınırı yerine levhadaki daha düşük sınır geçerlidir.",
+   "Burada levhadaki sınır, araç için geçerli 80 km/sa sınırından düşüktür."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V5",
+   "VS13-S22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-038",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Sollamayı kolaylaştırma",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Yerleşim yeri dışında normal iki şeritli bir yolda birkaç ağır kamyon art arda ilerliyor. Daha hızlı araçların kamyonları teker teker sollayabilmesi gerekiyor. Kamyonlar bu amaçla aralarında en az ne kadar mesafe bırakmalıdır?",
+  "options": [
+   "100 m",
+   "50 m",
+   "Bir kamyon uzunluğu"
+  ],
+  "correct_index": 0,
+  "explanation": "Bu mesafe, daha hızlı araçların kamyonlar arasına tekrar girebilmesini kolaylaştırır.",
+  "option_explanations": [
+   "Bu mesafe, daha hızlı araçların kamyonlar arasına tekrar girebilmesini kolaylaştırır.",
+   "Bu mesafe, durum için öngörülen sınırın altındadır.",
+   "Bir araç uzunluğu bu özel kural için yeterli değildir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V10"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-039",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Sollamayı kolaylaştırma",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Yerleşim yeri dışındaki virajlı bir yolda yavaş giden kamyonunuzun arkasında bir araç sırası oluşuyor. Sağda boş ve uygun bir geçiş cebi var. Sollamayı kolaylaştırmak için ne gerekebilir?",
+  "options": [
+   "Geçiş cebinde durup sıradaki araçların geçmesine izin vermek.",
+   "Arkadan gelenler yolu daha iyi görsün diye virajlarda yolun ortasına yaklaşmak.",
+   "Biri şeridinden çıkıp sollamaya başlayınca taşıt yolunda hızlanmak."
+  ],
+  "correct_index": 0,
+  "explanation": "Ağır motorlu taşıtlar yerleşim yeri dışında daha hızlı araçların sollamasını uygun şekilde kolaylaştırmalıdır.",
+  "option_explanations": [
+   "Ağır motorlu taşıtlar yerleşim yeri dışında daha hızlı araçların sollamasını uygun şekilde kolaylaştırmalıdır.",
+   "Bu tutum karşı yöndeki trafiğe ve sollamaya ayrılan alanı daraltır.",
+   "Hızlanmak başlamış bir sollamayı zorlaştırır."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V10"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-040",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Dar yolda karşılaşma",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Düz ve dar bir yolda ağır, römorksuz bir kamyon ile hafif, römorksuz bir otomobil yan yana geçemiyor. Aksini belirten bir levha yok. Hangi kural geçerlidir?",
+  "options": [
+   "Daha kolay manevra yaptığı için hafif otomobilin önceliği vardır.",
+   "Ağır motorlu taşıtın hafif olana göre önceliği vardır.",
+   "Geçiş cebine yakın olan aracın her zaman önceliği vardır."
+  ],
+  "correct_index": 1,
+  "explanation": "Bu karşılaşmanın kuralı, ağır motorlu taşıta hafif motorlu taşıt karşısında öncelik verir.",
+  "option_explanations": [
+   "Manevra yeteneği burada öncelik sağlamaz.",
+   "Bu karşılaşmanın kuralı, ağır motorlu taşıta hafif motorlu taşıt karşısında öncelik verir.",
+   "Yakındaki geçiş cebine ilişkin kural aynı türden araçlar içindir ve kimin geri gideceğini belirler."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-041",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Dar yolda karşılaşma",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Geçiş önceliği levhası bulunmayan düz bir yolda römorksuz kamyonunuz karşıdan gelen kamyon-römork katarıyla yan yana geçemiyor. Hangi kural geçerlidir?",
+  "options": [
+   "Daha ağır yüklenmişse römorksuz kamyonun önceliği vardır.",
+   "Yolda daha az yer kapladığı için römorksuz kamyonun önceliği vardır.",
+   "Kamyon-römork katarının önceliği vardır."
+  ],
+  "correct_index": 2,
+  "explanation": "Dar yolda kamyon-römork katarının diğer araçlara göre önceliği vardır.",
+  "option_explanations": [
+   "O andaki faydalı yük öncelik sırasını değiştirmez.",
+   "Daha kısa araç olmak burada öncelik sağlamaz.",
+   "Dar yolda kamyon-römork katarının diğer araçlara göre önceliği vardır."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-042",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Yasağın geçerliliği",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Bir kavşaktan önce kamyonlara sollama yasağı vardı. Kavşağın sonunu geçtiniz. Levha tekrarlanmadı ve başka kısıtlama yok. Bundan sonra ne geçerlidir?",
+  "options": [
+   "Yasak yerleşim yerinin sonuna kadar devam eder.",
+   "Bir otomobil sollama yapana kadar yasak devam eder.",
+   "Önceki levhayla belirtilen sollama yasağı burada sona erer."
+  ],
+  "correct_index": 2,
+  "explanation": "Yasak en çok bir sonraki kavşağın sonuna kadar geçerlidir. Genel sollama kuralları uygulanmaya devam eder.",
+  "option_explanations": [
+   "Bu durumda yasağın sonunu yerleşim yeri sınırı belirlemez.",
+   "Başka sürücülerin davranışı, yasağın geçerli olduğu kesimi değiştirmez.",
+   "Yasak en çok bir sonraki kavşağın sonuna kadar geçerlidir. Genel sollama kuralları uygulanmaya devam eder."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S16",
+   "VS13-S26"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-043",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Kar zinciri levhaları",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Kamyonda metal zincir yerine tekstil malzemeden çekiş yardımcıları kullanılacak. Bu ekipman hangi koşulda levhadaki zincir zorunluluğunu karşılar?",
+  "options": [
+   "Satıcı ekipmanı genel olarak kar için öneriyorsa.",
+   "Başka bir malzemeden yapılmış bu eşdeğer tertibat ASTRA tarafından onaylanmışsa.",
+   "Sürücü ekipmanı daha önce aynı yolda kullanmışsa."
+  ],
+  "correct_index": 1,
+  "explanation": "SSV, onaylanmış bu tür eşdeğer tertibatlara izin verir.",
+  "option_explanations": [
+   "Satıcının önerisi onayın yerini tutmaz.",
+   "SSV, onaylanmış bu tür eşdeğer tertibatlara izin verir.",
+   "Ekipmanı daha önce kullanmış olmak onayını kanıtlamaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-044",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Belirli taşıtlara yönelik yasaklar",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Römork için ek levhası olmayan genel römork yasağı levhası geçerli. Kural hangi römork türünü veya kullanımını açıkça istisna sayar?",
+  "options": [
+   "Tarım römorklarını.",
+   "Tek dingilli bütün ticari römorkları.",
+   "Yük taşımaya mahsus bütün boş römorkları."
+  ],
+  "correct_index": 0,
+  "explanation": "2.09 genel yasağı tarım römorklarını kapsam dışı bırakır.",
+  "option_explanations": [
+   "2.09 genel yasağı tarım römorklarını kapsam dışı bırakır.",
+   "Dingil sayısı böyle bir istisna sağlamaz.",
+   "Boş sefer tek başına istisna değildir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-045",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "İşaretli park yerleri",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Görseldeki römorksuz kamyonu park etmek için yer arıyorsunuz. Boş alanlardan hangisi işaretlemesine göre uygundur?",
+  "options": [
+   "Yer B.",
+   "A ile gösterilen iki yer birlikte.",
+   "Toplu yolcu taşıtları için işaretlenmiş C alanı."
+  ],
+  "correct_index": 0,
+  "explanation": "Kamyon, boyutlarına uygun B yerinin sınırları içinde bütünüyle park edilebilir.",
+  "option_explanations": [
+   "Kamyon, boyutlarına uygun B yerinin sınırları içinde bütünüyle park edilebilir.",
+   "Otomobillere göre boyutlandırılmış iki park yerini birlikte kullanmak, bunları kamyon park yerine dönüştürmez.",
+   "Açıkça başka araçlara ayrılmış olması, kamyonu kapsam dışı bırakır."
+  ],
+  "image_id": "c-vs-park",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S79"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-VS-046",
+  "category": "C",
+  "category_code": "2.13",
+  "category_path": "questions/C/verkehrsregeln-und-signale",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Geri çekilebilir aerodinamik arka elemanlar",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Açılmış aerodinamik arka elemanlar, izin verilen azami araç uzunluğunu 600 mm aşıyor. Görseldeki kesimden sonra 50 km/sa levhalı bir yol geliyor. Özel kural bu elemanların nerede geri çekilmesini gerektirir?",
+  "options": [
+   "Yalnızca 600 mm taşma nedeniyle daha görseldeki kesimde.",
+   "Sonraki 50 km/sa’lik kesimde.",
+   "Ancak 50 km/sa’in altında hız sınırı olan bir kesimde."
+  ],
+  "correct_index": 1,
+  "explanation": "500 mm’yi aşan taşma ve en fazla 50 km/sa levha sınırı orada aynı anda söz konusudur.",
+  "option_explanations": [
+   "Görseldeki 60 km/sa, kuraldaki hız eşiğinin üstündedir.",
+   "500 mm’yi aşan taşma ve en fazla 50 km/sa levha sınırı orada aynı anda söz konusudur.",
+   "Tam 50 km/sa da sınırın kapsamındadır."
+  ],
+  "image_id": "c-vs-tempo",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "RES-V58"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Einziehbare aerodynamische Heckelemente"
+  ]
+ },
+ {
+  "id": "C-VS-047",
+  "category": "C",
+  "category_code": "2.13",
+  "category_path": "questions/C/verkehrsregeln-und-signale",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Ağır motorlu taşıtı eğimde park etme",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Hafif eğimli bir yolda ağır bir kamyonu park ediyorsunuz. Park freni çekili ve en düşük vites takılı. Görseldeki emniyet aracını ayrıca ne zaman kullanmalısınız?",
+  "options": [
+   "Bu hafif eğimde de.",
+   "Yalnızca dik eğimde.",
+   "Yalnızca vitese takmak mümkün değilse."
+  ],
+  "correct_index": 0,
+  "explanation": "Ağır motorlu taşıtlarda tekerlek takozları daha hafif eğimlerde de zorunludur.",
+  "option_explanations": [
+   "Ağır motorlu taşıtlarda tekerlek takozları daha hafif eğimlerde de zorunludur.",
+   "Ağır motorlu taşıtlar için özel kural daha düşük eğimlerde de uygulanır.",
+   "Vitese takmak, bu araç türünde ayrıca zorunlu tutulan takozun yerini tutmaz."
+  ],
+  "image_id": "c-rad-002",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "RES-V22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Parkieren eines schweren Motorwagens im Gefälle"
+  ]
+ }
+]

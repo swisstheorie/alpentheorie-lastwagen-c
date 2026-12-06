@@ -1,0 +1,12 @@
+{
+ "c-uv-kiste": "Virajdan sonra yola dökülen yük.",
+ "c-uv-autobahn": "İki yönü ayrılmış taşıt yolları.",
+ "c-uv-bach": "Dere kenarında sıvı sızıntısı.",
+ "c-uv-gleis": "Hemzemin geçitte kaza.",
+ "c-uv-velo": "Bisiklet yolunda çarpışma.",
+ "c-uv-tunnel": "Karayolu tünelinde kaza.",
+ "c-uv-brand": "Tünelde araç yangını.",
+ "c-uv-park": "Manevra sırasında çarpma.",
+ "c-uv-zufahrt": "İki kapılı işletme sahası. Bir kişi yaralı. Diğer kişinin durumu henüz değerlendiriliyor.",
+ "c-res-hilfe": "A tepki vermiyor ve yalnızca ara sıra kesik kesik nefes alıyor. B anlaşılır yanıt veriyor, düzenli soluyor ve ön kolu şiddetli kanıyor. AED: I cihazı açma, II elektrotları yapıştırma, III ritim analizi."
+}
