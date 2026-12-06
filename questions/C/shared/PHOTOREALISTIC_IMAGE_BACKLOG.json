@@ -3,7 +3,7 @@
   "source_question_total": 600,
   "legacy_illustrated": 487,
   "photorealistic_target_minimum": 480,
-  "photorealistic_mapped": 482,
+  "photorealistic_mapped": 487,
   "missing_to_target": 0,
   "by_category": [
     {
@@ -16,7 +16,7 @@
       "category": "transportvorschriften",
       "german_questions": 37,
       "legacy_illustrated": 29,
-      "photo_mapped": 27
+      "photo_mapped": 29
     },
     {
       "category": "unfallverhalten",
@@ -64,7 +64,7 @@
       "category": "fahrzeugwartung",
       "german_questions": 30,
       "legacy_illustrated": 24,
-      "photo_mapped": 22
+      "photo_mapped": 24
     },
     {
       "category": "aggregate-und-systeme",
@@ -88,49 +88,15 @@
       "category": "ladungssicherung",
       "german_questions": 61,
       "legacy_illustrated": 49,
-      "photo_mapped": 48
+      "photo_mapped": 49
     }
   ],
-  "pending_groups": [
-    {
-      "category": "transportvorschriften",
-      "source_task": 15,
-      "original_image_id": "c-res-breite",
-      "question_ids": [
-        "C-TRV-036"
-      ]
-    },
-    {
-      "category": "ladungssicherung",
-      "source_task": 15,
-      "original_image_id": "c-res-achse",
-      "question_ids": [
-        "C-LS14-061"
-      ]
-    },
-    {
-      "category": "transportvorschriften",
-      "source_task": 15,
-      "original_image_id": "c-res-gabel",
-      "question_ids": [
-        "C-TRV-037"
-      ]
-    },
-    {
-      "category": "fahrzeugwartung",
-      "source_task": 10,
-      "original_image_id": "c-fzw-latch",
-      "question_ids": [
-        "C-FZW-023",
-        "C-FZW-024"
-      ]
-    }
-  ],
-  "compatibility_review": [
-    {
-      "question_id": "C-FZW-023",
-      "reason_de": "Bei Variante A muss der Riegel erkennbar am Halter anliegen. Das geprüfte KI-Motiv zeigte einen kleinen Abstand und wurde verworfen."
-    }
-  ],
-  "integration_de": "Nur zugeordnete Originalbilder durch die angegebene Foto-ID ersetzen. Die Quellbanken bleiben auf ihren unveränderten Referenzständen. Für die übrigen IDs gelten weiterhin die bisherigen Entwurfsbilder. Die Warteschlange ist keine Freigabe."
+  "pending_groups": [],
+  "compatibility_review": [],
+  "integration_de": "Nur zugeordnete Originalbilder durch die angegebene Foto-ID ersetzen. Die Quellbanken bleiben auf ihren unveränderten Referenzständen. Für die übrigen IDs gelten weiterhin die bisherigen Entwurfsbilder. Die Warteschlange ist keine Freigabe.",
+  "task017_cross_check": {
+    "source_commit": "adce35395385b9ec318b7338ffc587ef5a0c6a38",
+    "overrides": 11,
+    "review_pending_de": "Sachprüfung aller Motive und Freigabe in Task 019. Interne Produktionsbeschreibungen nicht als Antwort-Alttexte anzeigen."
+  }
 }

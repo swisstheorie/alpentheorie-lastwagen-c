@@ -1267,6 +1267,18 @@
       "source_commit": "3d04b24f07eeac42c2849bf2e8d0b6a0b3c31316"
     },
     {
+      "question_id": "C-FZW-023",
+      "original_image_id": "c-fzw-latch",
+      "new_image_id": "at18-p10-c-fzw-latch",
+      "source_commit": "3d04b24f07eeac42c2849bf2e8d0b6a0b3c31316"
+    },
+    {
+      "question_id": "C-FZW-024",
+      "original_image_id": "c-fzw-latch",
+      "new_image_id": "at18-p10-c-fzw-latch",
+      "source_commit": "3d04b24f07eeac42c2849bf2e8d0b6a0b3c31316"
+    },
+    {
       "question_id": "C-GAM-001",
       "original_image_id": "c-gam-001",
       "new_image_id": "at18-a05-c-gam-001",
@@ -1931,6 +1943,12 @@
       "original_image_id": "ls14-12",
       "new_image_id": "at18-l14-ls14-12",
       "source_commit": "7ca70f9b3df7e6ad7049f2c0c5b4cf129c50a43a"
+    },
+    {
+      "question_id": "C-LS14-061",
+      "original_image_id": "c-res-achse",
+      "new_image_id": "at18-p15-c-res-achse",
+      "source_commit": "36601846787c8df00682e3f69818b46a1674004d"
     },
     {
       "question_id": "C-RAD-001",
@@ -2605,6 +2623,18 @@
       "source_commit": "36601846787c8df00682e3f69818b46a1674004d"
     },
     {
+      "question_id": "C-TRV-036",
+      "original_image_id": "c-res-breite",
+      "new_image_id": "at18-p15-c-res-breite",
+      "source_commit": "36601846787c8df00682e3f69818b46a1674004d"
+    },
+    {
+      "question_id": "C-TRV-037",
+      "original_image_id": "c-res-gabel",
+      "new_image_id": "at18-p15-c-res-gabel",
+      "source_commit": "36601846787c8df00682e3f69818b46a1674004d"
+    },
+    {
       "question_id": "C-UV-001",
       "original_image_id": "c-uv-kiste",
       "new_image_id": "at18-b03-c-uv-kiste",
@@ -3000,5 +3030,77 @@
       "new_image_id": "at18-a04-c-rad-002",
       "source_commit": "36601846787c8df00682e3f69818b46a1674004d"
     }
-  ]
+  ],
+  "task017_overrides": {
+    "source_commit": "adce35395385b9ec318b7338ffc587ef5a0c6a38",
+    "application_de": "Diese Zuordnungen haben ausschliesslich bei Einsatz des revidierten deutschsprachigen Fragenbestands von Task 017 Vorrang. Pro Frage bleibt genau ein Bild aktiv.",
+    "mappings": [
+      {
+        "question_id": "C-AGS-030",
+        "original_image_id": "c-ags-010",
+        "new_image_id": "at18-p11-task017-c-ags-030",
+        "source_commit": "adce35395385b9ec318b7338ffc587ef5a0c6a38"
+      },
+      {
+        "question_id": "C-ARZ-015",
+        "original_image_id": "c-arz-015",
+        "new_image_id": "at18-p01-task017-c-arz-015",
+        "source_commit": "adce35395385b9ec318b7338ffc587ef5a0c6a38"
+      },
+      {
+        "question_id": "C-LS14-029",
+        "original_image_id": "ls14-08",
+        "new_image_id": "at18-p14-task017-c-ls14-029",
+        "source_commit": "adce35395385b9ec318b7338ffc587ef5a0c6a38"
+      },
+      {
+        "question_id": "C-LS14-030",
+        "original_image_id": "ls14-08",
+        "new_image_id": "at18-p14-task017-c-ls14-030",
+        "source_commit": "adce35395385b9ec318b7338ffc587ef5a0c6a38"
+      },
+      {
+        "question_id": "C-LS14-031",
+        "original_image_id": "ls14-08",
+        "new_image_id": "at18-p14-task017-c-ls14-031",
+        "source_commit": "adce35395385b9ec318b7338ffc587ef5a0c6a38"
+      },
+      {
+        "question_id": "C-LS14-035",
+        "original_image_id": "ls14-09",
+        "new_image_id": "at18-p14-task017-c-ls14-035",
+        "source_commit": "adce35395385b9ec318b7338ffc587ef5a0c6a38"
+      },
+      {
+        "question_id": "C-SBH-031",
+        "original_image_id": "c-res-spiegel",
+        "new_image_id": "at18-p06-task017-c-sbh-031",
+        "source_commit": "adce35395385b9ec318b7338ffc587ef5a0c6a38"
+      },
+      {
+        "question_id": "C-STO-005",
+        "original_image_id": "c-sto-003",
+        "new_image_id": "at18-p09-task017-c-sto-005",
+        "source_commit": "adce35395385b9ec318b7338ffc587ef5a0c6a38"
+      },
+      {
+        "question_id": "C-STO-006",
+        "original_image_id": "c-sto-003",
+        "new_image_id": "at18-p09-task017-c-sto-006",
+        "source_commit": "adce35395385b9ec318b7338ffc587ef5a0c6a38"
+      },
+      {
+        "question_id": "C-UV-023",
+        "original_image_id": "c-uv-zufahrt",
+        "new_image_id": "at18-p03-task017-c-uv-023",
+        "source_commit": "adce35395385b9ec318b7338ffc587ef5a0c6a38"
+      },
+      {
+        "question_id": "C-VS-046",
+        "original_image_id": "c-vs-tempo",
+        "new_image_id": "at18-p13-task017-c-vs-046",
+        "source_commit": "adce35395385b9ec318b7338ffc587ef5a0c6a38"
+      }
+    ]
+  }
 }
