@@ -1,0 +1,2632 @@
+[
+ {
+  "id": "C-BRA-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Luftversorgung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Mekanik tahrik işi hangi bölümde hava basıncına dönüştürülür?",
+  "options": [
+   "B’de.",
+   "A’da.",
+   "C’de."
+  ],
+  "correct_index": 1,
+  "explanation": "Kompresör emilen havayı sıkıştırır.",
+  "option_explanations": [
+   "Kurutucu havadaki nemi alır.",
+   "Kompresör emilen havayı sıkıştırır.",
+   "Depo, önceden sıkıştırılmış havayı depolar."
+  ],
+  "image_id": "c-bra-s01",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Luftversorgung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Özellikle don koşullarında B parçası hangi sorunu azaltmaya yarar?",
+  "options": [
+   "Pnömatik valflerde buz oluşmasını.",
+   "Sıcak fren disklerinde sürtünme etkisinin azalmasını.",
+   "Yükü azalan bir tekerleğin kilitlenmesini."
+  ],
+  "correct_index": 0,
+  "explanation": "Nem azaldıkça donabilecek yoğuşma suyu da azalır.",
+  "option_explanations": [
+   "Nem azaldıkça donabilecek yoğuşma suyu da azalır.",
+   "Kurutucu tekerlek frenlerinin sıcaklığını etkilemez.",
+   "Bundan kayma kontrolü sorumludur."
+  ],
+  "image_id": "c-bra-s01",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Luftversorgung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Kompresör o anda hava basmıyorken bile servis freni bir frenleme için neden doğrudan C’den beslenebilir?",
+  "options": [
+   "Hava kurutucu frenleme sırasında hava basmayı sürdürür.",
+   "Fren pedalı her basışta gereken havayı sıkıştırır.",
+   "Sıkıştırılmış hava, depolanmış enerji olarak hazırdır."
+  ],
+  "correct_index": 2,
+  "explanation": "Depo, frenin anlık hava ihtiyacını karşılar.",
+  "option_explanations": [
+   "Kurutma, havayı sıkıştırmanın yerini tutmaz.",
+   "Pedal depodan gelen hava beslemesini dozajlar.",
+   "Depo, frenin anlık hava ihtiyacını karşılar."
+  ],
+  "image_id": "c-bra-s01",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Förderregelung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Kompresör 10,0 bar’da devreden çıktı. Basınç 9,0 bar’a düşüyor. Gösterilen iki eşikli kontrolde ne beklenir?",
+  "options": [
+   "Hava beslemesi 9,0 bar’da yeniden başlar.",
+   "Regülatör, depodaki basıncı 8,0 bar’a kadar düşürür.",
+   "Hava beslemesi şimdilik kesik kalır."
+  ],
+  "correct_index": 2,
+  "explanation": "Basınç düşerken besleme ancak alt açma eşiğine ulaşıldığında yeniden başlar.",
+  "option_explanations": [
+   "Orta değer bir devreye girme veya çıkma noktası değildir.",
+   "Regülatör beslemeyi kontrol eder; böyle bir basınç düşüşünü zorlamaz.",
+   "Basınç düşerken besleme ancak alt açma eşiğine ulaşıldığında yeniden başlar."
+  ],
+  "image_id": "c-bra-s02",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Förderregelung",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Gösterilen araç örneğinde devreye girme ve çıkma basınçları arasındaki fark kaçtır?",
+  "options": [
+   "8,0 bar",
+   "2,0 bar",
+   "9,0 bar"
+  ],
+  "correct_index": 1,
+  "explanation": "10,0 − 8,0 = 2,0 bar.",
+  "option_explanations": [
+   "Bu, devreye girme basıncıdır; iki eşik arasındaki fark değildir.",
+   "10,0 − 8,0 = 2,0 bar.",
+   "Bu, iki eşiğin ortasındaki değerdir."
+  ],
+  "image_id": "c-bra-s02",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Förderregelung",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Depo dolarken basınç daha düşük bir değerden 8,5 bar’a yükselir. Sürücü kompresörün şimdiden devreden çıkmasını bekliyor. Burada hangi değer belirleyicidir?",
+  "options": [
+   "Son ölçülen 8,5 bar.",
+   "Üst eşik olan 10,0 bar.",
+   "Alt eşik olan 8,0 bar."
+  ],
+  "correct_index": 1,
+  "explanation": "Dolum sırasında devreden çıkma değeri belirleyicidir.",
+  "option_explanations": [
+   "Bu kontrolde ara değerler devreye girme veya çıkmayı tetiklemez.",
+   "Dolum sırasında devreden çıkma değeri belirleyicidir.",
+   "Alt eşik, basınç düşerken beslemenin ne zaman yeniden başlayacağını belirler."
+  ],
+  "image_id": "c-bra-s02",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Zwei Vorratskreise",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Şemadaki iki hava deposu neden birbirinden yalıtılmıştır?",
+  "options": [
+   "İkinci devre yalnızca park frenini çalıştırsın diye.",
+   "Kaçak olduğunda iki depo aynı hızla boşalsın diye.",
+   "Bir devredeki basınç kaybı diğerini tümüyle boşaltmasın diye."
+  ],
+  "correct_index": 2,
+  "explanation": "Ayrım, çalışmaya devam eden fren işlevi için hava rezervini korur.",
+  "option_explanations": [
+   "Burada iki servis freni devresi gösterilmiştir.",
+   "Koruma işlevi tam da bu ortak basınç kaybını sınırlar.",
+   "Ayrım, çalışmaya devam eden fren işlevi için hava rezervini korur."
+  ],
+  "image_id": "c-bra-s03",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Zwei Vorratskreise",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Sürüş sırasında I. devre basınç kaybediyor, II. devre dolu kalıyor. Fren etkisi bundan nasıl etkilenir?",
+  "options": [
+   "İlk basınç düşüşünde servis freninin tüm etkisi kaybolur.",
+   "Bir miktar fren etkisi kalabilir, ancak tam fren etkisi güvence altında değildir.",
+   "Fren performansı her durumda tam olarak korunur."
+  ],
+  "correct_index": 1,
+  "explanation": "Çalışan devre yalnızca kendisine bağlı frenleri çalıştırır.",
+  "option_explanations": [
+   "Korunan ikinci depo hâlâ frenleme sağlayabilir.",
+   "Çalışan devre yalnızca kendisine bağlı frenleri çalıştırır.",
+   "Sağlam bir devre, çalışmayan frenlerin yerini tümüyle tutmaz."
+  ],
+  "image_id": "c-bra-s03",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Zwei Vorratskreise",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "İki hava deposu karşılaştırıldığında hangi gösterge I. devrenin durumunu gizler?",
+  "options": [
+   "I. devreye ait ayrı basınç değeri.",
+   "Hangi devrelere ait olduğu belirtilen iki ayrı basınç değeri.",
+   "Sadece II. devre basıncını gösteren bir gösterge."
+  ],
+  "correct_index": 2,
+  "explanation": "Sağlam devre normal basınç göstermeye devam edebilir.",
+  "option_explanations": [
+   "Bu değer, etkilenen deponun basıncını doğrudan gösterir.",
+   "Böylece devreler arasındaki fark görülebilir.",
+   "Sağlam devre normal basınç göstermeye devam edebilir."
+  ],
+  "image_id": "c-bra-s03",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anzeige vor der Abfahrt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Zorunlu basınç kontrolü emniyete alınmış araçta yapılıyor. İki göstergeye bakarak hangi kararı verirsiniz?",
+  "options": [
+   "Ortalama tam 7,0 bar olduğu için yola çıkmak.",
+   "I. devrenin basıncı öngörülen değerin üzerinde olduğu için yola çıkmak.",
+   "II. devre de öngörülen değere ulaşıncaya kadar aracı emniyete alınmış durumda tutmak."
+  ],
+  "correct_index": 2,
+  "explanation": "Şart her devreye ayrı ayrı uygulanır.",
+  "option_explanations": [
+   "Ortalamanın uygun olması, iki devrenin de hareket şartını sağlaması yerine geçmez.",
+   "I. devredeki fazla basınç, II. devredeki düşük basıncı telafi etmez.",
+   "Şart her devreye ayrı ayrı uygulanır."
+  ],
+  "image_id": "c-bra-s04",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anzeige vor der Abfahrt",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Basıncı düşük olan devrenin araca özgü hareket eşiğine ulaşması için kaç bar gerekir?",
+  "options": [
+   "0,4 bar",
+   "1,2 bar",
+   "0,6 bar"
+  ],
+  "correct_index": 2,
+  "explanation": "7,0 − 6,4 = 0,6 bar.",
+  "option_explanations": [
+   "0,4 bar daha eklendiğinde ancak 6,8 bar’a ulaşılır.",
+   "Bu, iki gösterge arasındaki farktır.",
+   "7,0 − 6,4 = 0,6 bar."
+  ],
+  "image_id": "c-bra-s04",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anzeige vor der Abfahrt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "II. devrenin basıncı 7,2 bar’a çıkıyor. Öngörülen otomatik kontrolden sonra kırmızı fren uyarısı yanmaya devam ediyor. Ne yaparsınız?",
+  "options": [
+   "Aracı emniyete alınmış durumda tutar ve uyarının nedenini kılavuza göre araştırırım.",
+   "İki değer de artık hareket eşiğinin üzerinde olduğu için yola çıkarım.",
+   "Ortalamayı yeniden hesaplar, 7 bar’ın üzerindeyse yola çıkarım."
+  ],
+  "correct_index": 0,
+  "explanation": "Yeterli depo basıncı tek başına fren uyarısının neden sürekli yandığını açıklamaz.",
+  "option_explanations": [
+   "Yeterli depo basıncı tek başına fren uyarısının neden sürekli yandığını açıklamaz.",
+   "Basınç değerleri, devam eden uyarıyı geçersiz kılmaz.",
+   "Ortalama, uyarının nedeni hakkında bilgi vermez."
+  ],
+  "image_id": "c-bra-s04",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Betriebsbremsung",
+  "type": "Situation",
+  "difficulty": "Grundwissen",
+  "question": "Sürücü pedalı orta konumda tutuyor. Geleneksel sistemde 2 numaralı parçanın görevi nedir?",
+  "options": [
+   "Pedala her basıldığında depo basıncının tamamını iletmek.",
+   "Pedala basıldığında hava deposunu yeniden doldurmak.",
+   "Pedal konumuna karşılık gelen fren basıncını kumanda etmek."
+  ],
+  "correct_index": 2,
+  "explanation": "Valf, deponun çalışma tarafına ne kadar hava basıncı uygulayacağını ayarlar.",
+  "option_explanations": [
+   "Dozajlanabilen bir servis freni için kademeli basınç gerekir.",
+   "Depoyu doldurmak hava beslemesinin görevidir.",
+   "Valf, deponun çalışma tarafına ne kadar hava basıncı uygulayacağını ayarlar."
+  ],
+  "image_id": "c-bra-s05",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Betriebsbremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "3 numaralı parçada hangi enerji dönüşümü gerçekleşir?",
+  "options": [
+   "Tekerlek dönüşü elektriksel kumanda akımı üretir.",
+   "Hava basıncı mekanik çalıştırma kuvveti oluşturur.",
+   "Pedal kuvveti depoda basınç oluşturur."
+  ],
+  "correct_index": 1,
+  "explanation": "Basınç diyaframa etki eder ve itme çubuğunu hareket ettirir.",
+  "option_explanations": [
+   "Diyaframlı silindir, tekerlek hız sensörü değildir.",
+   "Basınç diyaframa etki eder ve itme çubuğunu hareket ettirir.",
+   "Silindir depodan gelen basınçla çalışır."
+  ],
+  "image_id": "c-bra-s05",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Betriebsbremsung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sürücü pedalı tamamen bırakıyor. Bu servis freninde 3 numaralı parçanın çalışma tarafındaki havaya ne olur?",
+  "options": [
+   "Daha yüksek basınç altında depoya geri akar.",
+   "Fren basıncıyla diyaframda kalır.",
+   "Bu iş için öngörülen valflerden dışarı çıkar."
+  ],
+  "correct_index": 2,
+  "explanation": "Basıncın düşmesi tekerlek freninin serbest kalmasını sağlar.",
+  "option_explanations": [
+   "Bu sistemde çalışma havası tahliye edilir.",
+   "Böyle olsaydı fren uygulanmış durumda kalırdı.",
+   "Basıncın düşmesi tekerlek freninin serbest kalmasını sağlar."
+  ],
+  "image_id": "c-bra-s05",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Relaisventil · Hinterachse",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Frenleme sırasında arka fren silindiri için gereken hava röle valfine hangi bağlantıdan girer?",
+  "options": [
+   "S’den.",
+   "Z’den.",
+   "P’den."
+  ],
+  "correct_index": 2,
+  "explanation": "Yakındaki depo çalışma havasını sağlar.",
+  "option_explanations": [
+   "Bu hat pnömatik frenleme talebini iletir.",
+   "Z, çalışma havasını valften silindire iletir.",
+   "Yakındaki depo çalışma havasını sağlar."
+  ],
+  "image_id": "c-bra-s06",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV",
+   "BRA-WAB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Relaisventil · Hinterachse",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sürücü konumuna uzaklık büyük olduğunda gösterilen düzenin avantajı nedir?",
+  "options": [
+   "Uzun hat kumanda içindir; yüksek debili hava kısa yoldan gider.",
+   "Silindir basıncı pedal konumundan bağımsız olarak hep aynı değere çıkar.",
+   "Arka dingilde artık depo basıncına gerek kalmaz."
+  ],
+  "correct_index": 0,
+  "explanation": "Böylece arka dingildeki fren silindiri basıncı daha hızlı oluşabilir.",
+  "option_explanations": [
+   "Böylece arka dingildeki fren silindiri basıncı daha hızlı oluşabilir.",
+   "Dozajlama frenleme talebine göre yapılmaya devam eder.",
+   "Röle valfi tam da yakındaki depoyu kullanır."
+  ],
+  "image_id": "c-bra-s06",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV",
+   "BRA-WAB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Relaisventil · Hinterachse",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Pedala basıldığında S bağlantısında kumanda sinyali var. Yalnızca buna bakarak ne söylenebilir?",
+  "options": [
+   "Yakındaki depo tam doludur.",
+   "Frenleme talebi röle valfine ulaşır.",
+   "Fren silindiri tam kuvvetine ulaşmıştır."
+  ],
+  "correct_index": 1,
+  "explanation": "Fiilen fren etkisi oluşması için besleme, çıkış ve tekerlek freni de çalışmalıdır.",
+  "option_explanations": [
+   "Kumanda basıncı, depoda ne kadar hava olduğunu göstermez.",
+   "Fiilen fren etkisi oluşması için besleme, çıkış ve tekerlek freni de çalışmalıdır.",
+   "Sinyal ne çıkış basıncını ne de mekanik fren etkisini kanıtlar."
+  ],
+  "image_id": "c-bra-s06",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV",
+   "BRA-WAB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Federspeicher · Parkteil",
+  "type": "Situation",
+  "difficulty": "Grundwissen",
+  "question": "Yaylı park freni sağlamsa P konumunda aracı ne sabit tutar?",
+  "options": [
+   "Freni bırakma haznesindeki hava basıncı.",
+   "Sürekli uygulanan servis freni basıncı.",
+   "Mekanik yay kuvveti."
+  ],
+  "correct_index": 2,
+  "explanation": "Hava tahliye edildiğinde kuvvet depolayan yay tekerlek frenini çalıştırabilir.",
+  "option_explanations": [
+   "P konumunda bu haznedeki hava tahliye edilmiştir.",
+   "Park bölümü aracı mekanik olarak tutmak için servis freni basıncına ihtiyaç duymaz.",
+   "Hava tahliye edildiğinde kuvvet depolayan yay tekerlek frenini çalıştırabilir."
+  ],
+  "image_id": "c-bra-s07",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Federspeicher · Parkteil",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Freni bırakma basıncı yoksa yaylı park freni normal yolla neden F konumuna getirilemez?",
+  "options": [
+   "Fren bırakılmadan önce yayın fren pedalıyla havayla doldurulması gerekir.",
+   "Havası tahliye edilmiş hazne yayı zaten sıkıştırılmış durumda tutar.",
+   "Kuvvet depolayan yayı geri itmek için gerekli pnömatik kuvvet yoktur."
+  ],
+  "correct_index": 2,
+  "explanation": "Yaya ancak yeterli bırakma basıncı karşı koyabilir.",
+  "option_explanations": [
+   "Yay mekanik enerji depolar ve havayla doldurulmaz.",
+   "Yayı bu konumda tutan tam da freni bırakma basıncıdır.",
+   "Yaya ancak yeterli bırakma basıncı karşı koyabilir."
+  ],
+  "image_id": "c-bra-s07",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Federspeicher · Parkteil",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Emniyete alınmış araçta park bölümü P’den F’ye alınıyor. Aracın istemeden yuvarlanmasını önlemek için ne önemlidir?",
+  "options": [
+   "Araç emniyeti park freni bırakıldığında da etkili kalmalıdır.",
+   "Vitesin boşta olması kamyonu sabit tutar.",
+   "Freni bırakmak için oluşan basınç, aracın yuvarlanmasını önlemeye yeter."
+  ],
+  "correct_index": 0,
+  "explanation": "Freni bırakma basıncı oluşunca park bölümünün tutma kuvveti ortadan kalkar.",
+  "option_explanations": [
+   "Freni bırakma basıncı oluşunca park bölümünün tutma kuvveti ortadan kalkar.",
+   "Boş vites, tekerleklerde tutma kuvveti oluşturmaz.",
+   "Bu basınç, kuvvet depolayan yayın etkisini ortadan kaldırır."
+  ],
+  "image_id": "c-bra-s07",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Scheibenbremse · Querschnitt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Yavaşlamayı sağlayan sürtünme nerede oluşur?",
+  "options": [
+   "X ile Y arasında.",
+   "X ile tekerlek göbeği arasında.",
+   "Z ile bağlantısı arasında."
+  ],
+  "correct_index": 0,
+  "explanation": "Bastırılan balatalar, dönen diskin iki yüzüne etki eder.",
+  "option_explanations": [
+   "Bastırılan balatalar, dönen diskin iki yüzüne etki eder.",
+   "Disk göbekle birlikte döner.",
+   "Bağlantı kuvvet aktarır; sürtünme yüzeyi olarak tasarlanmamıştır."
+  ],
+  "image_id": "c-bra-s08",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Scheibenbremse · Querschnitt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Normal bir frenleme sırasında parçaların hareketini hangi ifade doğru açıklar?",
+  "options": [
+   "X tekerlekle birlikte döner, Y ise X’e bastırılır.",
+   "X ile Y birlikte aynı hızda döner.",
+   "Y tekerlekle birlikte döner, X sabit durur."
+  ],
+  "correct_index": 0,
+  "explanation": "Böylece tekerleğin dönüşüne karşı koyan bir tork oluşur.",
+  "option_explanations": [
+   "Böylece tekerleğin dönüşüne karşı koyan bir tork oluşur.",
+   "Birbirlerine göre hareket etmeselerdi, yavaşlama sırasında gerekli kayma sürtünmesi oluşmazdı.",
+   "Burada dönen ile sabit tutulan parça yer değiştirmiştir."
+  ],
+  "image_id": "c-bra-s08",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Scheibenbremse · Querschnitt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Sürtünme katsayısı sabitken Y’ye uygulanan kuvvet artıyor. Diskte hangi büyüklük doğrudan artar?",
+  "options": [
+   "Sürtünme torku.",
+   "Diskin etkin çapı.",
+   "Hava deposundaki basınç."
+  ],
+  "correct_index": 0,
+  "explanation": "Aynı etkin yarıçap ve sürtünme katsayısında daha büyük bastırma kuvveti daha büyük fren torku oluşturur.",
+  "option_explanations": [
+   "Aynı etkin yarıçap ve sürtünme katsayısında daha büyük bastırma kuvveti daha büyük fren torku oluşturur.",
+   "Etkin çapı frenin geometrisi belirler.",
+   "Daha yüksek bastırma kuvveti depoyu doldurmaz."
+  ],
+  "image_id": "c-bra-s08",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Trommelbremse · S-Nocken",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Fren uygulandığında A, kam miline hangi hareketi aktarır?",
+  "options": [
+   "İtme çubuğunun doğrusal hareketi dönme hareketine çevrilir.",
+   "İtme çubuğu kampanayı sürüş yönünün tersine döndürür.",
+   "İtme çubuğu fren pabuçlarını radyal olarak içeri çeker."
+  ],
+  "correct_index": 0,
+  "explanation": "Kol, kama bağlı mili döndürür.",
+  "option_explanations": [
+   "Kol, kama bağlı mili döndürür.",
+   "Kampana tekerleğe bağlıdır.",
+   "Frenleme için pabuçlar kampananın iç yüzüne dayanmalıdır."
+  ],
+  "image_id": "c-bra-s09",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Trommelbremse · S-Nocken",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "B, C fren pabuçlarını nasıl çalıştırır?",
+  "options": [
+   "Pabuçları kampanaya doğru açar.",
+   "İki balatayı dışarıdan bir diske bastırır.",
+   "Park bölümündeki yayı basınçlı havayla gerer."
+  ],
+  "correct_index": 0,
+  "explanation": "Kamın şekli, dönme hareketini pabuçları açan harekete çevirir.",
+  "option_explanations": [
+   "Kamın şekli, dönme hareketini pabuçları açan harekete çevirir.",
+   "Bu, disk freni tarif eder.",
+   "S kam, tekerlek freninin mekanik kumandasına aittir."
+  ],
+  "image_id": "c-bra-s09",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Trommelbremse · S-Nocken",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "C ile kampana arasındaki aşırı boşluk, silindirin kullanılabilir strokunu nasıl etkiler?",
+  "options": [
+   "Depo basıncı doğru olduğu sürece gerekli strok değişmez.",
+   "Balatalar temas ettikten sonra kuvvet oluşturmak için daha fazla strok kalır.",
+   "Strokun daha büyük bir kısmı balatalar kampanaya değene kadar kullanılır."
+  ],
+  "correct_index": 2,
+  "explanation": "Böylece freni çalıştırmak için geriye daha az strok kalır.",
+  "option_explanations": [
+   "Depo basıncı mekanik boşluğu ortadan kaldırmaz.",
+   "Fazladan boş hareket tam da bu payı tüketir.",
+   "Böylece freni çalıştırmak için geriye daha az strok kalır."
+  ],
+  "image_id": "c-bra-s09",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Lastabhängige Bremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Mekanik ALB regülatörü, gösterilen kısmi yük koşulunda L aracının arka dingiline neden daha az fren basıncı gönderir?",
+  "options": [
+   "Üstyapı boşken ön dingilin frenleri otomatik olarak devre dışı kalır.",
+   "Az yüklü tekerlekler taşıt yoluna daha az fren kuvveti aktarabilir.",
+   "Üstyapı boşken hava deposunda kural olarak daha az hava vardır."
+  ],
+  "correct_index": 1,
+  "explanation": "Bu ayar tekerleklerin kilitlenme eğilimini azaltır.",
+  "option_explanations": [
+   "Arka dingil ayarı ön dingil frenini devre dışı bırakmaz.",
+   "Bu ayar tekerleklerin kilitlenme eğilimini azaltır.",
+   "ALB, hava deposunun içeriğini değil dingil yükünü dikkate alır."
+  ],
+  "image_id": "c-bra-s10",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-ALB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Lastabhängige Bremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Yaprak yaylı bir kamyonda yük durumunu mekanik olarak algılamak için hangi sinyal uygundur?",
+  "options": [
+   "Dingilin şasiye göre yükle değişen konumu.",
+   "Gaz pedalının konumu.",
+   "Hava deposunun basıncı."
+  ],
+  "correct_index": 0,
+  "explanation": "Süspansiyonun sıkışma hareketi bir bağlantı kolu aracılığıyla regülatöre iletilebilir.",
+  "option_explanations": [
+   "Süspansiyonun sıkışma hareketi bir bağlantı kolu aracılığıyla regülatöre iletilebilir.",
+   "Gaz pedalı tahrik talebini gösterir, dingil yükünü değil.",
+   "Yükleme yüzeyi boşken de depo basıncı yeterli olmalıdır."
+  ],
+  "image_id": "c-bra-s10",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-ALB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Lastabhängige Bremsung",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "L ve S araçlarında ALB ayarını ABS müdahalesinden ayıran nedir?",
+  "options": [
+   "ALB, sürüş hızını sabit bir değere ayarlar.",
+   "ALB’nin devreye girmesi için bir lastiğin tamamen kilitlenmesi gerekir.",
+   "ALB, kilitlenme tehlikesi yokken de yükü hesaba katar."
+  ],
+  "correct_index": 2,
+  "explanation": "Fren kuvvetinin dağılımını dingil yüküne göre ayarlar.",
+  "option_explanations": [
+   "Fren kuvveti regülatörü hız sınırlayıcısı değildir.",
+   "Yüke bağlı fren dağılımı bundan önce çalışır.",
+   "Fren kuvvetinin dağılımını dingil yüküne göre ayarlar."
+  ],
+  "image_id": "c-bra-s10",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-ALB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-031",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "ABS · Bremsung auf nasser Fahrbahn",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "II. anda ABS soldaki tekerleğin kilitlenmek üzere olduğunu algılıyor. Hangi basınç değişikliği tekerleğin yeniden dönmesini sağlayabilir?",
+  "options": [
+   "Tüm aracın hava depolarındaki basıncı boşaltmak.",
+   "Etkilenen tekerlekte fren basıncını azaltmak.",
+   "Etkilenen tekerlekte fren basıncını artırmak."
+  ],
+  "correct_index": 1,
+  "explanation": "Daha düşük fren torku, tekerleğin aracın hızına karşılık gelen dönüş hızına yeniden yaklaşmasını sağlar.",
+  "option_explanations": [
+   "Kontrol, ilgili tekerleklerde veya kanallarda hedefli olarak yapılır.",
+   "Daha düşük fren torku, tekerleğin aracın hızına karşılık gelen dönüş hızına yeniden yaklaşmasını sağlar.",
+   "Daha yüksek fren torku kilitlenme eğilimini artırır."
+  ],
+  "image_id": "c-bra-s11",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-032",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "ABS · Bremsung auf nasser Fahrbahn",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "ABS, görselde tarif edilen değişikliği algılamak için hangi bilgiye ihtiyaç duyar?",
+  "options": [
+   "Yalnızca takılı vitese.",
+   "Tekerlek devirlerinin zaman içindeki değişimine.",
+   "Yalnızca iki fren hava deposunun doluluk durumuna."
+  ],
+  "correct_index": 1,
+  "explanation": "Sensörler, kilitlenme eğiliminin algılanması için gereken verileri sağlar.",
+  "option_explanations": [
+   "Vites, tek tek tekerleklerin davranışını göstermez.",
+   "Sensörler, kilitlenme eğiliminin algılanması için gereken verileri sağlar.",
+   "Doluluk, enerji rezervini gösterir; tekerleğin dönüşünü değil."
+  ],
+  "image_id": "c-bra-s11",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-033",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "ABS · Bremsung auf nasser Fahrbahn",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Bu durumda ön tekerleğin yeniden dönmesi sürüş dinamiği bakımından ne sağlar?",
+  "options": [
+   "Lastik, ıslaklıktan bağımsız olarak kuru yoldakinden daha iyi tutunur.",
+   "Tekerlek, yönlendirme için yeniden daha etkili yanal kılavuzlama kuvveti oluşturabilir.",
+   "Araç, direksiyon açısından bağımsız olarak ilk yönünü korur."
+  ],
+  "correct_index": 1,
+  "explanation": "Kilitli bir tekerlek, yanal kılavuzlama kuvvetinin büyük bölümünü kaybeder.",
+  "option_explanations": [
+   "ABS, mevcut yol tutuşu sınırları içinde çalışır.",
+   "Kilitli bir tekerlek, yanal kılavuzlama kuvvetinin büyük bölümünü kaybeder.",
+   "Sürüş yönü hâlâ direksiyon konumuna ve yanal kılavuzlamaya bağlıdır."
+  ],
+  "image_id": "c-bra-s11",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-034",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "EBS · Signal und Energie",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Dingil modülatörüne elektrikli fren komutu geliyor ama modülatöre basınçlı hava gelmiyor. Gösterilen fren silindirinde neden basınç oluşmaz?",
+  "options": [
+   "Fren komutu modülatörü kumanda eder. Çalışma havasının depodan gelmesi gerekir.",
+   "Pedal algılayıcısı fren silindirine doğrudan çalışma havası verir.",
+   "Tekerlek hız sensörü eksik depo basıncını oluşturur."
+  ],
+  "correct_index": 0,
+  "explanation": "Elektrik sinyali frenleme talebini iletir; pnömatik çalıştırma enerjisini basınçlı hava deposu sağlar.",
+  "option_explanations": [
+   "Elektrik sinyali frenleme talebini iletir; pnömatik çalıştırma enerjisini basınçlı hava deposu sağlar.",
+   "Algılayıcı sürücünün talebini iletir, silindir için basınçlı hava üretmez.",
+   "Sensör tekerleğin hareketini algılar; havayı sıkıştırmaz."
+  ],
+  "image_id": "c-bra-s12",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-035",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "EBS · Signal und Energie",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Üstteki iki yolun birleştiği noktada dingil modülatörünün görevi nedir?",
+  "options": [
+   "Havayı mekanik olarak sıkıştırıp depoyu doldurur.",
+   "Öngörülen hedef değeri ayarlanmış bir fren basıncına dönüştürür.",
+   "Aracın tüm hareketini elektrik enerjisine dönüştürür."
+  ],
+  "correct_index": 1,
+  "explanation": "Bunun için çalışma tarafına hava verilmesini ve havanın tahliyesini kumanda eder.",
+  "option_explanations": [
+   "Bundan kompresör sorumludur.",
+   "Bunun için çalışma tarafına hava verilmesini ve havanın tahliyesini kumanda eder.",
+   "Gösterilen modülatör jeneratör değildir."
+  ],
+  "image_id": "c-bra-s12",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-036",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "EBS · Signal und Energie",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Elektrik sinyal yolu hızlıdır. Buna karşın bu EBS neden yeterli depo basıncına ihtiyaç duyar?",
+  "options": [
+   "Depo yalnızca ABS müdahalesi gerektiğinde kullanılır.",
+   "Tekerlek fren silindirleri hâlâ pnömatik olarak çalışır.",
+   "Depo, elektronik sistem için tekerlek devri sinyallerini saklar."
+  ],
+  "correct_index": 1,
+  "explanation": "Elektriksel hedef değer tek başına burada bastırma kuvveti oluşturmaz.",
+  "option_explanations": [
+   "Normal servis frenlemesinde de çalışma havası gerekir.",
+   "Elektriksel hedef değer tek başına burada bastırma kuvveti oluşturmaz.",
+   "Depo basınçlı hava depolar."
+  ],
+  "image_id": "c-bra-s12",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-037",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anhänger · Zweileitungsbremse",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Bağlı ve geleneksel fren sistemine sahip römorkta H’yi hangi bağlantı doldurur?",
+  "options": [
+   "G",
+   "Elektrikli ABS bağlantısı",
+   "R"
+  ],
+  "correct_index": 2,
+  "explanation": "Besleme hattı sisteme basınçlı hava sağlar.",
+  "option_explanations": [
+   "Fren hattı dozajlanmış frenleme talebini iletir.",
+   "Bu bağlantı basınçlı hava taşımaz.",
+   "Besleme hattı sisteme basınçlı hava sağlar."
+  ],
+  "image_id": "c-bra-s13",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TRL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-038",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anhänger · Zweileitungsbremse",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Çeken araç dozajlı fren yapıyor. Yalnız pnömatik kumanda kullanıldığında G’de hangi değişiklik beklenir?",
+  "options": [
+   "Pedal konumundan bağımsız olarak basınç her zaman depo basıncında kalır.",
+   "Her normal frenlemede basınç sıfıra düşer.",
+   "Kumanda basıncı, frenleme talebine göre artar."
+  ],
+  "correct_index": 2,
+  "explanation": "Römork fren valfi bu sinyali frenlemeyi dozajlamak için kullanır.",
+  "option_explanations": [
+   "Böyle olsaydı G üzerinden dozajlama yapılamazdı.",
+   "Besleme hattındaki basıncın boşalması, G’deki normal fren komutu değildir.",
+   "Römork fren valfi bu sinyali frenlemeyi dozajlamak için kullanır."
+  ],
+  "image_id": "c-bra-s13",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TRL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-039",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anhänger · Zweileitungsbremse",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "H neden römork frenlerine yakın yerleştirilmiştir?",
+  "options": [
+   "Römork frenlemesi için çalışma havası yerinde hazırdır.",
+   "Böylece römork hiçbir fren kumandasına gerek duymaz.",
+   "Böylece römork, çeken araçtan bağımsız olarak hava üretir."
+  ],
+  "correct_index": 0,
+  "explanation": "Fren komutuyla yerinde daha büyük miktarda hava kullanılabilir.",
+  "option_explanations": [
+   "Fren komutuyla yerinde daha büyük miktarda hava kullanılabilir.",
+   "Dozajlı frenlemede hâlâ bir frenleme talebi gereklidir.",
+   "Depo kendi başına havayı sıkıştırmaz."
+  ],
+  "image_id": "c-bra-s13",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TRL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-040",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Gefällstrecke",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Araç tam yüklüyken iniş için vitesi ve giriş hızını nerede planlarsınız?",
+  "options": [
+   "Ancak R virajına girerken.",
+   "Ancak Q’nun ortasında.",
+   "P’de."
+  ],
+  "correct_index": 2,
+  "explanation": "Eğim başlamadan önce inişe uygun hız ve vites seçilebilir.",
+  "option_explanations": [
+   "Orada hızın ve vitesin viraja zaten uygun olması gerekir.",
+   "O noktaya kadar araç gereksiz yere hızlanmış olabilir.",
+   "Eğim başlamadan önce inişe uygun hız ve vites seçilebilir."
+  ],
+  "image_id": "c-bra-s14",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-041",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Gefällstrecke",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Q bölümünde sürekli fren artık seçilen hızı tek başına koruyamıyor. Yol tutuşu iyiyse ne yaparsınız?",
+  "options": [
+   "Sıradaki viraja yaklaşana kadar kamyonun hızlanmasına izin veririm.",
+   "Servis freniyle kontrollü biçimde yavaşlar ve inişi daha uygun bir hızla sürdürürüm.",
+   "Vitesi boşa alıp ilerlemeye devam ederim."
+  ],
+  "correct_index": 1,
+  "explanation": "Sürtünmeli frenler sürekli aşırı yüklenmeden hız kontrol altında tutulabilmelidir.",
+  "option_explanations": [
+   "Böylece daha sonra frenlemeyle azaltılması gereken hareket enerjisi artar.",
+   "Sürtünmeli frenler sürekli aşırı yüklenmeden hız kontrol altında tutulabilmelidir.",
+   "Özellikle motor freninin etkisi ortadan kalkabilir."
+  ],
+  "image_id": "c-bra-s14",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-042",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Gefällstrecke",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "R’ye gelmeden önce kamyon belirgin biçimde yavaşlamalıdır. Fazla hızın büyük bölümünü ne zaman düşürürsünüz?",
+  "options": [
+   "Ancak direksiyonun en çok çevrildiği anda.",
+   "Virajdan önce, daha düz olan bölümde.",
+   "Ancak virajın tepe noktasını geçtikten sonra."
+  ],
+  "correct_index": 1,
+  "explanation": "Dönüşe başlarken ayrıca yanal kılavuzlama gerekir.",
+  "option_explanations": [
+   "O anda lastiklerin aynı anda yüksek boyuna ve yanal kuvvetler aktarması gerekir.",
+   "Dönüşe başlarken ayrıca yanal kılavuzlama gerekir.",
+   "Bu durumda viraja zaten fazla hızlı girilmiş olur."
+  ],
+  "image_id": "c-bra-s14",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-043",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Hydrodynamischer Retarder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Burada mil üzerinde hangi etkileşim fren torku oluşturur?",
+  "options": [
+   "W, statorda bir manyetik alan oluşturur.",
+   "S iki kuru balatayı R’ye bastırır.",
+   "R, W’yi hızlandırır; S akışın yönünü değiştirir."
+  ],
+  "correct_index": 2,
+  "explanation": "Sıvının momentum alışverişi rotorun dönüşüne karşı koyar.",
+  "option_explanations": [
+   "Manyetik çalışma ilkesi girdap akımlı frene aittir.",
+   "Hidrodinamik etki, balata sürtünmesine değil sıvı akışına dayanır.",
+   "Sıvının momentum alışverişi rotorun dönüşüne karşı koyar."
+  ],
+  "image_id": "c-bra-s15",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-HYD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-044",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Hydrodynamischer Retarder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Bu retarderde ısı, bir ısı eşanjörü üzerinden soğutma devresine aktarılır. Uzun bir inişte sürekli fren gücü neden sınırlı olabilir?",
+  "options": [
+   "Fren hava depoları, inişten gelen enerjinin tamamını almak zorundadır.",
+   "Açığa çıkan ısının sürekli uzaklaştırılması gerekir.",
+   "Statorun her frenleme için yeni sürtünme balatalarına ihtiyacı vardır."
+  ],
+  "correct_index": 1,
+  "explanation": "Isının uzaklaştırılması, sürekli kullanılabilen fren gücünü sınırlar.",
+  "option_explanations": [
+   "Bu enerji burada retarder sistemine ısı olarak geçer.",
+   "Isının uzaklaştırılması, sürekli kullanılabilen fren gücünü sınırlar.",
+   "Rotor ve stator bu tür balatalara gerek duymadan hidrodinamik olarak çalışır."
+  ],
+  "image_id": "c-bra-s15",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-HYD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-045",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Hydrodynamischer Retarder",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Kamyon yavaşlayıp durduğunda ve R dönmediğinde hidrodinamik fren etkisine ne olur?",
+  "options": [
+   "Rotor hareketi kesilince fren etkisi de ortadan kalkar.",
+   "Mekanik bir park freni etkisine dönüşür.",
+   "Rotor durduğunda en yüksek değerine ulaşır."
+  ],
+  "correct_index": 0,
+  "explanation": "Birbirine göre hareket olmadığında sıvıda frenleme sağlayacak çalışma akışı oluşmaz.",
+  "option_explanations": [
+   "Birbirine göre hareket olmadığında sıvıda frenleme sağlayacak çalışma akışı oluşmaz.",
+   "Retarder mili kilitlemez.",
+   "Rotor dönmüyorsa sıvı akışına enerji aktarılmaz."
+  ],
+  "image_id": "c-bra-s15",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-HYD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-046",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Elektrischer Retarder",
+  "type": "Situation",
+  "difficulty": "Grundwissen",
+  "question": "Bobinler devredeyken ve mil dönerken 2 numaralı parçada ne oluşur?",
+  "options": [
+   "Hidrolik çalışma basıncı.",
+   "Pnömatik kumanda basıncı.",
+   "Girdap akımları."
+  ],
+  "correct_index": 2,
+  "explanation": "Manyetik alan içindeki hareket, iletken rotorda akım indükler.",
+  "option_explanations": [
+   "Gösterilen retarder hidrodinamik çalışma haznesi olmadan çalışır.",
+   "Rotor disklerinde pnömatik kumanda devresi yoktur.",
+   "Manyetik alan içindeki hareket, iletken rotorda akım indükler."
+  ],
+  "image_id": "c-bra-s16",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-047",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Elektrischer Retarder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Frenleme sırasında 3 numaralı boşlukta neden sürtünmeli temas gerekmez?",
+  "options": [
+   "Manyetik alan hava boşluğu üzerinden etki eder.",
+   "Bobinler, diskleri sürtünerek kenetlenene kadar birbirine çeker.",
+   "Diskler frenleme enerjisini yalnızca basınçlı hava olarak depolar."
+  ],
+  "correct_index": 0,
+  "explanation": "İndüklenen akımlar, dönüşe karşı koyan torku oluşturur.",
+  "option_explanations": [
+   "İndüklenen akımlar, dönüşe karşı koyan torku oluşturur.",
+   "Sistem tasarlandığı gibi çalışırken hava boşluğu korunur.",
+   "Retarder enerjiyi başlıca ısıya dönüştürür."
+  ],
+  "image_id": "c-bra-s16",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-048",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Elektrischer Retarder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Bu girdap akımlı retarderde azalan hareket enerjisinin önemli bir bölümü nereye gider?",
+  "options": [
+   "Isı olarak rotorlara, oradan çevreye.",
+   "Elektrik yükü olarak doğrudan marş aküsüne.",
+   "Depolanmış gerilim olarak yaylı fren aktüatörlerine."
+  ],
+  "correct_index": 0,
+  "explanation": "İndüklenen akımlar iletken malzemeyi ısıtır.",
+  "option_explanations": [
+   "İndüklenen akımlar iletken malzemeyi ısıtır.",
+   "Girdap akımlı retarder, enerji geri kazanımlı fren değildir.",
+   "Yaylı aktüatörler bu enerji aktarım yoluna bağlı değildir."
+  ],
+  "image_id": "c-bra-s16",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-049",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremsarbeit · Vergleich auf ebener Strecke",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "B ile A’nın hareket enerjileri arasındaki oran nedir?",
+  "options": [
+   "1 : 1",
+   "4 : 1",
+   "2 : 1"
+  ],
+  "correct_index": 2,
+  "explanation": "Hız aynıyken kütlenin iki katına çıkması enerjiyi iki katına çıkarır.",
+  "option_explanations": [
+   "Kütle değiştiğinde enerji de değişir.",
+   "Karesiyle hesaba katılan büyüklük kütle değil, hızdır.",
+   "Hız aynıyken kütlenin iki katına çıkması enerjiyi iki katına çıkarır."
+  ],
+  "image_id": "c-bra-s17",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-050",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremsarbeit · Vergleich auf ebener Strecke",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Tam duruşa kadar frenlenirken hangi sürüşte en fazla enerjinin uzaklaştırılması gerekir? Diğer sürüş dirençlerini hesaba katmayın.",
+  "options": [
+   "B sürüşü.",
+   "A sürüşü.",
+   "C sürüşü."
+  ],
+  "correct_index": 2,
+  "explanation": "A’ya göre C’nin enerjisi dört kat, B’ninki iki kattır.",
+  "option_explanations": [
+   "Kütlenin iki katına çıkması, C’deki gibi hızın iki katına çıkmasından daha az enerjiye karşılık gelir.",
+   "A’nın enerjisi hem B’ninkinden hem C’ninkinden düşüktür.",
+   "A’ya göre C’nin enerjisi dört kat, B’ninki iki kattır."
+  ],
+  "image_id": "c-bra-s17",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-051",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremsarbeit · Vergleich auf ebener Strecke",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "C sürüşünde önce A’nın hızına kadar fren yapılıyor. Başlangıçtaki hareket enerjisinin ne kadarı azaltılmış olur?",
+  "options": [
+   "25 %",
+   "50 %",
+   "75 %"
+  ],
+  "correct_index": 2,
+  "explanation": "Hız yarıya inince enerjinin dörtte biri kalır; dörtte üçü azaltılmıştır.",
+  "option_explanations": [
+   "Bu, azalan değil, geriye kalan paydır.",
+   "Enerji hızla doğru orantılı değil, hızın karesiyle orantılı olarak azalır.",
+   "Hız yarıya inince enerjinin dörtte biri kalır; dörtte üçü azaltılmıştır."
+  ],
+  "image_id": "c-bra-s17",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-052",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremswegmodell · ebene Fahrbahn",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Bu basitleştirilmiş modelde yalnızca frenleme evresi ne kadar sürer?",
+  "options": [
+   "6 s",
+   "5 s",
+   "4 s"
+  ],
+  "correct_index": 1,
+  "explanation": "20 m/s, 4 m/s²’ye bölündüğünde 5 s elde edilir.",
+  "option_explanations": [
+   "Bu süreye tepki süresi de dâhildir.",
+   "20 m/s, 4 m/s²’ye bölündüğünde 5 s elde edilir.",
+   "4 s sonra hız hâlâ 4 m/s olurdu."
+  ],
+  "image_id": "c-bra-s18",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-053",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremswegmodell · ebene Fahrbahn",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Araç, sabit yavaşlamanın başladığı andan durana kadar ne kadar yol alır?",
+  "options": [
+   "50 m",
+   "100 m",
+   "70 m"
+  ],
+  "correct_index": 0,
+  "explanation": "Ortalama hız 10 m/s’dir. Araç 5 s’de 50 m yol alır.",
+  "option_explanations": [
+   "Ortalama hız 10 m/s’dir. Araç 5 s’de 50 m yol alır.",
+   "Bu sonuç, frenleme süresinin tamamında hızın hiç düşmediğini varsayar.",
+   "Bu mesafe, tepki sırasında alınan yolu da içerir."
+  ],
+  "image_id": "c-bra-s18",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-054",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremswegmodell · ebene Fahrbahn",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Sürücü görseldeki sürede değil, 1,5 s sonra tepki veriyor. Frenleme aynı kalırsa toplam durma mesafesi ne kadar uzar?",
+  "options": [
+   "50 m",
+   "10 m",
+   "30 m"
+  ],
+  "correct_index": 1,
+  "explanation": "20 m/s hızda ilave 0,5 s, 10 m yol demektir.",
+  "option_explanations": [
+   "Bu, değişmeyen fren mesafesidir.",
+   "20 m/s hızda ilave 0,5 s, 10 m yol demektir.",
+   "Bu, yeni tepki mesafesinin tamamıdır."
+  ],
+  "image_id": "c-bra-s18",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-055",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Dichtheitskontrolle · Prüfblatt",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Test formunda belirtilen koşullarda ölçülen basınç kaybı nedir?",
+  "options": [
+   "0,3 bar",
+   "0,5 bar",
+   "0,2 bar"
+  ],
+  "correct_index": 1,
+  "explanation": "8,2 − 7,7 = 0,5 bar.",
+  "option_explanations": [
+   "Bu, örnekte izin verilen farktır, ölçülen kayıp değil.",
+   "8,2 − 7,7 = 0,5 bar.",
+   "Bu, izin verilen farkın ne kadar aşıldığını gösterir."
+  ],
+  "image_id": "c-bra-s19",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-056",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Dichtheitskontrolle · Prüfblatt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Kompresör durmuşken ve fren pedalına uygulanan kuvvet değişmiyorken yapılan ölçüme göre neye karar verirsiniz?",
+  "options": [
+   "Sonda hâlâ 7,7 bar olduğu için yola çıkarım.",
+   "Aracı emniyete alınmış durumda tutar ve sistemin uzman tarafından uygun şekilde kontrol edilmesini sağlarım.",
+   "Basıncı yeniden yükseltir, yalnızca yeni son değeri kaydederim."
+  ],
+  "correct_index": 1,
+  "explanation": "0,5 bar kayıp, bu örnek için öngörülen değeri aşar.",
+  "option_explanations": [
+   "Yüksek kalan basınç, başarılı bir sızdırmazlık kontrolünün yerini tutmaz.",
+   "0,5 bar kayıp, bu örnek için öngörülen değeri aşar.",
+   "Depoyu yeniden doldurmak, ölçüm süresindeki kaybı gizler."
+  ],
+  "image_id": "c-bra-s19",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-057",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Dichtheitskontrolle · Prüfblatt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Gösterilen yöntemde süre ölçümü neden ancak basınç dengelendikten sonra başlar?",
+  "options": [
+   "Her testten önce uyarı lambasının mutlaka yanması gerekir.",
+   "Kompresör ölçüm sırasında kaybı tümüyle telafi etsin diye.",
+   "Çalışma haznelerinin ilk dolumu sızıntı kaybına dâhil edilmesin diye."
+  ],
+  "correct_index": 2,
+  "explanation": "Karşılaştırma için fren kumandası sabit kalmalı ve başlangıç durumu belirli olmalıdır.",
+  "option_explanations": [
+   "Düşük basınç uyarısının yanması burada başlangıç şartı değildir.",
+   "Bu, basınç kaybı ölçümünü çarpıtırdı.",
+   "Karşılaştırma için fren kumandası sabit kalmalı ve başlangıç durumu belirli olmalıdır."
+  ],
+  "image_id": "c-bra-s19",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-058",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Geschwindigkeitsbegrenzer · N3",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki sınırlayıcı 90 km/sa hıza ayarlı. Motor yönetimi üzerinden hızı düzenleyen bir sınırlayıcı hangi büyüklüğü etkiler?",
+  "options": [
+   "Tahrik dingilindeki lastik basıncını.",
+   "Motorun sağladığı tahrik gücünü.",
+   "Dingil diferansiyelinin dişli oranını."
+  ],
+  "correct_index": 1,
+  "explanation": "Sınırlayıcı gerektiğinde tahrik gücünü kısar. Bu, sürücüyü daha düşük hız sınırlarına uyma yükümlülüğünden kurtarmaz.",
+  "option_explanations": [
+   "Lastik basıncı, motor üzerinden hız sınırlamanın parçası değildir.",
+   "Sınırlayıcı gerektiğinde tahrik gücünü kısar. Bu, sürücüyü daha düşük hız sınırlarına uyma yükümlülüğünden kurtarmaz.",
+   "Motor yönetimi müdahale ettiğinde sabit dingil tahvil oranı değişmez."
+  ],
+  "image_id": "c-bra-s20",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-LIM",
+   "BRA-VRV5"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-059",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Geschwindigkeitsbegrenzer · N3",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Yol çalışması yapılan kesimde işaretle bildirilen azami hız 60 km/sa’e düşüyor. Bu durum, gösterilen sabit ayarlı sınırlayıcı için ne anlama gelir?",
+  "options": [
+   "Cihazın levhası, yol çalışması bitene kadar 90 km/sa hızla gitmeye izin verir.",
+   "Sürücü daha düşük sınıra kendisi uymalıdır.",
+   "Araç sınırı olduğu için 80 km/sa yeterlidir."
+  ],
+  "correct_index": 1,
+  "explanation": "90 km/sa ayarı, bu noktadaki hız sınırını denetlemez.",
+  "option_explanations": [
+   "Cihazın ayarı, trafik işaretiyle bildirilen sınırdan üstün değildir.",
+   "90 km/sa ayarı, bu noktadaki hız sınırını denetlemez.",
+   "Trafik işaretiyle bildirilen daha düşük sınır bağlayıcıdır."
+  ],
+  "image_id": "c-bra-s20",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-LIM",
+   "BRA-VRV5"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-060",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Geschwindigkeitsbegrenzer · N3",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Bilgi levhasında ayarlanan hızın yanı sıra asgari olarak hangi bilgiler bulunmalıdır?",
+  "options": [
+   "Tip onay işareti ve son kalibrasyon tarihi.",
+   "Lastik ölçüsü ve son tekerlek değişim tarihi.",
+   "Şasi numarası ve bir sonraki fren kontrolünün tarihi."
+  ],
+  "correct_index": 0,
+  "explanation": "VTS’nin 99. maddesinin 4. fıkrası, levhada bu bilgileri zorunlu kılar.",
+  "option_explanations": [
+   "VTS’nin 99. maddesinin 4. fıkrası, levhada bu bilgileri zorunlu kılar.",
+   "Bunlar hız sınırlayıcı için gereken asgari bilgiler değildir.",
+   "Bu bilgiler, zorunlu işaretlerin yerini tutmaz."
+  ],
+  "image_id": "c-bra-s20",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-LIM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-061",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Hilfsbremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Servis freni sistemi arızalandığında yardımcı fren işlevinin görevi nedir?",
+  "options": [
+   "Uzun iniş boyunca hızı az aşınmayla sabit tutmak.",
+   "Hareket hâlindeki aracı kalan fren etkisiyle durdurmak.",
+   "Park edilmiş aracı uzun süre sabit tutmak."
+  ],
+  "correct_index": 1,
+  "explanation": "Yardımcı fren işlevi, normal servis freni işlevi arızalandığında aracı yavaşlatmaya yarar.",
+  "option_explanations": [
+   "Bu, sürekli frenin tipik görevidir.",
+   "Yardımcı fren işlevi, normal servis freni işlevi arızalandığında aracı yavaşlatmaya yarar.",
+   "Bu, park freninin görevidir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-062",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Gangwahl",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Uzun bir iniş öncesinde sürücü iki vites arasında seçim yapabilir. Motor frenini kullanırken hangi ölçüt belirleyicidir?",
+  "options": [
+   "Yokuştan bağımsız olarak mümkün olan en yüksek vites doğrudur.",
+   "İnişe hangi hızla girilirse girilsin en düşük vites doğrudur.",
+   "Uygun sürüş hızında motor, izin verilen ve fren etkisi sağlayan devir aralığında kalmalıdır."
+  ],
+  "correct_index": 2,
+  "explanation": "Tahrik bağlantısı devredeyken vites ve hız, motor devrini ve kullanılabilir fren etkisini belirler.",
+  "option_explanations": [
+   "Çok düşük motor devri, motor freninin etkisini sınırlayabilir.",
+   "Çok düşük vites motor devrinin izin verilen aralığı aşmasına neden olabilir.",
+   "Tahrik bağlantısı devredeyken vites ve hız, motor devrini ve kullanılabilir fren etkisini belirler."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-063",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Kraftschluss",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Motor freni çalışırken sürücü debriyaj pedalına sonuna kadar basıyor. Motorun yavaşlatma etkisi neden azalır?",
+  "options": [
+   "Servis freninin depo basıncı düşürülür.",
+   "Tahrik tekerlekleri ile motor arasındaki kuvvet aktarımı kesilir.",
+   "Servis freni otomatik olarak park moduna geçer."
+  ],
+  "correct_index": 1,
+  "explanation": "Motorun sürükleme torku tekerleklere eskisi gibi iletilmez.",
+  "option_explanations": [
+   "Debriyaj servis freni devrelerindeki havayı tahliye etmez.",
+   "Motorun sürükleme torku tekerleklere eskisi gibi iletilmez.",
+   "Bu, debriyajı ayırmanın bir sonucu değildir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-064",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Glatte Fahrbahn",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "İniş öncesinde buzlu bir kesim var. Tahrik hattındaki retarderi yüksek kademede devreye almak burada neden sakıncalı olabilir?",
+  "options": [
+   "Fren torku, tahrik tekerleklerinin sınırlı tutunma kapasitesini aşabilir.",
+   "Retarder buzda yalnızca yönlendirilen ön tekerlekleri frenler.",
+   "Retarderin her üst kademesinde lastiklerin tutunması artar."
+  ],
+  "correct_index": 0,
+  "explanation": "Buzda aktarılabilen boyuna kuvvet düşüktür. Retarderin kullanımı ve kademesi yola ve kılavuza uygun olmalıdır.",
+  "option_explanations": [
+   "Buzda aktarılabilen boyuna kuvvet düşüktür. Retarderin kullanımı ve kademesi yola ve kılavuza uygun olmalıdır.",
+   "Fren torku ilgili tahrik hattı üzerinden etki eder.",
+   "Torku artırmak, mevcut tutunmayı artırmaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-065",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Fading",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Uzun süreli kullanımın ardından sürücü, aynı hızda aynı yavaşlamayı sağlamak için frene belirgin biçimde daha fazla basmak zorunda kalıyor. Sürtünmeli frenler çok sıcak. Fren zayıflaması (fading) nedir?",
+  "options": [
+   "Fren etkisi ısınma nedeniyle azalır.",
+   "Kilitlenme riski olduğunda ABS kısa süreyle basıncı azaltır.",
+   "Depo doluyken basınç regülatörü kompresörü devreden çıkarır."
+  ],
+  "correct_index": 0,
+  "explanation": "Sürtünmeli fren, fren kumandasına rağmen yüksek sıcaklıkta daha az fren torku sağlayabilir.",
+  "option_explanations": [
+   "Sürtünmeli fren, fren kumandasına rağmen yüksek sıcaklıkta daha az fren torku sağlayabilir.",
+   "Bu, kayma kontrolüdür; ısıl fren zayıflamasını açıklamaz.",
+   "Bu, hava beslemesinin olağan bir işlemidir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-066",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremsprobe",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Açık ve düz bir alanda yapılan öngörülmüş fren denemesinde kamyon belirgin biçimde bir yana çekiyor. Yola çıkmadan önce ne yapılmalıdır?",
+  "options": [
+   "Daha düşük hızla yola çıkmak ve bir sonraki sert frenlemeyi beklemek.",
+   "Yola çıkmayı erteleyip fren etkisinin neden eşit olmadığını inceletmek.",
+   "Her iki depo göstergesi eşitse yola çıkmak."
+  ],
+  "correct_index": 1,
+  "explanation": "Deneme sırasında belirgin biçimde bir yana çekme güvenlik açısından önemlidir.",
+  "option_explanations": [
+   "Bilinen kusur yola çıkmadan önce açıklığa kavuşturulmalıdır.",
+   "Deneme sırasında belirgin biçimde bir yana çekme güvenlik açısından önemlidir.",
+   "Depo basınçlarının eşit olması tekerleklerdeki fren etkisinin eşit olduğunu göstermez."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-067",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Niederdruckwarnung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sürüş sırasında düşük basınç uyarısı duyuluyor. Öncelik nedir?",
+  "options": [
+   "Kalan fren rezervini kullanarak güvenli bir yerde kontrollü biçimde durmak.",
+   "Pedala art arda basarak depo basıncını yükseltmek.",
+   "Motor çalıştığı sürece bir sonraki planlı molaya kadar sürmek."
+  ],
+  "correct_index": 0,
+  "explanation": "Basınç daha da düşerse kalan fren etkisi azalabilir.",
+  "option_explanations": [
+   "Basınç daha da düşerse kalan fren etkisi azalabilir.",
+   "Basınçlı hava freninde pedala art arda basmak hava tüketir.",
+   "Motorun çalışması, yeterli basıncın oluşacağını garanti etmez."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-068",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Kombizylinder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Kombine fren silindirinde bir diyafram bölümü ve yaylı bir aktüatör bölümü var. İkisi aynı tekerlek frenini nasıl çalıştırabilir?",
+  "options": [
+   "Her iki bölüm de kuvveti ortak mekanik tekerlek frenine iletir.",
+   "Her servis frenlemesinde iki haznenin havası da tamamen tahliye edilmelidir.",
+   "Park edilmiş aracı tutmak için her iki haznede de sürekli basınç olmalıdır."
+  ],
+  "correct_index": 0,
+  "explanation": "Servis freni basıncı ile kuvvet depolayan yay, farklı çalıştırma parçaları üzerinden etki eder.",
+  "option_explanations": [
+   "Servis freni basıncı ile kuvvet depolayan yay, farklı çalıştırma parçaları üzerinden etki eder.",
+   "Servis freni bölümü kuvvetini basınçla oluşturur.",
+   "Park bölümünün tutma kuvveti mekanik olarak oluşur."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-069",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "EBS-Rückfallebene",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Pnömatik yedek devreli bir EBS’de elektronik fren kumandası arızalanıyor. Yedek çalışma hakkında hangi ifade doğrudur?",
+  "options": [
+   "Pnömatik yol frenleme talebini iletebilir; elektronik kontrol işlevleri kullanılamayabilir.",
+   "Pnömatik yol bütün elektronik konfor ve kontrol işlevlerini geri getirir.",
+   "Yedek çalışma, basınçlı hava olmadan frenleme enerjisi oluşturur."
+  ],
+  "correct_index": 0,
+  "explanation": "Fren etkisinin korunması, EBS’nin bütün işlevlerinin kullanılabildiği anlamına gelmez.",
+  "option_explanations": [
+   "Fren etkisinin korunması, EBS’nin bütün işlevlerinin kullanılabildiği anlamına gelmez.",
+   "Bu işlevler elektronik işlem gerektirir.",
+   "Yedek pnömatik yol da basınçlı hava beslemesine ihtiyaç duyar."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-070",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Notbremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Acil frenleme gerekiyor. ABS çalışıyorsa olağan kullanım kılavuzuna göre fren pedalını nasıl kullanırsınız?",
+  "options": [
+   "Hızla ve kuvvetle fren yapar, gereken pedal kuvvetini korurum.",
+   "ABS’nin ilk müdahalesinde park frenine geçerim.",
+   "Pedalı hızlıca art arda bırakıp yeniden basarım."
+  ],
+  "correct_index": 0,
+  "explanation": "Kilitlenme eğilimi belirdiğinde hızlı ayarlamayı ABS yapar.",
+  "option_explanations": [
+   "Kilitlenme eğilimi belirdiğinde hızlı ayarlamayı ABS yapar.",
+   "Park freni, kontrollü servis frenlemesinin uygun bir alternatifi değildir.",
+   "Pedalı pompalamak, talep edilen fren etkisini kesintiye uğratır."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ABS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-071",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Haftungsgrenze",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "ABS çalışsa bile ıslak taşıt yolunda neden yeterli takip mesafesi gerekir?",
+  "options": [
+   "Sistem ancak bütün tekerlekler tamamen kilitlendikten sonra çalışır.",
+   "ABS her frenlemede aynı durma mesafesini sağlar.",
+   "Mevcut yol tutuşu ve tepki sırasında alınan yol, durmayı hâlâ sınırlar."
+  ],
+  "correct_index": 2,
+  "explanation": "ABS gecikmiş tepkiyi önleyemez ve olmayan yol tutuşunu sağlayamaz.",
+  "option_explanations": [
+   "ABS, kilitlenme eğilimini algılar algılamaz tepki verir.",
+   "Durma mesafesi diğer etkenlerin yanı sıra hıza, tepkiye ve zemine bağlıdır.",
+   "ABS gecikmiş tepkiyi önleyemez ve olmayan yol tutuşunu sağlayamaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ABS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-072",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Vorrats- und Arbeitsdruck",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Bir sürücü depo basıncını fren silindiri basıncıyla karıştırıyor. Servis freni bırakıldığında hangi gözlem normaldir?",
+  "options": [
+   "Servis freni silindirindeki havanın tahliye edilmiş olması, iki hava deposu devresinin de boş olduğu anlamına gelir.",
+   "Hava deposu doludur, yalnızca servis frenine ait silindirdeki hava ise tahliye edilmiştir.",
+   "Hava deposu doluysa her servis freni silindirinde de tam basınç vardır."
+  ],
+  "correct_index": 1,
+  "explanation": "Çalışma basıncı silindire ancak frenleme talebi olduğunda verilir.",
+  "option_explanations": [
+   "Valfler çalışma tarafını depodan ayırır.",
+   "Çalışma basıncı silindire ancak frenleme talebi olduğunda verilir.",
+   "Bu durumda servis frenleri sürekli uygulanıyor olurdu."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-073",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Luftverlust",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Araç durdurulduktan sonra bir fren hattında kesintisiz tıslama duyuluyor. Bu ses, fren bırakıldığında duyulan kısa tahliye sesinden nasıl ayrılır?",
+  "options": [
+   "Sürekli ses devam eden hava kaybına işaret edebilir ve araştırılmalıdır.",
+   "Frenin bırakılması sırasındaki kısa ses, sürekli tıslamadan her zaman daha tehlikelidir.",
+   "Her iki ses de depo basıncının yeterli olduğunu kanıtlar."
+  ],
+  "correct_index": 0,
+  "explanation": "Çalışma haznesinden havanın normal tahliyesi kısa sürer.",
+  "option_explanations": [
+   "Çalışma haznesinden havanın normal tahliyesi kısa sürer.",
+   "Frenin normal biçimde bırakılması için basıncın düşmesi gerekir.",
+   "Ses, basıncın güvenilir biçimde ölçülmesini sağlamaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-074",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Plombierung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Gözle kontrolde kamyonun hız sınırlayıcısında bulunması gereken bir mührün eksik olduğu görülüyor. Bu durumda ne yaparsınız?",
+  "options": [
+   "Kusuru bildirir ve yetkili bir serviste giderilmesini sağlarım.",
+   "Yalnızca cihazın hâlâ 90 km/sa gösterip göstermediğine bakar ve bulguyu dikkate almam.",
+   "Mühür yerine kendi işaretimi koyarım."
+  ],
+  "correct_index": 0,
+  "explanation": "VTS’nin 99. maddesinin 4. fıkrası, gerekli mühürlerin yetkili servisçe takılmasını şart koşar.",
+  "option_explanations": [
+   "VTS’nin 99. maddesinin 4. fıkrası, gerekli mühürlerin yetkili servisçe takılmasını şart koşar.",
+   "Gösterge zorunlu mühürlemenin yerini tutmaz.",
+   "Böyle bir işaret şartı karşılamaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-LIM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-BRA-075",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Zielbremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Kırmızı ışığın önünde normal biçimde durmak için yeterli mesafe var. Hassas yüke göre frenlemeyi nasıl ayarlarsınız?",
+  "options": [
+   "Olabildiğince uzun süre ilerler, durma çizgisinin hemen önünde kuvvetle fren yaparım.",
+   "Acil frenlemedekiyle aynı yüksek pedal kuvvetini durana kadar korurum.",
+   "Erken ve dozajlı biçimde yavaşlar, durmadan hemen önce fren basıncını uygun ölçüde azaltırım."
+  ],
+  "correct_index": 2,
+  "explanation": "Böylece hedeflenen durma noktasına gereksiz sarsıntı olmadan ulaşılır.",
+  "option_explanations": [
+   "Bu, daha yüksek yavaşlama gerektirir ve yüke daha fazla kuvvet uygular.",
+   "Önceden planlanabilen bir duruşta bu kadar yüksek fren kuvveti gereksizdir.",
+   "Böylece hedeflenen durma noktasına gereksiz sarsıntı olmadan ulaşılır."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ }
+]

@@ -151,7 +151,7 @@
   "topic": "Geltungsbereich",
   "type": "Signalinterpretation",
   "difficulty": "Anwendung",
-  "question": "Il vostro autocarro da 18 t arriva al segnale martedì alle 08.30. È un normale giorno feriale. Che cosa vale a questo accesso?",
+  "question": "Il vostro autocarro da 18 t arriva al segnale martedì alle 08:30. È un normale giorno feriale. Che cosa vale a questo accesso?",
   "options": [
    "Il divieto locale è in vigore in questo momento.",
    "L’indicazione oraria è una fascia per le consegne.",

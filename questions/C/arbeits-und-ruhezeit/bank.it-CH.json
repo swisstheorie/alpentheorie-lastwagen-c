@@ -848,11 +848,11 @@
    "Fino al 15 marzo incluso."
   ],
   "correct_index": 2,
-  "explanation": "Il 1º marzo è il primo dei 15 giorni di calendario. Il 15 marzo è il quindicesimo giorno.",
+  "explanation": "Il 1º marzo è il primo dei 15 giorni di calendario. Il 15 marzo è il 15º giorno.",
   "option_explanations": [
    "Il 16 marzo sarebbe già il sedicesimo giorno.",
    "Anche i giorni liberi indicati nel piano si contano.",
-   "Il 1º marzo è il primo dei 15 giorni di calendario. Il 15 marzo è il quindicesimo giorno."
+   "Il 1º marzo è il primo dei 15 giorni di calendario. Il 15 marzo è il 15º giorno."
   ],
   "image_id": "c-res-tage",
   "source_refs": [
@@ -889,9 +889,9 @@
    "Soltanto da B, se il relativo estratto viene stampato dopo l’ultimo viaggio."
   ],
   "correct_index": 0,
-  "explanation": "Il cambio alle 10.30 ripartisce l’attività tra due apparecchi. Per entrambi i veicoli occorrono i rispettivi estratti stampati.",
+  "explanation": "Il cambio alle 10:30 ripartisce l’attività tra due apparecchi. Per entrambi i veicoli occorrono i rispettivi estratti stampati.",
   "option_explanations": [
-   "Il cambio alle 10.30 ripartisce l’attività tra due apparecchi. Per entrambi i veicoli occorrono i rispettivi estratti stampati.",
+   "Il cambio alle 10:30 ripartisce l’attività tra due apparecchi. Per entrambi i veicoli occorrono i rispettivi estratti stampati.",
    "Nelle registrazioni di A manca l’attività successiva su B.",
    "L’apparecchio di B non ha registrato il viaggio effettuato con A."
   ],
@@ -923,16 +923,16 @@
   "topic": "Nutzungsdauer des Einlageblatts",
   "type": "Berechnung",
   "difficulty": "Anwendung",
-  "question": "Il disco del tachigrafo analogico mostrato è previsto per 24 ore. Il prossimo impiego inizia martedì alle 05.40 e termina alle 08.00. Può essere registrato interamente su questo disco?",
+  "question": "Il disco del tachigrafo analogico mostrato è previsto per 24 ore. Il prossimo impiego inizia martedì alle 05:40 e termina alle 08:00. Può essere registrato interamente su questo disco?",
   "options": [
    "No, il periodo di utilizzo ammesso del disco termina durante l’impiego.",
    "Sì, perché il totale delle ore di guida è inferiore a 24.",
-   "Sì, perché l’impiego di martedì inizia prima delle 06.00."
+   "Sì, perché l’impiego di martedì inizia prima delle 06:00."
   ],
   "correct_index": 0,
-  "explanation": "Le 24 ore da lunedì alle 06.00 scadono martedì alle 06.00. Occorre inserire per tempo un nuovo disco idoneo per proseguire la registrazione.",
+  "explanation": "Le 24 ore da lunedì alle 06:00 scadono martedì alle 06:00. Occorre inserire per tempo un nuovo disco idoneo per proseguire la registrazione.",
   "option_explanations": [
-   "Le 24 ore da lunedì alle 06.00 scadono martedì alle 06.00. Occorre inserire per tempo un nuovo disco idoneo per proseguire la registrazione.",
+   "Le 24 ore da lunedì alle 06:00 scadono martedì alle 06:00. Occorre inserire per tempo un nuovo disco idoneo per proseguire la registrazione.",
    "I periodi di sosta non prolungano la durata prevista del disco.",
    "Anche la fine della registrazione deve rientrare nel periodo di utilizzo ammesso del disco."
   ],

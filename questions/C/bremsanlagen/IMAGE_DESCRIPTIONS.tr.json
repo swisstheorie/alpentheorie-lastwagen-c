@@ -1,0 +1,22 @@
+{
+ "c-bra-s01": "Hava beslemesi. A: emilen hava → kompresör. B: hava kurutucu. C: hava deposu.",
+ "c-bra-s02": "Besleme kontrolü. Örnek: 8,0 bar’da devreye girme, 10,0 bar’da devreden çıkma. Depo basıncı 10,0 bar’dan düşüyor.",
+ "c-bra-s03": "İki depo devresi. Ortak hava beslemesi. Korumalı çıkışlar I ve II. Her devrede bir depo.",
+ "c-bra-s04": "Hareketten önce göstergeler. Kılavuza göre hareket için her devrede 7,0 bar gerekir. Devre I: 7,6 bar. Devre II: 6,4 bar.",
+ "c-bra-s05": "Servis freniyle frenleme. 1: hava deposu. 2: ayak fren valfi. 3: diyaframlı fren silindiri.",
+ "c-bra-s06": "Arka dingil röle valfi. P: yakındaki depodan kısa hat. S: ayak fren valfinden kumanda hattı. Z: fren silindirine giden hat.",
+ "c-bra-s07": "Yaylı fren aktüatörü, park bölümü. P: bırakma haznesindeki hava boşaltılmış. F: haznede freni bırakma basıncı var. Kuvveti ön gerilimli yay depoluyor.",
+ "c-bra-s08": "Disk frenin enine kesiti. X: dönen disk. Y: karşılıklı iki balata. Z: fren kaliperi.",
+ "c-bra-s09": "S kamlı kampana freni. A: itme çubuğu ve kol. B: dönebilen S kam. C: kampana içindeki fren pabuçları.",
+ "c-bra-s10": "Yüke bağlı frenleme. Aynı pedal komutu. Araç L’nin arka dingilinde az, araç S’ninkinde fazla yük var.",
+ "c-bra-s11": "ABS: ıslak taşıt yolunda frenleme. I anında iki tekerlek de dönüyor. II anında sol tekerlek hızla yavaşlıyor. Araç ileri hareketini sürdürüyor.",
+ "c-bra-s12": "Algılayıcı, kontrol ünitesi ve modülatör için birbirine bağlı üç blok. Altta depodan silindire giden ayrı bir basınçlı hava hattı.",
+ "c-bra-s13": "Römorkun çift hatlı freni. R: besleme hattı. G: pnömatik fren hattı. H: römorktaki hava deposu.",
+ "c-bra-s14": "İnişli yol. P: tepe öncesi. Q: uzun iniş. R: iniş sonunda dar viraj.",
+ "c-bra-s15": "Hidrodinamik retarder. R: mildeki rotor. S: gövdeye sabit stator. W: çalışma sıvısı.",
+ "c-bra-s16": "Elektrikli retarder. 1: sabit elektromıknatıs bobinleri. 2: mille dönen metal diskler. 3: hava boşluğu.",
+ "c-bra-s17": "Düz yolda frenleme işi karşılaştırması. A: 40 km/sa hızda 12 t. B: 40 km/sa hızda 24 t. C: 80 km/sa hızda 12 t.",
+ "c-bra-s18": "Düz taşıt yolunda fren mesafesi modeli. Frenleme başlangıcından önce hız 20 m/s, sabit yavaşlama 4 m/s², frenleme öncesi tepki süresi 1,0 s.",
+ "c-bra-s19": "Sızdırmazlık kontrol formu. Araç emniyete alınmış. Test süresi 60 s. Forma göre izin verilen düşüş 0,3 bar. Dengelenmeden sonra ölçüm 8,2 → 7,7 bar.",
+ "c-bra-s20": "N3 hız sınırlayıcısı. Yeni tescilli standart dizel kamyon. Sınırlayıcı üzerindeki levha 90 km/sa; İsviçre otoyolundaki hız işareti 100 km/sa."
+}
