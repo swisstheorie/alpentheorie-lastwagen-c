@@ -1,0 +1,14 @@
+{
+ "c-fzw-oil": "Dalla punta verso l’alto: in A, livello dell’olio e poi entrambe le tacche; in B, una tacca, il livello dell’olio e poi la seconda tacca; in C, entrambe le tacche e poi il livello dell’olio.",
+ "c-fzw-cool": "Tre schemi di riempimento con le stesse due linee tratteggiate. Dal fondo verso l’alto: in 1 e 2, linea inferiore, superficie del liquido, linea superiore. In 3, superficie del liquido, linea inferiore, linea superiore.",
+ "c-fzw-light": "Tre vetri del fanale della stessa struttura: A con macchie di fango, B pulito con una crepa ramificata visibile, C pulito e integro.",
+ "c-fzw-wiper": "Tre prove del tergicristallo in zone delimitate allo stesso modo. A presenta evidenti strisce d’acqua larghe, B una zona pulita, C più striature sottili. Le gocce fuori dalla zona di tergitura sono uguali in tutte le immagini.",
+ "c-fzw-service": "Piano di manutenzione del veicolo: scheda 1, simbolo del contachilometri, 286 600 km il 14.10; scheda 2, simbolo dell’utensile, manutenzione a 287 000 km o il 16.10; scheda 3, simbolo del percorso, tragitto previsto di 450 km il 14.10.",
+ "c-fzw-log": "Scheda di controllo aziendale con colonne per veicolo, difetto segnalato, riparazione e ricontrollo. 24: solo difetto segnalato; 25: difetto segnalato e riparazione confermata; 26: effettuato anche il ricontrollo. Spunte e caselle vuote, senza etichette testuali.",
+ "c-fzw-site": "Tre aree di sosta: A in forte pendenza; B su una superficie aziendale piana e consolidata, lontano dal traffico; C su una superficie piana direttamente accanto a una carreggiata trafficata. Viste laterali originali semplificate.",
+ "c-fzw-round": "Vista dall’alto di un autocarro con cabina a destra e parte posteriore a sinistra. Numero 1 davanti, 2 sul lato sinistro del veicolo, 3 dietro, 4 sul lato destro. Le luci anteriori e posteriori aiutano a orientarsi.",
+ "c-fzw-battery": "Tre batterie del veicolo in forma semplificata. A: polo positivo coperto e fissaggio continuo. B: polo positivo scoperto e fissaggio continuo. C: polo positivo coperto e fissaggio visibilmente interrotto.",
+ "c-fzw-dust": "Due piani separati di controllo del filtro dell’aria: veicolo 31 con simbolo di polvere a 102 000 km e prossimo controllo a 104 000 km; veicolo 32 a 102 000 km e prossimo controllo a 112 000 km. I valori sono esempi fittizi, non indicazioni generali di un costruttore.",
+ "c-fzw-washer": "Tre contenitori di liquido lavavetri pronto all’uso disegnati allo stesso modo; limiti d’impiego A −5 °C, B −15 °C, C −25 °C. Nessun marchio né etichetta esplicativa.",
+ "c-fzw-latch": "Schema del chiavistello dello stesso vano attrezzi in tre posizioni: A termina al bordo anteriore del supporto; B attraversa il supporto e sporge oltre; C resta aperto in posizione obliqua. Colori e riquadri neutri e identici."
+}

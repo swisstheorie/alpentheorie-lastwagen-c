@@ -1,0 +1,14 @@
+{
+ "c-sto-001": "Trois indications : I, avertissement rouge de pression d’huile avec burette ; II, symbole du niveau d’huile avec repères de mesure ; III, réserve de carburant.",
+ "c-sto-002": "Indicateur de température dans la zone rouge. Radiateur I, raccord supérieur de la durite II, carter moteur III, vase d’expansion avec bouchon D ; la trace de gouttes commence en II.",
+ "c-sto-003": "Feux arrière lors de deux essais distincts. Ligne I : à gauche éteint, à droite allumé ; ligne II : à gauche et à droite allumés.",
+ "c-sto-004": "Réservoir rempli, pompe, conduite commune jusqu’à la dérivation et deux buses. La buse gauche pulvérise ; le jet de droite ne fonctionne pas.",
+ "c-sto-005": "Vue arrière : en position I, le cadre et l’essieu sont horizontaux. En II, le cadre est plus bas à gauche ; à droite, l’écart reste le même.",
+ "c-sto-006": "Tentatives de démarrage : I, la tension de la batterie s’effondre, le démarreur ne tourne pas et l’éclairage faiblit. II, le démarreur tourne et l’éclairage reste vif.",
+ "c-sto-007": "Caméras latérales I et II avec leurs écrans. La vitre de la caméra I est encrassée et son image est trouble ; la caméra II est propre et son image est nette.",
+ "c-sto-008": "Deux relevés. I : le régime moteur passe de 1250 à 1750, la vitesse reste à 48. II : après le changement de vitesse, le régime moteur passe de 1250 à 1550, tandis que la vitesse de 48 et le rythme du bruit restent inchangés.",
+ "c-sto-009": "Trois calibres de fusible propres au véhicule : branche I 10 A, branche II 15 A, branche III 20 A.",
+ "c-sto-010": "Ligne I : l’écran affiche un avertissement et le feu extérieur s’allume. Ligne II : aucun avertissement ; le feu extérieur reste éteint à l’essai.",
+ "c-sto-011": "Deux représentations schématiques du même pictogramme DPF : I avec une flèche circulaire (processus automatique), II avec une clé d’atelier.",
+ "c-sto-012": "Deux chronologies d’essai. Dans les deux, l’avertissement suit la mise en marche du consommateur électrique II ; aucun avertissement au début."
+}

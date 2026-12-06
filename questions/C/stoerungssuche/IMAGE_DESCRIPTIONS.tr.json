@@ -1,0 +1,14 @@
+{
+ "c-sto-001": "Üç gösterge: I yağdanlık simgeli kırmızı yağ basıncı uyarısı; II ölçüm işaretleriyle yağ seviyesi simgesi; III yakıt seviyesi.",
+ "c-sto-002": "Sıcaklık göstergesi kırmızı bölgede. Radyatör I, üst hortum bağlantısı II, motor gövdesi III, D kapaklı genleşme kabı; damla izi II’de başlıyor.",
+ "c-sto-003": "İki ayrı işlev kontrolünde arka lambalar: I. satırda sol sönük, sağ yanıyor; II. satırda sol ve sağ yanıyor.",
+ "c-sto-004": "Dolu depo, pompa, ayrım noktasına kadar ortak hat ve iki püskürtme memesi. Sol meme püskürtüyor; sağda püskürtme yok.",
+ "c-sto-005": "Arkadan görünüş: I. konumda şasi çerçevesi ve dingil yatay. II. konumda çerçeve solda daha alçak, sağdaki açıklık ise aynı.",
+ "c-sto-006": "Marş denemeleri: I akü gerilimi keskin biçimde düşüyor, marş motoru dönmüyor ve aydınlatma zayıflıyor. II marş motoru dönüyor ve aydınlatma parlak kalıyor.",
+ "c-sto-007": "I ve II yan kameraları ve bunların ekran görüntüleri. I. kameranın camı kirli, görüntüsü bulanık; II. kameranın camı temiz, görüntüsü net.",
+ "c-sto-008": "Kaydedilmiş iki seyir: I motor devri 1250 → 1750, sürüş hızı 48’de sabit. II vites değişiminden sonra motor devri 1250 → 1550; sürüş hızı 48’de kalıyor ve sesin ritmi değişmiyor.",
+ "c-sto-009": "Araca özgü üç sigorta değeri: I. devre kolu 10 A, II. devre kolu 15 A, III. devre kolu 20 A.",
+ "c-sto-010": "I. satır: ekranda uyarı var, dış lamba yanıyor. II. satır: uyarı yok, dış lamba testte yanmıyor.",
+ "c-sto-011": "Aynı DPF simgesini gösteren iki şematik ekran: I döngü okuyla (otomatik işlem), II servis anahtarı simgesiyle.",
+ "c-sto-012": "İki test zaman çizelgesi. Başlangıçta uyarı yok. Her ikisinde de II. elektrik tüketicisi açıldıktan sonra uyarı beliriyor."
+}

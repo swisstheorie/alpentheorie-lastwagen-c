@@ -1,0 +1,1077 @@
+[
+ {
+  "id": "C-FZW-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Yağ seviyesi",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Üç yağ seviyesi kullanım kılavuzuna göre ölçülmüş. İki enine çizginin arası izin verilen aralık. Hangi yağ çubuğu bu aralıkta bir seviye gösteriyor?",
+  "options": [
+   "Yağ çubuğu B",
+   "Yağ çubuğu A",
+   "Yağ çubuğu C"
+  ],
+  "correct_index": 0,
+  "explanation": "B’de yağ izi alt ve üst işaret arasında bitiyor.",
+  "option_explanations": [
+   "Yağ izi iki işaret arasında.",
+   "Yağ izi alt işaretin altında bitiyor.",
+   "Yağ izi üst işareti aşıyor."
+  ],
+  "image_id": "c-fzw-oil",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Yağ seviyesi",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Kamyonda C’deki yağ seviyesi görülüyor. Ölçüm öngörülen koşullarda tekrarlandı. Yola çıkmadan önce ne yaparsınız?",
+  "options": [
+   "Seviyeyi kaydedip bir sonraki planlı bakımda düzelttiririm.",
+   "Motoru çalıştırıp yalnızca yağ basıncı uyarısının sönüp sönmediğine bakarım.",
+   "Yola çıkmayıp seviyeyi üretici talimatına göre düzelttiririm."
+  ],
+  "correct_index": 2,
+  "explanation": "Yağ seviyesi üst işaretin üzerinde. Yağ basıncının normal olması, yağ seviyesi şartını ortadan kaldırmaz.",
+  "option_explanations": [
+   "Planlı bakım tarihi, izin verilen aralığın dışında olduğu belirlenmiş bir seviyeyi görmezden gelmek için gerekçe değildir.",
+   "Yağ basıncı göstergesi, yağ seviyesi kontrolünün yerini tutmaz.",
+   "Seviyenin aralık dışında olduğu doğrulandığından yola çıkmadan önce düzeltilir."
+  ],
+  "image_id": "c-fzw-oil",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-OEL",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Soğutma sıvısı",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Üç görsel aynı genleşme deposunu üç ayrı sabah, motor soğukken ve araç düz zemindeyken gösteriyor. Hangi kontrolde seviye alt işaretin altında?",
+  "options": [
+   "1. kontrolde",
+   "2. kontrolde",
+   "3. kontrolde"
+  ],
+  "correct_index": 2,
+  "explanation": "Sıvı yüzeyi yalnızca 3. kontrolde alt işaretin altında.",
+  "option_explanations": [
+   "Sıvı yüzeyi işaretler arasında.",
+   "Sıvı yüzeyi hâlâ alt işaretin üzerinde.",
+   "Sıvı yüzeyi alt işaretin altında."
+  ],
+  "image_id": "c-fzw-cool",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-KUEHL",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Soğutma sıvısı",
+  "type": "Verlauf beurteilen",
+  "difficulty": "Prüfungstraining",
+  "question": "2. kontroldeki seviye tek başına değerlendirildiğinde hâlâ izin verilen aralıkta. 1. kontrolle karşılaştırınca neyi kaydetmelisiniz?",
+  "options": [
+   "Seviye düşmüş. Değişimi kaydedip talimat doğrultusunda kontrole devam ederim.",
+   "İki kontrolde de işaretlerin arasında kaldığı için seviyenin değişmediğini kaydederim.",
+   "Soğutma devresinin kesinlikle sızdırdığını ve sızıntı yerinin şimdiden belli olduğunu kaydederim."
+  ],
+  "correct_index": 0,
+  "explanation": "Seviye düşüşü, seviye hâlâ izin verilen aralıktayken de fark edilebilir. Ancak ölçüm dizisi tek başına olası kaybın nedenini veya yerini göstermez.",
+  "option_explanations": [
+   "Erken teşhis koymadan seviyedeki değişimi belirlemek mümkündür.",
+   "İzin verilen aralıktaki iki ölçüm farklı olabilir.",
+   "İki sıvı seviyesi ölçümünden sızıntının yeri belirlenemez."
+  ],
+  "image_id": "c-fzw-cool",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-KUEHL",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Aydınlatma ve reflektörler",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Üç lamba camı da işlevi kontrol edilmiş lambalara ait. Hangisi, ışık çıkışı daha sonra değerlendirilebilsin diye önce temizlenmelidir?",
+  "options": [
+   "Lamba B",
+   "Lamba A",
+   "Lamba C"
+  ],
+  "correct_index": 1,
+  "explanation": "A lambasının camının bir kısmı çamur lekeleriyle kaplı. Lambanın çalıştığının kontrol edilmesi, temizliği gereksiz kılmaz.",
+  "option_explanations": [
+   "Görünen çatlak kir değil, hasardır.",
+   "Burada çamur lamba camının bir bölümünü kapatıyor.",
+   "Lamba camı temiz, gözle görülür hasar yok."
+  ],
+  "image_id": "c-fzw-light",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Aydınlatma ve reflektörler",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Üç lamba aynı işlev kontrolünden sonra gösteriliyor. Lamba hâlâ yanıyor olsa bile hangi görünür bulguyu inceleme için bildirirsiniz?",
+  "options": [
+   "A lambasındaki kirliliği, gövdenin kırıldığının kanıtı olarak bildiririm.",
+   "C lambasındaki her yeri saydam olan camı kırık olarak bildiririm.",
+   "B lambasındaki çatlağı bildiririm."
+  ],
+  "correct_index": 2,
+  "explanation": "Ampul hâlâ çalışsa da çatlak gözle görülen bir hasardır. Temizlikle ortadan kalkmaz.",
+  "option_explanations": [
+   "Çamur, gövdenin kırıldığını kanıtlamaz; önce temizleyip yeniden bakmak gerekir.",
+   "Görseldeki sağlam lamba camı kırığa işaret etmiyor.",
+   "İşlev kontrolünden geçmiş olsa da çatlak incelenmelidir."
+  ],
+  "image_id": "c-fzw-light",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-SVG-29",
+   "FZW-DVSA-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Silecekler ve cam yıkama sistemi",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Temizlikten sonra sürücü tarafındaki sileceği ıslak camda deniyorsunuz. Hangi görselde, işaretli silme alanında kalıcı şerit izleri olmadan görüş sağlanıyor?",
+  "options": [
+   "Görsel A",
+   "Görsel B",
+   "Görsel C"
+  ],
+  "correct_index": 1,
+  "explanation": "B görselinde işaretli silme alanı temiz. A ve C’de su şeritleri kalıyor.",
+  "option_explanations": [
+   "Silme alanında geniş su şeritleri var.",
+   "Silme işleminden sonra alan temiz.",
+   "Silme alanında tekrar oluşan ince şeritler var."
+  ],
+  "image_id": "c-fzw-wiper",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-VOLVO-KONTROLLE",
+   "FZW-ASA-3.1"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Silecekler ve cam yıkama sistemi",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Görsel C, cam ve silecek lastiği temizlendikten sonraki durumu gösteriyor. Kontrolde silecek lastiğinin silen kenarının yırtıldığını da görüyorsunuz. Yola çıkmadan önce ne yapmalısınız?",
+  "options": [
+   "Yalnızca daha fazla yıkama sıvısı kullanıp izleri sürüş sırasında gözlemlemek.",
+   "Hasarlı silecek lastiğini talimata uygun değiştirip camı temiz silip silmediğini yeniden kontrol etmek.",
+   "Silecek lastiğini yola çıkmadan değiştirmeden silecekleri daha sık çalıştırmak."
+  ],
+  "correct_index": 1,
+  "explanation": "Yırtılmış silecek kenarı görevini güvenilir şekilde yapamaz. Değişimden sonra yeniden denemek, silme alanının tekrar temiz olup olmadığını gösterir.",
+  "option_explanations": [
+   "Daha fazla sıvı, lastiğin yırtılmış kenarını onarmaz.",
+   "Bu işlemler görünür hasarı giderir ve sileceğin işlevini kontrol eder.",
+   "Sileceği daha sık çalıştırmak lastikteki hasarı gidermez."
+  ],
+  "image_id": "c-fzw-wiper",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-VOLVO-KONTROLLE",
+   "FZW-DVSA-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Bakım planlaması",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "1. kart bugünkü kilometre sayacı değerini, 2. kart bakım sınırlarını, 3. kart planlı yolculuğu gösteriyor. Daha önce ulaşılan sınırda bakım en geç yapılmalıdır. 14.10’da sayaç değerinden kilometre sınırına kadar kaç kilometre kaldı?",
+  "options": [
+   "400 km",
+   "450 km",
+   "600 km"
+  ],
+  "correct_index": 0,
+  "explanation": "287 000 km’den 286 600 km çıkarılınca kilometre sınırına 400 km kalır.",
+  "option_explanations": [
+   "İki kilometre sayacı değeri arasındaki fark 400 km’dir.",
+   "450 km, kalan mesafe değil planlanan yolculuğun uzunluğudur.",
+   "Sayaçtaki son üç rakam, sınıra kalan mesafeyi vermez."
+  ],
+  "image_id": "c-fzw-service",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Bakım planlaması",
+  "type": "Entscheidung",
+  "difficulty": "Prüfungstraining",
+  "question": "Bu kamyon için tarih ve kilometre sınırlarından önce ulaşılanı geçerlidir. Görseldeki 450 km’lik yolculuğu 14.10’da ara durak yapmadan tamamlamak istiyorsunuz. Plan nasıl değiştirilmelidir?",
+  "options": [
+   "Yolculuk bu tarihten önce başladığı için bakımı 16.10’da bırakmak.",
+   "Bakımı yolculuktan önceye almak veya yolculuğa başka bir uygun araç atamak.",
+   "Yalnızca kalkıştaki kilometre sayacı değeri önemli olduğu için bakımı 450 km’lik yolculuk sonrasına bırakmak."
+  ],
+  "correct_index": 1,
+  "explanation": "Kamyon 450 km yol yaptığında 287 050 km’ye ulaşır, yani 287 000 km’lik bakım sınırını 50 km aşar. Tarih sınırı kilometre sınırını ertelemez.",
+  "option_explanations": [
+   "Kilometre sınırına yolculuk sırasında, randevu tarihinden önce ulaşılır.",
+   "Böylece yolculuk, iki bakım sınırından daha önce ulaşılacak olanı aşmadan tamamlanabilir.",
+   "Bakım planı yolculuk sırasında kat edilen kilometreler için de geçerlidir."
+  ],
+  "image_id": "c-fzw-service",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Arıza ve eksiklerin kaydı",
+  "type": "Dokument lesen",
+  "difficulty": "Anwendung",
+  "question": "İşletmenin kontrol çizelgesi soldan sağa araç numarası, kaydedilen arıza, onarım ve onarım sonrası kontrolü gösteriyor. Onay işareti ilgili adımın tamamlandığını gösteriyor. Hangi kamyonda onarım kayıtlı olduğu hâlde sonraki kontrol eksik?",
+  "options": [
+   "24 numaralı kamyonda",
+   "25 numaralı kamyonda",
+   "26 numaralı kamyonda"
+  ],
+  "correct_index": 1,
+  "explanation": "25 numaralı kamyonun onarımı onaylı, sonraki kontrol alanı ise boş. 24’ün onarımı henüz yapılmamış, 26’nın onarım sonrası kontrolü onaylanmıştır.",
+  "option_explanations": [
+   "Burada onarımın onayı bile eksik.",
+   "Onarım kayıtlı, sonraki kontrol kayıtlı değil.",
+   "Onarım sonrası kontrol zaten onaylanmış."
+  ],
+  "image_id": "c-fzw-log",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Arıza ve eksiklerin kaydı",
+  "type": "Entscheidung",
+  "difficulty": "Prüfungstraining",
+  "question": "Üstteki 24 numaralı kamyonda güvenliği etkileyen gevşek bir araç kaplaması tespit edildi. Sevk birimine hangi bildirim görselle uyumludur?",
+  "options": [
+   "Çizelgeye kaydedilen arıza giderilmiş sayıldığı için 24 numaralı kamyonu kullanıma vermek.",
+   "24 numaralı kamyonu sefere çıkarmayıp giderilmemiş bulguyu araç numarası ve sorunlu yerle birlikte bildirmek.",
+   "26 numaralı kamyonun onarım sonrası kontrolü yapıldığı için 24 numaralı kamyonu da kontrol edilmiş olarak işaretlemek."
+  ],
+  "correct_index": 1,
+  "explanation": "24 numaralı kamyonun ne onarımı ne de sonraki kontrolü onaylanmış. Güvenliği etkileyen açık bir sorun kullanımdan önce incelenip giderilmelidir.",
+  "option_explanations": [
+   "Sadece kaydedilmiş olması, arızanın giderildiğini kanıtlamaz.",
+   "Bildirim, giderilmemiş arızayı doğru araca bağlıyor.",
+   "Başka bir kamyona verilen onay 24 numaralı kamyon için geçerli değildir."
+  ],
+  "image_id": "c-fzw-log",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "İş güvenliği",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Planlı dış kontrol için kamyonu park etmek istiyorsunuz. Bu iş için hangi nokta düz ve sağlam bir zemine sahip, ayrıca geçen trafikten uzaktır?",
+  "options": [
+   "Nokta A",
+   "Nokta C",
+   "Nokta B"
+  ],
+  "correct_index": 2,
+  "explanation": "B noktası düz ve taşıt trafiğinden ayrılmıştır. A eğimlidir; C’de trafik doğrudan çalışma alanının yanından geçiyor.",
+  "option_explanations": [
+   "Belirgin eğim aracı güvenli park etmeyi zorlaştırır.",
+   "Geçen araçlar dış kontrolü tehlikeye sokar.",
+   "Zemin düz ve kontrol trafikten uzakta yapılır."
+  ],
+  "image_id": "c-fzw-site",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SUVA-SICHERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "İş güvenliği",
+  "type": "Verfahren",
+  "difficulty": "Anwendung",
+  "question": "Kamyon B noktasında duruyor. Motor kapalıyken dışarıdan erişilebilen bir parçayı kontrol etmeniz gerekiyor. Hangi hazırlık gereklidir?",
+  "options": [
+   "Yalnızca kamyonun düz zeminde olduğunu kontrol etmek ve motoru her an çalıştırılabilir durumda bırakmak.",
+   "Sürücü koltuğunda bir kişi bırakıp zorunlu emniyet tedbirlerine gerek duymamak.",
+   "Kamyonu hareket etmeye karşı emniyete almak ve işletme kurallarına göre motorun yanlışlıkla çalışmasını önlemek."
+  ],
+  "correct_index": 2,
+  "explanation": "Uygun bir yerde bile aracın hareket etmesini ve motorun yanlışlıkla çalışmasını önleyen tedbirler hazırlığın parçasıdır.",
+  "option_explanations": [
+   "Düz zemin aracı emniyete almanın yerini tutmaz.",
+   "İkinci kişinin varlığı zorunlu güvenlik tedbirlerinin yerini tutmaz.",
+   "Uygun konuma ek olarak gereken emniyet önlemleri de alınmış olur."
+  ],
+  "image_id": "c-fzw-site",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SUVA-SICHERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Araç çevresinin kontrolü",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Aracın çevresini kontrol ederken arka plaka lambasının titrediğini fark ediyorsunuz. Lambayı ve bağlantısını hangi noktada kontrol edersiniz?",
+  "options": [
+   "1 numaralı kontrol noktasında, aracın önünde.",
+   "3 numaralı kontrol noktasında, aracın arkasında.",
+   "2 numaralı kontrol noktasında, aracın sol tarafında."
+  ],
+  "correct_index": 1,
+  "explanation": "3 numaralı noktada arka plakaya ve lambasına erişebilirsiniz.",
+  "option_explanations": [
+   "Aracın önünde ön lambalar bulunur.",
+   "3 numaralı noktada arka plakaya ve lambasına erişebilirsiniz.",
+   "Sol taraftan arka lamba tam olarak kontrol edilemez."
+  ],
+  "image_id": "c-fzw-round",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-ASA-3.1",
+   "FZW-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Araç çevresinin kontrolü",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Bu kontrolde arka plaka taşıyıcısını ve ön aydınlatma elemanlarını doğrudan görmeniz gerekiyor. Hangi iki kontrol noktası aracın doğru taraflarında?",
+  "options": [
+   "2. ve 3. noktalar.",
+   "1. ve 4. noktalar.",
+   "1. ve 3. noktalar."
+  ],
+  "correct_index": 2,
+  "explanation": "1. nokta kabinin önünde, 3. nokta aracın arkasındadır. Yandaki noktalar ön ve arka yüzlerin doğrudan kontrolünün yerini tutmaz.",
+  "option_explanations": [
+   "2. nokta yandadır; aracın önünü kontrol etmenin yerini tutmaz.",
+   "4. nokta yandadır; aracın arkasını kontrol etmenin yerini tutmaz.",
+   "Bu noktalarda aracın önüne ve arkasına ulaşırsınız."
+  ],
+  "image_id": "c-fzw-round",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-ASA-3.1",
+   "FZW-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Akü",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Aküler dışarıdan gözle kontrol edilebiliyor. Hangisinde sabitleme elemanı eksiksiz ancak öngörülen artı kutup kapağı eksik?",
+  "options": [
+   "Akü B’de.",
+   "Akü A’da.",
+   "Akü C’de."
+  ],
+  "correct_index": 0,
+  "explanation": "B’de sabitleme elemanı kesintisiz; ancak artı ile işaretli bağlantının kapağı eksik.",
+  "option_explanations": [
+   "Sabitleme elemanı eksiksiz olsa da artı kutup açıkta.",
+   "Artı kutup kapalı ve sabitleme elemanı eksiksiz.",
+   "Kutup kapağı mevcut ancak burada sabitleme elemanında kesinti var."
+  ],
+  "image_id": "c-fzw-battery",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Akü",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "C aküsünün sabitleme elemanı görseldeki gibi kesintili. Araç normal şekilde çalışıyor. Ne yaparsınız?",
+  "options": [
+   "Sabitleme kusurunu bildirir ve sürüşten önce üreticinin talimatına göre düzelttiririm.",
+   "Kamyonu kullanır, sabitlemeyi ancak marş sorunu çıkarsa kontrol ederim.",
+   "Akünün yalnızca dışını temizler, kesintili sabitleme elemanını olduğu gibi bırakırım."
+  ],
+  "correct_index": 0,
+  "explanation": "Marşta sorun yaşanmaması akünün güvenli şekilde sabitlendiği anlamına gelmez. Sabitleme elemanı elektriksel işlevden ayrı değerlendirilmelidir.",
+  "option_explanations": [
+   "Araç kullanılmadan önce mekanik kusur giderilir.",
+   "Marşın çalışması, mekanik sabitlemenin kontrolü değildir.",
+   "Temizlik güvenli bir sabitleme sağlamaz."
+  ],
+  "image_id": "c-fzw-battery",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Hava filtresi ve çalışma koşulları",
+  "type": "Dokument lesen",
+  "difficulty": "Anwendung",
+  "question": "Bu iki kamyon için özel olarak belirlenen plan bir sonraki hava filtresi kontrolünü gösteriyor. Güncel sayaç değeri aynıyken hangi aracın hava filtresi kontrolü daha önce yapılmalıdır?",
+  "options": [
+   "32 numaralı kamyon.",
+   "31 numaralı kamyon.",
+   "İki aracın da bir sonraki kontrolüne aynı mesafe kaldı."
+  ],
+  "correct_index": 1,
+  "explanation": "31 numaralı aracın bir sonraki kontrolüne 2 000 km, 32 numaralı aracın bir sonraki kontrolüne 10 000 km kalmıştır.",
+  "option_explanations": [
+   "112 000 km eksi 102 000 km, 10 000 km’dir.",
+   "104 000 km eksi 102 000 km, 2 000 km’dir.",
+   "Kilometre sayacının aynı değeri göstermesi, kontrol aralığının veya son tarihin aynı olduğu anlamına gelmez."
+  ],
+  "image_id": "c-fzw-dust",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Hava filtresi ve çalışma koşulları",
+  "type": "Werkstattplanung",
+  "difficulty": "Prüfungstraining",
+  "question": "31 numaralı kamyon bugüne kadar tozlu şantiyelerde kullanılmış. Bundan sonra iki kamyonun çalışma yerlerini değiştirmek istiyorsunuz. Mevcut hava filtresi kontrol planları için ne yaparsınız?",
+  "options": [
+   "Yeni çalışma koşullarını servise veya filo yönetimine bildirir, değişiklikten önce planları kontrol ettiririm.",
+   "Grafikteki bir sonraki kilometre sınırlarını kamyonlar arasında doğrudan değiştiririm.",
+   "Sayaç değeri aynı olduğundan iki araca da daha uzun kilometre sınırına göre bakım yaptırırım."
+  ],
+  "correct_index": 0,
+  "explanation": "Çalışma koşulları bakım planlamasına temel oluşturur ancak aracın bugüne kadarki kullanımı ve araca özel plan da dikkate alınır. Aralığı kendi kararıyla uzatmak için gerekçe yoktur.",
+  "option_explanations": [
+   "Önceki bakım durumu araçlar arasında aktarılmadan yeni kullanım koşulları dikkate alınır.",
+   "Daha önceki çalışma koşulları ve güncel bakım durumu diğer araca aktarılmaz.",
+   "Sayaç değerinin aynı olması, kısa kontrol aralığını göz ardı etmeye izin vermez."
+  ],
+  "image_id": "c-fzw-dust",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Cam yıkama sisteminin kış kullanımı",
+  "type": "Dokument lesen",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki üç hazır karışım araç için uygun ve seyreltilmeden doldurulacak. Hava sıcaklığının −12 °C’ye kadar düşeceği bildiriliyor. Etiketlerine göre hangi iki karışım gerekli sıcaklık sınırını karşılar?",
+  "options": [
+   "A ve B karışımları.",
+   "A ve C karışımları.",
+   "B ve C karışımları."
+  ],
+  "correct_index": 2,
+  "explanation": "Belirtilen −15 °C ve −25 °C kullanım sınırları beklenen sıcaklığın altındadır. A karışımı yalnızca −5 °C’ye kadar uygundur.",
+  "option_explanations": [
+   "A’nın sınır sıcaklığı beklenen sıcaklıktan daha yüksektir.",
+   "C yeterli, A yetersizdir.",
+   "İki etiket de −12 °C’yi kapsıyor."
+  ],
+  "image_id": "c-fzw-washer",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-ASA-3.1",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Cam yıkama sisteminin kış kullanımı",
+  "type": "Verfahren",
+  "difficulty": "Prüfungstraining",
+  "question": "B karışımını seçiyorsunuz. Cam yıkama deposunda ne kadar kaldığı bilinmeyen yazlık sıvı var. Yalnızca üzerine ekleme yaptığınızda B’nin etiketinden donma koruması hakkında hangi sonuç çıkarılabilir?",
+  "options": [
+   "Etiket seyreltilmemiş B karışımı için geçerlidir. İçeriği bilinmeyen deponun donma sınırı bundan çıkarılamaz.",
+   "B karışımı çoğunluğu oluşturduğu anda depodaki yeni karışım etiketteki sıcaklığa kadar korunur.",
+   "Depodaki yeni karışım otomatik olarak daha düşük sıcaklığa dayanıklı sıvının donma sınırını alır."
+  ],
+  "correct_index": 0,
+  "explanation": "B etiketi ürün için geçerlidir. Depodaki karışımın bileşimi bilinmeden donma sınırı etiketten çıkarılamaz.",
+  "option_explanations": [
+   "Onaylı hazır karışım ile bileşimi bilinmeyen karışım doğru biçimde birbirinden ayrılır.",
+   "Bir karışımın çoğunlukta olması tek başına sıcaklık sınırını kanıtlamaz.",
+   "Karışımdaki iki sıcaklık sınırından düşük olanı otomatik olarak geçerli olmaz."
+  ],
+  "image_id": "c-fzw-washer",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-ASA-3.1",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Üstyapı ve kilitler",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Grafikler yandaki aynı alet bölmesinin kapak kilidini gösteriyor. Kullanım kılavuzuna göre mandal tutucunun arkasına tamamen geçmelidir. Hangi kilitte mandal tutucuya değiyor ancak arkasına geçmiyor?",
+  "options": [
+   "B kilidinde.",
+   "A kilidinde.",
+   "C kilidinde."
+  ],
+  "correct_index": 1,
+  "explanation": "A’da mandal tutucunun ön kenarında kalmış. B’de tutucunun arkasına tamamen geçmiş, C’de mandal belirgin şekilde açık.",
+  "option_explanations": [
+   "Burada mandal tutucunun arkasına tamamen geçmiş.",
+   "Mandal tutucuya dokunuyor ancak arkasına geçmiyor.",
+   "Burada mandal tutucuya henüz değmiyor bile."
+  ],
+  "image_id": "c-fzw-latch",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Üstyapı ve kilitler",
+  "type": "Entscheidung",
+  "difficulty": "Prüfungstraining",
+  "question": "A kilidine sahip bölme bakımdan sonra kapatılmaya çalışılsa da görseldeki konumda kalıyor. Yola çıkmadan ne yapılmalıdır?",
+  "options": [
+   "Hafifçe bastırılınca kapak yüzeyle aynı hizaya geliyorsa kapalı saymak.",
+   "Aletleri bölmeden alıp emniyete alınmamış kapağı kontrol etmeden aracı kullanmak.",
+   "Güvenli biçimde kilitlenene kadar aracı kullanmamak ve kilidi kontrol ettirmek."
+  ],
+  "correct_index": 2,
+  "explanation": "Yalnızca tutucuya dayanan mandal, kilitlenmeyi sağlamaz. Bölme boş olsa bile kapak trafiğe doğru açılmayacak şekilde kapatılmalıdır.",
+  "option_explanations": [
+   "Kapağın aynı hizaya gelmesi mandalın yerine geçtiğini kanıtlamaz.",
+   "Yükü çıkarmak kapağı emniyete almaz.",
+   "Araç kullanılmadan önce sorun incelenir ve kapağın güvenli şekilde kapanması sağlanır."
+  ],
+  "image_id": "c-fzw-latch",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Yağ ekleme",
+  "type": "Verfahren",
+  "difficulty": "Anwendung",
+  "question": "Öngörülen yağ seviyesi kontrolünden sonra yalnızca kullanım kılavuzunda onaylanan türde yağ eklenmelidir. Eldeki bidonda aynı viskozite sınıfı yazıyor, ancak istenen üretici onayı belirtilmemiş. Ne yaparsınız?",
+  "options": [
+   "Aynı viskozite sınıfı üretici onayının yerine geçtiği için bidondaki yağı kullanırım.",
+   "Onay yalnızca yağın tamamı değişirken geçerli olduğundan az miktarda herhangi bir motor yağı eklerim.",
+   "Onayı kontrol eder veya uygun yağı temin ettiririm; yalnızca viskozite sınıfına göre seçim yapmam."
+  ],
+  "correct_index": 2,
+  "explanation": "Viskozite sınıfı üreticinin tüm şartlarını ifade etmez. Yağ eklerken de istenen onay dikkate alınmalıdır.",
+  "option_explanations": [
+   "Viskozite bilgisi tek başına onayı kanıtlamaz.",
+   "Az miktarda yağ eklemek üreticinin şartını ortadan kaldırmaz.",
+   "Uygunluk, üreticinin belirttiği somut şarta göre kontrol edilir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Soğutma sıvısı ve kış bakımı",
+  "type": "Verfahren",
+  "difficulty": "Grundlagen",
+  "question": "Kış bakımında soğutma sıvısı seviyesi iki işaret arasında. Bakım planında ayrıca donma korumasının kontrolü var. Ne yaparsınız?",
+  "options": [
+   "Donma korumasını üretici talimatına göre ayrıca kontrol ettiririm.",
+   "Sıvı seviyesi doğru olduğu için donma koruması kontrolünü yapılmış olarak kaydederim.",
+   "Isınma sonrası soğutma sıvısı sıcaklık göstergesine bakmayı donma koruması kontrolü sayarım."
+  ],
+  "correct_index": 0,
+  "explanation": "İşaretler depodaki sıvı miktarını, bileşimini değil, gösterir. Bu yüzden doğru sıvı seviyesi donma korumasının yeterli olduğunu göstermez.",
+  "option_explanations": [
+   "Ayrı kontrolle bakım planının istediği özellik değerlendirilir.",
+   "Seviyenin izin verilen aralıkta olması yalnızca miktarın doğru olduğunu gösterir.",
+   "Sıcaklık göstergesi, karışımın donmaya karşı koruma derecesini ölçmez."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-KUEHL",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Bakım planı ve kalkış öncesi kontrol",
+  "type": "Abgrenzung",
+  "difficulty": "Grundlagen",
+  "question": "Kamyon dün planlı bakımdan döndü. Bugün vardiyanızın ilk seferi için aracı teslim alıyorsunuz. Öngörülen kalkış öncesi kontrolü ne yaparsınız?",
+  "options": [
+   "Bakım ilk kullanımı kapsadığından kontrolü vardiyanın sonuna bırakırım.",
+   "Yola çıkmadan önce öngörülen kontrolü yaparım; bakım bu kontrolün yerini tutmaz.",
+   "Yalnızca bakım defterine bakar, araç kontrolünü bir uyarı çıkana kadar ertelerim."
+  ],
+  "correct_index": 1,
+  "explanation": "Bakım ile kalkış öncesi kontrolün görevleri farklıdır. Kontrol, aracın kullanımın hemen öncesindeki durumunu değerlendirir.",
+  "option_explanations": [
+   "Yolculuk sonrasında ayrılan zaman, kalkış öncesi kontrolün yerini tutmaz.",
+   "Böylece bakımdan sonraki değişiklikler de fark edilir.",
+   "Belge ve göstergeler, gözle görülebilen bütün sorunları tespit edemez."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-ASA-3.1",
+   "FZW-SCANIA-PLAN",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Güvenli kontroller",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Önleyici kontrol için kabinin erişilmesi zor bir yerine yukarıdan bakmanız gerekiyor. İşletme bunun için uygun bir çalışma platformu sağlamış. Ne yaparsınız?",
+  "options": [
+   "Bu iş için sağlanan platformu talimata uygun kullanırım.",
+   "Kamyon yerde durduğu için lastiğin yanak kısmına basıp çıkarım.",
+   "İlk yüklemede esnemezse yan alt koruma tertibatına basıp çıkarım."
+  ],
+  "correct_index": 0,
+  "explanation": "Bu iş için öngörülmüş platform güvenli duruş sağlar. Lastikler ve yan alt koruma tertibatı bu çalışmada güvenli çıkış noktaları olarak tasarlanmamıştır.",
+  "option_explanations": [
+   "Bu iş için uygun çalışma ekipmanı sağlanmıştır.",
+   "Lastik yanağı bu iş için öngörülmüş güvenli bir çalışma yeri değildir.",
+   "Bir parçanın yük altında esnememesi, üzerine güvenle çıkılabileceğini göstermez."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SUVA-SICHERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Onarım ve randevu",
+  "type": "Entscheidung",
+  "difficulty": "Prüfungstraining",
+  "question": "Öne alınan servis randevusu, kamyonda önceden belirlenen kritik bir güvenlik kusuruyla ilgili. Normal bakım randevusuna üç hafta var. Hangi karar doğrudur?",
+  "options": [
+   "Sefer planı hazır olduğu için normal bakım randevusuna kadar sürmeye devam etmek.",
+   "Normal bakım randevusunu koruyup aracı yalnızca kısa seferlerde kullanmak.",
+   "Normal bakım tarihinden bağımsız olarak araç yeniden kullanılmadan önce kusuru gidertmek."
+  ],
+  "correct_index": 2,
+  "explanation": "Kritik güvenlik kusuru biliniyorsa sonraki önleyici bakım tarihi erteleme nedeni değildir. Kısa bir yolculuk bile tehlikeli olabilir.",
+  "option_explanations": [
+   "Sefer planlaması işletme güvenliğinden önce gelmez.",
+   "Yolun kısa olması kusuru tehlikesiz hâle getirmez.",
+   "Kusurun ne kadar acil olduğu, ne zaman giderileceğini belirler."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-FZW-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Temiz plaka ve reflektörler",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Kış yıkamasından sonra arka plaka ile iki reflektörün üstünde buz kalmış. Arka lambalar çalışıyor. Yola çıkmadan önce başka ne yapılmalıdır?",
+  "options": [
+   "Plakayı okunur hâle getirmek ve her iki reflektörü de buzdan arındırmak.",
+   "Arka lambalar reflektörlerin yerini tuttuğu için yalnızca plakayı buzdan arındırmak.",
+   "Plaka fabrika çıkışında yansıtıcı olduğu için yalnızca reflektörleri açığa çıkarmak."
+  ],
+  "correct_index": 0,
+  "explanation": "Zorunlu plaka okunabilir olmalıdır; lambalar çalışsa bile reflektörlerin temiz olması ayrıca gereklidir.",
+  "option_explanations": [
+   "İki ayrı şartı da karşılar.",
+   "Arka lambaların çalışması, kirli reflektörlerin yerini tutmaz.",
+   "Plakanın yapısı buzla kaplıyken okunabilirliğini garanti etmez."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-ASA-3.1"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ }
+]

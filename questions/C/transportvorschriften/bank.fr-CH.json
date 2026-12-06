@@ -1,0 +1,1370 @@
+[
+ {
+  "id": "C-TRV-001",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Mitfahrende auf Lastwagen",
+  "type": "Berechnung",
+  "difficulty": "Grundlagen",
+  "question": "Une fois la conductrice installée dans la cabine représentée, combien d’autres personnes peuvent prendre place à bord ?",
+  "options": [
+   "Trois",
+   "Une",
+   "Deux"
+  ],
+  "correct_index": 2,
+  "explanation": "La conductrice occupe l’une des trois places assises autorisées. Il en reste 3 − 1 = 2.",
+  "option_explanations": [
+   "Avec trois personnes en plus, il faudrait quatre places au total.",
+   "Une fois la conductrice installée, les deux sièges passagers sont encore libres.",
+   "La conductrice occupe l’une des trois places assises autorisées. Il en reste 3 − 1 = 2."
+  ],
+  "image_id": "c-trv-001",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-60"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-002",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Mitfahrende auf Lastwagen",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Anwendung",
+  "question": "Les deux sièges passagers sont occupés. Un conducteur qui a cédé le volant peut-il rester sur la couchette représentée pendant le trajet ?",
+  "options": [
+   "Non, il lui faut une place autorisée libre.",
+   "Oui, s’il laisse ouvert le rideau qui le sépare de la cabine.",
+   "Oui, s’il s’y allonge pendant son temps de repos."
+  ],
+  "correct_index": 0,
+  "explanation": "Cette couchette est expressément réservée à l’utilisation à l’arrêt.",
+  "option_explanations": [
+   "Cette couchette est expressément réservée à l’utilisation à l’arrêt.",
+   "Garder le contact visuel ne change pas l’homologation de la couchette.",
+   "Le type de pause ne fait pas de la couchette une place autorisée."
+  ],
+  "image_id": "c-trv-001",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-60"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-003",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Mitfahrende auf Lastwagen",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Qui peut utiliser la place debout inscrite au permis de circulation pour cette tournée de ramassage ?",
+  "options": [
+   "La collaboratrice dont la présence est nécessaire au chargement.",
+   "La collaboratrice qui se rend au bureau.",
+   "Le visiteur qui souhaite découvrir la tournée."
+  ],
+  "correct_index": 0,
+  "explanation": "La collaboratrice est nécessaire à la manutention des marchandises.",
+  "option_explanations": [
+   "La collaboratrice est nécessaire à la manutention des marchandises.",
+   "Le trajet pour se rendre au travail n’est pas une opération liée au chargement.",
+   "Accompagner la tournée en tant que visiteur ne fait pas partie des tâches autorisées."
+  ],
+  "image_id": "c-trv-002",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-61"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-004",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Mitfahrende auf Lastwagen",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Deux personnes sont nécessaires pour décharger les marchandises à destination. Le conducteur et un mécanicien occupent les deux sièges. Quelle solution est autorisée ?",
+  "options": [
+   "Transporter séparément l’une des deux personnes et prendre l’autre sur la place debout autorisée.",
+   "Transporter les deux sur le marchepied si elles peuvent s’y tenir.",
+   "Transporter la deuxième sur le pont de chargement tant que le camion reste dans la localité."
+  ],
+  "correct_index": 0,
+  "explanation": "Il n’y a qu’une place debout autorisée pour le personnel nécessaire à la manutention.",
+  "option_explanations": [
+   "Il n’y a qu’une place debout autorisée pour le personnel nécessaire à la manutention.",
+   "Le marchepied ne constitue pas ici une deuxième place autorisée.",
+   "En localité, aucune exception de ce type ne s’applique à ce camion ordinaire."
+  ],
+  "image_id": "c-trv-002",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-60",
+   "TRV-VRV-61"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-005",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Mitfahrende auf Lastwagen",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Anwendung",
+  "question": "L’association prévoit le trajet illustré avec des personnes sur le pont de chargement. Qui peut autoriser ce transport supplémentaire de personnes ?",
+  "options": [
+   "L’autorité cantonale",
+   "La direction de la manifestation",
+   "L’assurance responsabilité civile"
+  ],
+  "correct_index": 0,
+  "explanation": "Pour un cortège festif, l’autorité cantonale peut autoriser des transports supplémentaires de personnes et imposer des mesures de sécurité.",
+  "option_explanations": [
+   "Pour un cortège festif, l’autorité cantonale peut autoriser des transports supplémentaires de personnes et imposer des mesures de sécurité.",
+   "L’organisation du cortège ne confère aucun pouvoir de délivrer une autorisation au titre de la circulation routière.",
+   "La couverture d’assurance ne remplace pas la décision de l’autorité."
+  ],
+  "image_id": "c-trv-003",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-61"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-006",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Mitfahrende auf Lastwagen",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Compte tenu du nombre de personnes indiqué sur le plan, quelle condition supplémentaire l’association doit-elle vérifier ?",
+  "options": [
+   "L’accord écrit du détenteur suffit si le groupe est fermé.",
+   "Une couverture de responsabilité civile suffit si le cortège reste dans le même canton.",
+   "Le permis de circulation doit autoriser ce nombre de personnes et la couverture de responsabilité civile doit être suffisante."
+  ],
+  "correct_index": 2,
+  "explanation": "Au-delà de neuf personnes, l’art. 61, al. 5, exige l’inscription correspondante et une couverture d’assurance suffisante.",
+  "option_explanations": [
+   "L’accord du détenteur ne remplace ni l’inscription ni la couverture.",
+   "Un trajet à l’intérieur du canton nécessite aussi l’inscription correspondante.",
+   "Au-delà de neuf personnes, l’art. 61, al. 5, exige l’inscription correspondante et une couverture d’assurance suffisante."
+  ],
+  "image_id": "c-trv-003",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-61"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-007",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Güterumschlag im Verkehr",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "À quel emplacement reste-t-il assez de place pour les piétons pendant toute la durée du déchargement ?",
+  "options": [
+   "À l’emplacement II",
+   "À l’emplacement I",
+   "À l’emplacement III"
+  ],
+  "correct_index": 0,
+  "explanation": "À l’emplacement II, 1,55 m restent libres en permanence, soit au moins 1,50 m.",
+  "option_explanations": [
+   "À l’emplacement II, 1,55 m restent libres en permanence, soit au moins 1,50 m.",
+   "À l’emplacement I, le passage libre ne mesure que 1,40 m.",
+   "À l’emplacement III, la palette déposée réduit le passage à 1,20 m."
+  ],
+  "image_id": "c-trv-004",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-41"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-008",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Güterumschlag im Verkehr",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Anwendung",
+  "question": "À l’emplacement II, le déchargement est terminé. Le conducteur souhaite attendre sa prochaine mission sur le trottoir. Que doit-il faire ?",
+  "options": [
+   "Il attend sur place tant que 1,55 m restent libres.",
+   "Il quitte les lieux et cherche un endroit où il peut attendre légalement.",
+   "Il attend sur place s’il reste dans la cabine."
+  ],
+  "correct_index": 1,
+  "explanation": "Une fois la manutention terminée, il n’y a plus de raison de s’arrêter sur le trottoir.",
+  "option_explanations": [
+   "Le simple fait de laisser le passage libre n’autorise pas le stationnement à cet endroit.",
+   "Une fois la manutention terminée, il n’y a plus de raison de s’arrêter sur le trottoir.",
+   "Que le conducteur sorte ou non ne change pas le motif de l’attente."
+  ],
+  "image_id": "c-trv-004",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-41"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-009",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Güterumschlag im Verkehr",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Anwendung",
+  "question": "Quel emplacement choisissez-vous sur le plan de livraison si vous pouvez utiliser le transpalette manuel en toute sécurité sur les deux parcours ?",
+  "options": [
+   "La chaussée juste devant l’entrée",
+   "La chaussée, jusqu’à ce qu’un véhicule arrive par l’arrière",
+   "La rampe libre dans la cour"
+  ],
+  "correct_index": 2,
+  "explanation": "La rampe permet d’effectuer toute la manutention à l’écart de la circulation.",
+  "option_explanations": [
+   "Un parcours plus court ne justifie pas une gêne qu’il est possible d’éviter.",
+   "Même si la voie est libre au départ, elle ne remplace pas la rampe disponible.",
+   "La rampe permet d’effectuer toute la manutention à l’écart de la circulation."
+  ],
+  "image_id": "c-trv-005",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-21"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-010",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Güterumschlag im Verkehr",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Anwendung",
+  "question": "Aujourd’hui, la cour est fermée. Vous devez décharger au bord de la chaussée à l’endroit indiqué. Comment organisez-vous cet arrêt ?",
+  "options": [
+   "Après le déchargement, discuter sur place de la prochaine tournée avec le service de répartition.",
+   "Préparer la marchandise pour la remise avant de s’arrêter, puis libérer la voie aussitôt le déchargement terminé.",
+   "Après la remise, attendre que le personnel de vente ait vérifié les rayons."
+  ],
+  "correct_index": 1,
+  "explanation": "Lorsque la manutention ne peut se faire que sur la route, vous devez gêner le moins possible la circulation et terminer rapidement.",
+  "option_explanations": [
+   "La discussion sur la tournée prolonge la gêne sans faire partie du déchargement.",
+   "Lorsque la manutention ne peut se faire que sur la route, vous devez gêner le moins possible la circulation et terminer rapidement.",
+   "La vérification interne des rayons ne fait plus partie de la remise."
+  ],
+  "image_id": "c-trv-005",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-21"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-011",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Güterumschlag im Verkehr",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "La manutention est inévitable au point indiqué. Le manque de visibilité du virage crée un danger. Comment sécurisez-vous l’endroit ?",
+  "options": [
+   "Allumer les feux de détresse du camion et ne prendre aucune autre mesure.",
+   "Laisser la première palette derrière le camion pour signaler l’arrêt.",
+   "Placer des signaux de panne ou charger des personnes de prévenir à temps les usagers qui approchent."
+  ],
+  "correct_index": 2,
+  "explanation": "En cas d’arrêt dangereux et inévitable pour le chargement ou le déchargement, l’OCR exige des signaux de panne ou des personnes chargées d’avertir les usagers.",
+  "option_explanations": [
+   "Derrière ce virage sans visibilité, les feux clignotants risquent d’être vus trop tard.",
+   "Une palette ne sert pas de signal et constitue un obstacle supplémentaire.",
+   "En cas d’arrêt dangereux et inévitable pour le chargement ou le déchargement, l’OCR exige des signaux de panne ou des personnes chargées d’avertir les usagers."
+  ],
+  "image_id": "c-trv-006",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-21"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-012",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Güterumschlag im Verkehr",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Le passager souhaite sortir du côté indiqué sur le plan. Que doit-il faire avant d’ouvrir la portière ?",
+  "options": [
+   "Entrouvrir aussitôt la portière pour que la cycliste s’écarte.",
+   "Vérifier la circulation venant de l’arrière et laisser passer la cycliste.",
+   "Ouvrir la portière dès que le camion est complètement arrêté."
+  ],
+  "correct_index": 1,
+  "explanation": "La cycliste approche dans la zone de débattement de la portière.",
+  "option_explanations": [
+   "Même entrouverte, la portière peut mettre la cycliste en danger.",
+   "La cycliste approche dans la zone de débattement de la portière.",
+   "Le fait que le camion soit arrêté ne renseigne pas sur la circulation à côté de lui."
+  ],
+  "image_id": "c-trv-007",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-21"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-013",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Anwendung",
+  "question": "Laquelle des trois tournées de transport de meubles ordinaires peut être entièrement effectuée, sans autorisation de circuler, avant le début de l’interdiction de circuler la nuit ?",
+  "options": [
+   "Tournée II",
+   "Tournée I",
+   "Tournée III"
+  ],
+  "correct_index": 0,
+  "explanation": "La tournée II se termine à 21 h 55, cinq minutes avant le début de l’interdiction.",
+  "option_explanations": [
+   "La tournée II se termine à 21 h 55, cinq minutes avant le début de l’interdiction.",
+   "La tournée I ne se termine qu’à 22 h 10.",
+   "La tournée III débute exactement à l’entrée en vigueur de l’interdiction de circuler la nuit."
+  ],
+  "image_id": "c-trv-008",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-91"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-014",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "De combien de minutes au minimum faut-il avancer la tournée I pour être à destination à 22 h 00 au plus tard ?",
+  "options": [
+   "5 minutes",
+   "10 minutes",
+   "20 minutes"
+  ],
+  "correct_index": 1,
+  "explanation": "La tournée doit normalement se terminer à 22 h 10. Il faut donc gagner dix minutes pour arriver à 22 h 00.",
+  "option_explanations": [
+   "En partant cinq minutes plus tôt, l’arrivée serait à 22 h 05.",
+   "La tournée doit normalement se terminer à 22 h 10. Il faut donc gagner dix minutes pour arriver à 22 h 00.",
+   "Avancer la tournée de dix minutes suffit."
+  ],
+  "image_id": "c-trv-008",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-91"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-015",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Après le week-end représenté, quand le transport de meubles peut-il commencer au plus tôt sans autorisation spéciale ?",
+  "options": [
+   "Dimanche à 22 h 00",
+   "Lundi à 5 h 00",
+   "Lundi à 0 h 00"
+  ],
+  "correct_index": 1,
+  "explanation": "L’interdiction de circuler la nuit succède à l’interdiction de circuler le dimanche et dure jusqu’au lundi à 5 h 00.",
+  "option_explanations": [
+   "Le dimanche à 22 h 00, l’interdiction de circuler le dimanche est toujours en vigueur.",
+   "L’interdiction de circuler la nuit succède à l’interdiction de circuler le dimanche et dure jusqu’au lundi à 5 h 00.",
+   "À minuit, seule prend fin l’interdiction de circuler le dimanche."
+  ],
+  "image_id": "c-trv-009",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-91"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-016",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Anwendung",
+  "question": "Le camion est vide le dimanche à midi. Il doit être déplacé au dépôt suivant pour la tournée de transport de meubles. Quelle règle s’applique ?",
+  "options": [
+   "Le déplacement d’un dépôt à l’autre est autorisé si le camion est vide.",
+   "Pour un trajet à vide, un ordre de mission du service de répartition suffit.",
+   "Ce trajet ordinaire à vide est soumis à l’interdiction de circuler le dimanche."
+  ],
+  "correct_index": 2,
+  "explanation": "Ici, c’est la catégorie de véhicule automobile lourd qui est déterminante. Ce trajet à vide n’est lié à aucun transport exempté.",
+  "option_explanations": [
+   "Un espace de chargement vide ne dispense pas le camion de l’interdiction.",
+   "Une mission donnée par l’entreprise ne constitue pas une autorisation exceptionnelle.",
+   "Ici, c’est la catégorie de véhicule automobile lourd qui est déterminante. Ce trajet à vide n’est lié à aucun transport exempté."
+  ],
+  "image_id": "c-trv-009",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-91"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-017",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Laquelle des livraisons de lait représentées bénéficie de l’exception pour les denrées alimentaires compte tenu du traitement du lait et de sa période de consommation ?",
+  "options": [
+   "Livraison II",
+   "Livraison III",
+   "Livraison I"
+  ],
+  "correct_index": 2,
+  "explanation": "Le lait pasteurisé n’est ni surgelé, ni traité à ultra-haute température, ni stérilisé. Sa période de consommation est inférieur à 30 jours.",
+  "option_explanations": [
+   "Le traitement à ultra-haute température exclut la livraison II.",
+   "La période de consommation de 35 jours est trop long.",
+   "Le lait pasteurisé n’est ni surgelé, ni traité à ultra-haute température, ni stérilisé. Sa période de consommation est inférieur à 30 jours."
+  ],
+  "image_id": "c-trv-010",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-91a"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-018",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Quel envoi peut être transporté comme produit de presse le dimanche, sans autorisation de circuler, dans un camion lourd ?",
+  "options": [
+   "Envoi I",
+   "Envoi II",
+   "Envoi III"
+  ],
+  "correct_index": 1,
+  "explanation": "Le journal quotidien paraît tous les jours et contient des articles rédactionnels.",
+  "option_explanations": [
+   "Un prospectus purement publicitaire n’a pas de contenu rédactionnel.",
+   "Le journal quotidien paraît tous les jours et contient des articles rédactionnels.",
+   "Un magazine mensuel n’est pas un journal quotidien."
+  ],
+  "image_id": "c-trv-011",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-91a"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-019",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Dans le transport de journaux représenté, quel volume maximal de marchandises ordinaires pouvez-vous ajouter ?",
+  "options": [
+   "8 m³",
+   "6 m³",
+   "12 m³"
+  ],
+  "correct_index": 0,
+  "explanation": "Un quart du volume de chargement du véhicule donne 32 ÷ 4 = 8 m³.",
+  "option_explanations": [
+   "Un quart du volume de chargement du véhicule donne 32 ÷ 4 = 8 m³.",
+   "6 m³ représentent un quart du volume des journaux. La valeur de référence est le volume de chargement du véhicule.",
+   "12 m³ dépassent la limite d’un quart du volume du véhicule."
+  ],
+  "image_id": "c-trv-012",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-91a"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-020",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Pour le trajet illustré, les journaux sont prêts. Le camion quitte le dépôt à vide pendant la période d’interdiction. Que faut-il faire ?",
+  "options": [
+   "L’exception applicable aux journaux couvre aussi ce trajet à vide sans autre formalité.",
+   "Il faut demander une autorisation pour le trajet à vide prévu.",
+   "Le trajet à vide est autorisé si le trajet avec chargement dure plus longtemps."
+  ],
+  "correct_index": 1,
+  "explanation": "Le trajet d’approche dure 35 minutes. Sans autorisation supplémentaire, l’exception ne couvre que les trajets à vide de 30 minutes au maximum.",
+  "option_explanations": [
+   "L’exception pour le chargement ne couvre pas un trajet à vide de n’importe quelle durée.",
+   "Le trajet d’approche dure 35 minutes. Sans autorisation supplémentaire, l’exception ne couvre que les trajets à vide de 30 minutes au maximum.",
+   "C’est la durée du trajet à vide lui-même qui compte."
+  ],
+  "image_id": "c-trv-012",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-91a"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-021",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Pour quelle mission l’exception relative au transport d’animaux vivants s’applique-t-elle ?",
+  "options": [
+   "Mission I",
+   "Mission III",
+   "Mission II"
+  ],
+  "correct_index": 1,
+  "explanation": "La mission III consiste à transporter des moutons vivants.",
+  "option_explanations": [
+   "Des caisses de transport vides ne sont pas des animaux vivants.",
+   "La mission III consiste à transporter des moutons vivants.",
+   "Même une livraison urgente d’aliments pour animaux ne constitue pas un transport d’animaux vivants."
+  ],
+  "image_id": "c-trv-013",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-91a"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-022",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Anwendung",
+  "question": "Vous demandez une autorisation de circuler la nuit pour le transport de matériel de théâtre représenté. Quel critère utilisez-vous pour choisir entre les deux itinéraires adaptés ?",
+  "options": [
+   "Le temps de trajet le plus court.",
+   "La distance la plus courte.",
+   "La plus grande part d’autoroute."
+  ],
+  "correct_index": 1,
+  "explanation": "L’autorisation est délivrée pour le transport sur l’itinéraire le plus court.",
+  "option_explanations": [
+   "L’itinéraire de 24 km fait gagner du temps, mais il est plus long.",
+   "L’autorisation est délivrée pour le transport sur l’itinéraire le plus court.",
+   "La part d’autoroute ne détermine pas quel itinéraire est le plus court."
+  ],
+  "image_id": "c-trv-014",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-92"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-TRV-023",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Anwendung",
+  "question": "Le service de répartition peut faire livrer le matériel dès l’après-midi sur l’un ou l’autre itinéraire. Quelle conséquence cela a-t-il sur l’autorisation de circuler la nuit ?",
+  "options": [
+   "Puisque le trajet de nuit peut être évité, la condition d’octroi n’est pas remplie.",
+   "Le transport de matériel de théâtre donne droit à une autorisation, quel que soit le moment de la livraison.",
+   "Le gain de temps sur l’autoroute suffit à justifier l’autorisation."
+  ],
+  "correct_index": 0,
+  "explanation": "La possibilité de livrer plus tôt rend le trajet de nuit inutile.",
+  "option_explanations": [
+   "La possibilité de livrer plus tôt rend le trajet de nuit inutile.",
+   "Pour du matériel de théâtre aussi, le trajet doit être urgent et ne pas pouvoir être évité.",
+   "Un trajet plus rapide ne rend pas la circulation de nuit inévitable."
+  ],
+  "image_id": "c-trv-014",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-92"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-024",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Dokumentenauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Pour la sortie privée avec le camion représenté, qu’autorise la mention inscrite dans le permis de circulation ?",
+  "options": [
+   "Le trajet du mardi à 23 h 00",
+   "Le trajet du dimanche à 14 h 00",
+   "Les deux trajets"
+  ],
+  "correct_index": 1,
+  "explanation": "La mention officielle « véhicule vétéran » ouvre droit à une exception à l’interdiction de circuler le dimanche.",
+  "option_explanations": [
+   "L’exception pour les véhicules vétérans ne s’étend pas à l’interdiction de circuler la nuit.",
+   "La mention officielle « véhicule vétéran » ouvre droit à une exception à l’interdiction de circuler le dimanche.",
+   "Seul le trajet proposé de jour le dimanche est couvert par cette mention."
+  ],
+  "image_id": "c-trv-015",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-91a"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-025",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Güterumschlag im Verkehr",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Pour effectuer une livraison, vous devez traverser un trottoir. Un enfant y circule à trottinette. Comment réagissez-vous ?",
+  "options": [
+   "Je passe en premier dès que j’ai établi un contact visuel avec l’enfant.",
+   "Je ne cède la priorité à l’enfant que s’il descend de la trottinette.",
+   "Je laisse d’abord passer l’enfant."
+  ],
+  "correct_index": 2,
+  "explanation": "Lorsque vous empruntez le trottoir, les personnes qui utilisent des engins assimilés à des véhicules ont aussi la priorité.",
+  "option_explanations": [
+   "Un contact visuel ne donne pas la priorité au camion.",
+   "L’enfant reste prioritaire même sur sa trottinette.",
+   "Lorsque vous empruntez le trottoir, les personnes qui utilisent des engins assimilés à des véhicules ont aussi la priorité."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-41"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-026",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Mitfahrende auf Lastwagen",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Un déménageur souhaite être transporté dans un compartiment de chargement où l’on peut entrer. La porte ne s’ouvre que de l’extérieur. Quelle conséquence cela a-t-il pour ce trajet de livraison ordinaire ?",
+  "options": [
+   "Le déménageur peut y voyager s’il porte un appareil radio.",
+   "Il suffit qu’un second employé garde la clé dans la cabine.",
+   "L’impossibilité d’ouvrir de l’intérieur suffit à interdire le transport de cette personne dans le compartiment."
+  ],
+  "correct_index": 2,
+  "explanation": "Pour un transport ordinaire, personne ne peut voyager dans un espace qui ne peut pas s’ouvrir de l’intérieur.",
+  "option_explanations": [
+   "Une liaison radio ne remplace pas la possibilité d’ouvrir de l’intérieur.",
+   "Même si quelqu’un garde la clé dans la cabine, la personne transportée ne peut pas ouvrir elle-même le compartiment.",
+   "Pour un transport ordinaire, personne ne peut voyager dans un espace qui ne peut pas s’ouvrir de l’intérieur."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-60"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-027",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Un camion apporte des pompes le dimanche directement sur les lieux d’une intervention de secours lors d’une inondation de l’ampleur d’une catastrophe. Quelle règle s’applique à ce trajet ?",
+  "options": [
+   "L’exception ne s’applique qu’aux camions appartenant au service du feu.",
+   "L’exception ne s’applique qu’au retour après l’intervention.",
+   "L’intervention directe de secours bénéficie d’une exception."
+  ],
+  "correct_index": 2,
+  "explanation": "Les trajets effectués pour porter secours en cas de catastrophe sont exemptés de l’interdiction.",
+  "option_explanations": [
+   "Pour les secours en cas de catastrophe, il n’est pas nécessaire que le camion appartienne au service du feu.",
+   "Le trajet aller amène les moyens de secours directement sur le lieu d’intervention.",
+   "Les trajets effectués pour porter secours en cas de catastrophe sont exemptés de l’interdiction."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-91a"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-028",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Lors d’une livraison de nuit autorisée devant des logements, un collègue attend à la rampe. Comment lui signalez-vous votre arrivée ?",
+  "options": [
+   "Je l’appelle discrètement lorsque le camion est à l’arrêt.",
+   "Je klaxonne brièvement, puisque la livraison est exemptée de l’interdiction de circuler la nuit.",
+   "J’attire son attention en claquant plusieurs fois la portière de la cabine."
+  ],
+  "correct_index": 0,
+  "explanation": "Même lors d’un trajet de nuit autorisé, il faut éviter tout bruit inutile.",
+  "option_explanations": [
+   "Même lors d’un trajet de nuit autorisé, il faut éviter tout bruit inutile.",
+   "Il n’est pas nécessaire de klaxonner pour signaler son arrivée dans cette situation.",
+   "Claquer à plusieurs reprises la portière perturbe le repos nocturne sans nécessité liée à la livraison."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-91a"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-029",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Le 26 décembre tombe un samedi. Noël était un vendredi. Un camion de déménagement ordinaire peut-il circuler le samedi à 10 h 00 sans autorisation spéciale si aucune restriction locale ne s’applique ?",
+  "options": [
+   "Oui, dans cette configuration du calendrier, l’interdiction fédérale de circuler les jours fériés ne s’applique pas le 26 décembre.",
+   "Non, pour l’interdiction de circuler, le 26 décembre est toujours assimilé à un dimanche.",
+   "Oui, mais uniquement pour un trajet dans la même commune."
+  ],
+  "correct_index": 0,
+  "explanation": "Si Noël tombe un vendredi, le samedi qui suit ne figure pas parmi les jours d’interdiction selon l’art. 91, al. 1.",
+  "option_explanations": [
+   "Si Noël tombe un vendredi, le samedi qui suit ne figure pas parmi les jours d’interdiction selon l’art. 91, al. 1.",
+   "L’OCR prévoit expressément une exception de calendrier pour le 26 décembre.",
+   "La limite de la commune n’a pas d’incidence sur cette règle de calendrier."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-91"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-030",
+  "category": "C",
+  "locale": "fr-CH",
+  "academy_ref": null,
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Sonntags- und Nachtfahrverbot",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Une entreprise de construction prévoit deux trajets le dimanche. Le premier apporte du matériel directement sur un chantier d’entretien d’une route publique, le second apporte du mobilier de bureau ordinaire au dépôt de l’entreprise. Lequel bénéficie de l’exception prévue pour l’entretien des routes ?",
+  "options": [
+   "Les deux trajets effectués par l’entreprise de construction mandatée",
+   "Uniquement le trajet vers le propre dépôt de l’entreprise",
+   "Uniquement le transport de matériel vers le lieu des travaux d’entretien"
+  ],
+  "correct_index": 2,
+  "explanation": "Le premier trajet sert directement à l’entretien de la route.",
+  "option_explanations": [
+   "L’exception dépend du but de chaque trajet.",
+   "Le transport interne de mobilier ne sert pas à l’entretien de la route.",
+   "Le premier trajet sert directement à l’entretien de la route."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "TRV-VRV-91a"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-TRV-031",
+  "category": "C",
+  "category_code": "2.2",
+  "category_path": "questions/C/transportvorschriften",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Respect de l’itinéraire autorisé",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "La course de nuit a été expressément autorisée sur la route cantonale. Celle-ci est désormais fermée. Que signifie le deuxième itinéraire du plan pour votre départ ?",
+  "options": [
+   "Faire autoriser le nouvel itinéraire avant de prendre l’autoroute.",
+   "Prendre l’autoroute, puisque le destinataire reste le même.",
+   "Prendre l’autoroute si la durée du trajet reste comprise dans la plage horaire autorisée."
+  ],
+  "correct_index": 0,
+  "explanation": "L’autoroute constitue un autre itinéraire. L’autorisation pour une seule course fixe le parcours, ainsi que les marchandises et l’horaire.",
+  "option_explanations": [
+   "L’autoroute constitue un autre itinéraire. L’autorisation pour une seule course fixe le parcours, ainsi que les marchandises et l’horaire.",
+   "La destination commune ne rend pas les deux itinéraires juridiquement équivalents.",
+   "Même le trajet le plus rapide doit être couvert par l’autorisation d’itinéraire."
+  ],
+  "image_id": "c-trv-014",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "RES-V93"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Bindung an eine bewilligte Strecke"
+  ]
+ },
+ {
+  "id": "C-TRV-032",
+  "category": "C",
+  "category_code": "2.2",
+  "category_path": "questions/C/transportvorschriften",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Périmètre d’une autorisation permanente",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Une autorisation permanente couvre la zone délimitée sur le plan, les marchandises et la plage horaire du jour. Quelle tournée est entièrement couverte ?",
+  "options": [
+   "Tournée II.",
+   "Tournée I.",
+   "Les deux tournées."
+  ],
+  "correct_index": 0,
+  "explanation": "La tournée II reste dans le périmètre pendant tout le parcours.",
+  "option_explanations": [
+   "La tournée II reste dans le périmètre pendant tout le parcours.",
+   "La tournée I comporte un tronçon hors du périmètre, malgré un départ et une arrivée à l’intérieur.",
+   "L’autorisation ne couvre les courses répétées que dans ses limites géographiques et horaires."
+  ],
+  "image_id": "c-res-gebiet",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "RES-V93"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Räumlicher Umfang einer Dauerbewilligung"
+  ]
+ },
+ {
+  "id": "C-TRV-033",
+  "category": "C",
+  "category_code": "2.2",
+  "category_path": "questions/C/transportvorschriften",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Égouttement du chargement et risque de verglas",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Un camion-benne doit transporter du gravier mouillé. De l’eau goutte de la benne sur la voie publique, qui présente un risque de dérapage dû au gel. Que décide le conducteur ?",
+  "options": [
+   "Effectuer le trajet en couvrant le gravier, même si la benne continue à goutter.",
+   "Effectuer le trajet dès que le poids effectif est admissible après l’écoulement d’une partie de l’eau.",
+   "N’effectuer le trajet que lorsque l’eau ne goutte plus sur la route, ou que le risque de gel a disparu."
+  ],
+  "correct_index": 2,
+  "explanation": "En présence d’un tel risque de dérapage, l’eau provenant des marchandises ne doit pas goutter sur la chaussée.",
+  "option_explanations": [
+   "Une bâche protégeant du vent en roulant n’empêche pas l’écoulement d’eau par le bas.",
+   "La limite de poids ne règle pas le problème de la formation de verglas.",
+   "En présence d’un tel risque de dérapage, l’eau provenant des marchandises ne doit pas goutter sur la chaussée."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "RES-V73"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abtropfende Ladung bei Glatteisgefahr"
+  ]
+ },
+ {
+  "id": "C-TRV-034",
+  "category": "C",
+  "category_code": "2.2",
+  "category_path": "questions/C/transportvorschriften",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Transport sur une fourche de chargement",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Une machine est solidement suspendue à la fourche de chargement d’un véhicule automobile. Pour un court trajet sur la voie publique, elle ne peut pas être déposée sur la surface de charge. Quelle autorisation pourrait entrer en ligne de compte pour des motifs impérieux ?",
+  "options": [
+   "Une autorisation écrite du responsable du chargement indiquant le poids de la machine.",
+   "Une confirmation du constructeur attestant que la capacité de charge de la fourche est suffisante.",
+   "Une autorisation spéciale de l’autorité cantonale prévoyant des mesures de sécurité."
+  ],
+  "correct_index": 2,
+  "explanation": "Dans ces conditions, pour des marchandises particulières transportées sur une fourche, le canton peut autoriser une dérogation à l’obligation de les transporter sur la surface de charge.",
+  "option_explanations": [
+   "Le responsable du chargement ne peut pas délivrer la dérogation officielle.",
+   "La capacité de charge est une caractéristique technique, pas une autorisation de transport.",
+   "Dans ces conditions, pour des marchandises particulières transportées sur une fourche, le canton peut autoriser une dérogation à l’obligation de les transporter sur la surface de charge."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "RES-V73"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Transport an der Ladegabel"
+  ]
+ },
+ {
+  "id": "C-TRV-035",
+  "category": "C",
+  "category_code": "2.2",
+  "category_path": "questions/C/transportvorschriften",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Signalisation de l’extrémité du chargement",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Vous avez mesuré le dépassement de la poutre initiale illustrée. Vous la prolongez uniquement vers l’arrière de 0,30 m. Qu’est-ce qui change pour la signalisation à l’arrière ?",
+  "options": [
+   "Une signalisation n’est requise qu’au-delà de 5 m à partir de l’essieu arrière.",
+   "L’extrémité arrière du chargement doit désormais être clairement signalée.",
+   "La signalisation n’est pas requise, car la largeur du véhicule reste la même."
+  ],
+  "correct_index": 1,
+  "explanation": "Le dépassement derrière le véhicule passe de 0,80 à 1,10 m. S’il dépasse 1 m, l’extrémité doit être signalée.",
+  "option_explanations": [
+   "La limite de 5 m pour le dépassement ne fixe pas le seuil à partir duquel il faut signaler l’extrémité.",
+   "Le dépassement derrière le véhicule passe de 0,80 à 1,10 m. S’il dépasse 1 m, l’extrémité doit être signalée.",
+   "Le dépassement arrière compte aussi lorsque le chargement est étroit."
+  ],
+  "image_id": "c-res-holz",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "RES-V58"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kennzeichnung am Ladungsende"
+  ]
+ },
+ {
+  "id": "C-TRV-036",
+  "category": "C",
+  "category_code": "2.2",
+  "category_path": "questions/C/transportvorschriften",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Dépassement latéral sur une plate-forme étroite",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Un camion ordinaire transporte des panneaux du commerce. Aucune autorisation spéciale ne s’applique. La plate-forme de chargement est la partie la plus large du véhicule. Quelle variante est admissible au seul regard du dépassement latéral ?",
+  "options": [
+   "Variante A.",
+   "Variante B.",
+   "Les deux variantes."
+  ],
+  "correct_index": 1,
+  "explanation": "Dans B, le chargement reste à l’intérieur de la largeur du véhicule des deux côtés.",
+  "option_explanations": [
+   "Dans A, le panneau dépasse de 8 cm à droite. La largeur maximale générale d’un camion ne rend pas ce dépassement admissible.",
+   "Dans B, le chargement reste à l’intérieur de la largeur du véhicule des deux côtés.",
+   "Même si la largeur du véhicule chargé reste inférieure à 2,55 m, ce chargement ne doit pas dépasser sur les côtés."
+  ],
+  "image_id": "c-res-breite",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "RES-V73"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Seitlicher Überstand auf schmaler Ladebrücke"
+  ]
+ },
+ {
+  "id": "C-TRV-037",
+  "category": "C",
+  "category_code": "2.2",
+  "category_path": "questions/C/transportvorschriften",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.2",
+  "topic": "Protection des fourches de levage vides",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Le véhicule automobile s’engage sur la voie publique avec ses fourches de levage vides. Dans laquelle des configurations illustrées la protection requise manque-t-elle ?",
+  "options": [
+   "Dans A.",
+   "Dans B.",
+   "Dans C."
+  ],
+  "correct_index": 0,
+  "explanation": "Dans A, les fourches sont déployées et dépassent sans caisson de protection.",
+  "option_explanations": [
+   "Dans A, les fourches sont déployées et dépassent sans caisson de protection.",
+   "Dans B, les fourches sont relevées.",
+   "Dans C, le caisson de protection bien visible recouvre les fourches."
+  ],
+  "image_id": "c-res-gabel",
+  "source_refs": [
+   "TRV-VZV-22",
+   "TRV-ASA-15",
+   "RES-V58"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Schutz leerer Hebegabeln"
+  ]
+ }
+]

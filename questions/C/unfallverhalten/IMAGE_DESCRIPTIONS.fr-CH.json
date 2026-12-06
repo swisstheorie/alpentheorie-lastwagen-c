@@ -1,0 +1,12 @@
+{
+ "c-uv-kiste": "Perte de chargement après le virage.",
+ "c-uv-autobahn": "Chaussées séparées pour les deux sens de circulation.",
+ "c-uv-bach": "Fuite de liquide près du ruisseau.",
+ "c-uv-gleis": "Accident à un passage à niveau.",
+ "c-uv-velo": "Collision sur une piste cyclable.",
+ "c-uv-tunnel": "Accident dans un tunnel routier.",
+ "c-uv-brand": "Incendie d’un véhicule dans le tunnel.",
+ "c-uv-park": "Choc lors d’une manœuvre.",
+ "c-uv-zufahrt": "Cour de service avec deux portails. Une personne est blessée. L’état d’une autre personne est encore en cours d’évaluation.",
+ "c-res-hilfe": "A ne réagit pas et ne fait que quelques inspirations haletantes. B répond clairement, respire régulièrement et saigne abondamment de l’avant-bras. DAE : I ouvrir l’appareil, II coller les électrodes, III analyse du rythme."
+}

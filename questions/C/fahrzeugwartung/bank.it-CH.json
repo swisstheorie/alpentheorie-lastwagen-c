@@ -1,0 +1,1077 @@
+[
+ {
+  "id": "C-FZW-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Ölstand",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Sono stati misurati tre livelli dell’olio secondo le istruzioni d’uso. L’intervallo ammesso è tra le due tacche trasversali. Quale astina indica un livello compreso in tale intervallo?",
+  "options": [
+   "Astina B",
+   "Astina A",
+   "Astina C"
+  ],
+  "correct_index": 0,
+  "explanation": "Sull’astina B la traccia d’olio termina fra la tacca inferiore e quella superiore.",
+  "option_explanations": [
+   "La traccia d’olio si trova fra le due tacche.",
+   "La traccia d’olio termina sotto la tacca inferiore.",
+   "La traccia d’olio supera la tacca superiore."
+  ],
+  "image_id": "c-fzw-oil",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Ölstand",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "L’autocarro presenta il livello dell’olio C. La misurazione è stata ripetuta nelle condizioni prescritte. Come procedete prima della partenza?",
+  "options": [
+   "Documentare il livello e farlo correggere solo al prossimo intervento di manutenzione ordinaria.",
+   "Avviare il motore e limitarsi a verificare che la spia della pressione dell’olio si spenga.",
+   "Rinviare la partenza e far correggere il livello secondo le indicazioni del costruttore."
+  ],
+  "correct_index": 2,
+  "explanation": "Il livello dell’olio supera la tacca superiore. Una pressione normale non elimina l’obbligo di rispettare il livello prescritto.",
+  "option_explanations": [
+   "La scadenza ordinaria non giustifica che si ignori un livello non ammesso già accertato.",
+   "La spia di pressione dell’olio non sostituisce il controllo del livello.",
+   "Occorre intervenire prima della partenza, perché è confermato che il livello non rientra nell’intervallo ammesso."
+  ],
+  "image_id": "c-fzw-oil",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-OEL",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Kühlflüssigkeit",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Le tre immagini mostrano lo stesso vaso di espansione in tre mattine diverse, sempre con il motore freddo e su un terreno piano. In quale controllo il livello è sotto la tacca inferiore?",
+  "options": [
+   "Nel controllo 1",
+   "Nel controllo 2",
+   "Nel controllo 3"
+  ],
+  "correct_index": 2,
+  "explanation": "Solo nel controllo 3 la superficie del liquido è sotto la tacca inferiore.",
+  "option_explanations": [
+   "La superficie del liquido è tra le due tacche.",
+   "La superficie del liquido è ancora sopra la tacca inferiore.",
+   "La superficie del liquido è sotto la tacca inferiore."
+  ],
+  "image_id": "c-fzw-cool",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-KUEHL",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Kühlflüssigkeit",
+  "type": "Verlauf beurteilen",
+  "difficulty": "Prüfungstraining",
+  "question": "Il livello del controllo 2, considerato da solo, è ancora ammesso. Che cosa conviene annotare confrontandolo con il controllo 1?",
+  "options": [
+   "Il livello è sceso. Documentare l’andamento e continuare i controlli secondo le prescrizioni.",
+   "Il livello è rimasto invariato perché, nei due controlli, è tra le tacche.",
+   "Il circuito di raffreddamento ha sicuramente una perdita e il punto preciso è già noto."
+  ],
+  "correct_index": 0,
+  "explanation": "Una diminuzione può essere visibile anche quando i valori rientrano ancora nell’intervallo ammesso. Le misurazioni da sole non indicano né la causa né il punto di un’eventuale perdita.",
+  "option_explanations": [
+   "La variazione si può constatare senza formulare una diagnosi affrettata.",
+   "Due misurazioni nell’intervallo ammesso possono dare valori diversi.",
+   "Due rilevazioni del livello non bastano a localizzare una perdita."
+  ],
+  "image_id": "c-fzw-cool",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-KUEHL",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Beleuchtung und Rückstrahler",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "È stato verificato il funzionamento di tutte e tre le luci. Quale trasparente va pulito per primo per poter valutare l’emissione luminosa?",
+  "options": [
+   "Quello della luce B",
+   "Quello della luce A",
+   "Quello della luce C"
+  ],
+  "correct_index": 1,
+  "explanation": "Sulla luce A, le macchie di fango coprono una parte del trasparente. La prova di funzionamento non rende superflua la pulizia.",
+  "option_explanations": [
+   "La crepa visibile è un danno, non sporco.",
+   "Qui il fango copre parte del trasparente.",
+   "Il trasparente è pulito e non presenta danni visibili."
+  ],
+  "image_id": "c-fzw-light",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Beleuchtung und Rückstrahler",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Le tre luci sono mostrate dopo la stessa prova di funzionamento. Quale anomalia visibile segnalate per un controllo anche se la luce si accende ancora?",
+  "options": [
+   "Lo sporco sulla luce A come prova di rottura dell’alloggiamento.",
+   "Il trasparente uniformemente limpido della luce C come danno da rottura.",
+   "La crepa sulla luce B."
+  ],
+  "correct_index": 2,
+  "explanation": "La crepa è un danno visibile anche se la lampadina funziona ancora. La pulizia non elimina la crepa.",
+  "option_explanations": [
+   "Il fango non è prova di una rottura dell’alloggiamento: prima occorre pulire e poi ricontrollare.",
+   "Il trasparente integro mostrato non indica una rottura.",
+   "Anche se la prova di funzionamento ha esito positivo, la crepa deve essere verificata."
+  ],
+  "image_id": "c-fzw-light",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-SVG-29",
+   "FZW-DVSA-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Wischer und Waschanlage",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Dopo la pulizia provate il tergicristallo lato conducente sul parabrezza bagnato. Quale immagine mostra una visuale libera, senza striature persistenti, nell’area di tergitura indicata?",
+  "options": [
+   "Immagine A",
+   "Immagine B",
+   "Immagine C"
+  ],
+  "correct_index": 1,
+  "explanation": "Nell’immagine B l’area di tergitura indicata è libera. Nelle immagini A e C rimangono strisce d’acqua.",
+  "option_explanations": [
+   "Nell’area di tergitura rimangono strisce d’acqua larghe.",
+   "Dopo la tergitura l’area è libera.",
+   "Nell’area di tergitura si ripresentano strisce sottili."
+  ],
+  "image_id": "c-fzw-wiper",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-VOLVO-KONTROLLE",
+   "FZW-ASA-3.1"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Wischer und Waschanlage",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "L’immagine C mostra l’esito dopo la pulizia del vetro e della spazzola. Al controllo, il labbro della spazzola risulta anche lacerato. Quale misura è adatta prima della partenza?",
+  "options": [
+   "Usare soltanto più liquido lavacristalli e osservare le striature durante la guida.",
+   "Far sostituire la spazzola danneggiata secondo le prescrizioni e verificare nuovamente l’efficacia della tergitura.",
+   "Azionare il tergicristallo più spesso, senza far sostituire la spazzola prima della partenza."
+  ],
+  "correct_index": 1,
+  "explanation": "Una spazzola con il labbro lacerato non svolge la sua funzione in modo affidabile. Dopo la sostituzione, una nuova prova mostra se l’area di tergitura è di nuovo libera.",
+  "option_explanations": [
+   "Una maggiore quantità di liquido non ripara il labbro.",
+   "In questo modo si elimina il danno visibile e si verifica l’efficacia della tergitura.",
+   "Azionare il tergicristallo più spesso non rimedia al danno della spazzola."
+  ],
+  "image_id": "c-fzw-wiper",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-VOLVO-KONTROLLE",
+   "FZW-DVSA-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Serviceplanung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "La scheda 1 mostra il chilometraggio attuale, la scheda 2 i limiti della manutenzione e la scheda 3 il viaggio previsto. La manutenzione va eseguita al più tardi al primo limite raggiunto. Il 14.10, quanti chilometri restano dal valore indicato al limite chilometrico?",
+  "options": [
+   "400 km",
+   "450 km",
+   "600 km"
+  ],
+  "correct_index": 0,
+  "explanation": "287 000 km meno 286 600 km fanno 400 km fino al limite chilometrico.",
+  "option_explanations": [
+   "La differenza tra i due chilometraggi è di 400 km.",
+   "450 km è la lunghezza del viaggio previsto, non la distanza residua.",
+   "Le ultime tre cifre del chilometraggio attuale non rappresentano la differenza rispetto al limite."
+  ],
+  "image_id": "c-fzw-service",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Serviceplanung",
+  "type": "Entscheidung",
+  "difficulty": "Prüfungstraining",
+  "question": "Per questo autocarro vale la prima scadenza di manutenzione raggiunta, per data o chilometraggio. Il 14.10 volete effettuare senza soste intermedie il viaggio di 450 km indicato nell’immagine. Che cosa va cambiato?",
+  "options": [
+   "Lasciare la manutenzione fissata al 16.10, visto che il viaggio inizia prima di tale data.",
+   "Programmare la manutenzione prima del viaggio o assegnare il viaggio a un altro veicolo idoneo.",
+   "Programmare la manutenzione solo dopo il viaggio di 450 km, dato che conta solo il chilometraggio alla partenza."
+  ],
+  "correct_index": 1,
+  "explanation": "Percorrendo 450 km l’autocarro arriverebbe a 287 050 km, cioè 50 km oltre il limite di 287 000 km. La scadenza per data non rinvia quella chilometrica.",
+  "option_explanations": [
+   "Il limite chilometrico sarebbe raggiunto durante il viaggio, prima della scadenza per data.",
+   "Così si può svolgere il viaggio senza superare la prima delle due scadenze.",
+   "Il piano di manutenzione vale anche per i chilometri percorsi durante il viaggio."
+  ],
+  "image_id": "c-fzw-service",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Mängel dokumentieren",
+  "type": "Dokument lesen",
+  "difficulty": "Anwendung",
+  "question": "Da sinistra, la scheda di controllo aziendale indica numero del veicolo, difetto rilevato, riparazione e controllo successivo. Un segno di spunta conferma la relativa fase. Per quale autocarro manca il controllo successivo nonostante la riparazione sia documentata?",
+  "options": [
+   "Autocarro 24",
+   "Autocarro 25",
+   "Autocarro 26"
+  ],
+  "correct_index": 1,
+  "explanation": "Per il 25 la riparazione è confermata, ma il campo del controllo successivo è vuoto. Per il 24 la riparazione è ancora in sospeso, mentre per il 26 il controllo successivo è confermato.",
+  "option_explanations": [
+   "Qui manca già la conferma della riparazione.",
+   "La riparazione è registrata, ma non il controllo successivo.",
+   "Il controllo successivo è già confermato."
+  ],
+  "image_id": "c-fzw-log",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Mängel dokumentieren",
+  "type": "Entscheidung",
+  "difficulty": "Prüfungstraining",
+  "question": "Sull’autocarro 24 indicato sopra è stato rilevato un rivestimento allentato che compromette la sicurezza. Quale comunicazione alla centrale operativa è conforme all’immagine?",
+  "options": [
+   "Mettere in servizio l’autocarro 24 perché un difetto registrato sulla scheda è considerato risolto.",
+   "Trattenere l’autocarro 24 e segnalare il difetto ancora aperto indicando il numero del veicolo e il punto interessato.",
+   "Contrassegnare l’autocarro 24 come ricontrollato, perché l’autocarro 26 è già stato ricontrollato."
+  ],
+  "correct_index": 1,
+  "explanation": "Per il 24 non sono confermati né la riparazione né il controllo successivo. Un difetto ancora aperto che incide sulla sicurezza va accertato e riparato prima di usare il veicolo.",
+  "option_explanations": [
+   "Una registrazione da sola non prova che il difetto sia stato eliminato.",
+   "La segnalazione associa correttamente il difetto ancora aperto al veicolo interessato.",
+   "L’autorizzazione a mettere in servizio un altro autocarro non vale per il 24."
+  ],
+  "image_id": "c-fzw-log",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Arbeitssicherheit",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Volete parcheggiare l’autocarro per un controllo esterno previsto. Quale postazione offre un fondo piano e stabile, lontano dal traffico di passaggio?",
+  "options": [
+   "Postazione A",
+   "Postazione C",
+   "Postazione B"
+  ],
+  "correct_index": 2,
+  "explanation": "La postazione B è piana e separata dal traffico. A è in pendenza; in C il traffico passa direttamente accanto alla zona di lavoro prevista.",
+  "option_explanations": [
+   "La forte pendenza rende difficile parcheggiare in sicurezza.",
+   "I veicoli che passano rendono pericoloso il controllo esterno.",
+   "Il fondo è piano e il controllo avviene lontano dal traffico."
+  ],
+  "image_id": "c-fzw-site",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SUVA-SICHERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Arbeitssicherheit",
+  "type": "Verfahren",
+  "difficulty": "Anwendung",
+  "question": "L’autocarro si trova nella postazione B. A motore spento dovete controllare un componente accessibile dall’esterno. Quale preparazione è necessaria?",
+  "options": [
+   "Verificare soltanto che l’autocarro poggi su un terreno piano e lasciare il motore sempre pronto a partire.",
+   "Lasciare una seconda persona al posto di guida e rinunciare alle misure di sicurezza prescritte.",
+   "Immobilizzare l’autocarro e impedire un avviamento involontario del motore secondo le prescrizioni aziendali."
+  ],
+  "correct_index": 2,
+  "explanation": "Anche in una postazione idonea, la preparazione comprende l’immobilizzazione del veicolo e le misure necessarie per impedire un avviamento involontario.",
+  "option_explanations": [
+   "Il terreno piano non sostituisce l’immobilizzazione.",
+   "La presenza di una seconda persona non sostituisce le misure di protezione richieste.",
+   "Al luogo idoneo si aggiungono così le protezioni prescritte."
+  ],
+  "image_id": "c-fzw-site",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SUVA-SICHERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Rundumkontrolle",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Durante il giro di controllo notate che la luce della targa posteriore lampeggia in modo irregolare. In quale punto controllate la luce e il suo fissaggio?",
+  "options": [
+   "Davanti, al punto 1.",
+   "Dietro, al punto 3.",
+   "Sul lato sinistro del veicolo, al punto 2."
+  ],
+  "correct_index": 1,
+  "explanation": "Dal punto 3 si raggiungono la targa posteriore e la relativa luce.",
+  "option_explanations": [
+   "Davanti si trovano le luci anteriori.",
+   "Dal punto 3 si raggiungono la targa posteriore e la relativa luce.",
+   "Dal lato sinistro del veicolo non si può controllare completamente la luce posteriore."
+  ],
+  "image_id": "c-fzw-round",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-ASA-3.1",
+   "FZW-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Rundumkontrolle",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Durante questo giro di controllo dovete osservare direttamente sia il supporto della targa posteriore sia i gruppi ottici anteriori. Quali due punti si trovano sui lati corretti del veicolo?",
+  "options": [
+   "Punti 2 e 3.",
+   "Punti 1 e 4.",
+   "Punti 1 e 3."
+  ],
+  "correct_index": 2,
+  "explanation": "Il punto 1 è davanti alla cabina e il punto 3 è dietro il veicolo. I punti laterali non sostituiscono il controllo visivo di entrambe le estremità.",
+  "option_explanations": [
+   "Il punto 2 è laterale e non sostituisce il controllo anteriore.",
+   "Il punto 4 è laterale e non sostituisce il controllo posteriore.",
+   "Si raggiungono così la parte anteriore e quella posteriore."
+  ],
+  "image_id": "c-fzw-round",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-ASA-3.1",
+   "FZW-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Batterie",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Le batterie sono accessibili dall’esterno per un controllo visivo. In quale batteria il supporto è integro ma manca la copertura prevista per il polo positivo?",
+  "options": [
+   "Batteria B.",
+   "Batteria A.",
+   "Batteria C."
+  ],
+  "correct_index": 0,
+  "explanation": "In B il supporto è continuo, ma manca la copertura sopra il morsetto contrassegnato dal segno più.",
+  "option_explanations": [
+   "Il polo positivo è scoperto nonostante il supporto sia integro.",
+   "Il polo positivo è coperto e il supporto è integro.",
+   "La copertura del polo c’è, ma il supporto è interrotto."
+  ],
+  "image_id": "c-fzw-battery",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Batterie",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Nella batteria C il supporto è interrotto come mostrato. Il veicolo si avvia normalmente. Come procedete?",
+  "options": [
+   "Segnalare il fissaggio difettoso e farlo riparare prima della partenza secondo le indicazioni del costruttore.",
+   "Mettere in servizio l’autocarro e controllare il fissaggio solo in caso di problemi di avviamento.",
+   "Pulire solo la superficie esterna della batteria e lasciare invariato il supporto interrotto."
+  ],
+  "correct_index": 0,
+  "explanation": "Una batteria che avvia normalmente il veicolo può comunque non essere fissata in modo sicuro. Il supporto va valutato separatamente dalla funzione elettrica.",
+  "option_explanations": [
+   "Si interviene sul difetto meccanico prima di usare il veicolo.",
+   "Il comportamento all’avviamento non verifica il fissaggio meccanico.",
+   "La pulizia non rende il fissaggio sicuro."
+  ],
+  "image_id": "c-fzw-battery",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Luftfilter und Einsatzbedingungen",
+  "type": "Dokument lesen",
+  "difficulty": "Anwendung",
+  "question": "Il piano stabilito espressamente per questi due autocarri indica il prossimo controllo del filtro dell’aria. A parità di chilometraggio attuale, su quale veicolo il controllo del filtro è previsto prima?",
+  "options": [
+   "Autocarro 32.",
+   "Autocarro 31.",
+   "Entrambi i veicoli sono ugualmente vicini alla scadenza."
+  ],
+  "correct_index": 1,
+  "explanation": "Per il 31 restano 2 000 km tra il chilometraggio attuale e il prossimo controllo; per il 32 ne restano 10 000.",
+  "option_explanations": [
+   "112 000 km meno 102 000 km fanno 10 000 km.",
+   "104 000 km meno 102 000 km fanno 2 000 km.",
+   "Lo stesso chilometraggio non implica lo stesso intervallo di controllo o la stessa scadenza."
+  ],
+  "image_id": "c-fzw-dust",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Luftfilter und Einsatzbedingungen",
+  "type": "Werkstattplanung",
+  "difficulty": "Prüfungstraining",
+  "question": "Finora l’autocarro 31 è stato utilizzato nei cantieri polverosi. In futuro volete scambiare gli impieghi dei due autocarri. Come gestite i piani di controllo del filtro dell’aria già esistenti?",
+  "options": [
+   "Comunicare il nuovo impiego all’officina o alla gestione della flotta e far verificare i piani prima di modificarli.",
+   "Scambiare semplicemente tra gli autocarri le prossime soglie chilometriche indicate nel grafico.",
+   "Da ora in poi adottare per entrambi i veicoli sempre la soglia chilometrica più lunga, perché il chilometraggio attuale è lo stesso."
+  ],
+  "correct_index": 0,
+  "explanation": "Le condizioni di impiego sono alla base della pianificazione, ma contano anche l’uso precedente e il piano specifico del veicolo. Non si giustifica un’estensione decisa autonomamente.",
+  "option_explanations": [
+   "Il nuovo impiego viene considerato in modo appropriato, senza scambiare le situazioni manutentive precedenti.",
+   "L’impiego passato e lo stato attuale della manutenzione non si trasferiscono all’altro veicolo.",
+   "Avere lo stesso chilometraggio non autorizza a ignorare il piano con intervalli più brevi."
+  ],
+  "image_id": "c-fzw-dust",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Winterbetrieb der Waschanlage",
+  "type": "Dokument lesen",
+  "difficulty": "Anwendung",
+  "question": "Le tre miscele pronte mostrate sono adatte al veicolo e vanno versate senza diluirle. Sono previste temperature fino a −12 °C. Quali due, secondo l’etichetta, soddisfano il limite di temperatura richiesto?",
+  "options": [
+   "Miscele A e B.",
+   "Miscele A e C.",
+   "Miscele B e C."
+  ],
+  "correct_index": 2,
+  "explanation": "I limiti di impiego indicati, −15 °C e −25 °C, sono inferiori alla temperatura prevista. Per la miscela A è indicato un limite di soli −5 °C.",
+  "option_explanations": [
+   "Il limite di A è più caldo della temperatura prevista.",
+   "C è sufficiente, ma A no.",
+   "Entrambe le etichette coprono −12 °C."
+  ],
+  "image_id": "c-fzw-washer",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-ASA-3.1",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Winterbetrieb der Waschanlage",
+  "type": "Verfahren",
+  "difficulty": "Prüfungstraining",
+  "question": "Scegliete la miscela B. Nel serbatoio del lavacristallo rimane una quantità ignota di liquido estivo. Che cosa indica l’etichetta B sulla protezione dal gelo dopo un semplice rabbocco?",
+  "options": [
+   "L’indicazione vale per la miscela B non diluita; non permette di dedurre il limite antigelo del contenuto ignoto del serbatoio.",
+   "Il nuovo contenuto del serbatoio è protetto fino al limite indicato sull’etichetta B non appena la miscela B rappresenta la quota maggiore.",
+   "Il nuovo contenuto assume automaticamente il limite antigelo del liquido che resiste alla temperatura più bassa."
+  ],
+  "correct_index": 0,
+  "explanation": "L’etichetta B riguarda il prodotto. Se non si conosce la composizione del contenuto dopo il rabbocco, non si può dedurne dall’etichetta il limite antigelo.",
+  "option_explanations": [
+   "Si distingue correttamente la miscela pronta ammessa da un miscuglio di composizione ignota.",
+   "Una quota maggiore non dimostra quale sia il limite di temperatura.",
+   "Mescolando i liquidi non si ottiene automaticamente il limite di temperatura più basso dei due."
+  ],
+  "image_id": "c-fzw-washer",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-ASA-3.1",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Aufbau und Verschlüsse",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "I grafici mostrano la stessa chiusura del vano attrezzi laterale. Secondo le istruzioni d’uso il chiavistello deve innestarsi completamente dietro il riscontro. In quale chiusura il chiavistello tocca il riscontro senza agganciarlo da dietro?",
+  "options": [
+   "Chiusura B.",
+   "Chiusura A.",
+   "Chiusura C."
+  ],
+  "correct_index": 1,
+  "explanation": "In A il chiavistello termina sul bordo anteriore del riscontro. In B scatta completamente dietro il riscontro, mentre in C rimane chiaramente aperto.",
+  "option_explanations": [
+   "Qui il chiavistello si innesta completamente dietro il riscontro.",
+   "Il chiavistello tocca il riscontro ma non lo aggancia.",
+   "Qui il chiavistello non arriva neppure a toccare il riscontro."
+  ],
+  "image_id": "c-fzw-latch",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Aufbau und Verschlüsse",
+  "type": "Entscheidung",
+  "difficulty": "Prüfungstraining",
+  "question": "Dopo la manutenzione, nonostante il tentativo di chiusura, il vano con la chiusura A rimane nella posizione mostrata. Che cosa si deve fare prima di partire?",
+  "options": [
+   "Considerarlo chiuso purché lo sportello si allinei a filo con una leggera pressione.",
+   "Togliere gli attrezzi dal vano e usare il veicolo senza controllare lo sportello non bloccato.",
+   "Trattenere il veicolo finché lo sportello non è fissato in sicurezza e far controllare la chiusura."
+  ],
+  "correct_index": 2,
+  "explanation": "Un chiavistello semplicemente appoggiato non garantisce il bloccaggio. Anche se il vano è vuoto, lo sportello va chiuso in modo che non possa aprirsi verso il traffico.",
+  "option_explanations": [
+   "Uno sportello a filo non dimostra che il chiavistello sia innestato.",
+   "Rimuovere il contenuto non blocca lo sportello.",
+   "Si chiarisce la causa prima dell’impiego e si garantisce una chiusura sicura."
+  ],
+  "image_id": "c-fzw-latch",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Öl nachfüllen",
+  "type": "Verfahren",
+  "difficulty": "Anwendung",
+  "question": "Dopo il controllo prescritto del livello, va rabboccato soltanto il tipo di olio approvato nelle istruzioni d’uso. La tanica disponibile riporta la stessa classe di viscosità, ma non l’approvazione richiesta dal costruttore. Che cosa fate?",
+  "options": [
+   "Usare la tanica, perché la stessa classe di viscosità sostituisce l’approvazione del costruttore.",
+   "Usare una piccola quantità di qualsiasi olio motore, perché l’approvazione conta solo per un cambio completo dell’olio.",
+   "Verificare l’approvazione o procurarsi un olio adatto; non scegliere in base alla sola classe di viscosità."
+  ],
+  "correct_index": 2,
+  "explanation": "La classe di viscosità non comprende tutti i requisiti del costruttore. L’approvazione richiesta vale anche per il rabbocco.",
+  "option_explanations": [
+   "L’indicazione della viscosità da sola non dimostra l’approvazione.",
+   "Una quantità minore non annulla le prescrizioni del costruttore.",
+   "L’idoneità si verifica in base alla specifica prescrizione del costruttore."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Kühlflüssigkeit und Winterservice",
+  "type": "Verfahren",
+  "difficulty": "Grundlagen",
+  "question": "Durante la manutenzione invernale il livello del liquido di raffreddamento è compreso tra le tacche. Il piano di manutenzione prevede anche un controllo della protezione antigelo. Che cosa fate?",
+  "options": [
+   "Far verificare separatamente la protezione antigelo secondo le indicazioni del costruttore.",
+   "Registrare il controllo antigelo come eseguito, perché il livello è corretto.",
+   "Sostituire il controllo antigelo con una verifica dell’indicatore di temperatura del liquido dopo il riscaldamento del motore."
+  ],
+  "correct_index": 0,
+  "explanation": "Le tacche indicano la quantità nel serbatoio, non la composizione. Un livello corretto non dimostra quindi una protezione antigelo sufficiente.",
+  "option_explanations": [
+   "La verifica separata controlla la proprietà richiesta dal piano di manutenzione.",
+   "Un livello ammesso dimostra soltanto che la quantità è corretta.",
+   "L’indicatore di temperatura non misura la protezione antigelo della miscela."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-KUEHL",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Wartungsplan und Abfahrtskontrolle",
+  "type": "Abgrenzung",
+  "difficulty": "Grundlagen",
+  "question": "L’autocarro è rientrato ieri dalla manutenzione ordinaria. Oggi lo prendete in consegna per il primo viaggio del vostro turno. Come gestite il controllo prepartenza previsto?",
+  "options": [
+   "Rinviare il prossimo controllo prepartenza alla fine del turno; la manutenzione copre il primo impiego.",
+   "Eseguire il giro di controllo previsto prima del viaggio: la manutenzione non lo sostituisce.",
+   "Consultare solo il libretto di manutenzione e controllare il veicolo soltanto se compare un avviso."
+  ],
+  "correct_index": 1,
+  "explanation": "La manutenzione e il controllo prepartenza hanno scopi diversi. Il controllo valuta lo stato attuale del veicolo subito prima dell’impiego.",
+  "option_explanations": [
+   "Il tempo a disposizione dopo il viaggio non sostituisce il controllo prima della partenza.",
+   "In questo modo si rilevano anche cambiamenti avvenuti dopo la manutenzione.",
+   "Documenti e indicatori, da soli, non mostrano tutte le anomalie visibili."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-ASA-3.1",
+   "FZW-SCANIA-PLAN",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Sichere Kontrollen",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Per il controllo preventivo dovete osservare dall’alto un punto della cabina difficile da raggiungere. L’azienda ha messo a disposizione una piattaforma di lavoro adatta. Come procedete?",
+  "options": [
+   "Usare la piattaforma predisposta secondo le istruzioni.",
+   "Salire sul fianco dello pneumatico perché l’autocarro poggia a terra.",
+   "Salire sulla protezione laterale antincastro se non cede al primo carico."
+  ],
+  "correct_index": 0,
+  "explanation": "La piattaforma apposita offre una postazione adatta. Pneumatici e protezioni antincastro non sono qui previsti come accessi sicuri per questa attività.",
+  "option_explanations": [
+   "È stata messa a disposizione un’attrezzatura adatta a questa attività.",
+   "Il fianco dello pneumatico non è una postazione di lavoro prevista e sicura.",
+   "Il fatto che un componente non ceda non lo rende un accesso sicuro."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SUVA-SICHERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Reparatur und Termin",
+  "type": "Entscheidung",
+  "difficulty": "Prüfungstraining",
+  "question": "L’appuntamento anticipato in officina riguarda un difetto critico per la sicurezza già rilevato sul vostro autocarro. La manutenzione ordinaria sarebbe prevista soltanto fra tre settimane. Qual è la decisione corretta?",
+  "options": [
+   "Continuare a circolare fino alla manutenzione ordinaria, perché il programma dei viaggi è già stabilito.",
+   "Mantenere l’appuntamento ordinario e limitare l’impiego a viaggi più brevi.",
+   "Far riparare il difetto prima di utilizzare ancora il veicolo, indipendentemente dalla manutenzione ordinaria."
+  ],
+  "correct_index": 2,
+  "explanation": "Per un difetto noto e critico per la sicurezza, la cadenza successiva della manutenzione preventiva non giustifica un rinvio. Anche un viaggio breve può essere pericoloso.",
+  "option_explanations": [
+   "La pianificazione dei viaggi non prevale sulla sicurezza di esercizio.",
+   "Un tragitto più breve non rende innocuo il difetto.",
+   "È l’urgenza del difetto a stabilire quando intervenire."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-FZW-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Saubere Kennzeichnung",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Dopo il lavaggio invernale rimangono incrostazioni di ghiaccio sulla targa posteriore e su due catadiottri. Le luci posteriori funzionano. Che cosa resta da fare prima della partenza?",
+  "options": [
+   "Rendere leggibile la targa e liberare entrambi i catadiottri.",
+   "Liberare solo la targa, perché le luci posteriori sostituiscono i catadiottri.",
+   "Liberare solo i catadiottri, perché la targa è riflettente di fabbrica."
+  ],
+  "correct_index": 0,
+  "explanation": "La targa prescritta deve essere leggibile; oltre alle luci funzionanti occorrono catadiottri puliti.",
+  "option_explanations": [
+   "Così si rispettano entrambi i requisiti distinti.",
+   "Le luci posteriori funzionanti non sostituiscono i catadiottri sporchi.",
+   "Le caratteristiche costruttive della targa non garantiscono che sia leggibile se coperta di ghiaccio."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-ASA-3.1"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ }
+]

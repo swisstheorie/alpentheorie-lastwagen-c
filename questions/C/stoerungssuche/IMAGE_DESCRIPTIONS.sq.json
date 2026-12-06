@@ -1,0 +1,14 @@
+{
+ "c-sto-001": "Tre tregues: I paralajmërim i kuq i presionit të vajit me simbolin e vajores; II simboli i nivelit të vajit me shenja matjeje; III rezerva e karburantit.",
+ "c-sto-002": "Treguesi i temperaturës është në zonën e kuqe. Radiatori I, lidhja e sipërme e zorrës II, trupi i motorit III, rezervuari i zgjerimit me kapakun D; gjurma e pikave nis te II.",
+ "c-sto-003": "Dritat e pasme në dy prova funksionimi të veçanta: në rreshtin I, e majta e fikur dhe e djathta e ndezur; në rreshtin II, të dyja të ndezura.",
+ "c-sto-004": "Rezervuar i mbushur, pompë, tub i përbashkët deri në degëzim dhe dy gryka spërkatëse. Gryka e majtë spërkat; nga e djathta nuk del curril.",
+ "c-sto-005": "Pamje nga pas: në pozicionin I korniza e shasisë dhe aksi janë horizontalë. Në II korniza është më poshtë majtas, ndërsa djathtas largësia mbetet e njëjtë.",
+ "c-sto-006": "Provat e ndezjes: I tensioni i baterisë bie ndjeshëm, motorinoja nuk rrotullohet dhe ndriçimi dobësohet. II motorinoja rrotullohet dhe ndriçimi mbetet i fortë.",
+ "c-sto-007": "Kamerat anësore I e II dhe pamjet e tyre në monitor. Xhami i kamerës I është i ndotur dhe pamja është e turbullt; II është e pastër dhe pamja e saj e mprehtë.",
+ "c-sto-008": "Dy ecuri të regjistruara. I rrotullimet e motorit 1250 → 1750 ndërsa shpejtësia mbetet 48. II pas ndërrimit të marshit, rrotullimet 1250 → 1550; shpejtësia mbetet 48 dhe ritmi i zhurmës nuk ndryshon.",
+ "c-sto-009": "Tre vlera siguresash për këtë mjet: dega I 10 A, dega II 15 A, dega III 20 A.",
+ "c-sto-010": "Rreshti I: ekrani jep paralajmërim, llamba e jashtme ndizet. Rreshti II: nuk ka paralajmërim, llamba e jashtme mbetet e fikur në provë.",
+ "c-sto-011": "Dy paraqitje skematike të të njëjtit simbol DPF: I me shigjetë rrethore (proces automatik), II me simbolin e çelësit të servisit.",
+ "c-sto-012": "Dy vija kohore provash. Në fillim nuk ka paralajmërim. Në të dyja, paralajmërimi shfaqet pasi ndizet pajisja elektrike konsumuese II."
+}

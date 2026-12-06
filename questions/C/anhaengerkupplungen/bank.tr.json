@@ -1,0 +1,1053 @@
+[
+ {
+  "id": "C-AK-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Gegenstück zur Kugel",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Çeken araçta bir çeki topuzu var. Römorkun çizimde gösterilen parçalarından hangisi bu topuzu çevreler?",
+  "options": [
+   "A parçası",
+   "C parçası",
+   "B parçası"
+  ],
+  "correct_index": 2,
+  "explanation": "Bağlantı başlığının içbükey topuz yuvası, topuzun üzerine oturur ve alttan kilitlenir.",
+  "option_explanations": [
+   "Çeki halkasının içinden bağlantı pimi geçer.",
+   "Kingpin, beşinci teker bağlantısının kilidine girer.",
+   "Bağlantı başlığının içbükey topuz yuvası, topuzun üzerine oturur ve alttan kilitlenir."
+  ],
+  "image_id": "c-ak-pairs",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-R55"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Gegenstück am Sattelanhänger",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Bir eğitimde römork tarafındaki üç karşı parçayı görüyorsunuz. Hangisi yarı römorkun bağlantı tablasının altına sabitlenir ve beşinci teker kilidi tarafından kavranır?",
+  "options": [
+   "A parçası",
+   "B parçası",
+   "C parçası"
+  ],
+  "correct_index": 2,
+  "explanation": "Kingpin, yarı römorkun bağlantı tablasının alt yüzünden aşağı doğru uzanır.",
+  "option_explanations": [
+   "Çeki halkası, çeki okunun ucundadır.",
+   "Topuzlu bağlantı başlığı için çeken araçta bir çeki topuzu gerekir.",
+   "Kingpin, yarı römorkun bağlantı tablasının alt yüzünden aşağı doğru uzanır."
+  ],
+  "image_id": "c-ak-pairs",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-R55"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Führung der Zugöse",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Görseldeki boyuna kesitin solunda dışa doğru açılan yüzeyler ne işe yarar?",
+  "options": [
+   "Kapalı bağlantının açılmasını engeller.",
+   "Pimdeki aşınmayı gösterir.",
+   "Çeki halkasını pim eksenine yönlendirir."
+  ],
+  "correct_index": 2,
+  "explanation": "Kılavuz ağız, çeki halkasının doğru konuma girmesini kolaylaştırır.",
+  "option_explanations": [
+   "Bu, kilit emniyetinin görevidir.",
+   "Aşınmayı değerlendirmek için pim incelenir.",
+   "Kılavuz ağız, çeki halkasının doğru konuma girmesini kolaylaştırır."
+  ],
+  "image_id": "c-ak-maul",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-RO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Kraftübertragung im Verschluss",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Pimli bağlantı kapalıyken hangi parça çeki halkasının açıklığından geçmelidir?",
+  "options": [
+   "Bağlantı pimi.",
+   "Kontrol pimi.",
+   "Elle kumanda kolu."
+  ],
+  "correct_index": 0,
+  "explanation": "Pim, çeki halkasından geçerek onu bağlantı tertibatına mekanik olarak kenetler.",
+  "option_explanations": [
+   "Pim, çeki halkasından geçerek onu bağlantı tertibatına mekanik olarak kenetler.",
+   "Kilit konumunu gösterir ve çeki halkasından gelen çekme kuvvetini aktarmaz.",
+   "Mekanizmayı çalıştırır ancak çeki halkasının içine girmez."
+  ],
+  "image_id": "c-ak-maul",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-RO",
+   "AK28-R55"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Kuppelhöhe",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Çizimde RO 400’ün bağlantı tertibatının kılavuz ağzı gösteriliyor. Bağlamadan önce çeki halkasının merkezi hangi aralıkta olmalıdır?",
+  "options": [
+   "Kılavuz ağzın alt yarısında, orta çizgi dâhil.",
+   "Kılavuz ağzın üst yarısında, orta çizgi ile üst kenar arasında.",
+   "Kılavuz ağzın alt ve üst kenarları arasında herhangi bir yükseklikte."
+  ],
+  "correct_index": 0,
+  "explanation": "Kılavuz, orta çizgi dâhil olmak üzere alt yarıya izin verir.",
+  "option_explanations": [
+   "Kılavuz, orta çizgi dâhil olmak üzere alt yarıya izin verir.",
+   "Çeki halkası orta çizginin üzerindeyse fazla yüksekte kalır.",
+   "İzin verilen yükseklik aralığı açıklığın tamamı değildir. Üst sınır orta çizgidir."
+  ],
+  "image_id": "c-ak-height",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-RO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Kompatibilität der Zugöse",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Kullanılan RO 400 için görseldeki üretici onayı geçerlidir. Tip tanımı ve standarda göre hangi çeki halkası uygundur?",
+  "options": [
+   "A halkası",
+   "B halkası",
+   "C halkası"
+  ],
+  "correct_index": 1,
+  "explanation": "40 mm ve DIN 74054, belirtilen onaya uygundur.",
+  "option_explanations": [
+   "Çap, onayda belirtilenden farklıdır.",
+   "40 mm ve DIN 74054, belirtilen onaya uygundur.",
+   "C için belirtilen standart bu onayda yer almıyor."
+  ],
+  "image_id": "c-ak-fit",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-RO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Verschlussanzeige",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "RO 400’ü gözle kontrol ederken Y konumunu görüyorsunuz. Bu bulguyu nasıl değerlendirirsiniz?",
+  "options": [
+   "Bağlantı düzgün kilitlenmemiştir. Yola çıkmadan önce kontrol edilmelidir.",
+   "Pim net görüldüğüne göre bağlantı kapalıdır.",
+   "Çeki halkası aşınmıştır ve değiştirilmelidir."
+  ],
+  "correct_index": 0,
+  "explanation": "Bu modelde kontrol piminin dışarı taşması bağlantıda sorun olduğunu gösterir.",
+  "option_explanations": [
+   "Bu modelde kontrol piminin dışarı taşması bağlantıda sorun olduğunu gösterir.",
+   "Pimin görünür olması burada olumlu bir işaret değildir. Belirleyici olan, dışarı taşmasıdır.",
+   "Bu konum, çeki halkasının çapını değil, kilidin durumunu gösterir."
+  ],
+  "image_id": "c-ak-pin",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-RO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Bolzenverschleiss",
+  "type": "Messwertbeurteilung",
+  "difficulty": "Anwendung",
+  "question": "Bir RO 400’ün kontrol tutanağını inceliyorsunuz. Hangi pimin bombeli kısmı asgari ölçünün altındadır?",
+  "options": [
+   "Q pimi",
+   "R pimi",
+   "P pimi"
+  ],
+  "correct_index": 2,
+  "explanation": "36,3 mm, 36,5 mm’lik asgari değerden 0,2 mm küçüktür.",
+  "option_explanations": [
+   "36,6 mm sınırın üzerindedir.",
+   "37,1 mm sınırın üzerindedir.",
+   "36,3 mm, 36,5 mm’lik asgari değerden 0,2 mm küçüktür."
+  ],
+  "image_id": "c-ak-meter",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-RO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Prüfrichtung einer Verschleissgrenze",
+  "type": "Messwertbeurteilung",
+  "difficulty": "Prüfungstraining",
+  "question": "Servis, kontrol formundaki iki ölçümü bildiriyor. Hangi değer öngörülen sınırın dışındadır?",
+  "options": [
+   "Pimin çapı.",
+   "Alt burcun iç çapı.",
+   "Her iki ölçü de öngörülen sınırlar içindedir."
+  ],
+  "correct_index": 1,
+  "explanation": "31,8 mm, 31,5 mm’lik azami ölçüyü 0,3 mm aşar.",
+  "option_explanations": [
+   "36,9 mm, 36,5 mm’lik asgari ölçünün üzerindedir.",
+   "31,8 mm, 31,5 mm’lik azami ölçüyü 0,3 mm aşar.",
+   "Burç için bir üst sınır geçerlidir. Daha büyük bir değer burada uygun değildir."
+  ],
+  "image_id": "c-ak-bush",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-RO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Prüfstelle am Kupplungskopf",
+  "type": "Messwertbeurteilung",
+  "difficulty": "Prüfungstraining",
+  "question": "Kontrol formunda iki farklı ölçüm noktası var. Ölçülen düşey boşluk nasıl değerlendirilmelidir?",
+  "options": [
+   "Her iki noktada da sınır içinde.",
+   "Bağlantı başlığında sınır içinde, bağlantı piminde sınırın üstünde.",
+   "Her iki noktada da sınırın üstünde."
+  ],
+  "correct_index": 1,
+  "explanation": "2,6 mm, 3,0 mm’nin altındadır. Pim için ölçülen 2,4 mm ise izin verilen 2,0 mm’nin üzerindedir.",
+  "option_explanations": [
+   "3,0 mm sınırı yalnızca bağlantı başlığının belirtilen ölçüm noktasında geçerlidir.",
+   "2,6 mm, 3,0 mm’nin altındadır. Pim için ölçülen 2,4 mm ise izin verilen 2,0 mm’nin üzerindedir.",
+   "Pim için geçerli daha düşük sınır, bağlantı başlığı için geçerli değildir."
+  ],
+  "image_id": "c-ak-play",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-RO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Pflege nach der Reinigung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "RO 400 kılavuza göre temizlendi. Üretici işaretli iki temas noktası için ne öngörüyor?",
+  "options": [
+   "Yalnızca pimi yağlamayı ve destek halkasını kuru bırakmayı.",
+   "Yalnızca destek halkasını yağlamayı ve pimi kuru bırakmayı.",
+   "Pimi ve destek halkasını yeniden greslemeyi."
+  ],
+  "correct_index": 2,
+  "explanation": "Kılavuz, temizliğin ardından iki temas noktasının da yeniden yağlanmasını belirtir.",
+  "option_explanations": [
+   "Destek halkası da temizlendikten sonra yeniden greslenmelidir.",
+   "Talimat pimi de kapsar.",
+   "Kılavuz, temizliğin ardından iki temas noktasının da yeniden yağlanmasını belirtir."
+  ],
+  "image_id": "c-ak-wash",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-RO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Auflage der Sattelkupplung",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Yarı römork bağlandıktan sonra yapılan iki örnek kontrol çizimde gösteriliyor. Her iki çizimde de bağlı araçlar sürüş konumunda. Hangi bulgu JSK 37’nin oturma koşulunu karşılar?",
+  "options": [
+   "A bulgusu",
+   "B bulgusu",
+   "Her iki bulgu"
+  ],
+  "correct_index": 0,
+  "explanation": "Yarı römorkun bağlantı tablası hiç boşluk kalmadan oturur. Kilit ayrıca kontrol edilmelidir.",
+  "option_explanations": [
+   "Yarı römorkun bağlantı tablası hiç boşluk kalmadan oturur. Kilit ayrıca kontrol edilmelidir.",
+   "Tablalar arasında boşluk görünüyor.",
+   "Kilidin kapalı olması, tablalar arasında boşluk bulunmasına izin vermez."
+  ],
+  "image_id": "c-ak-plate",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-JSK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Zwei Funktionen der Sattelverbindung",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "A bulgusunda, yarı römorkun düşey yükü hangi temas yüzeyinden çeken araca aktarılır?",
+  "options": [
+   "El koluyla emniyet mandalı arasından.",
+   "Yarı römorkun bağlantı tablasıyla beşinci teker tablası arasından.",
+   "Kingpin ile kilit çenesi arasından."
+  ],
+  "correct_index": 1,
+  "explanation": "Yarı römorkun bağlantı tablası beşinci teker üzerine oturur.",
+  "option_explanations": [
+   "Bu parçalar kilidi çalıştırır ve emniyete alır.",
+   "Yarı römorkun bağlantı tablası beşinci teker üzerine oturur.",
+   "Kilit mekanizması kingpin’i kavrar ve özellikle yatay kuvvetleri aktarır. Yarı römorkun düşey yükü bağlantı tablasına biner."
+  ],
+  "image_id": "c-ak-plate",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-R55",
+   "AK28-JSK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Sicherungsfalle der JSK 37",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Kontrol raporunda aynı JSK 37 için iki gözlem var. Bunlardan ne sonuç çıkar?",
+  "options": [
+   "Tablaların tam oturması, mandalın doğru konumda olduğunu da gösterir.",
+   "Tablalar tam otursa da kilit kontrolü başarısızdır.",
+   "Mandalın konumu yalnızca isteğe bağlı asma kilitle ilgilidir."
+  ],
+  "correct_index": 1,
+  "explanation": "Bu modelde emniyet mandalı da aşağı bakmalıdır.",
+  "option_explanations": [
+   "Tablaların oturması ve mandalın emniyeti ayrı ayrı kontrol edilir.",
+   "Bu modelde emniyet mandalı da aşağı bakmalıdır.",
+   "Mandal, kilit mekanizmasının parçasıdır. Asma kilit ise izinsiz açmaya karşı ek koruma sağlar."
+  ],
+  "image_id": "c-ak-lock",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-JSK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Statische Stützlast",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Bir tip etiketinde görseldeki teknik değerler yazıyor. Hangi değer, bağlantının izin verilen statik düşey destek yükünü gösterir?",
+  "options": [
+   "D = 17 kN",
+   "İki değer de aynı yükü gösterir.",
+   "S = 100 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "S, bağlantıya düşey yönde uygulanabilecek statik yükü belirtir.",
+  "option_explanations": [
+   "D, yatay kuvveti ifade eden karakteristik bir değerdir, kilogram cinsinden destek yükü değildir.",
+   "D ve S farklı yükleri ifade eder.",
+   "S, bağlantıya düşey yönde uygulanabilecek statik yükü belirtir."
+  ],
+  "image_id": "c-ak-load",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-R55"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Mehrere Stützlastgrenzen",
+  "type": "Messwertbeurteilung",
+  "difficulty": "Prüfungstraining",
+  "question": "Hafif, merkez dingilli bir römork için görselde onaylı üst sınırlar verilmiştir. Bu üç değere göre statik düşey destek yükü en fazla ne kadar olabilir?",
+  "options": [
+   "90 kg",
+   "100 kg",
+   "75 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "Üç üst sınırın tümü geçerlidir. En küçük değer 75 kg’dır.",
+  "option_explanations": [
+   "Bu seçim, çeken araç için izin verilen üst sınırı aşardı.",
+   "Bu değer yalnızca bağlantı için geçerlidir ve diğer iki sınırı aşar.",
+   "Üç üst sınırın tümü geçerlidir. En küçük değer 75 kg’dır."
+  ],
+  "image_id": "c-ak-limits",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-R55"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Sicherheitsanzeige an der Kugelkupplung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Bağlama işleminden sonra AK 161’in kolu yatay konumdadır. Topuzun bağlantı başlığının içine oturduğunu gösteren ek işaret hangisidir?",
+  "options": [
+   "Topuzun dışarı ittiği yeşil emniyet göstergesi.",
+   "Aşınma ölçeğindeki yeşil işaret.",
+   "Kolun yanındaki kilidin yerine oturmuş olması."
+  ],
+  "correct_index": 0,
+  "explanation": "Gösterge, topuzun bağlantı başlığının içine oturduğunu ayrıca doğrular.",
+  "option_explanations": [
+   "Gösterge, topuzun bağlantı başlığının içine oturduğunu ayrıca doğrular.",
+   "Aşınma ölçeği, topuz ve bağlantı başlığındaki aşınmayı değerlendirmeye yarar.",
+   "Kilit, izinsiz açılmaya karşı korur; topuzun oturduğunu doğrulamaz."
+  ],
+  "image_id": "c-ak-ball",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-AK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Verschleissanzeige und Sitzkontrolle",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Topuzun AK 161’e doğru oturduğu doğrulandı. Görselde ayrıca gösterilen aşınma işaretinden neyi değerlendirirsiniz?",
+  "options": [
+   "Römorkun fiilî düşey destek yükünü.",
+   "Topuz ile bağlantı başlığından oluşan bağlantının aşınma durumunu.",
+   "Çeken araçtaki sökülebilir topuz çubuğunun emniyetini."
+  ],
+  "correct_index": 1,
+  "explanation": "İşaret, topuz ile bağlantı başlığının birbirine bağlı durumdaki ortak aşınmasını değerlendirmeye yarar.",
+  "option_explanations": [
+   "İşaret bir tartı değildir.",
+   "İşaret, topuz ile bağlantı başlığının birbirine bağlı durumdaki ortak aşınmasını değerlendirmeye yarar.",
+   "Aşınma işareti, römorktaki bağlantı başlığına aittir."
+  ],
+  "image_id": "c-ak-ball",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-AK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Reibflächen der Stabilisierungskupplung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki kontrol kartı, sürtünme balatalı bir AL-KO AKS’ye ait. Kullanımdan önce topuz nasıl hazırlanmalıdır?",
+  "options": [
+   "Aşınmaya karşı topuza ince bir gres tabakası sürülmelidir.",
+   "Yalnızca topuzun üst yarısındaki gres temizlenip yan yüzeyleri yağlanmalıdır.",
+   "Topuz üreticinin talimatlarına göre temizlenmeli ve üzerinde gres bulunmamalıdır."
+  ],
+  "correct_index": 2,
+  "explanation": "Sürtünme balatalarının temas ettiği yüzey temiz ve gressiz olmalıdır.",
+  "option_explanations": [
+   "Gres, dengeleyici bağlantının sürtünme etkisini zayıflatır.",
+   "Yan temas yüzeyleri de gressiz olmalıdır.",
+   "Sürtünme balatalarının temas ettiği yüzey temiz ve gressiz olmalıdır."
+  ],
+  "image_id": "c-ak-friction",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-AKS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Wirkprinzip der Stabilisierung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Topuza bastırılan sürtünme balataları hangi hareketi sönümler?",
+  "options": [
+   "Fren sırasında römork tekerleklerinin dönmesini.",
+   "Çeken aracın dingilinin şasiye göre yaylanmasını.",
+   "Römorkun çeken araca göre yaptığı hareketleri."
+  ],
+  "correct_index": 2,
+  "explanation": "Topuzdaki hareket sürtünme yaratır ve bu sayede sönümlenir.",
+  "option_explanations": [
+   "Bağlantının sürtünme balataları tekerleklere etki etmez.",
+   "Balatalar dingille şasi arasında değil, topuz üzerinde çalışır.",
+   "Topuzdaki hareket sürtünme yaratır ve bu sayede sönümlenir."
+  ],
+  "image_id": "c-ak-friction",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-AKS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Bauteilklassen der Kugelverbindung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Stok listesinin ilgili bölümü parçaları UNECE R55’e göre sınıflandırıyor. Prensipte hangi iki kayıt, 50 mm’lik topuzlu bağlantının karşılıklı iki parçasını oluşturur?",
+  "options": [
+   "B50 ve D50",
+   "A50 ve B50",
+   "A50 ve D50"
+  ],
+  "correct_index": 1,
+  "explanation": "A sınıfı çeki topuzlarını, B sınıfı bunlara uygun bağlantı başlıklarını kapsar. Belirli parçaların birlikte kullanım onayı ayrıca kontrol edilmelidir.",
+  "option_explanations": [
+   "Bağlantı başlığı ve çeki halkası, ikisi de römork tarafındaki karşı parçalardır.",
+   "A sınıfı çeki topuzlarını, B sınıfı bunlara uygun bağlantı başlıklarını kapsar. Belirli parçaların birlikte kullanım onayı ayrıca kontrol edilmelidir.",
+   "Çeki halkası pimli bağlantının parçasıdır; çeki topuzunu bir yuva gibi kavramaz."
+  ],
+  "image_id": "c-ak-class",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-R55"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Lastweg zum Fahrzeugrahmen",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Kroki, aracın arkasına takılı bağlantıda mekanik yükün izlediği yolu gösteriyor. Bu düzende M parçası neleri birleştirir?",
+  "options": [
+   "Bağlantıyı araç şasisine.",
+   "Çeki halkasını çeki oku borusuna.",
+   "Kingpin’i yarı römorkun bağlantı tablasına."
+  ],
+  "correct_index": 0,
+  "explanation": "Bağlantı taşıyıcısı, bağlantıya etki eden kuvvetleri aracın taşıyıcı yapısına aktarır.",
+  "option_explanations": [
+   "Bağlantı taşıyıcısı, bağlantıya etki eden kuvvetleri aracın taşıyıcı yapısına aktarır.",
+   "Bu bağlantı römork tarafında bulunur.",
+   "Kroki yarı römorku değil, aracın arkasındaki bağlantıyı gösteriyor."
+  ],
+  "image_id": "c-ak-transfer",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-R55"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Kontrolle vor jeder Fahrt",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "JSK 37 için araç kayıt defterinde iki kayıt var. Bugün yola çıkmadan önce hangi kontrol hâlâ yapılmalıdır?",
+  "options": [
+   "Kilidin mevcut durumunu kontrol etmek.",
+   "Bağlantının tüm montajı için yeniden uygunluk kontrolü yaptırmak.",
+   "Yalnızca gün değiştiği için serviste yeniden yağlama yaptırmak."
+  ],
+  "correct_index": 0,
+  "explanation": "Bir gün önce kayıtlı bir kontrol yapılmış olsa bile her sefer öncesi bu kontrol gereklidir.",
+  "option_explanations": [
+   "Bir gün önce kayıtlı bir kontrol yapılmış olsa bile her sefer öncesi bu kontrol gereklidir.",
+   "Yeni bir sefere başlamak tek başına montaj uygunluk kontrolü gerektirmez.",
+   "Yağlama, bakım planına göre yapılır ve kilit kontrolünün yerine geçmez."
+  ],
+  "image_id": "c-ak-log",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-JSK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Bauart und vertikale Belastung",
+  "type": "Bildinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Görseldeki çeki oklarından hangisi yapısı gereği römorktan bağlantıya statik düşey destek yükü aktarabilir?",
+  "options": [
+   "Düşey düzlemde sabit B çeki oku.",
+   "Düşey düzlemde serbestçe hareket eden A çeki oku da aynı şekilde.",
+   "Yalnızca çeki halkasının dönmesi engellendiğinde her ikisi de."
+  ],
+  "correct_index": 0,
+  "explanation": "Bu çeki oku römorka düşey düzlemde sabit bağlıdır ve düşey destek yükü aktarabilir.",
+  "option_explanations": [
+   "Bu çeki oku römorka düşey düzlemde sabit bağlıdır ve düşey destek yükü aktarabilir.",
+   "Düşey mafsallı çeki oku, üstyapıdan gelen statik düşey destek yükünü sabit çeki oku gibi aktaramaz.",
+   "Düşeyde yük aktarımı, çeki okunun yapısına bağlıdır. Dönmeyi engellemek mafsalın çalışma ilkesini değiştirmez."
+  ],
+  "image_id": "c-ak-axis",
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-R55"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Automatischer Verschluss",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Çeki halkası girdiğinde pimli bağlantı kendiliğinden kapanır. Buna rağmen kilidin durumunu neden kontrol etmek gerekir?",
+  "options": [
+   "Otomatik mekanizma yalnızca bağlantıyı açmaya yarar.",
+   "Mekanizmanın tetiklenmesi ile bağlantının tam kilitlenmesi ayrı işlemlerdir.",
+   "Gerekli çekme kuvveti ancak elle kontrol yapılınca oluşur."
+  ],
+  "correct_index": 1,
+  "explanation": "Mekanizmanın tetiklenmiş olması, bağlantının tam kilitlendiğini tek başına göstermez.",
+  "option_explanations": [
+   "Bu sistemde çeki halkasının içeri girmesi kapanma işlemini tetikler.",
+   "Mekanizmanın tetiklenmiş olması, bağlantının tam kilitlendiğini tek başına göstermez.",
+   "Kontrol, kilidin durumunu belirler ve çekme kuvveti oluşturmaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-RO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Sicherheit am geöffneten Fangmaul",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Açık kılavuz ağızda, tetikleyicinin yakınında yabancı bir cisim var. Neden elinizi içeri sokmamalısınız?",
+  "options": [
+   "Tehlike ancak motor aracı hareket ettirdiğinde ortaya çıkar.",
+   "Tehlike yalnızca elektrikli uzaktan gösterge açıkken vardır.",
+   "Önceden gerilmiş mekanizma pimi tetikleyip elinizi sıkıştırabilir."
+  ],
+  "correct_index": 2,
+  "explanation": "Araç dururken de tehlike vardır. Sorun, kılavuza uygun ve güvenli biçimde giderilmelidir.",
+  "option_explanations": [
+   "Depolanmış mekanik enerji mekanizmayı tetiklemeye yeter.",
+   "Mekanik kilidin tetiklenmesi için uzaktan göstergenin etkin olması gerekmez.",
+   "Araç dururken de tehlike vardır. Sorun, kılavuza uygun ve güvenli biçimde giderilmelidir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-RO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Beweglichkeit und Spiel unterscheiden",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "RO 400’ün yataklamasındaki boyuna boşluk değerlendirilecek. Neden kılavuz ağız yerine, römorktan ayrılmış bağlantı başlığı hareket ettirilir?",
+  "options": [
+   "Pimin düşey boşluğunu boyuna hareket üzerinden anlamak için.",
+   "Kontrolün başlığın yataklamasını kapsaması için.",
+   "Kontrol sırasında çeki halkası merkezde kalsın diye."
+  ],
+  "correct_index": 1,
+  "explanation": "Kılavuza göre kontrol, bağlantı başlığında sürüş doğrultusunda yapılır. Kılavuz ağzın kendi hareketi bu boyuna boşluğu göstermez.",
+  "option_explanations": [
+   "Pimin düşey boşluğu başka bir noktada ve başka bir yönde kontrol edilir.",
+   "Kılavuza göre kontrol, bağlantı başlığında sürüş doğrultusunda yapılır. Kılavuz ağzın kendi hareketi bu boyuna boşluğu göstermez.",
+   "Bu kontrol sırasında römork bağlantısı ayrılmıştır."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-RO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Leitungen und mechanische Sicherung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Römork bağlandıktan sonra arka konum lambaları yanıyor. Bu durum mekanik bağlantı hakkında ne gösterir?",
+  "options": [
+   "Kilidin durumu yine de ayrıca kontrol edilmelidir.",
+   "Mekanik kenetlenmenin de sağlandığı doğrulanmıştır.",
+   "Sinyaller de çalışıyorsa bağlantı yük taşımaya hazırdır."
+  ],
+  "correct_index": 0,
+  "explanation": "Lamba kontrolü elektrik işlevini sınar, mekanik kilidi kontrol etmez.",
+  "option_explanations": [
+   "Lamba kontrolü elektrik işlevini sınar, mekanik kilidi kontrol etmez.",
+   "Mekanik bağlantı kusurlu olsa bile elektrik devresi tamamlanmış olabilir.",
+   "Aydınlatmanın eksiksiz kontrolü bile mekanik bağlantının yük taşıyabileceğini göstermez."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Passende Wartungsvorschrift",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "İki beşinci teker bağlantısı birbirine benziyor. Birinde az bakım gerektiren kayıcı yatak plakaları, diğerinde geleneksel bir kayma yüzeyi var. Hangi yağlama talimatını esas alırsınız?",
+  "options": [
+   "İkisi için de geleneksel kayma yüzeyinin talimatını.",
+   "Fiilen takılı bağlantının tipine ve modeline göre geçerli talimatı.",
+   "İkisi için de yalnızca yarı römorkun bakım planını."
+  ],
+  "correct_index": 1,
+  "explanation": "Kayma yüzeyi ile kilit mekanizmasının yağlama gereklilikleri farklı olabilir.",
+  "option_explanations": [
+   "Geleneksel yüzeyin talimatı kayıcı yatak plakalarına doğrudan uygulanamaz.",
+   "Kayma yüzeyi ile kilit mekanizmasının yağlama gereklilikleri farklı olabilir.",
+   "Nasıl yağlanacağını çeken araçtaki bağlantının yapısı belirler."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-JSK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-AK-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.8",
+  "topic": "Grenze der Verschleissdiagnose",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Doğru bağlanmış bir AK 270’te aşınma işareti kabul edilebilir bölgenin dışında. Teknik açıdan sonraki uygun adım nedir?",
+  "options": [
+   "Kullanmadan önce topuzu ve bağlantı başlığını bir uzmana kontrol ettirmek.",
+   "Gösterge başlıkta bulunduğu için yalnızca başlığı değiştirmek.",
+   "Gösterge pimini topuz hareket ettirdiği için yalnızca topuzu değiştirmek."
+  ],
+  "correct_index": 0,
+  "explanation": "Gösterge bağlantının bütününü değerlendirir. Aşınmanın kaynağını belirlemek için ilgili parçaların kontrol edilmesi gerekir.",
+  "option_explanations": [
+   "Gösterge bağlantının bütününü değerlendirir. Aşınmanın kaynağını belirlemek için ilgili parçaların kontrol edilmesi gerekir.",
+   "Göstergenin başlıkta olması, yalnızca başlığın aşındığını göstermez.",
+   "Bağlantı başlığındaki aşınma da bu sonuca yol açabilir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AK28-VZV",
+   "AK28-ASA",
+   "AK28-AK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ }
+]

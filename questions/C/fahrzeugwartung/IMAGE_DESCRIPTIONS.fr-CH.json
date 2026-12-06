@@ -1,0 +1,14 @@
+{
+ "c-fzw-oil": "En remontant depuis la pointe : en A, niveau d’huile puis les deux traits ; en B, un trait, le niveau d’huile, puis le second trait ; en C, les deux traits puis le niveau d’huile.",
+ "c-fzw-cool": "Trois schémas de remplissage avec les deux mêmes traits en pointillé. En partant du bas : en 1 et 2, trait inférieur, surface du liquide, trait supérieur. En 3, surface du liquide, trait inférieur, trait supérieur.",
+ "c-fzw-light": "Trois glaces de feu de même construction : A avec des taches de boue, B propre avec une fissure ramifiée visible, C propre et intacte.",
+ "c-fzw-wiper": "Trois essais d’essuyage dans des zones délimitées de la même façon. A montre de larges stries d’eau bien visibles, B une zone dégagée, C plusieurs fines traînées. Les gouttes hors de la zone balayée sont identiques dans les trois images.",
+ "c-fzw-service": "Plan d’entretien du véhicule : carte 1, symbole de compteur, 286 600 km le 14.10 ; carte 2, symbole d’outil, service dû à 287 000 km ou le 16.10 ; carte 3, symbole d’itinéraire, trajet prévu de 450 km le 14.10.",
+ "c-fzw-log": "Fiche de contrôle de l’entreprise avec colonnes véhicule, défaut signalé, réparation et contrôle après réparation. 24 : défaut signalé uniquement ; 25 : défaut signalé et réparation confirmée ; 26 : contrôle après réparation également effectué. Des coches et des cases vides, sans étiquettes textuelles.",
+ "c-fzw-site": "Trois emplacements de stationnement : A en pente prononcée ; B sur une surface plane et stabilisée de l’entreprise, à l’écart du trafic ; C sur une surface plane directement au bord d’une chaussée fréquentée. Vues latérales originales simplifiées.",
+ "c-fzw-round": "Vue de dessus d’un camion, cabine à droite et arrière à gauche. Numéro 1 à l’avant, 2 sur le côté gauche du véhicule, 3 à l’arrière, 4 sur le côté droit. Les feux avant et arrière facilitent l’orientation.",
+ "c-fzw-battery": "Trois batteries de véhicule simplifiées. A : borne positive protégée et dispositif de maintien continu. B : borne positive exposée, dispositif de maintien continu. C : borne positive protégée, dispositif de maintien visiblement interrompu.",
+ "c-fzw-dust": "Deux plans de contrôle du filtre à air : véhicule 31 avec pictogramme de poussière à 102 000 km et prochain contrôle à 104 000 km ; véhicule 32 à 102 000 km, prochain contrôle à 112 000 km. Valeurs fictives à titre d’exemple, non consignes générales d’un fabricant.",
+ "c-fzw-washer": "Trois bidons de liquide lave-glace prêt à l’emploi représentés de la même façon ; limites d’utilisation A −5 °C, B −15 °C, C −25 °C. Pas de marque ni de légende explicative.",
+ "c-fzw-latch": "Schéma du verrou d’un même coffre à outils dans trois positions : A s’arrête au bord avant du support ; B traverse le support et dépasse derrière ; C est ouvert en biais. Couleurs et cadres neutres et identiques."
+}

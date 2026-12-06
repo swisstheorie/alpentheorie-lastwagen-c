@@ -1,0 +1,14 @@
+{
+ "c-fzw-oil": "Çubukların ucundan yukarı doğru sıralama: A’da yağ izi sınırı ve iki çizgi; B’de ilk çizgi, yağ izi sınırı ve ikinci çizgi; C’de iki çizgi ve yağ izi sınırı.",
+ "c-fzw-cool": "Aynı iki kesik çizgiyi içeren üç seviye görünümü. Tabandan yukarı doğru 1 ve 2’de alt çizgi, sıvı yüzeyi, üst çizgi; 3’te sıvı yüzeyi, alt çizgi, üst çizgi.",
+ "c-fzw-light": "Aynı yapıda üç lamba camı: A’da çamur lekeleri, B’de temiz yüzeyde belirgin dallanan çatlak, C’de temiz ve hasarsız yüzey.",
+ "c-fzw-wiper": "Aynı şekilde işaretlenmiş üç silecek denemesi. A’da belirgin geniş su izleri, B’de izsiz silme alanı, C’de birkaç ince iz. Silme alanı dışındaki damlalar tüm görsellerde aynı.",
+ "c-fzw-service": "Aracın bakım planı: hız göstergesi simgeli 1. kart 14.10’da 286 600 km’yi; alet simgeli 2. kart 287 000 km’de veya 16.10’da yapılacak bakımı; güzergâh simgeli 3. kart 14.10’da planlanan 450 km’lik yolculuğu gösteriyor.",
+ "c-fzw-log": "İşletme kontrol formunda araç, arıza kaydı, onarım ve takip kontrolü sütunları var. 24’te yalnızca arıza kaydedilmiş; 25’te arıza kaydedilmiş ve onarım doğrulanmış; 26’da ayrıca takip kontrolü yapılmış. Onay işaretleri ve boş alanlar var; yazılı etiket yok.",
+ "c-fzw-site": "Üç park yeri: A belirgin eğimli, B trafikten uzakta düz ve kaplamalı işletme alanı, C araç trafiğine açık taşıt yolunun hemen yanında düz alan. Özgün ve sadeleştirilmiş yan görünüşler.",
+ "c-fzw-round": "Kamyonun üstten görünüşünde kabin sağda, arka taraf solda. 1 önde, 2 aracın solunda, 3 arkada, 4 aracın sağında. Ön ve arka lambalar yönü belirlemeye de yardımcı oluyor.",
+ "c-fzw-battery": "Üç basit akü çizimi. A’da artı kutup kapağı ve kesintisiz sabitleme elemanı; B’de açıkta artı kutup ve kesintisiz sabitleme elemanı; C’de artı kutup kapağı ve gözle görülebilen kesintiye sahip sabitleme elemanı.",
+ "c-fzw-dust": "İki ayrı hava filtresi kontrol planı: 31 numaralı araçta 102 000 km’de toz simgesi ve sonraki kontrol 104 000 km’de; 32 numaralı araçta 102 000 km ve sonraki kontrol 112 000 km’de. Değerler kurgusaldır, üreticinin genel talimatı değildir.",
+ "c-fzw-washer": "Cam yıkama hazır karışımı için aynı biçimde çizilmiş üç kap: kullanım sınırı A −5 °C, B −15 °C ve C −25 °C. Marka veya açıklayıcı yazılı etiket yok.",
+ "c-fzw-latch": "Aynı takım bölmesinin sürgüsü üç durumda gösteriliyor: A tutucunun ön kenarına kadar uzanıyor, B tutucunun içinden geçip arkasına oturuyor, C eğik ve açık duruyor. Renkler ve çerçeveler nötr ve aynı."
+}

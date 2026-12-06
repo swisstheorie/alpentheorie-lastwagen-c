@@ -1,0 +1,1175 @@
+[
+ {
+  "id": "C-STO-001",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Öldruck und Ölstand",
+  "type": "Anzeigenvergleich",
+  "difficulty": "Grundlagen",
+  "question": "Me motorin në punë, fusha I jep paralajmërimin e kuq për presionin e vajit. Cila nga dy fushat e tjera mund të tregojë nivel normal të vajit pa e përjashtuar paralajmërimin?",
+  "options": [
+   "Fusha III: treguesi i karburantit.",
+   "Fusha II: treguesi i nivelit të vajit.",
+   "Asnjëra, sepse një paralajmërim për presionin nënkupton patjetër nivel tepër të ulët të vajit."
+  ],
+  "correct_index": 1,
+  "explanation": "Fusha II tregon nivelin. Edhe kur sasia e vajit është e mjaftueshme, presioni i tij mund të jetë i pamjaftueshëm.",
+  "option_explanations": [
+   "Sasia e karburantit nuk jep informacion për vajin e motorit.",
+   "Fusha II tregon nivelin. Edhe kur sasia e vajit është e mjaftueshme, presioni i tij mund të jetë i pamjaftueshëm.",
+   "Presioni dhe niveli i vajit janë madhësi të ndryshme."
+  ],
+  "image_id": "c-sto-001",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Öldruck und Ölstand"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-002",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Öldruck und Ölstand",
+  "type": "Handlungsentscheid",
+  "difficulty": "Anwendung",
+  "question": "Fusha I shfaqet gjatë drejtimit. Çfarë bëni së pari?",
+  "options": [
+   "Ndaloni dhe e lini motorin në punë në regjim bosh derisa treguesi të shuhet.",
+   "Vazhdoni deri në servis nëse fusha II vijon të tregojë nivel normal.",
+   "Sapo të mund të ndaloni pa rrezikuar trafikun, ndaloni, fikni motorin dhe kërkoni të përcaktohet shkaku."
+  ],
+  "correct_index": 2,
+  "explanation": "Paralajmërimi i kuq për presionin me motorin në punë kërkon ndalim të sigurt dhe fikjen e motorit.",
+  "option_explanations": [
+   "As regjimi bosh nuk e mbron motorin kur lubrifikimi është i pamjaftueshëm.",
+   "Niveli normal i vajit nuk përjashton mungesën e presionit të vajit.",
+   "Paralajmërimi i kuq për presionin me motorin në punë kërkon ndalim të sigurt dhe fikjen e motorit."
+  ],
+  "image_id": "c-sto-001",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FL",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Öldruck und Ölstand"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-STO-003",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Kühlsystem",
+  "type": "Befundauswertung",
+  "difficulty": "Anwendung",
+  "question": "Kamioni është siguruar dhe motori është ftohur. Gjatë kontrollit pamor vëreni gjurmët e shënuara në figurë. Nga cila pikë ka më shumë gjasa të nisë gjurma e lëngut?",
+  "options": [
+   "Nga sipërfaqja I e radiatorit, mbi skajin e tij të poshtëm të thatë.",
+   "Nga kasa III, ku nuk dallohet asnjë gjurmë.",
+   "Nga lidhja II në tubin e sipërm të lëngut ftohës."
+  ],
+  "correct_index": 2,
+  "explanation": "Gjurma nis te II dhe zbret prej andej. Kjo e ngushton zonën e kontrollit, por nuk provon ende se cila pjesë është me defekt.",
+  "option_explanations": [
+   "Në vetë radiatorin nuk dallohet fillimi i gjurmës.",
+   "Te III nuk ka shenjë që ta mbështesë si pikënisje.",
+   "Gjurma nis te II dhe zbret prej andej. Kjo e ngushton zonën e kontrollit, por nuk provon ende se cila pjesë është me defekt."
+  ],
+  "image_id": "c-sto-002",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-COOL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlsystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-004",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Kühlsystem",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Anwendung",
+  "question": "Ndaloni në mënyrë të sigurt kur sistemi i ftohjes shfaq paralajmërimin e ilustruar. Çfarë duhet të bëni me kapakun D ndërsa sistemi është ende i nxehtë?",
+  "options": [
+   "Lëreni kapakun D të mbyllur dhe prisni që sistemi të ftohet sipas manualit të përdorimit.",
+   "Hapni kapakun D dhe shtoni menjëherë ujë të ftohtë.",
+   "Hapeni ngadalë kapakun D me një leckë për të parë nëse çlirohet presion."
+  ],
+  "correct_index": 0,
+  "explanation": "Në sistemin e nxehtë të ftohjes mund të ketë mbipresion. Hapja mund të shkaktojë përvëlim.",
+  "option_explanations": [
+   "Në sistemin e nxehtë të ftohjes mund të ketë mbipresion. Hapja mund të shkaktojë përvëlim.",
+   "Sistemi i nxehtë nuk duhet hapur për të shtuar lëng.",
+   "Lecka nuk e eliminon rrezikun nga avulli dhe lëngu i nxehtë që mund të dalin."
+  ],
+  "image_id": "c-sto-002",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-COOL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlsystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-005",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Beleuchtung",
+  "type": "Signalvergleich",
+  "difficulty": "Grundlagen",
+  "question": "Në rreshtin I është ndezur vetëm drita e pozicionit të pasmë. Në rreshtin II provohet veçmas drita e frenimit. Çfarë tregon prova?",
+  "options": [
+   "Drita e majtë e pozicionit të pasmë nuk ndizet.",
+   "Asnjëra nga dy dritat e pozicionit të pasmë nuk ndizet.",
+   "Në anën e majtë të pasme nuk funksionon asnjëra nga dy dritat."
+  ],
+  "correct_index": 0,
+  "explanation": "Djathtas drita ndizet; në këtë provë problemi vërehet vetëm majtas.",
+  "option_explanations": [
+   "Djathtas drita ndizet; në këtë provë problemi vërehet vetëm majtas.",
+   "Djathtas drita shihet e ndezur. Kjo nuk përputhet me një dështim të përbashkët të plotë.",
+   "Në rreshtin e poshtëm drita në anën e majtë ndizet."
+  ],
+  "image_id": "c-sto-003",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Beleuchtung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-STO-006",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Beleuchtung",
+  "type": "Befundmeldung",
+  "difficulty": "Anwendung",
+  "question": "Në provën e ilustruar drita e majtë e pozicionit të pasmë nuk ndizet. Defekti vazhdon edhe pasi zëvendësohet llamba me një të përshtatshme. Cili kontroll ndihmon ta ngushtoni më tej shkakun?",
+  "options": [
+   "Montoni një llambë të re djathtas dhe krahasoni sërish.",
+   "Zëvendësoni gjithë njësinë e ndriçimit majtas pa kontrolle të tjera.",
+   "Kërkoni kontrollin e furnizimit elektrik dhe të lidhjes me masën te konektori përkatës."
+  ],
+  "correct_index": 2,
+  "explanation": "Kontrolli elektrik dallon një defekt në qark nga një defekt i llambës ose i folesë së saj.",
+  "option_explanations": [
+   "Drita e djathtë e pozicionit të pasmë funksionon tashmë.",
+   "Defekti mund të jetë edhe në kabllot e furnizimit ose te lidhja.",
+   "Kontrolli elektrik dallon një defekt në qark nga një defekt i llambës ose i folesë së saj."
+  ],
+  "image_id": "c-sto-003",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29",
+   "HELLA-MASSE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Beleuchtung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-STO-007",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Scheibenwaschanlage",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Rezervuari është plot. Kur ndizni larësin e xhamit, uji del majtas, por djathtas nuk del rryma e shënuar në skicë. Ku kërkoni së pari një problem lokal?",
+  "options": [
+   "Në tubin e përbashkët të furnizimit, para degëzimit.",
+   "Në kabllon e përbashkët të furnizimit elektrik të pompës.",
+   "Në degën e djathtë pas degëzimit."
+  ],
+  "correct_index": 2,
+  "explanation": "Meqë uji mbërrin majtas, dega e djathtë është zona që duhet kontrolluar së pari. Shkaku mund të jetë te spërkatësi ose te tubi.",
+  "option_explanations": [
+   "Një ndërprerje e plotë e tubit të përbashkët nuk do të lejonte të dilte ujë as majtas.",
+   "Rryma e ujit majtas provon se pompa ka dërguar ujë në këtë provë.",
+   "Meqë uji mbërrin majtas, dega e djathtë është zona që duhet kontrolluar së pari. Shkaku mund të jetë te spërkatësi ose te tubi."
+  ],
+  "image_id": "c-sto-004",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-008",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Scheibenwaschanlage",
+  "type": "Befundauswertung",
+  "difficulty": "Anwendung",
+  "question": "Në provën e dytë nuk del ujë nga asnjëri spërkatës. Rezervuari është ende plot dhe pompa dëgjohet. Cila pjesë duhet parë së pari?",
+  "options": [
+   "Vetëm motori i fshirëseve, pavarësisht qarkut të lëngut.",
+   "Rruga e përbashkët e lëngut deri te degëzimi.",
+   "Vetëm spërkatësi djathtas; majtas duhet të jetë i njëjti shkak."
+  ],
+  "correct_index": 1,
+  "explanation": "Një problem në rrugën e përbashkët të lëngut mund të shpjegojë pse nuk spërkat asnjëri. Vetëm zhurma e pompës nuk provon se ajo po dërgon lëng.",
+  "option_explanations": [
+   "Në sistemin e ilustruar, lëvizja e fshirëseve dhe qarkullimi i lëngut janë të ndara.",
+   "Një problem në rrugën e përbashkët të lëngut mund të shpjegojë pse nuk spërkat asnjëri. Vetëm zhurma e pompës nuk provon se ajo po dërgon lëng.",
+   "Dy spërkatës mund të kenë defekte të veçanta, por vetëm spërkatësi i djathtë nuk shpjegon pse nuk spërkat i majti."
+  ],
+  "image_id": "c-sto-004",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-009",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Luftfederung",
+  "type": "Bildvergleich",
+  "difficulty": "Anwendung",
+  "question": "Mjeti i siguruar qëndron pa ngarkesë në të njëjtën pozitë, në terren të rrafshët. Cili vëzhgim e dallon çastin II nga I?",
+  "options": [
+   "Ana e majtë e mjetit është ulur në raport me aksin.",
+   "Të dyja anët janë ulur njësoj në raport me aksin.",
+   "Ana e djathtë e mjetit është ulur në raport me aksin."
+  ],
+  "correct_index": 0,
+  "explanation": "Largësia mes karrocerisë dhe aksit zvogëlohet majtas; djathtas mbetet e njëjtë.",
+  "option_explanations": [
+   "Largësia mes karrocerisë dhe aksit zvogëlohet majtas; djathtas mbetet e njëjtë.",
+   "Largësia djathtas nuk ndryshon.",
+   "Ndryshimi është në anën e majtë të skicës."
+  ],
+  "image_id": "c-sto-005",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "STO-AIR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Luftfederung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-010",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Luftfederung",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Vertiefung",
+  "question": "Përveç animit që shihet në II, majtas dëgjoni një fërshëllimë të vazhdueshme. Si e ngushtoni zonën e problemit pa rrezikuar veten?",
+  "options": [
+   "Identifikoni zonën nga një vend i sigurt dhe raportoni çfarë vëreni; mos u futni poshtë mjetit.",
+   "Ndryshoni disa herë lartësinë e mjetit ndërsa një person tjetër kërkon poshtë tij pikën e rrjedhjes.",
+   "Futuni poshtë karrocerisë së ulur për sa kohë që është aktivizuar frena e parkimit."
+  ],
+  "correct_index": 0,
+  "explanation": "Animi dhe fërshëllima e ngushtojnë zonën. Karroceria mund të ulet më tej; duhet kontroll nga specialisti.",
+  "option_explanations": [
+   "Animi dhe fërshëllima e ngushtojnë zonën. Karroceria mund të ulet më tej; duhet kontroll nga specialisti.",
+   "Ndryshimi i lartësisë shton rrezikun që lëvizja të dëmtojë personin tjetër.",
+   "Frena e parkimit nuk pengon uljen e karrocerisë."
+  ],
+  "image_id": "c-sto-005",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "STO-AIR",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Luftfederung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-011",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Startanlage",
+  "type": "Mustervergleich",
+  "difficulty": "Anwendung",
+  "question": "Treguesit në fushën I paraqesin çfarë ndodh menjëherë pas komandës së ndezjes. Cila zonë duhet kontrolluar së pari për të ngushtuar shkakun?",
+  "options": [
+   "Sistemi i trajtimit të gazeve të shkarkimit pas motorit.",
+   "Komanda e bllokimit të diferencialit të aksit të pasmë.",
+   "Sistemi elektrik i ndezjes dhe furnizimi i tij me rrymë."
+  ],
+  "correct_index": 2,
+  "explanation": "Dobësimi i rrjetit elektrik të mjetit dhe mosrrotullimi i motorinos drejtojnë së pari te qarku elektrik i ndezjes. Bateria, lidhjet dhe motorinoja mbeten shkaqe të mundshme.",
+  "option_explanations": [
+   "Shenja e vërejtur shfaqet përpara se motori të rrotullohet; nuk tregon problem te trajtimi i gazeve të shkarkimit.",
+   "Bllokimi i diferencialit nuk shpjegon shenjat elektrike të vërejtura.",
+   "Dobësimi i rrjetit elektrik të mjetit dhe mosrrotullimi i motorinos drejtojnë së pari te qarku elektrik i ndezjes. Bateria, lidhjet dhe motorinoja mbeten shkaqe të mundshme."
+  ],
+  "image_id": "c-sto-006",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Startanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-012",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Startanlage",
+  "type": "Befundgrenzen",
+  "difficulty": "Vertiefung",
+  "question": "Fusha II tregon ecurinë e përpjekjes së dytë për ndezje. Pasi lëshoni çelësin e ndezjes, motori nuk nis të punojë vetë. Cili përfundim mbështetet nga prova?",
+  "options": [
+   "Sinjali i ndezjes mungon, sepse motorinoja nuk reagon.",
+   "Është provuar se bateria është me defekt, sepse motori nuk ndizet.",
+   "Motorinoja e rrotullon motorin; vetëm nga kjo shenjë nuk mund të përcaktohet me siguri shkaku i mëtejshëm."
+  ],
+  "correct_index": 2,
+  "explanation": "Rrotullimi i motorinos e dallon rastin nga mungesa e plotë e një cikli ndezjeje. Për të përcaktuar shkaqe të tjera duhen tregues të tjerë.",
+  "option_explanations": [
+   "Në fakt ka reagim ndaj komandës së ndezjes.",
+   "Rrotullimi i motorinos nuk provon se bateria është me defekt.",
+   "Rrotullimi i motorinos e dallon rastin nga mungesa e plotë e një cikli ndezjeje. Për të përcaktuar shkaqe të tjera duhen tregues të tjerë."
+  ],
+  "image_id": "c-sto-006",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Startanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-013",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Kameraanzeige",
+  "type": "Bildvergleich",
+  "difficulty": "Grundlagen",
+  "question": "Pamja në monitorin e majtë është e turbullt. Sipas krahasimit të ilustruar mes kamerave të jashtme dhe monitorëve, çfarë duhet kontrolluar së pari?",
+  "options": [
+   "Dritarja optike e kamerës I.",
+   "Kablloja e përbashkët e furnizimit për të dyja kamerat.",
+   "Dritarja optike e kamerës II."
+  ],
+  "correct_index": 0,
+  "explanation": "Shtresa e papastërtisë në atë pikë përputhet me problemin në pamjen e vetëm njërës kamerë.",
+  "option_explanations": [
+   "Shtresa e papastërtisë në atë pikë përputhet me problemin në pamjen e vetëm njërës kamerë.",
+   "Ndërprerja e plotë e furnizimit të përbashkët nuk përputhet me pamjen e qartë në monitorin tjetër.",
+   "Kamera II jep pamje të qartë, ndaj nuk duhet kontrolluar e para."
+  ],
+  "image_id": "c-sto-007",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-CAM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kameraanzeige"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-014",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Kameraanzeige",
+  "type": "Handlungsentscheid",
+  "difficulty": "Anwendung",
+  "question": "Pas pastrimit të lejuar, pamja nga kamera I mbetet e papërdorshme. Kamera është e domosdoshme për fushën e kërkuar të shikimit të tërthortë në atë anë. Si veproni?",
+  "options": [
+   "Vazhdoni nëse mund ta hiqni pamjen e papërdorshme nga ekrani duke ndërruar kanalin.",
+   "Mos vazhdoni udhëtimin dhe kërkoni kontrollin e sistemit të shikimit me defekt.",
+   "Vazhdoni, sepse kamera II jep pamje të qartë në anën e saj."
+  ],
+  "correct_index": 1,
+  "explanation": "Pavarësisht pastrimit, mungon pamja e nevojshme në anën e prekur; sistemi duhet kontrolluar.",
+  "option_explanations": [
+   "Heqja e pamjes nga ekrani nuk e rikthen fushën e shikimit të kërkuar.",
+   "Pavarësisht pastrimit, mungon pamja e nevojshme në anën e prekur; sistemi duhet kontrolluar.",
+   "Pamja e rregullt e anës tjetër nuk e mbulon fushën e shikimit që mungon."
+  ],
+  "image_id": "c-sto-007",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-CAM",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kameraanzeige"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-015",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Kraftübertragung",
+  "type": "Verlaufsvergleich",
+  "difficulty": "Vertiefung",
+  "question": "Fusha I tregon të dhënat e regjistruara gjatë një prove: pedali i friksionit është lëshuar plotësisht, marshi nuk ndryshon dhe rrotat lëvizëse nuk rrotullohen bosh. Cili problem përputhet më mirë me këtë ecuri?",
+  "options": [
+   "Rritje e menjëhershme e xhirove për shkak të kalimit në marsh më të ulët.",
+   "Rrëshqitje e friksionit me fërkim.",
+   "Rrëshqitje e rrotave lëvizëse në rrugë."
+  ],
+  "correct_index": 1,
+  "explanation": "Xhirot e motorit rriten pa një rritje përkatëse të shpejtësisë. Në këto kushte dyshohet për rrëshqitje të friksionit; shkaku duhet konfirmuar në servis.",
+  "option_explanations": [
+   "Në pjesën e regjistruar nuk është ndërruar marshi.",
+   "Xhirot e motorit rriten pa një rritje përkatëse të shpejtësisë. Në këto kushte dyshohet për rrëshqitje të friksionit; shkaku duhet konfirmuar në servis.",
+   "Në këtë vëzhgim përjashtohet shprehimisht rrotullimi bosh i rrotave lëvizëse."
+  ],
+  "image_id": "c-sto-008",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "ASA24",
+   "ZF-CLUTCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kraftübertragung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-016",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Kraftübertragung",
+  "type": "Mustervergleich",
+  "difficulty": "Vertiefung",
+  "question": "Regjistrimi II tregon të njëjtin udhëtim para dhe pas ndërrimit të marshit. Pasi krahasoni xhirot e motorit, shpejtësinë dhe ritmin e zhurmës, cili drejtim kontrolli është më i mundshëm?",
+  "options": [
+   "Kërkoni të kontrollohet nëse zhurma varet nga shpejtësia e mjetit te pjesët e transmisionit pranë rrotave.",
+   "Raportoni ndërrimin e marshit si të vetmin shkak, sepse zhurma nuk zhduket menjëherë pas tij.",
+   "Raportoni si të provuar një defekt nga ana e motorit, sepse ndryshojnë xhirot e tij."
+  ],
+  "correct_index": 0,
+  "explanation": "Ritmi i pandryshuar në të njëjtën shpejtësi, edhe kur ndryshojnë xhirot e motorit, orienton drejt pjesës që varet nga shpejtësia e mjetit; nuk provon defekt të një komponenti të caktuar.",
+  "option_explanations": [
+   "Ritmi i pandryshuar në të njëjtën shpejtësi, edhe kur ndryshojnë xhirot e motorit, orienton drejt pjesës që varet nga shpejtësia e mjetit; nuk provon defekt të një komponenti të caktuar.",
+   "Zhurma ishte e pranishme që më parë dhe vazhdon edhe gjatë ndërrimit të marshit.",
+   "Nëse shkaku do të varej vetëm nga xhirot e motorit, do të pritej ndryshim i ritmit."
+  ],
+  "image_id": "c-sto-008",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "ASA24"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kraftübertragung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-017",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Elektrischer Stromkreis",
+  "type": "Dokumentauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Te dega II është djegur siguresa që mund të arrihet. Të dhënat e ilustruara janë nga manuali i këtij mjeti. Cila rrymë nominale i përket kësaj dege?",
+  "options": [
+   "15 A.",
+   "10 A.",
+   "20 A."
+  ],
+  "correct_index": 0,
+  "explanation": "Në skemë, te dega II figuron 15 A. Për qarkun konkret vlejnë udhëzimet e prodhuesit.",
+  "option_explanations": [
+   "Në skemë, te dega II figuron 15 A. Për qarkun konkret vlejnë udhëzimet e prodhuesit.",
+   "Në këtë shembull, 10 A i përkasin degës I.",
+   "Vlera 20 A i përket degës III dhe do të ishte tepër e lartë për II."
+  ],
+  "image_id": "c-sto-009",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FUSE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Elektrischer Stromkreis"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-018",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Elektrischer Stromkreis",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Anwendung",
+  "question": "Një siguresë e vendosur sipas manualit dhe me rrymën nominale të përcaktuar për II digjet sërish. Çfarë bëni?",
+  "options": [
+   "Anashkaloni për pak siguresën me një urë që të provoni pajisjen që merr rrymë.",
+   "Mos e vini sërish degën në punë dhe raportojeni në servis përsëritjen e defektit.",
+   "Vendosni siguresën me vlerën më të lartë nga fusha III për të parë nëse shkaku mbetet."
+  ],
+  "correct_index": 1,
+  "explanation": "Djegia e përsëritur tregon se problemi vazhdon. Një siguresë më e fuqishme ose anashkalimi i saj nuk e mbron qarkun siç duhet.",
+  "option_explanations": [
+   "Anashkalimi heq mbrojtjen dhe mund të mbinxehë kabllot.",
+   "Djegia e përsëritur tregon se problemi vazhdon. Një siguresë më e fuqishme ose anashkalimi i saj nuk e mbron qarkun siç duhet.",
+   "Rryma nominale tepër e lartë mund të heqë mbrojtjen e parashikuar ndaj mbingarkesës."
+  ],
+  "image_id": "c-sto-009",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FUSE",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Elektrischer Stromkreis"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-019",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Beleuchtungsüberwachung",
+  "type": "Befundvergleich",
+  "difficulty": "Anwendung",
+  "question": "Në rreshtin I mjeti sinjalizon një defekt, por kontrolli pamor tregon se drita e jashtme funksionon. Cili është konstatimi i saktë?",
+  "options": [
+   "Qarku i dritës është pa dyshim i ndërprerë, sepse njoftimi ka përparësi ndaj asaj që shihet.",
+   "Njoftimi bie ndesh me funksionimin e vërejtur; ende duhet kontrolluar nëse ka një defekt të herëpashershëm ose problem me mbikëqyrjen.",
+   "Kujtesa e defekteve është patjetër bosh, sepse drita punon tani."
+  ],
+  "correct_index": 1,
+  "explanation": "Të dy vëzhgimet duhen përfshirë në raport. Një kontroll i vetëm pamor nuk shpjegon çfarë ka zbuluar sistemi mbikëqyrës i mjetit.",
+  "option_explanations": [
+   "Një dritë që ndizet për momentin nuk ka qark të ndërprerë vazhdimisht.",
+   "Të dy vëzhgimet duhen përfshirë në raport. Një kontroll i vetëm pamor nuk shpjegon çfarë ka zbuluar sistemi mbikëqyrës i mjetit.",
+   "Kontrolli pamor nuk tregon çfarë njoftimesh janë ruajtur."
+  ],
+  "image_id": "c-sto-010",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Beleuchtungsüberwachung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-020",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Beleuchtungsüberwachung",
+  "type": "Befundvergleich",
+  "difficulty": "Anwendung",
+  "question": "Në rreshtin II nuk shfaqet asnjë tregues në ekran. Gjatë provës së funksionimit, drita mbetet e fikur. Cili pohim është i saktë?",
+  "options": [
+   "Mungesa e njoftimit provon se defekti është te ekrani.",
+   "Drita konsiderohet funksionale përderisa nuk shfaqet njoftim.",
+   "Defekti i vërejtur duhet sqaruar pavarësisht se në ekran nuk shfaqet njoftim."
+  ],
+  "correct_index": 2,
+  "explanation": "Prova e drejtpërdrejtë tregon se drita nuk funksionon; ekrani nuk e zëvendëson kontrollin.",
+  "option_explanations": [
+   "Nuk dihet nëse ky mjet e mbikëqyr fare këtë funksion.",
+   "Drita nuk ndizet kur komandohet gjatë provës.",
+   "Prova e drejtpërdrejtë tregon se drita nuk funksionon; ekrani nuk e zëvendëson kontrollin."
+  ],
+  "image_id": "c-sto-010",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Beleuchtungsüberwachung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-021",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Abgasnachbehandlung",
+  "type": "Anzeigenvergleich",
+  "difficulty": "Anwendung",
+  "question": "Manuali i këtij kamioni e lidh simbolin e servisit pranë treguesit të filtrit me një njoftim për mirëmbajtje. Cili nga dy zërat e ka këtë simbol?",
+  "options": [
+   "Zëri I, me shenjën e rigjenerimit automatik.",
+   "Të dy zërat, sepse paraqesin të njëjtin simbol të filtrit.",
+   "Zëri II, me shenjën e servisit."
+  ],
+  "correct_index": 2,
+  "explanation": "Shenja shtesë në II tregon se veprimi që kërkohet ndryshon nga ai në I.",
+  "option_explanations": [
+   "Zëri I tregon një gjendje tjetër; udhëzimi për II nuk zbatohet aty.",
+   "I njëjti simbol bazë nuk kërkon të njëjtin veprim për çdo shenjë shoqëruese.",
+   "Shenja shtesë në II tregon se veprimi që kërkohet ndryshon nga ai në I."
+  ],
+  "image_id": "c-sto-011",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasnachbehandlung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-022",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Abgasnachbehandlung",
+  "type": "Befundgrenzen",
+  "difficulty": "Vertiefung",
+  "question": "Servisi pyet për zërin II. Çfarë mund të raportoni me siguri nga figura, pa pohuar një shkak?",
+  "options": [
+   "Që vetë sensori është me defekt dhe filtri nuk është i bllokuar.",
+   "Cili tregues u shfaq dhe se mjeti për atë gjendje kërkon servis.",
+   "Që filtri është dëmtuar mekanikisht nga brenda."
+  ],
+  "correct_index": 1,
+  "explanation": "Treguesi dëshmon gjendjen e dalluar dhe veprimin e kërkuar, jo defektin e një pjese të caktuar.",
+  "option_explanations": [
+   "As defekti i sensorit nuk provohet pa kontroll të mëtejshëm.",
+   "Treguesi dëshmon gjendjen e dalluar dhe veprimin e kërkuar, jo defektin e një pjese të caktuar.",
+   "Nga një tregues i kombinuar nuk mund të nxirret përfundimi se ka dëmtim mekanik."
+  ],
+  "image_id": "c-sto-011",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasnachbehandlung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-023",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Sporadische Störung",
+  "type": "Protokollauswertung",
+  "difficulty": "Anwendung",
+  "question": "Regjistrimi i kamionit të parkuar dhe të siguruar tregon të njëjtin njoftim në dy prova. Çfarë përsëritet në të dy rastet kur shfaqet problemi?",
+  "options": [
+   "Njoftimi del përpara se të ndizet çfarëdo pajisjeje elektrike.",
+   "Njoftimi del vetëm në provën e dytë.",
+   "Njoftimi del çdo herë kur ndizet pajisja elektrike II."
+  ],
+  "correct_index": 2,
+  "explanation": "Në të dy regjistrimet, paralajmërimi pason ndezjen e II. Kjo e ngushton kushtin e shfaqjes, por nuk provon shkakun.",
+  "option_explanations": [
+   "Përpara ndezjes, në asnjërin rresht nuk ka paralajmërim.",
+   "Shenja paralajmëruese figuron në të dy rreshtat.",
+   "Në të dy regjistrimet, paralajmërimi pason ndezjen e II. Kjo e ngushton kushtin e shfaqjes, por nuk provon shkakun."
+  ],
+  "image_id": "c-sto-012",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sporadische Störung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-024",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Sporadische Störung",
+  "type": "Protokollauswertung",
+  "difficulty": "Vertiefung",
+  "question": "Përveç ecurisë së ilustruar, çfarë duhet t’i raportoni servisit për përsëritjen e defektit?",
+  "options": [
+   "Vetëm orën e fundit, sepse gjendja e komandave nuk ndihmon në gjetjen e shkakut.",
+   "Cila pajisje u ndez, të dhënat e sakta të njoftimit dhe nëse defekti u zhduk çdo herë.",
+   "Vetëm se duhet zëvendësuar një pjesë e pajisjes II."
+  ],
+  "correct_index": 1,
+  "explanation": "Kushti i shfaqjes, njoftimi dhe ecuria e mëtejshme ndihmojnë të ngushtohet problemi pa hamendësuar diagnozën.",
+  "option_explanations": [
+   "Ora e vetme nuk përshkruan çfarë ndodhi përpara shfaqjes së njoftimit.",
+   "Kushti i shfaqjes, njoftimi dhe ecuria e mëtejshme ndihmojnë të ngushtohet problemi pa hamendësuar diagnozën.",
+   "Lidhja në kohë nuk tregon ende se cila pjesë duhet zëvendësuar."
+  ],
+  "image_id": "c-sto-012",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sporadische Störung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-025",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Flüssigkeitsspur",
+  "type": "Befundgrenzen",
+  "difficulty": "Anwendung",
+  "question": "Pranë kamionit të parkuar ka një njollë të freskët vaji. Nga anash shihni se lëngu rrjedh prapa përgjatë një veshjeje. Cili përfundim mund të nxirret?",
+  "options": [
+   "Kjo vërteton se rrjedhja është në pjesën menjëherë mbi njollë.",
+   "Vendi ku pikon ndihmon të ngushtohet zona, por mund të jetë më prapa se rrjedhja e vërtetë.",
+   "Një rrjedhje më përpara përjashtohet, sepse njolla është prapa."
+  ],
+  "correct_index": 1,
+  "explanation": "Lëngu mund të rrjedhë përgjatë veshjeve ose tubave. Raportoni veçmas vendin e njollës dhe rrugën e dukshme të lëngut.",
+  "option_explanations": [
+   "Vendi ku pikon nuk është domosdoshmërisht burimi.",
+   "Lëngu mund të rrjedhë përgjatë veshjeve ose tubave. Raportoni veçmas vendin e njollës dhe rrugën e dukshme të lëngut.",
+   "Rruga e dukshme tregon pikërisht se lëngu mund të vijë nga më përpara."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Flüssigkeitsspur"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-026",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Startfreigabe",
+  "type": "Anzeigenvergleich",
+  "difficulty": "Grundlagen",
+  "question": "Motorinoja nuk dëgjohet kur provoni të ndizni motorin. Ekrani kërkon pozicionin neutral për këtë kuti shpejtësish të automatizuar, por tregon një marsh lëvizjeje. Çfarë kontrolloni së pari ndërsa mjeti është i siguruar kundër lëvizjes?",
+  "options": [
+   "Nëse mund të lëshohet frena e shërbimit që mjeti të mund të lëvizë gjatë ndezjes.",
+   "Nëse motori ndizet edhe me marsh të futur duke anashkaluar relenë e motorinos.",
+   "Nëse mund të zgjidhni pozicionin neutral sipas manualit dhe nëse ekrani e konfirmon."
+  ],
+  "correct_index": 2,
+  "explanation": "Ekrani tregon se nuk plotësohet një kusht i ndezjes. Nëse nuk mund të plotësohet, duhet kontroll profesional.",
+  "option_explanations": [
+   "Lëshimi i frenës mund ta heqë sigurimin kundër lëvizjes dhe nuk plotëson kushtin për ndezje.",
+   "Anashkalimi heq mbrojtjen dhe mund të shkaktojë lëvizje të paqëllimshme.",
+   "Ekrani tregon se nuk plotësohet një kusht i ndezjes. Nëse nuk mund të plotësohet, duhet kontroll profesional."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Startfreigabe"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-027",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Treibstoffsystem",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Anwendung",
+  "question": "Te një kamion i parkuar në mënyrë të sigurt, shihni karburant që rrjedh vazhdimisht pranë një tubi. Çfarë raportoni dhe si veproni?",
+  "options": [
+   "Raportoni vendin ku shihet rrjedhja, mos e ndizni sërish motorin dhe kërkoni ndihmë.",
+   "Ndizni motorin që servisi ta gjejë më lehtë tubin nga rrjedhja më e madhe.",
+   "Vazhdoni deri në servis përderisa nuk del paralajmërim për presionin e karburantit."
+  ],
+  "correct_index": 0,
+  "explanation": "Rrjedhja e vazhdueshme e karburantit është problem sigurie. Servisi mund ta kontrollojë zonën e raportuar pa qenë nevoja që drejtuesi ta provokojë defektin.",
+  "option_explanations": [
+   "Rrjedhja e vazhdueshme e karburantit është problem sigurie. Servisi mund ta kontrollojë zonën e raportuar pa qenë nevoja që drejtuesi ta provokojë defektin.",
+   "Ndezja mund të shtojë rrjedhjen dhe të krijojë rreziqe të tjera.",
+   "Mungesa e njoftimit nuk e zhbën rrjedhjen e vërejtur."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffsystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-028",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Hochvolt-Fahrzeug",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Anwendung",
+  "question": "Te një kamion elektrik i parkuar dhe i siguruar, mbrojtësja portokalli e një kablloje të tensionit të lartë ka dëmtim të dukshëm. Si e përcaktoni problemin?",
+  "options": [
+   "Pasi të fikni kontaktin, prekeni kabllon me dorë për të parë nëse është e ngrohtë.",
+   "Përcaktoni vendin nga largësi e sigurt dhe kërkoni ndihmë profesionale; mos prekni dhe mos hapni asgjë te kablloja.",
+   "Tërhiqeni mbulesën e dëmtuar për të zbuluar vendin e saktë."
+  ],
+  "correct_index": 1,
+  "explanation": "Pamja dhe vendndodhja mjaftojnë për njoftimin fillestar. Deri në kontrollin nga specialisti, zona e tensionit të lartë nuk duhet prekur.",
+  "option_explanations": [
+   "Vetëm fikja e kontaktit nuk provon se nuk ka tension.",
+   "Pamja dhe vendndodhja mjaftojnë për njoftimin fillestar. Deri në kontrollin nga specialisti, zona e tensionit të lartë nuk duhet prekur.",
+   "Zbulimi i kabllos është ndërhyrje e rrezikshme në zonën e tensionit të lartë."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-HV",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Hochvolt-Fahrzeug"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-029",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Anzeigen und Warnungen",
+  "type": "Befundauswertung",
+  "difficulty": "Vertiefung",
+  "question": "Gjatë dorëzimit të mjetit ju është raportuar një paralajmërim. Kur ndizni kontaktin, disa drita në panel ndizen shkurt për vetëkontroll dhe më pas shuhen. Njoftimi fillestar nuk shfaqet. Çfarë shënoni?",
+  "options": [
+   "Çfarë paralajmërimi u shfaq më parë dhe kur; shënoni më vete fikjen e dritave në vetëkontrollin e tanishëm.",
+   "Nuk ka defekt, sepse vetëkontrolli normal përjashton një defekt të herëpashershëm.",
+   "Raportoni secilën dritë që ndizet shkurt si defekt aktiv."
+  ],
+  "correct_index": 0,
+  "explanation": "Vetëkontrolli nuk është i njëjtë me paralajmërimin e mëparshëm gjatë përdorimit. Koha dhe rrethanat ndihmojnë në hetimin e një defekti të herëpashershëm.",
+  "option_explanations": [
+   "Vetëkontrolli nuk është i njëjtë me paralajmërimin e mëparshëm gjatë përdorimit. Koha dhe rrethanat ndihmojnë në hetimin e një defekti të herëpashershëm.",
+   "Gjendja aktuale nuk e përjashton defektin e mëparshëm.",
+   "Ndezja e shkurtër gjatë vetëkontrollit të parashikuar nuk është në vetvete njoftim defekti."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Anzeigen und Warnungen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-030",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Fahrerhausverriegelung",
+  "type": "Handlungsentscheid",
+  "difficulty": "Grundlagen",
+  "question": "Pas punimeve në kabinën e anueshme, treguesi i kyçjes së kabinës mbetet aktiv. Nga jashtë kabina duket e ulur. Si veproni?",
+  "options": [
+   "Mos u nisni dhe kërkoni kontrollin e kyçjes sipas manualit të përdorimit.",
+   "Lëvizni disa metra dhe pastaj kontrolloni nëse njoftimi zhduket.",
+   "Nisuni nëse nuk duket hapësirë ndërmjet kabinës dhe shasisë."
+  ],
+  "correct_index": 0,
+  "explanation": "Kabina e ulur nuk do të thotë se është kyçur në mënyrë të sigurt. Paralajmërimi i pasqaruar duhet kontrolluar përpara nisjes.",
+  "option_explanations": [
+   "Kabina e ulur nuk do të thotë se është kyçur në mënyrë të sigurt. Paralajmërimi i pasqaruar duhet kontrolluar përpara nisjes.",
+   "Edhe lëvizja për pak metra do të ishte nisje pa konfirmuar kyçjen.",
+   "Nga një kontroll pamor i jashtëm nuk konfirmohet se mekanizmi ka hyrë në vend."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-CAB",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Fahrerhausverriegelung"
+  ],
+  "version": 1
+ }
+]

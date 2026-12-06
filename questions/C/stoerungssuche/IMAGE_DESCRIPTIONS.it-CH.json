@@ -1,0 +1,14 @@
+{
+ "c-sto-001": "Tre indicazioni: I, spia rossa della pressione dell’olio con oliatore; II, simbolo del livello dell’olio con tacche di misura; III, riserva di carburante.",
+ "c-sto-002": "Indicatore della temperatura nella zona rossa. Radiatore I, raccordo superiore del tubo flessibile II, carter motore III, vaso di espansione con tappo D; la traccia delle gocce inizia in II.",
+ "c-sto-003": "Luci posteriori in due prove separate. Riga I: a sinistra spenta, a destra accesa; riga II: accese sia a sinistra sia a destra.",
+ "c-sto-004": "Serbatoio pieno, pompa, tubazione comune fino alla diramazione e due ugelli. L’ugello sinistro spruzza; a destra il getto non funziona.",
+ "c-sto-005": "Vista posteriore: in posizione I il telaio e l’asse sono orizzontali. In II il telaio è più basso a sinistra; a destra la distanza rimane invariata.",
+ "c-sto-006": "Tentativi di avviamento: I, la tensione della batteria crolla, il motorino di avviamento non gira e le luci si affievoliscono. II, il motorino gira e le luci restano luminose.",
+ "c-sto-007": "Telecamere laterali I e II con le rispettive immagini a monitor. Il vetro della telecamera I è sporco e l’immagine è opaca; la II è pulita e l’immagine è nitida.",
+ "c-sto-008": "Due andamenti registrati. I: il regime motore passa da 1250 a 1750 e la velocità resta a 48. II: dopo il cambio di marcia il regime motore passa da 1250 a 1550, mentre la velocità di 48 e il ritmo del rumore restano invariati.",
+ "c-sto-009": "Tre valori dei fusibili specifici del veicolo: ramo I 10 A, ramo II 15 A, ramo III 20 A.",
+ "c-sto-010": "Riga I: il display mostra un avviso e la luce esterna si accende. Riga II: nessun avviso; durante la prova la luce esterna resta spenta.",
+ "c-sto-011": "Due rappresentazioni schematiche dello stesso pittogramma DPF: I con una freccia circolare (procedura automatica), II con una chiave da officina.",
+ "c-sto-012": "Due sequenze temporali di prova. In entrambe l’avviso segue l’accensione dell’utenza elettrica II; all’inizio non compare alcun avviso."
+}

@@ -1,0 +1,1057 @@
+[
+ {
+  "id": "C-RF-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Nennbreite",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Vous commandez un pneu de la dimension représentée. Quelle largeur nominale indiquez-vous ?",
+  "options": [
+   "70 mm",
+   "315 mm",
+   "225 mm"
+  ],
+  "correct_index": 1,
+  "explanation": "Le premier nombre indique la largeur nominale de la section du pneu en millimètres.",
+  "option_explanations": [
+   "Le deuxième nombre indique le rapport hauteur/largeur en pour cent.",
+   "Le premier nombre indique la largeur nominale de la section du pneu en millimètres.",
+   "22.5 indique le diamètre de la jante en pouces."
+  ],
+  "image_id": "c-rf-mass",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Querschnittshöhe",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Quelle hauteur nominale de section résulte des dimensions inscrites sur le flanc ?",
+  "options": [
+   "220,5 mm",
+   "157,5 mm",
+   "450 mm"
+  ],
+  "correct_index": 0,
+  "explanation": "70 % de 315 mm donnent 0,70 × 315 mm = 220,5 mm.",
+  "option_explanations": [
+   "70 % de 315 mm donnent 0,70 × 315 mm = 220,5 mm.",
+   "Ce serait la moitié de la largeur nominale, soit un rapport hauteur/largeur de 50 %.",
+   "Diviser 315 mm par 0,70 donne 450 mm, mais on cherche une fraction de la largeur."
+  ],
+  "image_id": "c-rf-mass",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Felgensitzdurchmesser",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Vous comparez le marquage du pneu avec la fiche technique d’une jante. Quelle indication doit correspondre au diamètre au siège du talon ?",
+  "options": [
+   "22,5 pouces",
+   "22,5 cm",
+   "31,5 cm"
+  ],
+  "correct_index": 0,
+  "explanation": "Le nombre qui suit le symbole de structure indique le diamètre nominal au siège du talon sur la jante.",
+  "option_explanations": [
+   "Le nombre qui suit le symbole de structure indique le diamètre nominal au siège du talon sur la jante.",
+   "La valeur numérique est correcte, mais l’unité est le pouce.",
+   "C’est la largeur nominale de la section du pneu après conversion."
+  ],
+  "image_id": "c-rf-mass",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Herstellungszeitpunkt",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Pour la fiche de suivi des pneus, vous devez déterminer l’ordre de fabrication des deux pneus. Lequel a été fabriqué le plus tard ?",
+  "options": [
+   "Le pneu A, la 48ᵉ semaine de 2024.",
+   "Le pneu B, la deuxième semaine de 2025.",
+   "Le pneu B, en février 2025."
+  ],
+  "correct_index": 1,
+  "explanation": "0225 correspond à la semaine 02 de l’année 2025. Elle vient après la semaine 48 de l’année 2024.",
+  "option_explanations": [
+   "Le numéro de semaine le plus élevé appartient ici à l’année précédente.",
+   "0225 correspond à la semaine 02 de l’année 2025. Elle vient après la semaine 48 de l’année 2024.",
+   "Les deux premiers chiffres désignent la semaine calendaire."
+  ],
+  "image_id": "c-rf-date",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Tragkraft bei Zwillingsbereifung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Le pneu représenté est l’un des deux pneus jumelés du même côté de l’essieu. Selon le tableau, quelle est la capacité de charge nominale de ce pneu seul ?",
+  "options": [
+   "3350 kg",
+   "3750 kg",
+   "6700 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "En montage jumelé, on utilise le second indice. L’indice 150 correspond à 3350 kg par pneu.",
+  "option_explanations": [
+   "En montage jumelé, on utilise le second indice. L’indice 150 correspond à 3350 kg par pneu.",
+   "Le premier indice, 154, s’applique ici au montage simple.",
+   "C’est la capacité totale de deux pneus chargés de façon égale à raison de 3350 kg chacun."
+  ],
+  "image_id": "c-rf-load",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK",
+   "RF27-LI"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Tragfähigkeit einer Einzelbereifung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Un essieu à pneus simples supporte 7200 kg, répartis de manière égale entre les deux côtés. La pression et la vitesse correspondent aux conditions nominales. D’après l’illustration, quelle marge de charge reste-t-il par pneu ?",
+  "options": [
+   "300 kg",
+   "Aucune : la charge de la roue dépasse la capacité du pneu de 250 kg.",
+   "150 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "7200 kg ÷ 2 = 3600 kg par pneu. À l’indice 154 en montage simple, il reste 3750 − 3600 = 150 kg.",
+  "option_explanations": [
+   "C’est la marge totale des deux pneus de l’essieu.",
+   "Ce calcul utilise la capacité de charge en montage jumelé.",
+   "7200 kg ÷ 2 = 3600 kg par pneu. À l’indice 154 en montage simple, il reste 3750 − 3600 = 150 kg."
+  ],
+  "image_id": "c-rf-load",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK",
+   "RF27-LI"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Geschwindigkeitssymbol",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Que permet de déduire le symbole qui figure dans la description de service représentée ?",
+  "options": [
+   "Avec ces pneus, le camion peut rouler à 120 km/h sur l’autoroute.",
+   "Le nombre 150 indique une vitesse limite technique de 150 km/h.",
+   "Le pneu est classé dans la catégorie de vitesse jusqu’à 120 km/h, sous réserve des conditions d’utilisation correspondantes."
+  ],
+  "correct_index": 2,
+  "explanation": "L correspond à la catégorie de vitesse technique de 120 km/h.",
+  "option_explanations": [
+   "Le marquage ne détermine pas la vitesse autorisée sur route.",
+   "150 est un indice de capacité de charge.",
+   "L correspond à la catégorie de vitesse technique de 120 km/h."
+  ],
+  "image_id": "c-rf-speed",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-R54"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Nachschneidbarkeit",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "L’atelier vérifie quel pneu est marqué par le fabricant comme pouvant être recreusé. Quelle inscription le signale ?",
+  "options": [
+   "Inscription I",
+   "Inscription II",
+   "Inscription III"
+  ],
+  "correct_index": 1,
+  "explanation": "REGROOVABLE indique un pneu conçu pour être recreusé. Il faut aussi vérifier son état et les prescriptions du fabricant.",
+  "option_explanations": [
+   "TUBELESS indique un pneu sans chambre à air.",
+   "REGROOVABLE indique un pneu conçu pour être recreusé. Il faut aussi vérifier son état et les prescriptions du fabricant.",
+   "RADIAL désigne le type de carcasse."
+  ],
+  "image_id": "c-rf-labels",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-GROOVE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Gürtelpaket",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "La coupe montre la structure sous la bande de roulement d’un pneu radial. Quelle zone correspond à la ceinture de nappes d’acier qui stabilise la bande de roulement ?",
+  "options": [
+   "Zone 2",
+   "Zone 1",
+   "Zone 3"
+  ],
+  "correct_index": 0,
+  "explanation": "Les nappes de la ceinture se trouvent juste sous la bande de roulement.",
+  "option_explanations": [
+   "Les nappes de la ceinture se trouvent juste sous la bande de roulement.",
+   "C’est la bande de roulement en caoutchouc avec ses sculptures.",
+   "Il s’agit ici de la nappe de carcasse, située plus en profondeur."
+  ],
+  "image_id": "c-rf-layers",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PART"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Verschleiss an der Innenseite",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Le relevé présente des mesures dans les rainures à trois endroits d’une même bande de roulement. Comment évaluez-vous le pneu avant le départ ?",
+  "options": [
+   "La mesure au centre suffit à autoriser l’utilisation.",
+   "La moyenne des trois mesures suffit à autoriser l’utilisation.",
+   "La mesure du côté intérieur est inférieure à la profondeur minimale légale."
+  ],
+  "correct_index": 2,
+  "explanation": "1,4 mm est inférieur à 1,6 mm. La prescription s’applique à l’ensemble de la bande de roulement.",
+  "option_explanations": [
+   "Une profondeur suffisante au centre ne compense pas une valeur inférieure au minimum du côté intérieur.",
+   "Le minimum doit être respecté sur l’ensemble de la bande de roulement.",
+   "1,4 mm est inférieur à 1,6 mm. La prescription s’applique à l’ensemble de la bande de roulement."
+  ],
+  "image_id": "c-rf-depth",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Gesetz und Betriebsgrenze",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "La plus petite valeur mesurée sur le pneu d’été intact et le seuil d’utilisation interne sont indiqués. Quelle appréciation est correcte si l’on considère uniquement la profondeur des sculptures ?",
+  "options": [
+   "La profondeur est déjà inférieure de 0,7 mm au minimum légal.",
+   "Les deux valeurs minimales sont respectées.",
+   "La profondeur minimale légale est respectée, mais le seuil d’utilisation de l’entreprise n’est pas atteint."
+  ],
+  "correct_index": 2,
+  "explanation": "2,3 mm est supérieur à 1,6 mm, mais inférieur au minimum de 3,0 mm fixé par l’entreprise.",
+  "option_explanations": [
+   "Le seuil de 3,0 mm provient de la prescription interne.",
+   "Pour que l’entreprise autorise l’utilisation, il manque 3,0 − 2,3 = 0,7 mm.",
+   "2,3 mm est supérieur à 1,6 mm, mais inférieur au minimum de 3,0 mm fixé par l’entreprise."
+  ],
+  "image_id": "c-rf-policy",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Messpunkt in der Profilrille",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "La tige de la jauge de profondeur doit atteindre le fond de la rainure nettoyée. À quel point mesurez-vous dans la coupe longitudinale représentée ?",
+  "options": [
+   "Au point Q.",
+   "Au point P.",
+   "À la hauteur de l’arête supérieure du bloc de gomme."
+  ],
+  "correct_index": 1,
+  "explanation": "Au point P, la tige atteint le fond de la rainure à côté du témoin d’usure.",
+  "option_explanations": [
+   "À cet endroit, la tige reposerait sur le témoin d’usure surélevé.",
+   "Au point P, la tige atteint le fond de la rainure à côté du témoin d’usure.",
+   "Cette hauteur sert de plan de référence au pied de la jauge, et non de point d’arrêt pour la tige de mesure."
+  ],
+  "image_id": "c-rf-steg",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Einseitiger Abrieb",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "À l’état neuf, les sculptures étaient uniformes sur les deux pneus avant. Seul le pneu droit présente maintenant l’usure représentée. Les pressions à froid sont correctes. Quel contrôle est indiqué ?",
+  "options": [
+   "À cause de l’usure, augmenter d’abord la pression de consigne des deux pneus avant.",
+   "Comparer les dates de fabrication et considérer le pneu le plus ancien comme la cause.",
+   "Faire contrôler la géométrie de l’essieu."
+  ],
+  "correct_index": 2,
+  "explanation": "Une usure nettement asymétrique peut être liée à l’angle des roues. L’image ne suffit pas à établir la cause.",
+  "option_explanations": [
+   "Les pressions mesurées sont déjà conformes aux prescriptions.",
+   "La date de fabrication n’explique pas cette usure asymétrique.",
+   "Une usure nettement asymétrique peut être liée à l’angle des roues. L’image ne suffit pas à établir la cause."
+  ],
+  "image_id": "c-rf-wear",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-WEAR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Zeitpunkt der Druckmessung",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Quelle pression relevée convient à une comparaison directe avec la pression de consigne à froid ?",
+  "options": [
+   "La valeur mesurée à 06 h 00.",
+   "La valeur mesurée à 08 h 00.",
+   "La moyenne des deux mesures."
+  ],
+  "correct_index": 0,
+  "explanation": "Après une nuit à l’arrêt et avant le trajet, le pneu est froid.",
+  "option_explanations": [
+   "Après une nuit à l’arrêt et avant le trajet, le pneu est froid.",
+   "Le pneu s’est échauffé pendant le trajet sur l’autoroute.",
+   "La moyenne mélange deux conditions de fonctionnement différentes."
+  ],
+  "image_id": "c-rf-cold",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Achsspezifischer Sollwert",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "La fiche de contrôle représentée indique les pressions de consigne à froid pour le chargement du jour. Quelle valeur appliquez-vous à l’essieu moteur ?",
+  "options": [
+   "8,0 bar",
+   "7,75 bar",
+   "7,5 bar"
+  ],
+  "correct_index": 2,
+  "explanation": "Pour cette configuration, la ligne de l’essieu moteur indique 7,5 bar.",
+  "option_explanations": [
+   "Cette valeur correspond ici à l’essieu directeur.",
+   "La moyenne des pressions prescrites pour les deux essieux ne remplace aucune des deux valeurs.",
+   "Pour cette configuration, la ligne de l’essieu moteur indique 7,5 bar."
+  ],
+  "image_id": "c-rf-plan",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Druckabweichung berechnen",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Vous comparez les pressions à froid des pneus avant à la valeur de consigne indiquée. De combien la pression du pneu avant droit est-elle inférieure à cette valeur ?",
+  "options": [
+   "0,4 bar",
+   "0,6 bar",
+   "0,2 bar"
+  ],
+  "correct_index": 1,
+  "explanation": "8,0 − 7,4 = 0,6 bar.",
+  "option_explanations": [
+   "C’est l’écart entre les valeurs mesurées à gauche et à droite.",
+   "8,0 − 7,4 = 0,6 bar.",
+   "C’est l’écart du pneu gauche par rapport à la valeur de consigne."
+  ],
+  "image_id": "c-rf-delta",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Wiederkehrender Druckverlust",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "La température, le chargement et l’appareil de mesure restent les mêmes. Quelle conclusion tirez-vous des mesures successives effectuées sur le même pneu ?",
+  "options": [
+   "Abaisser la pression de consigne de ce pneu à la dernière valeur mesurée.",
+   "Faire examiner la perte de pression récurrente par un spécialiste avant la prochaine utilisation.",
+   "Considérer les écarts comme un effet normal de l’échauffement en roulant."
+  ],
+  "correct_index": 1,
+  "explanation": "Après chaque correction, la pression à froid baisse de nouveau. Il faut en rechercher la cause.",
+  "option_explanations": [
+   "Une valeur basse qui se répète ne justifie pas une nouvelle valeur de consigne.",
+   "Après chaque correction, la pression à froid baisse de nouveau. Il faut en rechercher la cause.",
+   "Toutes les mesures ont été effectuées à froid avant de prendre la route."
+  ],
+  "image_id": "c-rf-trend",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS",
+   "RF27-REPAIR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Kontrolle des inneren Zwillingsreifens",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "La fiche de contrôle concerne un côté de l’essieu arrière à pneus jumelés. Quelle mesure manque pour évaluer ce côté ?",
+  "options": [
+   "La pression du pneu intérieur.",
+   "La pression du pneu extérieur après le trajet.",
+   "Une seconde mesure sur la même valve extérieure."
+  ],
+  "correct_index": 0,
+  "explanation": "Les deux pneus ont des volumes d’air indépendants. La mesure du pneu extérieur ne renseigne pas de façon fiable sur celui de l’intérieur.",
+  "option_explanations": [
+   "Les deux pneus ont des volumes d’air indépendants. La mesure du pneu extérieur ne renseigne pas de façon fiable sur celui de l’intérieur.",
+   "Une mesure à chaud sur le pneu extérieur ne remplace pas la pression à froid manquante du pneu intérieur.",
+   "On contrôlerait une seconde fois le même volume d’air."
+  ],
+  "image_id": "c-rf-twin",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Freiliegendes Gewebe",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Le constat figurant sur la fiche de contrôle concerne un pneu dont les sculptures sont assez profondes. Quelle décision est correcte ?",
+  "options": [
+   "Ne pas utiliser le camion avec ce pneu.",
+   "Continuer à utiliser le pneu lors de trajets à vide.",
+   "Autoriser l’utilisation jusqu’au prochain contrôle de pression."
+  ],
+  "correct_index": 0,
+  "explanation": "Une toile apparente est interdite, même si la profondeur des sculptures est suffisante.",
+  "option_explanations": [
+   "Une toile apparente est interdite, même si la profondeur des sculptures est suffisante.",
+   "La prescription relative à la toile apparente s’applique aussi lors d’un trajet à vide.",
+   "Une pression stable n’annule pas le dommage structurel visible."
+  ],
+  "image_id": "c-rf-cut",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Durchstich beurteilen",
+  "type": "Bildinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Au contrôle avant le départ, vous découvrez la vis représentée. La pression correspond encore à la valeur de consigne. Que pouvez-vous affirmer de façon fiable sur place ?",
+  "options": [
+   "La seule pression ne suffit pas pour autoriser l’utilisation. Un spécialiste doit examiner le pneu.",
+   "La perforation ne s’étend que dans les sculptures, puisque la pression est correcte.",
+   "La position dans les sculptures prouve qu’une réparation par l’extérieur suffit."
+  ],
+  "correct_index": 0,
+  "explanation": "Un corps étranger peut colmater provisoirement une perforation. L’étendue du dommage n’est pas identifiable avec certitude de l’extérieur.",
+  "option_explanations": [
+   "Un corps étranger peut colmater provisoirement une perforation. L’étendue du dommage n’est pas identifiable avec certitude de l’extérieur.",
+   "Une mesure instantanée de la pression ne montre pas la profondeur de la perforation.",
+   "Un professionnel détermine après examen si le pneu est réparable."
+  ],
+  "image_id": "c-rf-puncture",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-REPAIR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Freigegebene Dimension",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Pour cet essieu, la documentation du véhicule n’indique que la dimension figurant dans l’en-tête. Quel pneu en stock correspond à ces trois indications dimensionnelles ?",
+  "options": [
+   "Pneu A",
+   "Pneu B",
+   "Pneu C"
+  ],
+  "correct_index": 1,
+  "explanation": "La largeur, le rapport hauteur/largeur et le diamètre de la jante correspondent aux prescriptions.",
+  "option_explanations": [
+   "Le pneu A présente un rapport hauteur/largeur différent.",
+   "La largeur, le rapport hauteur/largeur et le diamètre de la jante correspondent aux prescriptions.",
+   "Le pneu C présente une largeur nominale différente."
+  ],
+  "image_id": "c-rf-fit",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Ungleiche Radlast",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "En montage simple, chaque pneu a une capacité de charge de 3750 kg dans les conditions d’utilisation. Que révèle la pesée individuelle de chaque côté ?",
+  "options": [
+   "Les deux pneus sont dans la limite de capacité de charge, puisque le total de l’essieu est correct.",
+   "Le pneu gauche est surchargé de 100 kg.",
+   "Le pneu droit est surchargé de 100 kg."
+  ],
+  "correct_index": 2,
+  "explanation": "3850 − 3750 = 100 kg. Chaque pneu doit pouvoir supporter la charge de sa propre roue.",
+  "option_explanations": [
+   "La somme des capacités masque la surcharge à droite.",
+   "La charge à gauche est de 3450 kg, soit 300 kg en dessous de la capacité.",
+   "3850 − 3750 = 100 kg. Chaque pneu doit pouvoir supporter la charge de sa propre roue."
+  ],
+  "image_id": "c-rf-axle",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-LI",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Verschleissrate im Kontrollintervall",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "L’atelier compare deux mesures effectuées dans la même rainure. Sur cet intervalle, combien de profondeur de sculpture le pneu a-t-il perdu en moyenne par 10 000 km ?",
+  "options": [
+   "0,8 mm",
+   "1,6 mm",
+   "2,4 mm"
+  ],
+  "correct_index": 0,
+  "explanation": "En 20 000 km, la profondeur a diminué de 6,4 − 4,8 = 1,6 mm. Cette baisse représente en moyenne 0,8 mm par 10 000 km.",
+  "option_explanations": [
+   "En 20 000 km, la profondeur a diminué de 6,4 − 4,8 = 1,6 mm. Cette baisse représente en moyenne 0,8 mm par 10 000 km.",
+   "C’est la diminution sur l’ensemble du trajet de 20 000 km.",
+   "La moitié de la profondeur actuelle ne représente pas l’usure sur cet intervalle."
+  ],
+  "image_id": "c-rf-schedule",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Druckanzeige in anderer Einheit",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "L’appareil de mesure est réglé en kPa. Quelle indication correspond à la pression de consigne à froid de la fiche de contrôle ?",
+  "options": [
+   "75 kPa",
+   "750 kPa",
+   "7500 kPa"
+  ],
+  "correct_index": 1,
+  "explanation": "1 bar correspond à 100 kPa. 7,5 × 100 = 750 kPa.",
+  "option_explanations": [
+   "Cette valeur correspond à 0,75 bar.",
+   "1 bar correspond à 100 kPa. 7,5 × 100 = 750 kPa.",
+   "Cette valeur correspond à 75 bar."
+  ],
+  "image_id": "c-rf-units",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Schlauchlose Bauweise",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Quel élément assure l’étanchéité à l’intérieur d’un pneu de camion sans chambre à air ?",
+  "options": [
+   "L’ensemble des nappes de ceinture en acier.",
+   "Les blocs de la sculpture.",
+   "La couche intérieure étanche à l’air."
+  ],
+  "correct_index": 2,
+  "explanation": "Elle limite les pertes d’air à travers le corps du pneu.",
+  "option_explanations": [
+   "La ceinture stabilise la zone sous la bande de roulement.",
+   "Ils assurent le contact avec la chaussée.",
+   "Elle limite les pertes d’air à travers le corps du pneu."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK",
+   "RF27-PART"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Radiale Karkasse",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "En quoi la disposition des câblés de la carcasse d’un pneu radial se distingue-t-elle de celle d’un pneu diagonal ?",
+  "options": [
+   "Dans le pneu radial, ils sont parallèles au sens du roulement et font le tour du pneu.",
+   "Dans le pneu radial, ils vont d’un talon à l’autre, presque perpendiculairement au sens du roulement.",
+   "Dans le pneu radial, ils se croisent dans plusieurs nappes obliques de carcasse."
+  ],
+  "correct_index": 1,
+  "explanation": "La disposition radiale concerne la carcasse.",
+  "option_explanations": [
+   "Cela ne décrit pas une nappe radiale qui va d’un talon à l’autre.",
+   "La disposition radiale concerne la carcasse.",
+   "Les nappes de carcasse obliques et croisées caractérisent la construction diagonale."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PART"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Wärmeentwicklung bei Unterdruck",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Un camion chargé roule longtemps avec une pression des pneus nettement insuffisante. Pourquoi un pneu peut-il aussi être endommagé à l’intérieur ?",
+  "options": [
+   "Les flancs se déforment davantage à chaque tour de roue et s’échauffent.",
+   "La carcasse se rigidifie avec la pression plus basse et ne peut presque plus se déformer.",
+   "La température du pneu baisse avec la pression de gonflage, ce qui fragilise la ceinture."
+  ],
+  "correct_index": 0,
+  "explanation": "La flexion supplémentaire soumet la structure du pneu à des contraintes thermiques.",
+  "option_explanations": [
+   "La flexion supplémentaire soumet la structure du pneu à des contraintes thermiques.",
+   "À charge identique, le sous-gonflage augmente la déformation.",
+   "Le sous-gonflage peut faire augmenter la température en service en accentuant la flexion."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Warmer Reifen über Kalt-Sollwert",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Avant le départ, la pression à froid était correcte. Après un long trajet sur autoroute, la pression des deux pneus d’un même essieu a augmenté de façon identique. Il n’y a aucun signe de défaut. Que faites-vous de cette valeur plus élevée ?",
+  "options": [
+   "Dégonfler immédiatement les deux pneus chauds jusqu’à la pression de consigne à froid.",
+   "Désormais, utiliser la pression mesurée à chaud comme valeur de consigne à froid.",
+   "Laisser refroidir les pneus et comparer la pression à froid à la valeur prescrite."
+  ],
+  "correct_index": 2,
+  "explanation": "L’échauffement explique la hausse de pression. La comparaison doit être effectuée à froid.",
+  "option_explanations": [
+   "La pression serait trop basse après refroidissement.",
+   "Une mesure à chaud ne modifie pas la prescription à froid.",
+   "L’échauffement explique la hausse de pression. La comparaison doit être effectuée à froid."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Einsatz nach Druckverlust",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Un pneu a roulé longtemps avec un sous-gonflage important. Après regonflage, il tient la pression. Qu’est-ce qui est déterminant avant de l’utiliser à nouveau ?",
+  "options": [
+   "Une deuxième mesure de la pression juste après le regonflage.",
+   "Un examen par un spécialiste pour rechercher des dommages internes dus au sous-gonflage.",
+   "Une rainure suffisamment profonde à l’épaulement du pneu."
+  ],
+  "correct_index": 1,
+  "explanation": "Une déformation excessive peut laisser des dommages invisibles que le regonflage ne répare pas.",
+  "option_explanations": [
+   "Cela confirme au mieux la pression du moment, mais pas l’intégrité de la structure.",
+   "Une déformation excessive peut laisser des dommages invisibles que le regonflage ne répare pas.",
+   "La profondeur des sculptures à cet endroit ne renseigne pas sur les dommages internes éventuels."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-REPAIR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-RF-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Auswahl des richtigen Druckwerts",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Deux camions ont des pneus de mêmes dimensions, mais des charges par essieu et des montages différents. Sur quoi fondez-vous la pression à régler ?",
+  "options": [
+   "Sur la plus haute des deux pressions mesurées jusqu’ici, pour toutes les roues.",
+   "Sur une pression légale uniforme, en bar, pour cette largeur nominale.",
+   "Sur les prescriptions du fabricant applicables au pneu, à la charge par essieu et au type de montage."
+  ],
+  "correct_index": 2,
+  "explanation": "La pression requise dépend de l’utilisation concrète et de la charge à supporter.",
+  "option_explanations": [
+   "Une valeur mesurée n’est pas une prescription d’utilisation.",
+   "La largeur nominale seule ne permet pas de déduire une pression de consigne générale à froid en Suisse.",
+   "La pression requise dépend de l’utilisation concrète et de la charge à supporter."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ }
+]
