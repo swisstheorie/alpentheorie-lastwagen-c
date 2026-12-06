@@ -1,0 +1,258 @@
+{
+  "AGS-MOTOR": {
+    "title": "Staatliche Feuerwehrschulen Bayerns: Feuerlöschkreiselpumpen und Entlüftungseinrichtungen, Abschnitt 4.1.2 Dieselmotor",
+    "url": "https://feuerwehr-lernbar.bayern/fileadmin/downloads/Merkblaetter_und_Broschueren/Fahrzeug-_und_Geraetekunde/Feuerloeschkreiselpumpen_und_Entlueftungseinrichtungen_Version-4.0/08.006_Feuerl%C3%B6schkreiselpumpen_20210825_Web.pdf#page=49",
+    "provision": "Abschnitt 4.1.2, Kurbeltrieb, Takte und Gemischbildung",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-TURBO": {
+    "title": "Garrett: Turbo Tech 101 – Basic",
+    "url": "https://www.garrettmotion.com/wp-content/uploads/2019/10/GAM_Turbo-Tech-101_BASIC.pdf#page=2",
+    "provision": "Turbo Tech 101, Gaswege und Ladeluftkühlung",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-RAIL": {
+    "title": "Hochdruckrail für Common-Rail-Systeme",
+    "url": "https://www.bosch-mobility.com/de/loesungen/kraftstoffversorgung/hochdruckrail-fuer-common-rail-systeme/",
+    "provision": "Hochdruckrail für Common-Rail-Systeme",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-PUMPE": {
+    "title": "Hochdruckpumpe CPN6",
+    "url": "https://www.bosch-mobility.com/de/loesungen/pumpen/hochdruckpumpe-cpn6/",
+    "provision": "Hochdruckpumpe CPN6",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-FILTER": {
+    "title": "Neuer Kraftstofffilter schützt Dieselsysteme",
+    "url": "https://www.mann-filter.com/de-de/aktuelles/presse/2020/pm-15-07-2020.html",
+    "provision": "Neuer Kraftstofffilter schützt Dieselsysteme",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-KUEHL": {
+    "title": "Motorkühlung - Aufbau & Funktion | HELLA",
+    "url": "https://www.hella.com/techworld/de/technik/kuehlung/motorkuehlung/",
+    "provision": "Motorkühlung - Aufbau & Funktion | HELLA",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-OEL": {
+    "title": "Motorservice: BF Produkte im Fokus – Ölpumpen",
+    "url": "https://www.ms-motorservice.com/MediaAssets/671197_bf_50020042-01_web.pdf#page=14",
+    "provision": "Abschnitt Ölpumpen",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-TAUSCH": {
+    "title": "Ölkühler | HELLA",
+    "url": "https://www.hella.com/techworld/de/ti/pdf/oelkuehler/oelkuehler.pdf#page=8",
+    "provision": "Funktionsweise des Öl-Kühlmittel-Wärmetauschers",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-KUP": {
+    "title": "Kupplung - Funktion, Aufbau und Kupplungsarten für Autos | Mein Autolexikon",
+    "url": "https://www.mein-autolexikon.de/lexikon/antrieb/kupplung",
+    "provision": "Kupplung - Funktion, Aufbau und Kupplungsarten für Autos | Mein Autolexikon",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-ZAHN": {
+    "title": "Zahnradgetriebe | LEIFIphysik",
+    "url": "https://www.leifiphysik.de/mechanik/einfache-maschinen/aufgabe/zahnradgetriebe",
+    "provision": "Zahnradgetriebe | LEIFIphysik",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-DIFF": {
+    "title": "# 5 things you need to know before buying an aftermarket differential",
+    "url": "https://www.eaton.com/content/dam/eaton/products/differentials-traction-control/eaton-ebook-5-things-differentials-epdl200-0617.pdf#page=5",
+    "provision": "# 5 things you need to know before buying an aftermarket differential",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-AMT": {
+    "title": "Intelligente Pneumatische Getriebeautomatisierung - ZF",
+    "url": "https://www.zf.com/products/de/cv/products_74880.html",
+    "provision": "Intelligente Pneumatische Getriebeautomatisierung - ZF",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-BAT": {
+    "title": "Wiring Unlimited",
+    "url": "https://www.victronenergy.com/upload/documents/The_Wiring_Unlimited_book/43562-Wiring_Unlimited-pdf-de.pdf#page=19",
+    "provision": "Batteriebänke in Reihenschaltung",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-GEN": {
+    "title": "Servicearbeiten am Ladesystem | HELLA",
+    "url": "https://www.hella.com/techworld/de/technik/elektrik-und-elektronik/start-und-ladesystem/servicearbeiten-am-ladesystem/",
+    "provision": "Servicearbeiten am Ladesystem | HELLA",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-STROM": {
+    "title": "Parallelschaltung von Widerständen | LEIFIphysik",
+    "url": "https://www.leifiphysik.de/elektrizitaetslehre/komplexere-schaltkreise/grundwissen/parallelschaltung-von-widerstaenden",
+    "provision": "Parallelschaltung von Widerständen | LEIFIphysik",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-WASCH": {
+    "title": "HELLA: Kurz-Info Wascherpumpen",
+    "url": "https://www.hella.com/partnerworld/assets/documents/1763_KI_Wascherpumpen_HELLA_DE.pdf#page=2",
+    "provision": "HELLA: Kurz-Info Wascherpumpen",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-GLUEH": {
+    "title": "Bosch: Funktion der Glühstiftkerze",
+    "url": "https://www.boschaftermarket.com/xrm/media/images/country_specific/it/xx_pdfs_28/catalogs/candelette.pdf#page=5",
+    "provision": "Abschnitt Funktion der Glühstiftkerze",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-FUNK": {
+    "title": "Entdecken Sie die Bosch EVO Zündkerze",
+    "url": "https://www.boschaftermarket.com/ch/de/news/aktionen-und-aktuelles/evo-zuendkerze/",
+    "provision": "Entdecken Sie die Bosch EVO Zündkerze",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-SCHWUNG": {
+    "title": "Schwungscheibe - Schnittstelle von Motor zu Getriebe | Mein Autolexikon",
+    "url": "https://www.mein-autolexikon.de/lexikon/antrieb/schwungscheibe",
+    "provision": "Schwungscheibe - Schnittstelle von Motor zu Getriebe | Mein Autolexikon",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-VISKO": {
+    "title": "Motoröl ohne Öl? | LIQUI MOLY",
+    "url": "https://www.liqui-moly.com/de/ch/presse/pressemeldungen/motoroel-ohne-oel.html",
+    "provision": "Motoröl ohne Öl? | LIQUI MOLY",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-WANDLER": {
+    "title": "Kurz erklärt - SACHS Drehmomentwandler - ZF Aftermarket",
+    "url": "https://media-aftermarket.zf.com/de/aftermarket-portal/news/expert-blog/kurzerklaert-sachs-drehmomentwandler/",
+    "provision": "Kurz erklärt - SACHS Drehmomentwandler - ZF Aftermarket",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-SICH": {
+    "title": "Motor startet nicht | HELLA",
+    "url": "https://www.hella.com/techworld/de/lounge/motor-startet-nicht/",
+    "provision": "Motor startet nicht | HELLA",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-REGLER": {
+    "title": "Lichtmaschinenregler prüfen | HELLA",
+    "url": "https://www.hella.com/techworld/de/technik/elektrik-und-elektronik/start-und-ladesystem/multifunktionsregler-pruefen/",
+    "provision": "Lichtmaschinenregler prüfen | HELLA",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-MASSE": {
+    "title": "Masse (31) – Fehlersuche | HELLA",
+    "url": "https://www.hella.com/techworld/de/ti/masse-31-fehlersuche/",
+    "provision": "Masse (31) – Fehlersuche | HELLA",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-WELLE": {
+    "title": "VREI: Axle boot – Funktionsbeschreibung der Antriebswelle",
+    "url": "https://www.my-cardictionary.com/dictionary/drive-system/axle-boot.pdf#page=1",
+    "provision": "VREI: Axle boot – Funktionsbeschreibung der Antriebswelle",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-VZV": {
+    "title": "Verkehrszulassungsverordnung, SR 741.51",
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+    "provision": "Anhang 11 II.2.11, S. 132",
+    "version": "2026-01-01",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-ASA24": {
+    "title": "asa: Katalog der Handlungskompetenzen und Lernziele",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=19",
+    "provision": "2.4 Antrieb, S. 19",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-ASA25": {
+    "title": "asa: Katalog der Handlungskompetenzen und Lernziele",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=20",
+    "provision": "2.5 Elektrische Anlage, S. 20",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-ASA34": {
+    "title": "asa: Katalog der Handlungskompetenzen und Lernziele",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=28",
+    "provision": "3.4 Kinematische Kette, S. 28",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-INJEKT": {
+    "title": "Bosch: Magnetventil-Injektor CRIN",
+    "url": "https://www.bosch-mobility.com/de/loesungen/injektoren/magnetventil-injektor-crin/",
+    "provision": "Einspritzung beim Nutzfahrzeug",
+    "version": "Webfassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-START": {
+    "title": "HELLA: Starter und Generatoren",
+    "url": "https://www.hella.com/techworld/de/kfz-teile/fahrzeug-elektrik/anlasser-und-lichtmaschine/",
+    "provision": "Energieumwandlung, Starterritzel und Stromversorgung",
+    "version": "Webfassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-WISCH": {
+    "title": "Bosch Schweiz: Scheibenwischer",
+    "url": "https://www.boschaftermarket.com/ch/de/news/tipps-und-technik/checkliste-so-wischen-ihre-scheibenwischer-am-effizientesten/",
+    "provision": "Wischermotor, Gestänge und Blatt",
+    "version": "Webfassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  }
+}
