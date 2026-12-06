@@ -1,0 +1,23 @@
+{
+ "c-rf-mass": "Lastik yanağındaki işaret: 315/70 R 22.5.",
+ "c-rf-date": "Üretim işaretleri: A lastiği 4824, B lastiği 0225.",
+ "c-rf-load": "Yük ve hız işareti: 154/150 L. Yük endeksi / lastik başına anma kapasitesi: 150 / 3350 kg; 154 / 3750 kg.",
+ "c-rf-speed": "Yük ve hız işareti: 154/150 L. Sembol / hız kategorisi: K / 110 km/sa; L / 120 km/sa; M / 130 km/sa.",
+ "c-rf-labels": "Lastik yanaklarından kesitler. Konum / yazı: I / TUBELESS; II / REGROOVABLE; III / RADIAL.",
+ "c-rf-layers": "Lastiğin üst bölümünün enine kesiti: sırt tabakası (1), üç kuşak katmanı (2), karkas katmanı (3).",
+ "c-rf-depth": "Lastik genişliği boyunca diş derinliği: iç 1,4 mm, orta 3,8 mm, dış 3,6 mm.",
+ "c-rf-policy": "Yaz lastiğinin kullanıma uygunluk kontrolü. Özellik / değer: en düşük diş derinliği 2,3 mm; işletmenin asgari değeri 3,0 mm.",
+ "c-rf-steg": "Sırt oluğunun boyuna kesiti. P oluğun dibinde, Q yükseltilmiş çıkıntının üzerinde.",
+ "c-rf-wear": "Ön dingildeki lastiklerin diş derinliği. İç / orta / dış: sol 6,0 mm / 6,1 mm / 6,0 mm; sağ 2,2 mm / 4,8 mm / 6,0 mm.",
+ "c-rf-cold": "Aynı lastikte ölçüm serisi. Saat / durum / basınç: 06:00 / gece boyunca parkta / 7,5 bar; 08:00 / 120 km sürüşten sonra / 8,2 bar.",
+ "c-rf-plan": "Bugünkü yük için kontrol kartı. Tekerlek konumu / öngörülen soğuk lastik basıncı¹: yönlendirme dingili 8,0 bar; tahrik dingili 7,5 bar.",
+ "c-rf-delta": "Hareketten önce ön dingil. Öngörülen değer¹ / solda ölçülen / sağda ölçülen: 8,0 bar / 7,8 bar / 7,4 bar.",
+ "c-rf-trend": "Aynı lastikte üç kontrol. Gün / soğukken ölçülen / düzeltme sonrası: pazartesi 7,1 bar / 7,5 bar; salı 7,1 bar / 7,5 bar; çarşamba 7,0 bar / –.",
+ "c-rf-twin": "Arka dingilin sağ tarafı. Lastik / soğukken ölçülen: dış 7,2 bar; iç –.",
+ "c-rf-cut": "Lastik yanağının gözle kontrolü. Özellik / bulgu: en düşük diş derinliği 6,0 mm; yanak kesisi karkas dokumasının iplikleri görünüyor.",
+ "c-rf-puncture": "Hareketten önce lastik sırtının kontrolü. Bir sırt bloğunda vida başı var, deliğin derinliği dışarıdan görünmüyor.",
+ "c-rf-fit": "Onaylı lastik: 315/70 R 22.5. Depo yeri / lastik ölçüsü: A / 315/80 R 22.5; B / 315/70 R 22.5; C / 295/70 R 22.5.",
+ "c-rf-axle": "Tekerlek yükü tartısı, tekli lastik düzeni. Sol / sağ / toplam: 3450 kg / 3850 kg / 7300 kg.",
+ "c-rf-schedule": "Aynı sırt oluğunda ölçümler. Kilometre sayacı / diş derinliği: 162 000 km / 6,4 mm; 182 000 km / 4,8 mm.",
+ "c-rf-units": "Basınç kontrolü. Öngörülen soğuk lastik basıncı¹ / cihazın birimi: 7,5 bar / kPa."
+}

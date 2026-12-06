@@ -1,0 +1,2128 @@
+[
+ {
+  "id": "C-LS14-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Yük dağılımı",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "İki sandık aynı ağırlıkta. Hangi düzen sağ ve sol tarafın dengeli yüklenmesini sağlar?",
+  "options": [
+   "B",
+   "C",
+   "A"
+  ],
+  "correct_index": 2,
+  "explanation": "Sandıklar aracın boyuna eksenine göre simetrik duruyor.",
+  "option_explanations": [
+   "İki sandık da aracın aynı tarafında.",
+   "Ön-arka yöndeki konum farkı, yanal konum farkını telafi etmez.",
+   "Sandıklar aracın boyuna eksenine göre simetrik duruyor."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Yük dağılımı",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "A’daki sol sandık indiriliyor. Yola devam etmeden önce kalan sandıkla ilgili neyi kontrol edersiniz?",
+  "options": [
+   "Yalnızca yük dağılımını",
+   "Yük dağılımını ve sabitlemeyi",
+   "Yalnızca sabitlemeyi"
+  ],
+  "correct_index": 1,
+  "explanation": "Bir sandık kalınca yük dağılımı ve varsa yandaki yükün sağladığı destek değişir.",
+  "option_explanations": [
+   "Kalan tek yük için de sabitleme etkili olmalıdır.",
+   "Bir sandık kalınca yük dağılımı ve varsa yandaki yükün sağladığı destek değişir.",
+   "Kalan yük sağlam sabitlenmiş olsa bile dağılımı elverişsiz olabilir."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Yük dağılımı",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Yükün yana doğru ne kadar kayık yerleştirildiğini anlamak için hangi çizgi referans alınır?",
+  "options": [
+   "Yükleme yüzeyinin ön kenarı",
+   "Yükleme yüzeyinin arka kenarı",
+   "Sürüş yönündeki kesik çizgi"
+  ],
+  "correct_index": 2,
+  "explanation": "Kesik çizgi aracın boyuna eksenini belirtir. Yanal sapma buna dik yönde değerlendirilir.",
+  "option_explanations": [
+   "Ön kenar, boyuna konum için referanstır.",
+   "Arka kenara olan mesafe boyuna konumu gösterir.",
+   "Kesik çizgi aracın boyuna eksenini belirtir. Yanal sapma buna dik yönde değerlendirilir."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Yük dağılımı",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "C’de yanal konum farkı azaltılmak isteniyor. Hangi değişiklik yükün boyuna konumunu korur?",
+  "options": [
+   "Sandıkları aynı tarafta arka arkaya daha yakın yerleştirmek",
+   "Sandıkları enine yönde araç merkezine doğru kaydırmak",
+   "Sandıkları sürüş yönünde kaydırmak"
+  ],
+  "correct_index": 1,
+  "explanation": "Böylece yükün boyuna eksene uzaklığı azalır.",
+  "option_explanations": [
+   "Boyuna mesafeyi azaltmak yükü yanal olarak merkeze getirmez.",
+   "Böylece yükün boyuna eksene uzaklığı azalır.",
+   "Bu yalnızca sandıkların boyuna konumunu değiştirir."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Ağırlık merkezi ve devrilme kararlılığı",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Yüklerin kütlesi ve taban alanı aynı. Hangisinin ağırlık merkezi daha alçakta?",
+  "options": [
+   "Yük B",
+   "Yük A",
+   "İkisininki de aynı"
+  ],
+  "correct_index": 1,
+  "explanation": "A’nın işaretli ağırlık merkezi dayandığı yüzeye daha yakındır.",
+  "option_explanations": [
+   "B’nin ağırlık merkezi daha yüksektedir.",
+   "A’nın işaretli ağırlık merkezi dayandığı yüzeye daha yakındır.",
+   "Aynı kütle ve taban alanı, ağırlık merkezinin yüksekliğini belirlemez."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Ağırlık merkezi ve devrilme kararlılığı",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "İki yük de aynı düz yüzeyde ve sabitlenmemiş. Aynı yanal ivmede hangisinin devrilme riski daha yüksektir?",
+  "options": [
+   "Yük B",
+   "İkisininki de aynı",
+   "Yük A"
+  ],
+  "correct_index": 0,
+  "explanation": "Daha yüksek ağırlık merkezi, aynı yanal kuvvette taban kenarı etrafındaki devrilme momentini artırır.",
+  "option_explanations": [
+   "Daha yüksek ağırlık merkezi, aynı yanal kuvvette taban kenarı etrafındaki devrilme momentini artırır.",
+   "Kütleler aynı olsa da yanal kuvvetin moment kolları farklıdır.",
+   "Daha alçak ağırlık merkezi bu koşullarda devrilme momentini azaltır."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Ağırlık merkezi ve devrilme kararlılığı",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "B yükünün içindeki parçaların yerini değiştirebilirsiniz. Yükün geometrisi değişmeden hangi düzen ağırlık merkezini alçaltır?",
+  "options": [
+   "Ağır parçalar üstte, hafifler altta",
+   "Ağır parçalar yanda, hafifler aynı yükseklikte karşı tarafta",
+   "Ağır parçalar altta, hafifler üstte"
+  ],
+  "correct_index": 2,
+  "explanation": "Ağır parçaların zemine yakın yerleştirilmesi toplam ağırlık merkezini alçaltır.",
+  "option_explanations": [
+   "Bu düzen ağırlık merkezini yukarı kaydırır.",
+   "Yalnızca yana kaydırmak ağırlık merkezini alçaltmaz.",
+   "Ağır parçaların zemine yakın yerleştirilmesi toplam ağırlık merkezini alçaltır."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Ağırlık merkezi ve devrilme kararlılığı",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "B yükünün yana kayması etkin biçimde engelleniyor. Hangi yanal hareket olasılığı yine de kontrol edilmelidir?",
+  "options": [
+   "Taban kenarı etrafında devrilme",
+   "Sadece yana kaydıktan sonra devrilme",
+   "Devrilme olmadan yalnızca yana kayma"
+  ],
+  "correct_index": 0,
+  "explanation": "Kayması engellenen yük yine de taban kenarı etrafında dönebilir.",
+  "option_explanations": [
+   "Kayması engellenen yük yine de taban kenarı etrafında dönebilir.",
+   "Yük önce kaymadan da devrilebilir.",
+   "Soruda yana kaymanın engellendiği belirtiliyor."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sürüş dinamiği",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Kamyon sert fren yapıyor. Sabitlenmemiş sandık, yükleme yüzeyine göre önce hangi yöne kayma eğilimi gösterir?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "correct_index": 0,
+  "explanation": "Atalet nedeniyle sandık araca göre öne doğru hareket eder.",
+  "option_explanations": [
+   "Atalet nedeniyle sandık araca göre öne doğru hareket eder.",
+   "Aracın arkasına doğru bir hareket kalkışta beklenir.",
+   "Yanal zorlanma örneğin virajlarda oluşur."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sürüş dinamiği",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Araç direksiyon çevrilmeden durduğu yerden hızlanıyor. Hangi ok sandığın yük platformunda olası hareketini gösterir?",
+  "options": [
+   "C",
+   "A",
+   "B"
+  ],
+  "correct_index": 2,
+  "explanation": "Ataleti nedeniyle sandık hızlanan araca göre geride kalır.",
+  "option_explanations": [
+   "Düz kalkış yanal ivme oluşturmaz.",
+   "Ön duvara doğru hareket sert frenlemede tipiktir.",
+   "Ataleti nedeniyle sandık hızlanan araca göre geride kalır."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sürüş dinamiği",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Kamyon sabit hızla sola viraja giriyor. Sandık araca göre nereye kayabilir?",
+  "options": [
+   "Sola, virajın içine",
+   "Sağa, virajın dışına",
+   "Arkaya, sürüş yönünün tersine"
+  ],
+  "correct_index": 1,
+  "explanation": "Sol virajın dış tarafı sağdadır.",
+  "option_explanations": [
+   "Araca göre yük üzerindeki yanal etki dışarı doğrudur.",
+   "Sol virajın dış tarafı sağdadır.",
+   "Sabit hızda burada belirleyici olan yanal zorlanmadır."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sürüş dinamiği",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Yük yalnızca A yönünde etkili biçimde desteklenmiş. Bu neden sürüş için yeterli değildir?",
+  "options": [
+   "Yalnızca ilave yanal sabitleme gerekir.",
+   "Yalnızca arkaya doğru ilave sabitleme gerekir.",
+   "Yük hem enine hem de arkaya doğru sabitlenmelidir."
+  ],
+  "correct_index": 2,
+  "explanation": "Viraj ve kalkış, yüke frenlemeden farklı yönlerde etki eder.",
+  "option_explanations": [
+   "Bu durumda arkaya doğru sabitleme eksik kalır.",
+   "Bu durumda yanal sabitleme eksik kalır.",
+   "Viraj ve kalkış, yüke frenlemeden farklı yönlerde etki eder."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sabitleme kuvvetleri",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "3,5 t üzerindeki bir kamyonda bulunan A yükü için, sürtünme hesaba katılmadan öne doğru hangi yatay sabitleme kuvveti esas alınır?",
+  "options": [
+   "960 daN",
+   "600 daN",
+   "1200 daN"
+  ],
+  "correct_index": 0,
+  "explanation": "Öne doğru burada 0,8 × 1200 daN = 960 daN geçerlidir.",
+  "option_explanations": [
+   "Öne doğru burada 0,8 × 1200 daN = 960 daN geçerlidir.",
+   "Bu değer yana veya arkaya doğru 0,5 katsayısıyla elde edilir.",
+   "Bu, öne doğru katsayı uygulanmadan önceki ağırlık kuvvetidir."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sabitleme kuvvetleri",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "A ve B, 3,5 t üzerindeki bir kamyonda tek bir yük birimi oluşturuyor. Sürtünme hesaba katılmadan arkaya doğru hangi sabitleme kuvveti esas alınır?",
+  "options": [
+   "1440 daN",
+   "900 daN",
+   "600 daN"
+  ],
+  "correct_index": 1,
+  "explanation": "1200 + 600 = 1800 daN. Arkaya doğru bunun yüzde 50’si esas alınır.",
+  "option_explanations": [
+   "Yük birimi için bu değer öne doğru 0,8 katsayısıyla elde edilir.",
+   "1200 + 600 = 1800 daN. Arkaya doğru bunun yüzde 50’si esas alınır.",
+   "Bu yalnızca A’nın yüzde 50’sine karşılık gelir."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sabitleme kuvvetleri",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "A, 3,5 t üzerindeki kamyondan indiriliyor. Sürtünme hesaba katılmadan yana kaymaya karşı gerekli sabitleme kuvveti ne kadar azalır?",
+  "options": [
+   "300 daN",
+   "960 daN",
+   "600 daN"
+  ],
+  "correct_index": 2,
+  "explanation": "A için yana doğru 0,5 × 1200 daN = 600 daN artık gerekmez.",
+  "option_explanations": [
+   "Bu, kamyonda kalan B yükü için yana doğru gereken kuvvettir.",
+   "Bu değer A için öne doğru geçerlidir.",
+   "A için yana doğru 0,5 × 1200 daN = 600 daN artık gerekmez."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sabitleme kuvvetleri",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "B’nin ağırlık kuvveti 600 daN. A’nın ağırlık kuvveti buna göre nasıldır?",
+  "options": [
+   "Yarısı kadardır.",
+   "Aynıdır.",
+   "İki katıdır."
+  ],
+  "correct_index": 2,
+  "explanation": "1200 daN’nin 600 daN’ye bölümü 2’dir.",
+  "option_explanations": [
+   "Yarısı, B’nin A’ya göre durumunu açıklar.",
+   "İki ok farklı değerler gösteriyor.",
+   "1200 daN’nin 600 daN’ye bölümü 2’dir."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sürtünme",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Ek ön germe uygulanmayan basitleştirilmiş modelde A için sürtünme kuvveti = sürtünme katsayısı × ağırlık kuvveti. Hesaba katılabilecek sürtünme kuvveti ne kadardır?",
+  "options": [
+   "480 daN",
+   "240 daN",
+   "560 daN"
+  ],
+  "correct_index": 1,
+  "explanation": "0,30 × 800 daN = 240 daN.",
+  "option_explanations": [
+   "480 daN, B’nin sürtünme katsayısı kullanıldığında elde edilir.",
+   "0,30 × 800 daN = 240 daN.",
+   "560 daN, ağırlık kuvveti ile sürtünme kuvveti arasındaki farktır."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sürtünme",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "B için öne doğru ağırlık kuvvetinin 0,8 katı esas alınır. Sürtünme buna karşı ağırlık kuvvetinin 0,60 katıyla etki eder. Bu basitleştirilmiş modelde ek olarak karşılanması gereken kuvvet ne kadardır?",
+  "options": [
+   "640 daN",
+   "480 daN",
+   "160 daN"
+  ],
+  "correct_index": 2,
+  "explanation": "Fark (0,80 − 0,60) × 800 daN = 160 daN’dir.",
+  "option_explanations": [
+   "Bu, sürtünme düşülmeden önceki gerekliliktir.",
+   "Bu, sürtünmenin katkısıdır; kalan kuvvet değildir.",
+   "Fark (0,80 − 0,60) × 800 daN = 160 daN’dir."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sürtünme",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "B sandığının bir bölümü kaydırmaz matın dışında, doğrudan zeminde duruyor. Sandığın tamamı için 0,60 sürtünme katsayısı kullanılabilir mi?",
+  "options": [
+   "Hayır, gerçekten temas eden taşıyıcı yüzeyler dikkate alınmalıdır.",
+   "Evet, sandığın en az bir köşesi matın üzerinde duruyorsa.",
+   "Evet, sandığın ağırlık kuvveti hâlâ 800 daN ise."
+  ],
+  "correct_index": 0,
+  "explanation": "Daha yüksek değer yalnızca uygun ve gerçekten yük taşıyan temas yüzeyleri için geçerlidir.",
+  "option_explanations": [
+   "Daha yüksek değer yalnızca uygun ve gerçekten yük taşıyan temas yüzeyleri için geçerlidir.",
+   "Tek köşe, tüm temas yüzeyinde aynı etkinin olduğunu göstermez.",
+   "Ağırlık kuvvetinin değişmemesi, temas yüzeylerini kontrol etme gereğini ortadan kaldırmaz."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sürtünme",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Bir sonraki seferde A’nın altındaki zemin yağlı. Yükü sabitlemeden önce ne yaparsınız?",
+  "options": [
+   "Temas yüzeylerini temizleyip geçerli sürtünme katsayısını kontrol ederim.",
+   "Sandığın ağırlığı aynıysa sabitlemeyi değiştirmem.",
+   "Yalnızca sandığı kurulayıp önceki katsayıyı kullanırım."
+  ],
+  "correct_index": 0,
+  "explanation": "Yağ, sürtünme koşullarını değiştirir. Görseldeki değer temiz ve kuru yüzeyler içindir.",
+  "option_explanations": [
+   "Yağ, sürtünme koşullarını değiştirir. Görseldeki değer temiz ve kuru yüzeyler içindir.",
+   "Ağırlık kuvvetinin aynı olması önceki sürtünme kuvvetini geri getirmez.",
+   "Yükleme yüzeyinin durumu da sürtünme katsayısını belirler."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Dayayarak sabitleme",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Ön duvar oluşacak kuvvetlere dayanacak şekilde tasarlanmış. Hangi çizimde sandık zaten ön duvara dayanıyor?",
+  "options": [
+   "B",
+   "A",
+   "C"
+  ],
+  "correct_index": 1,
+  "explanation": "Sandık ön tarafta doğrudan ön duvara dayanıyor.",
+  "option_explanations": [
+   "Aradaki boşluk yükün öne hareket etmesine izin verir.",
+   "Sandık ön tarafta doğrudan ön duvara dayanıyor.",
+   "Yan taraftaki temas ön desteğin yerini tutmaz."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Dayayarak sabitleme",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Yük dağılımı nedeniyle B’de sandık öne alınamıyor. Boşluğu dayayarak sabitlemeye uygun şekilde hangi çözüm kapatabilir?",
+  "options": [
+   "Sandığın önüne enine, sabitlenmemiş bir kare kesitli kereste koymak.",
+   "Sandığın önündeki boşluğa kaydırmaz mat koymak.",
+   "Sandık ile ön duvar arasına bu iş için tasarlanmış, emniyete alınmış bir dolgu parçası yerleştirmek."
+  ],
+  "correct_index": 2,
+  "explanation": "Uygun dolgu parçası, yükün arada serbestçe hareket etmesine izin vermeden kuvvetleri dayanıklı ön duvara iletir.",
+  "option_explanations": [
+   "Uygun desteği olmayan gevşek kereste, yükle birlikte kayabilir.",
+   "Mat temas yüzeyinde etkilidir ve boşlukta basınca dayanıklı bir destek oluşturmaz.",
+   "Uygun dolgu parçası, yükün arada serbestçe hareket etmesine izin vermeden kuvvetleri dayanıklı ön duvara iletir."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Dayayarak sabitleme",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "C’de yan duvar destek olarak kullanılacak. Üstyapı hangi şartı karşılamalıdır?",
+  "options": [
+   "Yan duvar bu yöndeki kuvvetleri karşılayacak kadar dayanıklı olmalıdır.",
+   "Yan duvarın sandığın orta çizgisinden daha yükseğe çıkması yeterlidir.",
+   "Yan duvarın sıkıca kapalı olması yeterlidir."
+  ],
+  "correct_index": 0,
+  "explanation": "Duvar oluşan kuvvetleri karşılayabilmelidir.",
+  "option_explanations": [
+   "Duvar oluşan kuvvetleri karşılayabilmelidir.",
+   "Yükseklik tek başına duvarın dayanıma sahip olduğunu göstermez.",
+   "Kapalı bir duvar otomatik olarak yük dayanağı olmaya uygun değildir."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Dayayarak sabitleme",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "A’da yük ön duvara dayanıyor. Sürtünme, yükün arkaya hareketini önlemek için yeterli değil. Hangi ifade doğrudur?",
+  "options": [
+   "Arkaya doğru tutuş, aynı ön duvarın dayanımından sağlanır.",
+   "Öndeki dayanak, kalkışta sandığı arkaya doğru da tutar.",
+   "Bunun için başka bir etkili sabitleme gerekir."
+  ],
+  "correct_index": 2,
+  "explanation": "Ön duvar öne doğru hareketi sınırlar.",
+  "option_explanations": [
+   "Duvarın dayanımı, dayamanın etki yönünü değiştirmez.",
+   "Sandık ön duvardan uzaklaşabilir.",
+   "Ön duvar öne doğru hareketi sınırlar."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Bağlama yöntemleri",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Hangi çizimde yükün üzerinden bastırarak bağlama gösteriliyor?",
+  "options": [
+   "B",
+   "İkisi de",
+   "A"
+  ],
+  "correct_index": 2,
+  "explanation": "Kayış yükün üzerinden geçirilir ve yükü yükleme yüzeyine bastırır.",
+  "option_explanations": [
+   "Yükteki bağlantı noktasından araca uzanan hat bir doğrudan bağlama koludur.",
+   "Görseldeki yöntemler farklı biçimlerde etki eder.",
+   "Kayış yükün üzerinden geçirilir ve yükü yükleme yüzeyine bastırır."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Bağlama yöntemleri",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "A’daki kayış yatay kaymaya karşı direnci nasıl artırır?",
+  "options": [
+   "Sürtünmeyle tutmayı sert bir dayamayla değiştirir.",
+   "Bastırma kuvvetini ve dolayısıyla sürtünme kuvvetini artırır.",
+   "Zeminin sürtünme katsayısını yükseltir."
+  ],
+  "correct_index": 1,
+  "explanation": "Bastırarak bağlamada ek sürtünme kuvveti kaymaya karşı koyar.",
+  "option_explanations": [
+   "Yükün üzerindeki kayış sert bir dayanak oluşturmaz.",
+   "Bastırarak bağlamada ek sürtünme kuvveti kaymaya karşı koyar.",
+   "Temas eden yüzeylerin sürtünme katsayısı bu şekilde değişmez."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Bağlama yöntemleri",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "B’deki doğrudan bağlama kolu gergin. Yükün hangi yanal hareketi kolu daha fazla gerer?",
+  "options": [
+   "Sola hareket",
+   "İkisi de eşit",
+   "Sağa hareket"
+  ],
+  "correct_index": 2,
+  "explanation": "Yük araçtaki sol bağlama noktasından uzaklaşır. Kayış kolu bu harekete karşı koyar.",
+  "option_explanations": [
+   "Yük soldaki bağlama noktasına yaklaşır; kayış kolu daha fazla gerilmez.",
+   "Tek kayış kolu yalnız kendi çekme yönünde etki edebilir.",
+   "Yük araçtaki sol bağlama noktasından uzaklaşır. Kayış kolu bu harekete karşı koyar."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Bağlama yöntemleri",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "B’deki çekme kuvveti için hangi iki bağlantı uygun olmalıdır?",
+  "options": [
+   "Yük üzerindeki bağlantı noktası ve yan kapak",
+   "Araç üzerindeki bağlama noktası ve sandığın oturduğu yüzey",
+   "Yük üzerindeki bağlantı noktası ve araç üzerindeki bağlama noktası"
+  ],
+  "correct_index": 2,
+  "explanation": "Her iki nokta da bağlama kolundan gelen kuvveti karşılar.",
+  "option_explanations": [
+   "Onayı olmayan yan kapak, araç üzerindeki bağlama noktasının yerini tutmaz.",
+   "Sandığın oturduğu yüzey, yük üzerinde yeterli dayanımdaki bağlantı noktasının yerini tutmaz.",
+   "Her iki nokta da bağlama kolundan gelen kuvveti karşılar."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Yük bağlama kayışı ve kaldırma donanımı",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Görseldeki yük bağlama kayışıyla bir sandığı yerden yük platformuna kaldırmak istiyorsunuz. Hangi ekipmanı seçersiniz?",
+  "options": [
+   "Sandığın ağırlığı yazan sayıdan kg cinsinden düşükse yük bağlama kayışını.",
+   "Bu yükü kaldırmak için onaylanmış bir kaldırma donanımını.",
+   "Sandığın etrafına iki kat sararsam yük bağlama kayışını."
+  ],
+  "correct_index": 1,
+  "explanation": "Yük bağlama kayışı yükü sabitlemek içindir. Kaldırmak için uygun bir kaldırma donanımı gerekir.",
+  "option_explanations": [
+   "Bağlama kuvveti, kaldırma kapasitesi değildir.",
+   "Yük bağlama kayışı yükü sabitlemek içindir. Kaldırmak için uygun bir kaldırma donanımı gerekir.",
+   "İki kat sarmak yük bağlama kayışına kaldırma onayı kazandırmaz."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kenar koruyucu",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki kayışla keskin metal kenarı olan bir sandık sabitlenecek. Gergin kayışı nereden geçirirsiniz?",
+  "options": [
+   "Etiketi rahat okunuyorsa doğrudan kenarın üzerinden.",
+   "Kayışa ve metal kenara uygun bir kenar koruyucunun üzerinden.",
+   "Gergi mandalı öbür taraftaysa doğrudan kenarın üzerinden."
+  ],
+  "correct_index": 1,
+  "explanation": "Uygun kenar koruyucu, gergin kayışın keskin kenara doğrudan temas etmesini önler.",
+  "option_explanations": [
+   "Etiket, dokumayı kenarın kesici etkisinden korumaz.",
+   "Uygun kenar koruyucu, gergin kayışın keskin kenara doğrudan temas etmesini önler.",
+   "Gergi mandalının yeri, kenardaki zorlanmayı değiştirmez."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-031",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kayışın serbest ucu",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki kayış gerekenden uzun. Yük doğru şekilde sabitlenmiş. Yola çıkmadan önce kayışın serbest ucuyla ne yaparsınız?",
+  "options": [
+   "Toplayıp yolculuk sırasında açılmayacak şekilde sabitlerim.",
+   "Yük platformunun yan kenarından serbestçe sarkıtırım.",
+   "Serbest ucu arka tekerleğin yanından aşağı indiririm."
+  ],
+  "correct_index": 0,
+  "explanation": "Sabitlenen uç savrulamaz ve hareketli parçalara takılamaz.",
+  "option_explanations": [
+   "Sabitlenen uç savrulamaz ve hareketli parçalara takılamaz.",
+   "Sürüş rüzgârı gevşek ucu diğer yol kullanıcılarına doğru savurabilir.",
+   "Tekerlek yakınındaki kayış, tekerleğe takılıp içeri çekilebilir."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-032",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Bağlama araçlarının teknik değerleri",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Kayış düz doğrultuda çekecek. Araç üzerindeki bağlama noktası bunun için 1500 daN’ye kadar onaylı. Diğer parçalar en az 2500 daN’ye izin veriyorsa tek bağlama kolunun üst sınırı nedir?",
+  "options": [
+   "1000 daN",
+   "1500 daN",
+   "2500 daN"
+  ],
+  "correct_index": 1,
+  "explanation": "Daha düşük dayanımlı bağlama noktası, kayış kolunu 1500 daN ile sınırlar.",
+  "option_explanations": [
+   "İki sınır arasındaki fark bir dayanım değeri vermez.",
+   "Daha düşük dayanımlı bağlama noktası, kayış kolunu 1500 daN ile sınırlar.",
+   "Kayışın LC değeri, bağlama noktasının sınırını aşmaya izin vermez."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-ETIKETT",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-033",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Bağlama açısı ve ön germe",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Bastırarak bağlamada görseldeki açı hangi çizgiler arasında ölçülür?",
+  "options": [
+   "Kayış kolu ile yükleme yüzeyi arasında",
+   "Kayış kolu ile sandığın dik yüzeyi arasında",
+   "İki yandaki kayış kolu arasında"
+  ],
+  "correct_index": 0,
+  "explanation": "Yatay yükleme yüzeyi referans alınır.",
+  "option_explanations": [
+   "Yatay yükleme yüzeyi referans alınır.",
+   "Bu, düşey doğrultuya göre tamamlayıcı açı olurdu.",
+   "İki kolun birbiriyle karşılaştırılması farklı bir açı verir."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-034",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Bağlama açısı ve ön germe",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Her kayış kolundaki çekme kuvveti aynı. Hangi açı aşağı yönlü kuvvet bileşenini daha büyük yapar?",
+  "options": [
+   "75°",
+   "İkisi de eşit",
+   "30°"
+  ],
+  "correct_index": 0,
+  "explanation": "Daha dik kol, aynı çekme kuvvetinde daha büyük düşey kuvvet bileşeni oluşturur.",
+  "option_explanations": [
+   "Daha dik kol, aynı çekme kuvvetinde daha büyük düşey kuvvet bileşeni oluşturur.",
+   "Farklı açılarda aynı çekme kuvveti, farklı düşey kuvvet bileşenleri üretir.",
+   "Daha yatık kolda kuvvetin daha büyük bir kısmı yükleme yüzeyine paralel etki eder."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-035",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Uygun bağlama noktası seçme",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Kayışı görseldeki gibi geçirmek için kancayı işaretsiz bir sac köşebente takmanız gerekirdi. Köşebentin uygun olup olmadığı bilinmiyor. Ne yaparsınız?",
+  "options": [
+   "Kayış yatık duruyorsa sac köşebenti kullanırım.",
+   "Uygun bir bağlama noktası seçer ve kayışın izlediği yolu yeniden değerlendiririm.",
+   "Kayış dik duruyorsa sac köşebenti kullanırım."
+  ],
+  "correct_index": 1,
+  "explanation": "Sabitleme, kuvveti taşıyabilen bir bağlantı noktası gerektirir. Bağlantı değişince yeni çekme yönü kontrol edilir.",
+  "option_explanations": [
+   "Kayışın yatık olması bağlantı noktasının dayanımını kanıtlamaz.",
+   "Sabitleme, kuvveti taşıyabilen bir bağlantı noktası gerektirir. Bağlantı değişince yeni çekme yönü kontrol edilir.",
+   "Kayış dik dursa da bağlantı noktası oluşan kuvvetleri karşılayabilmelidir."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-036",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Bağlama açısı ve ön germe",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Bağlama geometrisi değişmeden daha yüksek ön germe gerekiyor. Hangi önlem teknik olarak uygundur?",
+  "options": [
+   "Etiketindeki STF değeri daha yüksek olan uygun bir bağlama aracı seçmek.",
+   "Yalnızca LC değeri daha yüksek bir kayış seçmek.",
+   "Mevcut gergi kolunu boruyla uzatmak."
+  ],
+  "correct_index": 0,
+  "explanation": "Uygun bağlama aracı, amacına göre kullanıldığında daha yüksek standart ön germe kuvveti sağlar.",
+  "option_explanations": [
+   "Uygun bağlama aracı, amacına göre kullanıldığında daha yüksek standart ön germe kuvveti sağlar.",
+   "Daha yüksek LC, daha yüksek STF’yi garanti etmez.",
+   "Doğaçlama bir uzatma, germe elemanına izin verilenden fazla yük bindirebilir."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-037",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Bağlama araçlarının kontrolü",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "A’da yük taşıyan kayış şeridinde belirgin bir kesik var. Ne yaparsınız?",
+  "options": [
+   "Kayışı hizmetten çekip uygun, hasarsız bir kayışla değiştiririm.",
+   "Kesik bölgeyi kenar koruyucuyla kapatıp kayışı kullanmayı sürdürürüm.",
+   "Kesik bölgeyi keskin kenardan uzaklaştırıp kayışı kullanmayı sürdürürüm."
+  ],
+  "correct_index": 0,
+  "explanation": "Belirgin bir kesik kayış dokumasının dayanımını azaltır.",
+  "option_explanations": [
+   "Belirgin bir kesik kayış dokumasının dayanımını azaltır.",
+   "Kenar koruyucu kayışın dayanımını geri kazandırmaz.",
+   "Hasarlı bölüm çekme altında kalır."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-038",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Bağlama araçlarının kontrolü",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "B’de izin verilen dayanım güvenilir biçimde belirlenemiyor. Ne yaparsınız?",
+  "options": [
+   "Aynı renkteki bir kayışın değerini kullanırım.",
+   "İşaretlemesi okunabilir bir kayış kullanırım.",
+   "Aynı genişlikteki bir kayışın değerini kullanırım."
+  ],
+  "correct_index": 1,
+  "explanation": "İzin verilen kullanım, işaretleme üzerinden belirlenebilmelidir.",
+  "option_explanations": [
+   "Kayışın rengi, işaretlemenin yerini tutmaz.",
+   "İzin verilen kullanım, işaretleme üzerinden belirlenebilmelidir.",
+   "Genişliğin aynı olması dayanımın aynı olduğunu göstermez."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-039",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Bağlama araçlarının kontrolü",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "C’de kayış şeridi gerilmeden önce burulmuş. Kayışı nasıl geçirirsiniz?",
+  "options": [
+   "Burulmayı kenarın tam üstüne kaydırırım.",
+   "Burulmayı giderip kayışı düz geçiririm.",
+   "Burulmuş kısmı gergi mandalında daha fazla sıkarım."
+  ],
+  "correct_index": 1,
+  "explanation": "Düz geçirilen kayış yüzeye eşit oturur ve amacına uygun gerilebilir.",
+  "option_explanations": [
+   "Burulmuş bölge kenarda ek zorlanmaya uğrayabilir.",
+   "Düz geçirilen kayış yüzeye eşit oturur ve amacına uygun gerilebilir.",
+   "Daha fazla ön germe kayışın burulmuş olmasını düzeltmez."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-040",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Bağlama araçlarının kontrolü",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Kesilmiş kayışı değiştiriyorsunuz. Yeni bağlama aracında kayış şeridine ek olarak hangi parçaları kontrol edersiniz?",
+  "options": [
+   "Gergi mandalını ve uç bağlantı parçalarını",
+   "Gergi mandalı hariç yalnızca kayış uçlarını",
+   "Yalnızca kayış etiketini"
+  ],
+  "correct_index": 0,
+  "explanation": "Germe ve bağlantı parçaları da hasarsız ve çalışır durumda olmalıdır.",
+  "option_explanations": [
+   "Germe ve bağlantı parçaları da hasarsız ve çalışır durumda olmalıdır.",
+   "Germe elemanı da çalışmalıdır.",
+   "Etiket, bağlantı parçalarının çalışır durumda olduğunu kanıtlamaz."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-041",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Farklı yük şekillerini sabitleme",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "A rulosunun ekseni sürüş yönüne dik. Boyuna yuvarlanmayı önlemek için uygun ve sabit takozlar nereye yerleştirilmelidir?",
+  "options": [
+   "Rulonun önüne ve arkasına",
+   "Rulonun sağ ve sol uç yüzlerine",
+   "Yalnızca rulonun önüne"
+  ],
+  "correct_index": 0,
+  "explanation": "Rulo enine ekseni etrafında öne veya arkaya yuvarlanabilir. Yuvarlanma yolu bu yönlerde kapatılmalıdır.",
+  "option_explanations": [
+   "Rulo enine ekseni etrafında öne veya arkaya yuvarlanabilir. Yuvarlanma yolu bu yönlerde kapatılmalıdır.",
+   "Bu, rulo ekseni boyunca yer değiştirmeyi sınırlayabilir ama yuvarlanmayı engellemez.",
+   "Rulonun arkaya yuvarlanma yolu açık kalır."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-042",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Farklı yük şekillerini sabitleme",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "A’nın yuvarlanması engellenmiş. Başka hangi sabitleme etkisi kontrol edilmelidir?",
+  "options": [
+   "Yalnızca rulo yüzeyinin dayanıklılığı",
+   "Yana kaymaya ve diğer hareketlere karşı sabitleme",
+   "Yalnızca öne yuvarlanmaya karşı sabitleme"
+  ],
+  "correct_index": 1,
+  "explanation": "Yalnızca aracın boyuna yönünde etki eden takozlar diğer hareket yönlerini kapsamaz.",
+  "option_explanations": [
+   "Yüzeyin sağlam olması, yana kaymayı önlemez.",
+   "Yalnızca aracın boyuna yönünde etki eden takozlar diğer hareket yönlerini kapsamaz.",
+   "Soruda bu hareket yönünün zaten engellendiği belirtilmiştir."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-043",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Farklı yük şekillerini sabitleme",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "B’nin üst kenarı keskin. Uygun bir bastırarak bağlama yönteminde kayış buradan geçiyor. Kenarda kayışı ne korur?",
+  "options": [
+   "Yalnızca sandığın altındaki kaydırmaz mat",
+   "Kenar koruyucusuz, daha yüksek LC değerli kayış",
+   "Temas noktasına yerleştirilen uygun kenar koruyucu"
+  ],
+  "correct_index": 2,
+  "explanation": "Kenar koruyucu, yük altındaki kayışı keskin kenardan ayırır.",
+  "option_explanations": [
+   "Mat zemin sürtünmesini artırır ancak üst kenardaki kayışı korumaz.",
+   "Daha güçlü bir kayış da keskin kenarda hasar görebilir.",
+   "Kenar koruyucu, yük altındaki kayışı keskin kenardan ayırır."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-044",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Farklı yük şekillerini sabitleme",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "B’nin ambalajı basınca duyarlı. Hangi plan uygundur?",
+  "options": [
+   "Ambalaja izin verilen yükü aşmayan, etkili bir sabitleme yöntemi seçmek.",
+   "Gevşek bir branda kullanıp bunu tek sabitleme saymak.",
+   "Ambalaj görünür şekilde çökene dek ön germeyi artırmak."
+  ],
+  "correct_index": 0,
+  "explanation": "Ambalaja aşırı yük bindirmek, kararlılığı ve sabitlemenin etkisini azaltabilir.",
+  "option_explanations": [
+   "Ambalaja aşırı yük bindirmek, kararlılığı ve sabitlemenin etkisini azaltabilir.",
+   "Gevşek branda sandığı yerinde etkili biçimde tutmaz.",
+   "Şekli bozulan ambalaj, ön germenin kaybolmasına neden olabilir."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-045",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kısmi boşaltma sonrası kontroller",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "1 ve 2 numaralı paletler, yeterince dayanıklı iki enine bariyer arasına boşluksuz yerleştirilmişti. 2 numaralı paleti indirdiniz. 1 numaralı palet için ne değişir?",
+  "options": [
+   "Öne doğru dayama kaybolur.",
+   "İki bariyer de araçta kaldığı için dayama devam eder.",
+   "Boşluk nedeniyle arkaya doğru dayama kesilir."
+  ],
+  "correct_index": 2,
+  "explanation": "Arka bariyer, kalan palete artık doğrudan dayanmıyor.",
+  "option_explanations": [
+   "Çizimde öndeki temas devam ediyor.",
+   "Arkadaki temas olmadan 1 numaralı palet boşluğa doğru kayabilir.",
+   "Arka bariyer, kalan palete artık doğrudan dayanmıyor."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-046",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kısmi boşaltma sonrası kontroller",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Kısmi boşaltmadan sonra yük dağılımı uygun. Arkaya doğru dayamayı nasıl yeniden sağlarsınız?",
+  "options": [
+   "Bu iş için tasarlanmış bir enine bariyeri 1 numaralı paletin hemen arkasına sağlamca sabitlemek.",
+   "Bu iş için tasarlanmış bir enine bariyeri 1 numaralı paletin hemen önüne sabitlemek.",
+   "Arka bariyeri eski yerinde bırakıp sadece kilitlemek."
+  ],
+  "correct_index": 0,
+  "explanation": "Bariyer boşluğu kapatır ve yükün arkaya doğru kuvvetini karşılayabilir.",
+  "option_explanations": [
+   "Bariyer boşluğu kapatır ve yükün arkaya doğru kuvvetini karşılayabilir.",
+   "Bu, arkaya doğru serbest hareket mesafesini değiştirmez.",
+   "Kilitlemek paletle bariyer arasındaki boşluğu kapatmaz."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-047",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kısmi boşaltma sonrası kontroller",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Kısmi boşaltmadan sonra yeniden hesaplanmış bir bağlama düzeni kullanıyorsunuz. Yola çıkmadan ne kontrol edilmelidir?",
+  "options": [
+   "Önceki bağlama noktalarının aynılarının kullanılması.",
+   "Sadece öne doğru beklenen en yüksek yükün dikkate alınması.",
+   "Kalan yükün ilgili tüm yönlerde yeterince sabitlenmiş olması."
+  ],
+  "correct_index": 2,
+  "explanation": "Sabitleme, kalan yüke ve onun gerçek konumuna uygun olmalıdır.",
+  "option_explanations": [
+   "Farklı noktalar kullanılsa da noktaların uygunluğu ve düzeni önemlidir.",
+   "Kalan yük için diğer hareket yönleri de değerlendirilmelidir.",
+   "Sabitleme, kalan yüke ve onun gerçek konumuna uygun olmalıdır."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-048",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kısmi boşaltma sonrası kontroller",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Kısmi boşaltmadan sonra 1 numaralı paleti merkezden yana kaydırıp yeniden sabitliyorsunuz. Ek olarak hangi kontrol yapılmalıdır?",
+  "options": [
+   "Yeni konumdaki yük dağılımını kontrol etmek.",
+   "Yalnızca paletin dik durduğunu kontrol etmek.",
+   "Yalnızca ilk toplam ağırlığı yeniden okumak."
+  ],
+  "correct_index": 0,
+  "explanation": "Yükün sıkıca sabitlenmesi ile aracın dengeli yüklenmesi ayrı ayrı değerlendirilmelidir.",
+  "option_explanations": [
+   "Yükün sıkıca sabitlenmesi ile aracın dengeli yüklenmesi ayrı ayrı değerlendirilmelidir.",
+   "Paletin dik durması, araç üzerindeki dağılımın elverişli olduğunu göstermez.",
+   "Toplam ağırlık değişmese bile yük dağılımı değişebilir."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-049",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Yükümlülükler ve trafik güvenliği",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Depo ekibi kamyonu yükledi. Yola çıkmadan önce yükün kurallara uygun durumda olduğunu kim kontrol etmelidir?",
+  "options": [
+   "Yalnızca sorumlu depo ekibi",
+   "Kamyonu süren kişi",
+   "Yalnızca taşımayı planlayan kişi"
+  ],
+  "correct_index": 1,
+  "explanation": "Aracı başkaları yüklemiş olsa da bu yükümlülük geçerlidir.",
+  "option_explanations": [
+   "Depo ekibi sürücünün kontrolünün yerini tutmaz.",
+   "Aracı başkaları yüklemiş olsa da bu yükümlülük geçerlidir.",
+   "Planlama, kalkış öncesindeki yasal kontrolün yerini tutmaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-050",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Yükümlülükler ve trafik güvenliği",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "İyi sabitlenmiş bir yük parçası arka lambalardan birini kapatıyor. Yola çıkmak için ne geçerlidir?",
+  "options": [
+   "Diğer arka lamba görünüyorsa yola çıkılabilir.",
+   "Gündüz arka lamba kapalı kalsa da yola çıkılabilir.",
+   "Yola çıkmadan önce aydınlatma yeniden görünür hâle getirilmelidir."
+  ],
+  "correct_index": 2,
+  "explanation": "Yük, aydınlatma tertibatını kapatmamalıdır.",
+  "option_explanations": [
+   "Bir arka lambanın görünmesi ötekiyle ilgili zorunluluğu kaldırmaz.",
+   "Yasak gün ışığında da geçerlidir.",
+   "Yük, aydınlatma tertibatını kapatmamalıdır."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-051",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Yükümlülükler ve trafik güvenliği",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sıkıca bağlanmış ana yükün üzerinde sürüş rüzgârıyla uçabilecek gevşek, hafif parçalar var. Yükü sabitleme bakımından ne gereklidir?",
+  "options": [
+   "Yalnızca yan kapağın üzerinde kalan hafif parçaları sabitlemek.",
+   "Sadece ana yükü kaymaya karşı sabitlemeye devam etmek.",
+   "Hafif parçaları da düşmeye veya uçmaya karşı sabitlemek."
+  ],
+  "correct_index": 2,
+  "explanation": "Yük, hiçbir parçası düşmeyecek biçimde yerleştirilmelidir.",
+  "option_explanations": [
+   "Daha alçakta duran parçalar da yol rüzgârında kaybolabilir.",
+   "Ana yükün sabitlenmesi gevşek parçaların kaybolmasını önlemez.",
+   "Yük, hiçbir parçası düşmeyecek biçimde yerleştirilmelidir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-052",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Yükümlülükler ve trafik güvenliği",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Güvenli bir durma yerinde bir sandığın kaydığını ve artık yeterince sabitlenmediğini fark ediyorsunuz. Ne yaparsınız?",
+  "options": [
+   "Yola devam etmeden önce yükü etkili biçimde sabitlerim.",
+   "Sevk birimine bildirir, sandığı izleyerek yoluma devam ederim.",
+   "Bir sonraki teslimat noktasına kadar daha yavaş sürerim."
+  ],
+  "correct_index": 0,
+  "explanation": "Yolculuk için yükün yeterince sabitlenmiş olması gerekir.",
+  "option_explanations": [
+   "Yolculuk için yükün yeterince sabitlenmiş olması gerekir.",
+   "Bildirmek ve izlemek yükü sabitlemez.",
+   "Daha yavaş gitmek eksik sabitlemenin yerini tutmaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-053",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Yardımcı donanım ve üstyapı",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Yük sabitleme için belirtilen bir dayanım değeri olmayan sıradan yan branda kapalı. Ağır sandıkları yandan desteklemek için kullanılabilir mi?",
+  "options": [
+   "Evet, branda kapatmaları tamamen gerginse.",
+   "Hayır, bu kuvvetler için tasarlanmış bir sabitleme gerekir.",
+   "Evet, sandıklar brandaya dayanıyorsa."
+  ],
+  "correct_index": 1,
+  "explanation": "Taşıma etkisi, ilgili üstyapı ve kullanım için kanıtlanmalıdır.",
+  "option_explanations": [
+   "Branda kapatmalarının kapalı olması yeterli üstyapı dayanımını göstermez.",
+   "Taşıma etkisi, ilgili üstyapı ve kullanım için kanıtlanmalıdır.",
+   "Temas tek başına brandayı yeterli dayanımdaki bir dayanağa dönüştürmez."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-054",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Yardımcı donanım ve üstyapı",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Açık yük platformundaki hafif parçalar uygun bir ağla örtülüyor. Aynı ağın altında ağır bir sandık da var. Sandığı nasıl sabitlersiniz?",
+  "options": [
+   "Sandığı gevşek parçaların yanına dayayıp yalnızca ağı gerdiririm.",
+   "Sandığı örtüden bağımsız olarak etkili biçimde sabitlerim.",
+   "Ağın kenarları sabitse sandığı örtü ağının altında bırakırım."
+  ],
+  "correct_index": 1,
+  "explanation": "Hafif parçaların kaybolmasını önleyen örtü ağı, sandığa uygun sabitlemenin yerini tutmaz.",
+  "option_explanations": [
+   "Gevşek parçalar ağır yük için yeterince dayanıklı bir destek oluşturmaz.",
+   "Hafif parçaların kaybolmasını önleyen örtü ağı, sandığa uygun sabitlemenin yerini tutmaz.",
+   "Ağın bağlanmış olması, sandığın yeterince sabitlendiğini göstermez."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-055",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Yardımcı donanım ve üstyapı",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Bir makinedeki halka yalnızca kaldırma için işaretlenmiş. Doğrudan bağlamada kullanmadan önce ne yaparsınız?",
+  "options": [
+   "Kaldırma kapasitesini aynen LC değeri olarak kullanırım.",
+   "Kanca boşluksuz giriyorsa halkayı kullanırım.",
+   "Öngörülen çekme yönü için bağlantı noktası olmaya uygunluğunu doğrulatırım."
+  ],
+  "correct_index": 2,
+  "explanation": "Kaldırma onayı, halkanın öngörülen bağlama çekişine uygunluğunu otomatik olarak kanıtlamaz.",
+  "option_explanations": [
+   "Bu bilgiler farklı yükleme biçimleri ve kullanımlar içindir.",
+   "Kancanın oturması, halkanın çekme yönünde yeterli dayanımı olduğunu göstermez.",
+   "Kaldırma onayı, halkanın öngörülen bağlama çekişine uygunluğunu otomatik olarak kanıtlamaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-056",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Yardımcı donanım ve üstyapı",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Birbirinden bağımsız iki kayış aynı bağlama noktasına takılacak. Ne kontrol edilmelidir?",
+  "options": [
+   "Bağlantı biçimine ve bağlama noktasına birlikte binen zorlanmaya izin verilip verilmediği.",
+   "İki kayışın LC değerlerinin aynı olup olmadığı.",
+   "Her bir kayışın tek başına bağlama noktası sınırının altında olup olmadığı."
+  ],
+  "correct_index": 0,
+  "explanation": "İki kayış aynı anda bağlama noktasına yük bindirebilir.",
+  "option_explanations": [
+   "İki kayış aynı anda bağlama noktasına yük bindirebilir.",
+   "Kayış değerlerinin aynı olması, bağlama noktasının yeterince dayanıklı olduğunu kanıtlamaz.",
+   "Tek tek değerler birleşik zorlanmayı değerlendirmek için yeterli değildir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30",
+   "LS14-ASTAG-ETIKETT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-057",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kalkış öncesi ve takip kontrolleri",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "İlk birkaç kilometreden sonra yeniden kontrol neden gerekebilir?",
+  "options": [
+   "Kayışın LC değeri birkaç kilometre sonra kendiliğinden düşer.",
+   "Sürtünme katsayısı birkaç kilometre sonra genel olarak artar.",
+   "Yük oturabilir ve ön germe azalabilir."
+  ],
+  "correct_index": 2,
+  "explanation": "Yükün oturması veya sıkışması kayış gerginliğini azaltabilir.",
+  "option_explanations": [
+   "Uygun kullanımla birkaç kilometre gidilmesi etiketteki LC değerini değiştirmez.",
+   "Tek başına yol almak, sürtünmenin artacağını güvenilir biçimde göstermez.",
+   "Yükün oturması veya sıkışması kayış gerginliğini azaltabilir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-058",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kalkış öncesi ve takip kontrolleri",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sonraki kontrolde bir bağlama kancasının, öngörülen dip kısmı yerine yalnız ucundan yük taşıdığı görülüyor. Ne yaparsınız?",
+  "options": [
+   "Kayışın yükünü alıp kancayı öngörülen biçimde yeniden yerleştiririm.",
+   "Gergi mandalı kilitliyse olduğu gibi bırakırım.",
+   "Daha çok gererek kancayı bu konumda sabitlerim."
+  ],
+  "correct_index": 0,
+  "explanation": "Bu durumda kanca ucuna yük binmesi öngörülen yük aktarımına uymaz.",
+  "option_explanations": [
+   "Bu durumda kanca ucuna yük binmesi öngörülen yük aktarımına uymaz.",
+   "Mandalı kilitlemek kancanın yanlış oturuşunu düzeltmez.",
+   "Gerginliği artırmak kancanın yanlış yüklenmesini gidermez."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-059",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kalkış öncesi ve takip kontrolleri",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Yolda sert fren yaptınız. Yola devam etmeden önce ilk güvenli fırsatta neyi kontrol edersiniz?",
+  "options": [
+   "Yalnızca yükün gözle görülen konumunu.",
+   "Yükün konumunu ve sabitlemesinin durumunu.",
+   "Yalnızca arka enine bariyerin oturuşunu."
+  ],
+  "correct_index": 1,
+  "explanation": "Sert fren yükü yerinden oynatabilir ve sabitleme elemanlarını zorlayabilir.",
+  "option_explanations": [
+   "Yükün konumu değişmemiş görünse bile sabitleme elemanları zorlanmış ya da gevşemiş olabilir.",
+   "Sert fren yükü yerinden oynatabilir ve sabitleme elemanlarını zorlayabilir.",
+   "Sert fren sırasında sabitlemenin diğer parçaları da zorlanır."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-060",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kalkış öncesi ve takip kontrolleri",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Bağlanmış bir ambalaj içeri çökmüş. Kayışın ön germesi tekrar azalıyor. Doğru önlem nedir?",
+  "options": [
+   "Etkilenen kayışı gevşetip diğerlerini aynı bırakmak.",
+   "Güvenli bir yerde durup ambalajı ve sabitlemeyi düzeltmek veya yeniden planlamak.",
+   "Kayışı tekrar gerdirip düzeni değiştirmeden kullanmayı sürdürmek."
+  ],
+  "correct_index": 1,
+  "explanation": "Gerilimin tekrar düşmesi, mevcut düzenin etkisini güvenilir şekilde korumadığını gösterir.",
+  "option_explanations": [
+   "Yeniden değerlendirilmeden kalan ekipmanın yükü güvenle tutacağı kanıtlanmaz.",
+   "Gerilimin tekrar düşmesi, mevcut düzenin etkisini güvenilir şekilde korumadığını gösterir.",
+   "Ambalaj çökmeyi sürdürdükçe ön germe yeniden kaybolabilir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-LS14-061",
+  "category": "C",
+  "category_code": "2.14",
+  "category_path": "questions/C/ladungssicherung",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Merkez dingilli römorkun ağırlık merkezi",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Çarpı işaretleri, üç yükleme düzeninde römork ile yükün ortak ağırlık merkezini gösteriyor. Hangi konum merkez dingilli römork kuralına uygun? Diğer bütün yük sınırları ayrı ayrı kontrol edilmelidir.",
+  "options": [
+   "II.",
+   "I.",
+   "III."
+  ],
+  "correct_index": 1,
+  "explanation": "I, dingilin önünde, çeki oku tarafındadır.",
+  "option_explanations": [
+   "II tam dingilin üzerindedir. Ağırlık merkezinin dingilin önünde olması gerekir.",
+   "I, dingilin önünde, çeki oku tarafındadır.",
+   "III dingilin arkasındadır ve çeki okuna binen yükü azaltabilir."
+  ],
+  "image_id": "c-res-achse",
+  "source_refs": [
+   "LS14-VZV",
+   "TRV-ASA-15",
+   "LS14-ASA-ABGRENZUNG",
+   "RES-V73"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Schwerpunkt am Zentralachsanhänger"
+  ]
+ }
+]

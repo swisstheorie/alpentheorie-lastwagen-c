@@ -1,0 +1,2128 @@
+[
+ {
+  "id": "C-LS14-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Lastverteilung",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Të dyja arkat kanë të njëjtën peshë. Cila vendosje ndihmon që ngarkesa të shpërndahet njëtrajtshëm majtas dhe djathtas?",
+  "options": [
+   "B",
+   "C",
+   "A"
+  ],
+  "correct_index": 2,
+  "explanation": "Arkat janë vendosur simetrikisht ndaj boshtit gjatësor të mjetit.",
+  "option_explanations": [
+   "Të dyja arkat ndodhen në të njëjtën anë të mjetit.",
+   "Zhvendosja në gjatësi nuk e kompenson zhvendosjen anësore.",
+   "Arkat janë vendosur simetrikisht ndaj boshtit gjatësor të mjetit."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Lastverteilung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Arka e majtë në A shkarkohet. Çfarë kontrolloni tek arka e mbetur para se të vazhdoni udhëtimin?",
+  "options": [
+   "Vetëm shpërndarjen e ngarkesës.",
+   "Shpërndarjen dhe sigurimin e ngarkesës.",
+   "Vetëm sigurimin."
+  ],
+  "correct_index": 1,
+  "explanation": "Kur mbetet një arkë, ndryshon shpërndarja e ngarkesës dhe, sipas rastit, mbështetja nga ngarkesa ngjitur.",
+  "option_explanations": [
+   "Sigurimi duhet të jetë i efektshëm edhe kur mbetet vetëm një arkë.",
+   "Kur mbetet një arkë, ndryshon shpërndarja e ngarkesës dhe, sipas rastit, mbështetja nga ngarkesa ngjitur.",
+   "Edhe ngarkesa e siguruar mirë mund të jetë shpërndarë në mënyrë të pafavorshme."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Lastverteilung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Cila vijë shërben si pikë referimi për të dalluar zhvendosjen anësore të ngarkesës?",
+  "options": [
+   "Skaji i përparmë i platformës së ngarkesës.",
+   "Skaji i pasmë i platformës së ngarkesës.",
+   "Vija e ndërprerë në drejtimin e lëvizjes."
+  ],
+  "correct_index": 2,
+  "explanation": "Vija shënon boshtin gjatësor të mjetit. Zhvendosja anësore vlerësohet tërthorazi ndaj tij.",
+  "option_explanations": [
+   "Ana e përparme shërben si referencë për pozicionin gjatësor.",
+   "Largësia nga pjesa e pasme tregon pozicionin gjatësor.",
+   "Vija shënon boshtin gjatësor të mjetit. Zhvendosja anësore vlerësohet tërthorazi ndaj tij."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Lastverteilung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Në C duhet zvogëluar zhvendosja anësore. Cili ndryshim ruan pozicionin gjatësor?",
+  "options": [
+   "T’i vendosni arkat më pranë njëra-tjetrës, njëra pas tjetrës, në të njëjtën anë.",
+   "T’i zhvendosni arkat tërthorazi drejt qendrës së mjetit.",
+   "T’i zhvendosni arkat në drejtimin e lëvizjes."
+  ],
+  "correct_index": 1,
+  "explanation": "Kështu zvogëlohet largësia nga boshti gjatësor.",
+  "option_explanations": [
+   "Zvogëlimi i largësisë gjatësore nuk e afron ngarkesën anash drejt qendrës.",
+   "Kështu zvogëlohet largësia nga boshti gjatësor.",
+   "Kjo ndryshon vetëm pozicionin gjatësor të arkave."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Schwerpunkt und Kippstabilität",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Ngarkesat kanë të njëjtën masë dhe të njëjtën sipërfaqe mbështetjeje. Cila ka qendrën e gravitetit më të ulët?",
+  "options": [
+   "Ngarkesa B.",
+   "Ngarkesa A.",
+   "Të dyja e kanë në të njëjtën lartësi."
+  ],
+  "correct_index": 1,
+  "explanation": "Qendra e shënuar e gravitetit e A është më afër sipërfaqes mbështetëse.",
+  "option_explanations": [
+   "Qendra e gravitetit e B ndodhet më lart.",
+   "Qendra e shënuar e gravitetit e A është më afër sipërfaqes mbështetëse.",
+   "Masa dhe sipërfaqja e njëjtë e mbështetjes nuk përcaktojnë lartësinë e qendrës së gravitetit."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Schwerpunkt und Kippstabilität",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Të dyja ngarkesat janë të pasiguruara mbi të njëjtën sipërfaqe të sheshtë. Cila rrezikon më shumë të përmbyset me të njëjtin përshpejtim anësor?",
+  "options": [
+   "Ngarkesa B.",
+   "Të dyja njësoj.",
+   "Ngarkesa A."
+  ],
+  "correct_index": 0,
+  "explanation": "Me të njëjtën forcë anësore, qendra më e lartë e gravitetit rrit momentin e përmbysjes rreth skajit të bazës.",
+  "option_explanations": [
+   "Me të njëjtën forcë anësore, qendra më e lartë e gravitetit rrit momentin e përmbysjes rreth skajit të bazës.",
+   "Edhe pse masa është e njëjtë, krahët e levës së forcës anësore ndryshojnë.",
+   "Në këto kushte, qendra më e ulët e gravitetit e zvogëlon momentin e përmbysjes."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Schwerpunkt und Kippstabilität",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Mund t’i rivendosni pjesët brenda ngarkesës B. Cila renditje e ul qendrën e gravitetit pa ndryshuar gjeometrinë?",
+  "options": [
+   "Pjesët e rënda lart, të lehtat poshtë.",
+   "Pjesët e rënda në njërën anë, të lehtat përballë në të njëjtën lartësi.",
+   "Pjesët e rënda poshtë, të lehtat lart."
+  ],
+  "correct_index": 2,
+  "explanation": "Pjesët e rënda pranë bazës e ulin qendrën e gravitetit të gjithë ngarkesës.",
+  "option_explanations": [
+   "Kjo e zhvendos qendrën e gravitetit lart.",
+   "Një zhvendosje vetëm anash nuk e ul qendrën e gravitetit.",
+   "Pjesët e rënda pranë bazës e ulin qendrën e gravitetit të gjithë ngarkesës."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Schwerpunkt und Kippstabilität",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Ngarkesa B është bllokuar në mënyrë të efektshme kundër rrëshqitjes anësore. Çfarë lëvizjeje anësore duhet ende të kontrolloni?",
+  "options": [
+   "Përmbysjen rreth një skaji të bazës.",
+   "Përmbysjen vetëm pas rrëshqitjes anësore.",
+   "Vetëm rrëshqitjen anësore pa përmbysje."
+  ],
+  "correct_index": 0,
+  "explanation": "Edhe një ngarkesë e bllokuar mund të rrotullohet rreth skajit të bazës.",
+  "option_explanations": [
+   "Edhe një ngarkesë e bllokuar mund të rrotullohet rreth skajit të bazës.",
+   "Ngarkesa mund të përmbyset edhe pa rrëshqitur më parë.",
+   "Sipas skenarit, rrëshqitja anësore është bllokuar."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Fahrdynamik",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Kamioni frenon fort. Në cilin drejtim priret të rrëshqasë fillimisht arka e pasiguruar, në raport me platformën e ngarkesës?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "correct_index": 0,
+  "explanation": "Për shkak të inercisë, arka lëviz përpara në raport me mjetin.",
+  "option_explanations": [
+   "Për shkak të inercisë, arka lëviz përpara në raport me mjetin.",
+   "Lëvizja drejt pjesës së pasme pritet kur mjeti niset.",
+   "Ngarkesa ushtrohet anash, për shembull, në kthesa."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Fahrdynamik",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Mjeti përshpejton nga vendi pa ndryshuar drejtimin. Cila shigjetë tregon lëvizjen e mundshme të arkës mbi platformën e ngarkesës?",
+  "options": [
+   "C",
+   "A",
+   "B"
+  ],
+  "correct_index": 2,
+  "explanation": "Për shkak të inercisë, arka mbetet prapa në raport me mjetin që përshpejton.",
+  "option_explanations": [
+   "Nisja drejt nuk shkakton përshpejtim anësor.",
+   "Lëvizja drejt murit ballor është tipike gjatë frenimit të fortë.",
+   "Për shkak të inercisë, arka mbetet prapa në raport me mjetin që përshpejton."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Fahrdynamik",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Kamioni kalon një kthesë majtas me shpejtësi të pandryshuar. Nga cila anë mund të rrëshqasë arka në raport me mjetin?",
+  "options": [
+   "Majtas, nga brenda kthesës.",
+   "Djathtas, nga jashtë kthesës.",
+   "Prapa, në drejtim të kundërt me lëvizjen."
+  ],
+  "correct_index": 1,
+  "explanation": "Në një kthesë majtas, ana e jashtme është djathtas.",
+  "option_explanations": [
+   "Në raport me mjetin, veprimi anësor është nga jashtë kthesës.",
+   "Në një kthesë majtas, ana e jashtme është djathtas.",
+   "Me shpejtësi të pandryshuar, këtu vendimtar është veprimi anësor."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Fahrdynamik",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Ngarkesa është mbështetur në mënyrë të efektshme vetëm në drejtimin A. Pse kjo nuk mjafton për udhëtim?",
+  "options": [
+   "Nevojitet vetëm sigurim shtesë anash.",
+   "Nevojitet vetëm sigurim shtesë drejt pjesës së pasme.",
+   "Ngarkesa duhet siguruar edhe në drejtim tërthor dhe drejt pjesës së pasme."
+  ],
+  "correct_index": 2,
+  "explanation": "Kthesat dhe nisja veprojnë mbi ngarkesën ndryshe nga frenimi.",
+  "option_explanations": [
+   "Kështu nuk do të sigurohej drejt pjesës së pasme.",
+   "Kështu nuk do të sigurohej anash.",
+   "Kthesat dhe nisja veprojnë mbi ngarkesën ndryshe nga frenimi."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sicherungskräfte",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë force horizontale sigurimi duhet marrë përpara për ngarkesën A në një kamion mbi 3,5 t, pa llogaritur fërkimin?",
+  "options": [
+   "960 daN",
+   "600 daN",
+   "1200 daN"
+  ],
+  "correct_index": 0,
+  "explanation": "Në drejtimin përpara, këtu vlen 0,8 × 1200 daN = 960 daN.",
+  "option_explanations": [
+   "Në drejtimin përpara, këtu vlen 0,8 × 1200 daN = 960 daN.",
+   "Kjo vlerë del për drejtimin anësor ose prapa, me koeficientin 0,5.",
+   "Kjo është forca e peshës pa zbatuar koeficientin për drejtimin përpara."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sicherungskräfte",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "A dhe B formojnë një njësi në një kamion mbi 3,5 t. Çfarë force sigurimi duhet llogaritur drejt pjesës së pasme, para se të merret parasysh fërkimi?",
+  "options": [
+   "1440 daN",
+   "900 daN",
+   "600 daN"
+  ],
+  "correct_index": 1,
+  "explanation": "1200 + 600 = 1800 daN. Për drejtimin prapa llogaritet 50 për qind e kësaj force.",
+  "option_explanations": [
+   "Kjo vlerë del për njësinë duke zbatuar koeficientin 0,8 për drejtimin përpara.",
+   "1200 + 600 = 1800 daN. Për drejtimin prapa llogaritet 50 për qind e kësaj force.",
+   "Kjo përkon me 50 për qind të A-së vetëm."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sicherungskräfte",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "A shkarkohet nga kamioni mbi 3,5 t. Me sa ulet forca e kërkuar për sigurimin anësor kundër rrëshqitjes, para se të llogaritet fërkimi?",
+  "options": [
+   "300 daN",
+   "960 daN",
+   "600 daN"
+  ],
+  "correct_index": 2,
+  "explanation": "Për A-në nuk nevojitet më forca anësore prej 0,5 × 1200 daN = 600 daN.",
+  "option_explanations": [
+   "Kjo është kërkesa e sigurimit anësor për ngarkesën B që mbetet.",
+   "Kjo vlerë del për A-në në drejtimin përpara.",
+   "Për A-në nuk nevojitet më forca anësore prej 0,5 × 1200 daN = 600 daN."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sicherungskräfte",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "B tregon një forcë peshe prej 600 daN. Si krahasohet forca e peshës së A-së me atë të B-së?",
+  "options": [
+   "Është sa gjysma e saj.",
+   "Është e njëjtë.",
+   "Është dy herë më e madhe."
+  ],
+  "correct_index": 2,
+  "explanation": "1200 daN pjesëtuar me 600 daN japin 2.",
+  "option_explanations": [
+   "Gjysma përshkruan krahasimin e B-së me A-në.",
+   "Dy shigjetat tregojnë vlera të ndryshme.",
+   "1200 daN pjesëtuar me 600 daN japin 2."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Reibung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Për A-në, në modelin e thjeshtuar pa forcë shtrëngimi paraprak shtesë, forca e fërkimit = koeficienti i fërkimit × forca e peshës. Sa është forca e fërkimit që mund të merret në llogari?",
+  "options": [
+   "480 daN",
+   "240 daN",
+   "560 daN"
+  ],
+  "correct_index": 1,
+  "explanation": "0,30 × 800 daN = 240 daN.",
+  "option_explanations": [
+   "480 daN dalin po të përdoret koeficienti i fërkimit i B-së.",
+   "0,30 × 800 daN = 240 daN.",
+   "560 daN janë diferenca midis forcës së peshës dhe forcës së fërkimit."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Reibung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Për B-në duhet llogaritur në drejtimin përpara 0,8 × forca e peshës. Në drejtim të kundërt, fërkimi vepron me 0,60 × forcën e peshës. Çfarë force mbetet për t’u siguruar shtesë në këtë model të thjeshtuar?",
+  "options": [
+   "640 daN",
+   "480 daN",
+   "160 daN"
+  ],
+  "correct_index": 2,
+  "explanation": "Diferenca është (0,80 − 0,60) × 800 daN = 160 daN.",
+  "option_explanations": [
+   "Kjo është kërkesa para se të zbritet kontributi i fërkimit.",
+   "Ky është kontributi i fërkimit, jo forca që mbetet.",
+   "Diferenca është (0,80 − 0,60) × 800 daN = 160 daN."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Reibung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Një pjesë e arkës B mbështetet drejtpërdrejt mbi dysheme, jashtë tapetit kundër rrëshqitjes. A mund të zbatohet koeficienti 0,60 për të gjithë arkën pa dallim?",
+  "options": [
+   "Jo, duhen marrë parasysh sipërfaqet efektive të mbështetjes.",
+   "Po, nëse të paktën një cep i arkës qëndron mbi tapet.",
+   "Po, nëse forca e peshës së arkës vazhdon të jetë 800 daN."
+  ],
+  "correct_index": 0,
+  "explanation": "Vlera më e lartë vlen vetëm për sipërfaqet e përshtatshme të kontaktit që mbajnë realisht ngarkesën.",
+  "option_explanations": [
+   "Vlera më e lartë vlen vetëm për sipërfaqet e përshtatshme të kontaktit që mbajnë realisht ngarkesën.",
+   "Një cep i vetëm nuk provon se i njëjti efekt vlen për të gjithë sipërfaqen mbështetëse.",
+   "Forca e njëjtë e peshës nuk zëvendëson kontrollin e sipërfaqeve të kontaktit."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Reibung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Në përdorimin e ardhshëm, dyshemeja nën A është e vajosur. Çfarë bëni para sigurimit?",
+  "options": [
+   "Pastroni sipërfaqet e kontaktit dhe kontrolloni koeficientin e fërkimit që mund të përdoret.",
+   "Mos e ndryshoni sigurimin nëse arka ka të njëjtën peshë.",
+   "Përdorni vlerën e deritanishme dhe thani vetëm arkën."
+  ],
+  "correct_index": 0,
+  "explanation": "Vaji ndryshon kushtet e fërkimit. Vlera në figurë vlen për sipërfaqe të pastra dhe të thata.",
+  "option_explanations": [
+   "Vaji ndryshon kushtet e fërkimit. Vlera në figurë vlen për sipërfaqe të pastra dhe të thata.",
+   "Forca e njëjtë e peshës nuk rikthen forcën fillestare të fërkimit.",
+   "Edhe gjendja e platformës së ngarkesës përcakton koeficientin e fërkimit."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Formschluss",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Muri ballor është projektuar për forcat që ushtrohen mbi të. Në cilën skicë arka mbështetet tashmë te muri ballor?",
+  "options": [
+   "B",
+   "A",
+   "C"
+  ],
+  "correct_index": 1,
+  "explanation": "Arka është vendosur përpara, në kontakt të drejtpërdrejtë me murin ballor.",
+  "option_explanations": [
+   "Hapësira lejon lëvizjen përpara.",
+   "Arka është vendosur përpara, në kontakt të drejtpërdrejtë me murin ballor.",
+   "Kontakti anësor nuk e zëvendëson mbështetjen përpara."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Formschluss",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Në B, për shkak të shpërndarjes së ngarkesës, arka nuk mund të zhvendoset përpara. Cila zgjidhje e mbush boshllëkun duke penguar lëvizjen me kontakt mekanik?",
+  "options": [
+   "Vendosni një tra të lirë tërthorazi para arkës.",
+   "Vendosni një tapet kundër rrëshqitjes në hapësirën e lirë para arkës.",
+   "Vendosni ndërmjet arkës dhe murit ballor një element mbushës të projektuar dhe të siguruar për këtë qëllim."
+  ],
+  "correct_index": 2,
+  "explanation": "Elementi i përshtatshëm i përcjell forcat te muri ballor mbajtës pa lënë hapësirë për lëvizje.",
+  "option_explanations": [
+   "Një tra i lirë pa mbështetjen e duhur mund të zhvendoset së bashku me ngarkesën.",
+   "Tapeti vepron në sipërfaqen mbështetëse dhe, në boshllëk, nuk shërben si mbështetje që i reziston shtypjes.",
+   "Elementi i përshtatshëm i përcjell forcat te muri ballor mbajtës pa lënë hapësirë për lëvizje."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Formschluss",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Në C, muri anësor duhet të shërbejë si mbështetje. Çfarë kushti duhet të plotësojë karroceria?",
+  "options": [
+   "Muri anësor duhet t’u rezistojë forcave në atë drejtim.",
+   "Mjafton që muri anësor të ngrihet mbi mesin e arkës.",
+   "Mjafton që muri anësor të jetë i mbyllur mirë."
+  ],
+  "correct_index": 0,
+  "explanation": "Muri duhet të mund t’i përballojë forcat që do të ushtrohen mbi të.",
+  "option_explanations": [
+   "Muri duhet të mund t’i përballojë forcat që do të ushtrohen mbi të.",
+   "Lartësia nuk provon vetvetiu qëndrueshmërinë e murit.",
+   "Një mur i mbyllur nuk është automatikisht i përshtatshëm për të mbështetur ngarkesën."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Formschluss",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Në A, arka mbështetet pa boshllëk te muri ballor. Fërkimi nuk mjafton për ta mbajtur kundër lëvizjes prapa. Cili pohim është i saktë?",
+  "options": [
+   "Mbajtja prapa sigurohet nga qëndrueshmëria e të njëjtit mur ballor.",
+   "Mbështetja në murin ballor e mban arkën edhe kur ajo zhvendoset prapa gjatë nisjes.",
+   "Për këtë duhet një sigurim tjetër i efektshëm."
+  ],
+  "correct_index": 2,
+  "explanation": "Muri ballor kufizon lëvizjen përpara.",
+  "option_explanations": [
+   "Qëndrueshmëria e murit nuk e ndryshon drejtimin në të cilin vepron mbështetja.",
+   "Arka mund të largohet nga muri ballor.",
+   "Muri ballor kufizon lëvizjen përpara."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrverfahren",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Cila skicë tregon sigurimin me rrip që e shtyp ngarkesën poshtë?",
+  "options": [
+   "B",
+   "Të dyja.",
+   "A"
+  ],
+  "correct_index": 2,
+  "explanation": "Rripi kalon mbi ngarkesë dhe e shtyp atë mbi platformë.",
+  "option_explanations": [
+   "Lidhja nga pika kapëse e ngarkesës deri te mjeti është një segment i lidhjes së drejtpërdrejtë.",
+   "Metodat e paraqitura veprojnë në mënyra të ndryshme.",
+   "Rripi kalon mbi ngarkesë dhe e shtyp atë mbi platformë."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrverfahren",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Si e rrit rripi në A rezistencën ndaj rrëshqitjes horizontale?",
+  "options": [
+   "Zëvendëson mbajtjen me fërkim me një pengesë të ngurtë.",
+   "Rrit forcën e shtypjes mbi platformë dhe, me të, forcën e fërkimit.",
+   "Rrit koeficientin e fërkimit të dyshemesë."
+  ],
+  "correct_index": 1,
+  "explanation": "Te sigurimi me shtypje poshtë, forca shtesë e fërkimit kundërshton rrëshqitjen.",
+  "option_explanations": [
+   "Rripi mbi ngarkesë nuk krijon mbështetje të ngurtë.",
+   "Te sigurimi me shtypje poshtë, forca shtesë e fërkimit kundërshton rrëshqitjen.",
+   "Koeficienti i fërkimit midis dy sipërfaqeve të kontaktit nuk ndryshon."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrverfahren",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Segmenti i lidhjes së drejtpërdrejtë në B është i tendosur. Cila lëvizje anësore e ngarkesës e tendos atë më shumë?",
+  "options": [
+   "Lëvizja majtas.",
+   "Të dyja njësoj.",
+   "Lëvizja djathtas."
+  ],
+  "correct_index": 2,
+  "explanation": "Ngarkesa largohet nga pika e majtë e ankorimit në mjet. Segmenti e kundërshton këtë lëvizje.",
+  "option_explanations": [
+   "Ngarkesa afrohet te pika e ankorimit majtas. Segmenti nuk tendoset më fort.",
+   "Një segment i vetëm mund të veprojë vetëm në drejtimin e tërheqjes së tij.",
+   "Ngarkesa largohet nga pika e majtë e ankorimit në mjet. Segmenti e kundërshton këtë lëvizje."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrverfahren",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Cilat dy pika lidhjeje duhet të jenë të përshtatshme për forcën tërheqëse në B?",
+  "options": [
+   "Pika kapëse në ngarkesë dhe bordi anësor.",
+   "Pika e ankorimit në mjet dhe sipërfaqja ku mbështetet arka.",
+   "Pika kapëse në ngarkesë dhe pika e ankorimit në mjet."
+  ],
+  "correct_index": 2,
+  "explanation": "Të dyja pikat përballojnë forcën e segmentit të lidhjes.",
+  "option_explanations": [
+   "Një bord anësor pa miratim për këtë përdorim nuk zëvendëson pikën e ankorimit në mjet.",
+   "Sipërfaqja mbështetëse nuk e zëvendëson pikën kapëse në ngarkesë, e cila duhet ta përballojë forcën.",
+   "Të dyja pikat përballojnë forcën e segmentit të lidhjes."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrgurt und Anschlagmittel",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Doni të ngrini një arkë nga toka mbi platformë duke përdorur rripin e paraqitur. Çfarë pajisjeje zgjidhni?",
+  "options": [
+   "Rripin e sigurimit, nëse arka peshon më pak se numri i treguar, i lexuar në kg.",
+   "Një pajisje ngritëse kapëse të miratuar për ngritjen e kësaj ngarkese.",
+   "Rripin e sigurimit, nëse e vendosni dyfish rreth arkës."
+  ],
+  "correct_index": 1,
+  "explanation": "Rripi është për sigurimin e ngarkesës. Për ngritje duhet një pajisje kapëse e përshtatshme.",
+  "option_explanations": [
+   "Forca e lidhjes nuk tregon kapacitetin mbajtës për ngritje.",
+   "Rripi është për sigurimin e ngarkesës. Për ngritje duhet një pajisje kapëse e përshtatshme.",
+   "Edhe nëse përdoret dyfish, rripi i sigurimit nuk miratohet për ngritje."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kantenschutz",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Rripi i paraqitur do të sigurojë një arkë me skaj metalik të mprehtë. Ku e kaloni rripin e tendosur?",
+  "options": [
+   "Drejtpërdrejt mbi skaj, nëse etiketa lexohet mirë.",
+   "Mbi një mbrojtëse skaji të përshtatshme për rripin dhe skajin metalik.",
+   "Drejtpërdrejt mbi skaj, nëse mekanizmi i tendosjes është në anën tjetër."
+  ],
+  "correct_index": 1,
+  "explanation": "Mbrojtësja e përshtatshme pengon kontaktin e drejtpërdrejtë të rripit të tendosur me skajin e mprehtë.",
+  "option_explanations": [
+   "Etiketa nuk e mbron rripin prej prerjes.",
+   "Mbrojtësja e përshtatshme pengon kontaktin e drejtpërdrejtë të rripit të tendosur me skajin e mprehtë.",
+   "Pozicioni i mekanizmit të tendosjes nuk e ndryshon ngarkesën mbi rrip te skaji."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-031",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Freies Gurtende",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Rripi i paraqitur është më i gjatë se ç’duhet. Ngarkesa është siguruar siç duhet. Çfarë bëni me fundin e lirë të rripit para nisjes?",
+  "options": [
+   "E mbështillni dhe e fiksoni që të mos lirohet gjatë udhëtimit.",
+   "E lini të varet lirshëm mbi skajin anësor të platformës.",
+   "E kaloni fundin e lirë poshtë pranë rrotës së pasme."
+  ],
+  "correct_index": 0,
+  "explanation": "Fundi i fiksuar nuk mund të përplaset lirisht ose të futet te pjesët lëvizëse.",
+  "option_explanations": [
+   "Fundi i fiksuar nuk mund të përplaset lirisht ose të futet te pjesët lëvizëse.",
+   "Era gjatë lëvizjes mund ta përplasë fundin e lirë ndaj përdoruesve të tjerë të rrugës.",
+   "Pranë rrotës, rripi mund të kapet dhe të tërhiqet brenda."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-032",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kennwerte der Zurrmittel",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Rripi duhet të tërheqë drejt. Pika e ankorimit në mjet është miratuar deri në 1500 daN në këtë drejtim. Cili është kufiri i sipërm për një segment të vetëm kur pjesët e tjera lejojnë të paktën 2500 daN?",
+  "options": [
+   "1000 daN",
+   "1500 daN",
+   "2500 daN"
+  ],
+  "correct_index": 1,
+  "explanation": "Pika më e dobët e ankorimit e kufizon segmentin në 1500 daN.",
+  "option_explanations": [
+   "Diferenca midis dy kufijve nuk tregon kapacitetin mbajtës.",
+   "Pika më e dobët e ankorimit e kufizon segmentin në 1500 daN.",
+   "LC-ja e rripit nuk lejon të tejkalohet kufiri i pikës së ankorimit."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-ETIKETT",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-033",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrwinkel und Vorspannung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Midis cilave vija matet këndi i paraqitur te sigurimi me shtypje poshtë?",
+  "options": [
+   "Midis segmentit të rripit dhe platformës së ngarkesës.",
+   "Midis segmentit të rripit dhe murit vertikal të arkës.",
+   "Midis dy segmenteve anësore të rripit."
+  ],
+  "correct_index": 0,
+  "explanation": "Platforma horizontale e ngarkesës është sipërfaqja e referencës.",
+  "option_explanations": [
+   "Platforma horizontale e ngarkesës është sipërfaqja e referencës.",
+   "Ky do të ishte këndi që plotëson këndin e matur ndaj vertikales.",
+   "Krahasimi i dy segmenteve jep një kënd tjetër."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-034",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrwinkel und Vorspannung",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Forca tërheqëse në secilin segment të rripit është e njëjtë. Cili kënd jep përbërësin më të madh të forcës drejt poshtë?",
+  "options": [
+   "75°",
+   "Të dy njësoj.",
+   "30°"
+  ],
+  "correct_index": 0,
+  "explanation": "Për të njëjtën forcë tërheqëse, segmenti më i pjerrët jep një përbërës vertikal më të madh.",
+  "option_explanations": [
+   "Për të njëjtën forcë tërheqëse, segmenti më i pjerrët jep një përbërës vertikal më të madh.",
+   "Forca tërheqëse e njëjtë jep përbërës vertikalë të ndryshëm kur këndet ndryshojnë.",
+   "Te segmenti më pak i pjerrët, një pjesë më e madhe e forcës vepron paralelisht me platformën."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-035",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Wahl eines geeigneten Zurrpunkts",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Për kalimin e paraqitur të rripit, do t’ju duhej ta varnit grepin te një këndore llamarine pa shenjë. Nuk dihet nëse ajo është e përshtatshme. Si veproni?",
+  "options": [
+   "Përdorni këndoren nëse rripi është pak i pjerrët.",
+   "Zgjidhni një pikë të përshtatshme ankorimi dhe vlerësoni përsëri kalimin e rripit.",
+   "Përdorni këndoren nëse rripi është shumë i pjerrët."
+  ],
+  "correct_index": 1,
+  "explanation": "Për sigurimin nevojitet një pikë lidhjeje që i përballon forcat. Pasi të zhvendosni grepin, kontrolloni drejtimin e ri të tërheqjes.",
+  "option_explanations": [
+   "Një rrip pak i pjerrët nuk provon kapacitetin mbajtës të fiksimit.",
+   "Për sigurimin nevojitet një pikë lidhjeje që i përballon forcat. Pasi të zhvendosni grepin, kontrolloni drejtimin e ri të tërheqjes.",
+   "Edhe kur rripi është shumë i pjerrët, pika e lidhjes duhet t’i përballojë forcat."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-036",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Zurrwinkel und Vorspannung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Pa ndryshuar gjeometrinë e lidhjes, duhet një forcë më e madhe shtrëngimi paraprak. Cila masë është teknikisht e përshtatshme?",
+  "options": [
+   "Zgjidhni një pajisje sigurimi të përshtatshme me STF më të lartë të shënuar.",
+   "Zgjidhni një rrip vetëm ngaqë ka LC më të lartë.",
+   "Zgjatni levën ekzistuese të mekanizmit të tendosjes me një tub."
+  ],
+  "correct_index": 0,
+  "explanation": "Pajisja e përshtatshme jep forcën standarde më të lartë të shtrëngimit paraprak kur përdoret siç është parashikuar.",
+  "option_explanations": [
+   "Pajisja e përshtatshme jep forcën standarde më të lartë të shtrëngimit paraprak kur përdoret siç është parashikuar.",
+   "LC më e lartë nuk garanton STF më të lartë.",
+   "Zgjatja e improvizuar mund ta ngarkojë tej kufirit të lejuar mekanizmin e tendosjes."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-037",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrolle der Zurrmittel",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Në A, rripi që mban ngarkesën ka një prerje të dukshme. Çfarë bëni?",
+  "options": [
+   "Hiqeni nga përdorimi dhe zëvendësojeni me një rrip të përshtatshëm e të padëmtuar.",
+   "Mbulojeni prerjen me një mbrojtëse skaji dhe vazhdoni ta përdorni rripin.",
+   "Vendoseni prerjen larg skajit të mprehtë dhe vazhdoni ta përdorni rripin."
+  ],
+  "correct_index": 0,
+  "explanation": "Një prerje e dukshme ul kapacitetin mbajtës të rripit.",
+  "option_explanations": [
+   "Një prerje e dukshme ul kapacitetin mbajtës të rripit.",
+   "Mbrojtësja e skajit nuk e rikthen kapacitetin mbajtës.",
+   "Vendi i dëmtuar mbetet nën forcën tërheqëse."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-038",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrolle der Zurrmittel",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Në B, kapaciteti i lejuar mbajtës nuk mund të përcaktohet me siguri. Si veproni?",
+  "options": [
+   "Merrni vlerën e një rripi me të njëjtën ngjyrë.",
+   "Përdorni një rrip me shënim të lexueshëm.",
+   "Merrni vlerën e një rripi me të njëjtën gjerësi."
+  ],
+  "correct_index": 1,
+  "explanation": "Përdorimi i lejuar duhet të mund të përcaktohet nga shënimi.",
+  "option_explanations": [
+   "Ngjyra e rripit nuk e zëvendëson shënimin.",
+   "Përdorimi i lejuar duhet të mund të përcaktohet nga shënimi.",
+   "Gjerësia e njëjtë nuk provon kapacitet të njëjtë mbajtës."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-039",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrolle der Zurrmittel",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Në C, rripi është i përdredhur para se të tendoset. Si e vendosni?",
+  "options": [
+   "Zhvendoseni përdredhjen deri te skaji.",
+   "Hiqeni përdredhjen dhe vendoseni rripin të sheshtë.",
+   "Tendoseni më fort përdredhjen te mekanizmi i tendosjes."
+  ],
+  "correct_index": 1,
+  "explanation": "Rripi i shtrirë rrafsh mbështetet njëtrajtshëm dhe mund të tendoset siç është parashikuar.",
+  "option_explanations": [
+   "Vendi i përdredhur mund të ngarkohet edhe më shumë te skaji.",
+   "Rripi i shtrirë rrafsh mbështetet njëtrajtshëm dhe mund të tendoset siç është parashikuar.",
+   "Rritja e forcës së shtrëngimit paraprak nuk e korrigjon përdredhjen."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-040",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrolle der Zurrmittel",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Po zëvendësoni rripin e prerë. Përveç brezit, cilat pjesë kontrolloni te pajisja e re e sigurimit?",
+  "options": [
+   "Mekanizmin e tendosjes dhe elementet lidhëse fundore.",
+   "Vetëm fundet e rripit, pa mekanizmin e tendosjes.",
+   "Vetëm etiketën e rripit."
+  ],
+  "correct_index": 0,
+  "explanation": "Edhe pjesët e tendosjes dhe të lidhjes duhet të jenë të padëmtuara dhe funksionale.",
+  "option_explanations": [
+   "Edhe pjesët e tendosjes dhe të lidhjes duhet të jenë të padëmtuara dhe funksionale.",
+   "Edhe mekanizmi i tendosjes duhet të funksionojë.",
+   "Etiketa nuk provon që elementet metalike funksionojnë."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-041",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sichern unterschiedlicher Lastformen",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Cilindri A e ka boshtin tërthor ndaj drejtimit të lëvizjes. Ku duhen vendosur pykat e përshtatshme e të fiksuara për të penguar rrotullimin në drejtim gjatësor?",
+  "options": [
+   "Para dhe pas cilindrit.",
+   "Majtas dhe djathtas te faqet fundore të cilindrit.",
+   "Vetëm para cilindrit."
+  ],
+  "correct_index": 0,
+  "explanation": "Cilindri mund të rrotullohet përpara ose prapa rreth boshtit tërthor. Këtu duhet bllokuar rruga e rrotullimit.",
+  "option_explanations": [
+   "Cilindri mund të rrotullohet përpara ose prapa rreth boshtit tërthor. Këtu duhet bllokuar rruga e rrotullimit.",
+   "Kjo mund ta kufizojë zhvendosjen përgjatë boshtit të cilindrit, por nuk e pengon rrotullimin.",
+   "Kështu rruga e rrotullimit prapa mbetet e lirë."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-042",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sichern unterschiedlicher Lastformen",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "A është bllokuar kundër rrotullimit. Çfarë efekti tjetër të sigurimit duhet të kontrolloni?",
+  "options": [
+   "Vetëm qëndrueshmërinë e sipërfaqes së cilindrit.",
+   "Sigurimin kundër zhvendosjes anësore dhe lëvizjeve të tjera.",
+   "Vetëm sigurimin kundër rrotullimit përpara."
+  ],
+  "correct_index": 1,
+  "explanation": "Vetëm pykat që veprojnë në drejtim gjatësor nuk mbulojnë drejtimet e tjera të lëvizjes.",
+  "option_explanations": [
+   "Një sipërfaqe e padëmtuar nuk e pengon zhvendosjen anësore.",
+   "Vetëm pykat që veprojnë në drejtim gjatësor nuk mbulojnë drejtimet e tjera të lëvizjes.",
+   "Sipas skenarit, ky drejtim i lëvizjes është tashmë i bllokuar."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-043",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sichern unterschiedlicher Lastformen",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "B ka një skaj të sipërm të mprehtë. Sipas metodës së parashikuar të sigurimit me shtypje poshtë, rripi kalon mbi atë skaj. Çfarë e mbron rripin te skaji?",
+  "options": [
+   "Vetëm një tapet kundër rrëshqitjes nën arkë.",
+   "Rrip me LC më të lartë, pa mbrojtëse skaji.",
+   "Mbrojtëse skaji e përshtatshme në vendin e kontaktit."
+  ],
+  "correct_index": 2,
+  "explanation": "Mbrojtësja ndan rripin e ngarkuar nga skaji i mprehtë.",
+  "option_explanations": [
+   "Tapeti shton fërkimin me dyshemenë, por nuk mbron rripin te skaji i sipërm.",
+   "Edhe një rrip më i fortë mund të dëmtohet nga një skaj i mprehtë.",
+   "Mbrojtësja ndan rripin e ngarkuar nga skaji i mprehtë."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-044",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sichern unterschiedlicher Lastformen",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Ambalazhi i B-së është i ndjeshëm ndaj shtypjes. Si duhet planifikuar sigurimi?",
+  "options": [
+   "Zgjidhni një metodë të efektshme që respekton kufirin e lejuar të ngarkesës mbi ambalazh.",
+   "Përdorni një mbulesë të lirshme dhe llogariteni si sigurimin e vetëm.",
+   "Rritni forcën e shtrëngimit paraprak derisa ambalazhi të ulet dukshëm."
+  ],
+  "correct_index": 0,
+  "explanation": "Mbingarkimi i ambalazhit mund të cenojë si qëndrueshmërinë, ashtu edhe efektin e sigurimit.",
+  "option_explanations": [
+   "Mbingarkimi i ambalazhit mund të cenojë si qëndrueshmërinë, ashtu edhe efektin e sigurimit.",
+   "Një mbulesë e lirshme nuk e mban arkën në vend në mënyrë të efektshme.",
+   "Deformimi i ambalazhit mund të bëjë që forca e shtrëngimit paraprak të humbasë."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-045",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrollen bei Teilentladung",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Paletat 1 dhe 2 ishin vendosur pa boshllëqe midis dy barrierave tërthore që përballojnë forcat. Keni shkarkuar paletën 2. Çfarë ndryshon për paletën 1?",
+  "options": [
+   "Humb mbështetja pa boshllëk në drejtimin përpara.",
+   "Mbështetja pa boshllëk mbetet, sepse të dyja barrierat janë ende në mjet.",
+   "Boshllëku ndërpret mbështetjen drejt pjesës së pasme."
+  ],
+  "correct_index": 2,
+  "explanation": "Barriera e pasme nuk prek më drejtpërdrejt paletën e mbetur.",
+  "option_explanations": [
+   "Në skicë, kontakti i përparmë mbetet.",
+   "Pa kontakt prapa, paleta 1 mund të zhvendoset në boshllëk.",
+   "Barriera e pasme nuk prek më drejtpërdrejt paletën e mbetur."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-046",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrollen bei Teilentladung",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Shpërndarja e ngarkesës pas shkarkimit të pjesshëm është e lejueshme. Si e rivendosni mbështetjen pa boshllëk nga pas?",
+  "options": [
+   "Fiksoni në mënyrë të efektshme një barrierë tërthore të projektuar për këtë qëllim menjëherë pas paletës 1.",
+   "Fiksoni një barrierë tërthore të projektuar për këtë qëllim menjëherë para paletës 1.",
+   "Lëreni barrierën e pasme në vendin fillestar dhe vetëm kyçeni."
+  ],
+  "correct_index": 0,
+  "explanation": "Barriera mbyll boshllëkun dhe mund të përballojë forcën e ngarkesës prapa.",
+  "option_explanations": [
+   "Barriera mbyll boshllëkun dhe mund të përballojë forcën e ngarkesës prapa.",
+   "Kjo nuk ndryshon hapësirën e lirë prapa.",
+   "Kyçja e barrierës nuk e mbyll boshllëkun deri te paleta."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-047",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrollen bei Teilentladung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Pas shkarkimit të pjesshëm përdorni sigurim me rripa, të dimensionuar nga e para. Çfarë duhet kontrolluar para nisjes?",
+  "options": [
+   "Që të përdoren po ato pika ankorimi si më parë.",
+   "Që të merret parasysh vetëm forca më e madhe e parashikuar në drejtimin përpara.",
+   "Që ngarkesa e mbetur të sigurohet mjaftueshëm në të gjitha drejtimet përkatëse."
+  ],
+  "correct_index": 2,
+  "explanation": "Sigurimi duhet t’i përshtatet ngarkesës së mbetur dhe pozicionit të saj të vërtetë.",
+  "option_explanations": [
+   "Rëndësi kanë përshtatshmëria dhe vendosja e pikave, edhe nëse përdoren pika të tjera.",
+   "Edhe drejtimet e tjera duhen vlerësuar për ngarkesën e mbetur.",
+   "Sigurimi duhet t’i përshtatet ngarkesës së mbetur dhe pozicionit të saj të vërtetë."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-048",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Kontrollen bei Teilentladung",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Pas shkarkimit të pjesshëm, e zhvendosni paletën 1 anash nga qendra dhe e siguroni përsëri. Çfarë kontrolli shtesë duhet bërë?",
+  "options": [
+   "Kontrolloni shpërndarjen e ngarkesës në pozicionin e ri.",
+   "Kontrolloni vetëm nëse paleta qëndron drejt.",
+   "Lexoni përsëri vetëm peshën totale fillestare."
+  ],
+  "correct_index": 0,
+  "explanation": "Sigurimi i fortë dhe shpërndarja e ekuilibruar e ngarkesës në mjet duhen vlerësuar veçmas.",
+  "option_explanations": [
+   "Sigurimi i fortë dhe shpërndarja e ekuilibruar e ngarkesës në mjet duhen vlerësuar veçmas.",
+   "Fakti që paleta qëndron drejt nuk do të thotë se ngarkesa shpërndahet në mënyrë të favorshme.",
+   "Shpërndarja mund të ndryshojë edhe kur pesha totale nuk ndryshon."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-049",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Pflichten und Verkehrssicherheit",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Ekipi i magazinës e ka ngarkuar kamionin. Kush duhet të sigurohet para nisjes se ngarkesa i plotëson kërkesat?",
+  "options": [
+   "Vetëm ekipi përgjegjës i magazinës.",
+   "Personi që drejton kamionin.",
+   "Vetëm personi që ka planifikuar transportin."
+  ],
+  "correct_index": 1,
+  "explanation": "Kjo vlen edhe kur mjetin e kanë ngarkuar persona të tjerë.",
+  "option_explanations": [
+   "Ekipi i magazinës nuk e zëvendëson kontrollin e drejtuesit.",
+   "Kjo vlen edhe kur mjetin e kanë ngarkuar persona të tjerë.",
+   "Planifikimi nuk zëvendëson kontrollin e kërkuar me ligj para nisjes."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-050",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Pflichten und Verkehrssicherheit",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Një pjesë e siguruar mirë e ngarkesës mbulon një dritë të pasme. Çfarë vlen për nisjen?",
+  "options": [
+   "Nisja lejohet nëse drita tjetër e pasme është e dukshme.",
+   "Gjatë ditës mund të niseni me dritën e pasme të mbuluar.",
+   "Para nisjes, drita duhet të jetë përsëri e dukshme."
+  ],
+  "correct_index": 2,
+  "explanation": "Ngarkesa nuk duhet të mbulojë pajisjet e ndriçimit.",
+  "option_explanations": [
+   "Dukshmëria e njërës dritë nuk e heq kërkesën që edhe tjetra të jetë e dukshme.",
+   "Ndalimi vlen edhe gjatë ditës.",
+   "Ngarkesa nuk duhet të mbulojë pajisjet e ndriçimit."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-051",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Pflichten und Verkehrssicherheit",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Mbi ngarkesën bazë të lidhur fort ka pjesë të lehta e të lira që era mund t’i marrë gjatë lëvizjes. Çfarë kërkon sigurimi i ngarkesës?",
+  "options": [
+   "Siguroni vetëm pjesët e lehta mbi bordin anësor.",
+   "Vazhdoni të siguroni vetëm ngarkesën bazë kundër rrëshqitjes.",
+   "Siguroni edhe pjesët e lehta që të mos humbasin gjatë udhëtimit."
+  ],
+  "correct_index": 2,
+  "explanation": "Ngarkesa duhet vendosur në mënyrë që asnjë pjesë të mos bjerë.",
+  "option_explanations": [
+   "Era gjatë lëvizjes mund të marrë edhe pjesë që ndodhen më poshtë.",
+   "Sigurimi i ngarkesës bazë nuk pengon humbjen e pjesëve të lira.",
+   "Ngarkesa duhet vendosur në mënyrë që asnjë pjesë të mos bjerë."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-052",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Pflichten und Verkehrssicherheit",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Në një vend të sigurt për ndalim vëreni se një arkë ka rrëshqitur dhe nuk është më e siguruar mjaftueshëm. Çfarë bëni?",
+  "options": [
+   "Siguroni ngarkesën në mënyrë të efektshme para se të vazhdoni.",
+   "Njoftoni shërbimin e dispeçerisë dhe vazhdoni duke e mbajtur ngarkesën nën vëzhgim.",
+   "Udhëtoni me shpejtësi më të ulët deri në pikën tjetër të dorëzimit."
+  ],
+  "correct_index": 0,
+  "explanation": "Vazhdimi i udhëtimit kërkon sigurim të mjaftueshëm të ngarkesës.",
+  "option_explanations": [
+   "Vazhdimi i udhëtimit kërkon sigurim të mjaftueshëm të ngarkesës.",
+   "Njoftimi dhe vëzhgimi nuk e sigurojnë ngarkesën.",
+   "Shpejtësia më e ulët nuk e zëvendëson sigurimin që mungon."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-053",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Hilfsmittel und Aufbau",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Perdja anësore e zakonshme është e mbyllur, por nuk është e deklaruar si pajisje për sigurimin e ngarkesës. A mund t’i mbështesë anash arkat e rënda?",
+  "options": [
+   "Po, nëse të gjitha mbërthyeset e perdes janë të tendosura.",
+   "Jo, duhet sigurim i projektuar për këto forca.",
+   "Po, nëse arkat prekin perden."
+  ],
+  "correct_index": 1,
+  "explanation": "Aftësia mbajtëse duhet të provohet për karrocerinë dhe përdorimin në fjalë.",
+  "option_explanations": [
+   "Mbërthyeset e mbyllura nuk provojnë që karroceria është mjaftueshëm e fortë.",
+   "Aftësia mbajtëse duhet të provohet për karrocerinë dhe përdorimin në fjalë.",
+   "Vetëm kontakti nuk e bën perden një mbështetje që i përballon forcat."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-054",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Hilfsmittel und Aufbau",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Në një platformë të hapur, një rrjetë e përshtatshme mbulon pjesët e lehta. Nën të njëjtën rrjetë ndodhet një arkë e rëndë. Si e siguroni arkën?",
+  "options": [
+   "Vendoseni arkën pranë pjesëve të lira dhe tendosni vetëm rrjetën.",
+   "Sigurojeni arkën në mënyrë të efektshme, pavarësisht nga mbulesa.",
+   "Lëreni arkën nën rrjetën mbuluese nëse rrjeta është fiksuar anash."
+  ],
+  "correct_index": 1,
+  "explanation": "Rrjeta që pengon humbjen e pjesëve të lehta nuk zëvendëson sigurimin e projektuar për arkën.",
+  "option_explanations": [
+   "Pjesët e lira nuk krijojnë mbështetje që i përballon forcat e ngarkesës së rëndë.",
+   "Rrjeta që pengon humbjen e pjesëve të lehta nuk zëvendëson sigurimin e projektuar për arkën.",
+   "Fiksimi i rrjetës nuk provon se arka është siguruar mjaftueshëm."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-055",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Hilfsmittel und Aufbau",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Në një makinë, një unazë është shënuar vetëm për ngritje. Çfarë bëni para se ta përdorni për lidhje të drejtpërdrejtë?",
+  "options": [
+   "Merreni pa ndryshim kapacitetin ngritës si LC.",
+   "Përdoreni unazën nëse grepi futet pa hapësirë të lirë.",
+   "Verifikoni nëse unaza është e përshtatshme si pikë kapëse për drejtimin e parashikuar të tërheqjes."
+  ],
+  "correct_index": 2,
+  "explanation": "Miratimi për ngritje nuk provon automatikisht përshtatshmërinë për forcën e parashikuar të lidhjes.",
+  "option_explanations": [
+   "Vlerat u përkasin ngarkesave dhe përdorimeve të ndryshme.",
+   "Përshtatja fizike nuk provon se unaza përballon forcën në drejtimin e tërheqjes.",
+   "Miratimi për ngritje nuk provon automatikisht përshtatshmërinë për forcën e parashikuar të lidhjes."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-056",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Hilfsmittel und Aufbau",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Dy rripa të pavarur do të kapen në të njëjtën pikë ankorimi. Çfarë duhet kontrolluar?",
+  "options": [
+   "Nëse mënyra e lidhjes dhe ngarkesa e kombinuar mbi pikën e ankorimit janë të lejueshme.",
+   "Nëse të dy rripat kanë të njëjtën LC.",
+   "Nëse secili rrip veçmas mbetet nën kufirin e pikës së ankorimit."
+  ],
+  "correct_index": 0,
+  "explanation": "Të dy rripat mund ta ngarkojnë pikën e ankorimit njëkohësisht.",
+  "option_explanations": [
+   "Të dy rripat mund ta ngarkojnë pikën e ankorimit njëkohësisht.",
+   "Vlerat e njëjta të rripave nuk provojnë që pika e ankorimit është mjaftueshëm e fortë.",
+   "Vlerat individuale nuk mjaftojnë për të vlerësuar ngarkesën e kombinuar."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30",
+   "LS14-ASTAG-ETIKETT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-057",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Abfahrts- und Nachkontrollen",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Pse mund të nevojitet një rikontroll pas kilometrave të parë të udhëtimit?",
+  "options": [
+   "LC-ja e rripit ulet automatikisht pas pak kilometrash.",
+   "Koeficienti i fërkimit në përgjithësi rritet pas pak kilometrash.",
+   "Ngarkesa mund të ulet dhe forca e shtrëngimit paraprak të dobësohet."
+  ],
+  "correct_index": 2,
+  "explanation": "Ulja ose ngjeshja e ngarkesës mund të reduktojë tendosjen e rripit.",
+  "option_explanations": [
+   "LC-ja e shënuar nuk ndryshon pas pak kilometrash përdorimi sipas udhëzimeve.",
+   "Largësia e përshkuar nuk e rrit vetvetiu fërkimin në mënyrë të besueshme.",
+   "Ulja ose ngjeshja e ngarkesës mund të reduktojë tendosjen e rripit."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-058",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Abfahrts- und Nachkontrollen",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Gjatë një rikontrolli vëreni se grepi i lidhjes mbështetet vetëm në majë, jo në fundin e kthesës së grepit, siç është parashikuar. Çfarë bëni?",
+  "options": [
+   "Çlironi tendosjen e rripit dhe vendoseni grepin siç është parashikuar.",
+   "Mos e ndryshoni vendosjen nëse mekanizmi i tendosjes është kyçur.",
+   "Fiksojeni grepin në atë pozicion duke e tendosur rripin më fort."
+  ],
+  "correct_index": 0,
+  "explanation": "Forca mbi majën e grepit nuk ushtrohet aty ku është parashikuar të merret.",
+  "option_explanations": [
+   "Forca mbi majën e grepit nuk ushtrohet aty ku është parashikuar të merret.",
+   "Kyçja nuk e korrigjon vendosjen e gabuar të grepit.",
+   "Forca më e madhe e tendosjes nuk e korrigjon ngarkimin e gabuar të grepit."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-059",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Abfahrts- und Nachkontrollen",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Keni frenuar fort gjatë udhëtimit. Çfarë kontrolloni në rastin tjetër të sigurt para se të vazhdoni?",
+  "options": [
+   "Vetëm pozicionin e dukshëm të ngarkesës.",
+   "Pozicionin e ngarkesës dhe gjendjen e sigurimit të saj.",
+   "Vetëm vendosjen e barrierës së pasme tërthore."
+  ],
+  "correct_index": 1,
+  "explanation": "Frenimi i fortë mund ta zhvendosë ngarkesën dhe të ushtrojë forcë mbi elementet e sigurimit.",
+  "option_explanations": [
+   "Edhe nëse pozicioni i ngarkesës duket i pandryshuar, elementet e sigurimit mund të jenë ngarkuar ose liruar.",
+   "Frenimi i fortë mund ta zhvendosë ngarkesën dhe të ushtrojë forcë mbi elementet e sigurimit.",
+   "Gjatë frenimit të fortë ushtrohet forcë edhe mbi pjesë të tjera të sigurimit."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-060",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Abfahrts- und Nachkontrollen",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Ambalazhi i lidhur me rripa është shtypur. Forca e shtrëngimit paraprak të rripit po ulet përsëri. Cila është masa e duhur?",
+  "options": [
+   "Lironi rripin përkatës dhe lërini të tjerët të pandryshuar.",
+   "Ndaloni në vend të sigurt dhe rregulloni ose planifikoni nga e para ambalazhimin dhe sigurimin.",
+   "Tendoseni përsëri rripin dhe vazhdoni me të njëjtën vendosje."
+  ],
+  "correct_index": 1,
+  "explanation": "Humbja e përsëritur e tendosjes tregon se vendosja e deritanishme nuk e ruan në mënyrë të besueshme efektin e saj.",
+  "option_explanations": [
+   "Pa një vlerësim të ri nuk është provuar se pajisjet e mbetura sigurojnë ngarkesën.",
+   "Humbja e përsëritur e tendosjes tregon se vendosja e deritanishme nuk e ruan në mënyrë të besueshme efektin e saj.",
+   "Për sa kohë ambalazhi vazhdon të shtypet, forca e shtrëngimit paraprak mund të humbasë përsëri."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-LS14-061",
+  "category": "C",
+  "category_code": "2.14",
+  "category_path": "questions/C/ladungssicherung",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Schwerpunkt am Zentralachsanhänger",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Kryqet tregojnë qendrën e përbashkët të gravitetit të rimorkios dhe ngarkesës në tri mënyra ngarkimi. Cili pozicion plotëson kërkesën për rimorkion me aks qendror? Të gjithë kufijtë e tjerë të ngarkesës kontrollohen veçmas.",
+  "options": [
+   "II.",
+   "I.",
+   "III."
+  ],
+  "correct_index": 1,
+  "explanation": "I ndodhet para aksit, nga ana e shufrës tërheqëse.",
+  "option_explanations": [
+   "II ndodhet pikërisht mbi aks. Kërkohet një pozicion para aksit.",
+   "I ndodhet para aksit, nga ana e shufrës tërheqëse.",
+   "III ndodhet pas aksit dhe mund ta ulë ngarkesën mbi shufrën tërheqëse."
+  ],
+  "image_id": "c-res-achse",
+  "source_refs": [
+   "LS14-VZV",
+   "TRV-ASA-15",
+   "LS14-ASA-ABGRENZUNG",
+   "RES-V73"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Schwerpunkt am Zentralachsanhänger"
+  ]
+ }
+]

@@ -1,0 +1,23 @@
+{
+ "c-rf-mass": "Shënimi në faqen anësore të gomës: 315/70 R 22.5.",
+ "c-rf-date": "Shënimet e prodhimit: goma A 4824, goma B 0225.",
+ "c-rf-load": "Shënimi i ngarkesës dhe shpejtësisë: 154/150 L. Indeksi / kapaciteti nominal për gomë: 150 / 3350 kg; 154 / 3750 kg.",
+ "c-rf-speed": "Shënimi i ngarkesës dhe shpejtësisë: 154/150 L. Simboli / kategoria e shpejtësisë: K / 110 km/h; L / 120 km/h; M / 130 km/h.",
+ "c-rf-labels": "Pjesë nga faqet anësore të gomave. Pozicioni / shënimi: I / TUBELESS; II / REGROOVABLE; III / RADIAL.",
+ "c-rf-layers": "Prerje tërthore e pjesës së sipërme të gomës: shiriti i shkeljes (1), tri shtresa brezi (2), shtresa e karkasës (3).",
+ "c-rf-depth": "Thellësia e profilit në gjerësinë e gomës: brenda 1,4 mm, në mes 3,8 mm, jashtë 3,6 mm.",
+ "c-rf-policy": "Kontrolli i përdorimit të gomës verore. Tipari / vlera: thellësia më e vogël e profilit 2,3 mm; minimumi në ndërmarrje 3,0 mm.",
+ "c-rf-steg": "Prerje gjatësore e kanalit të profilit. P në fund të kanalit, Q mbi kreshtën e ngritur.",
+ "c-rf-wear": "Thellësia e profilit në aksin e përparmë. Brendësia / mesi / jashtësia: majtas 6,0 mm / 6,1 mm / 6,0 mm; djathtas 2,2 mm / 4,8 mm / 6,0 mm.",
+ "c-rf-cold": "Seri matjesh në të njëjtën gomë. Ora / gjendja / presioni: 06:00 / e parkuar gjatë natës / 7,5 bar; 08:00 / pas 120 km udhëtim / 8,2 bar.",
+ "c-rf-plan": "Kartë kontrolli për ngarkesën e sotme. Pozicioni i rrotës / presioni i përcaktuar për gomën e ftohtë¹: aksi drejtues 8,0 bar; aksi lëvizës 7,5 bar.",
+ "c-rf-delta": "Aksi i përparmë para nisjes. Vlera e përcaktuar¹ / matja majtas / matja djathtas: 8,0 bar / 7,8 bar / 7,4 bar.",
+ "c-rf-trend": "Tre kontrolle në të njëjtën gomë. Dita / matja në të ftohtë / pas korrigjimit: e hënë 7,1 bar / 7,5 bar; e martë 7,1 bar / 7,5 bar; e mërkurë 7,0 bar / –.",
+ "c-rf-twin": "Ana e djathtë e aksit të pasmë. Goma / matja në të ftohtë: e jashtmja 7,2 bar; e brendshmja –.",
+ "c-rf-cut": "Kontroll pamor i faqes anësore të gomës. Tipari / konstatimi: thellësia minimale e profilit 6,0 mm; te prerja anësore duken fijet e pëlhurës përforcuese.",
+ "c-rf-puncture": "Kontrolli i sipërfaqes së shkeljes para nisjes. Koka e një vide brenda një blloku të profilit; thellësia e vrimës nuk duket nga jashtë.",
+ "c-rf-fit": "Goma e miratuar: 315/70 R 22.5. Vendi në magazinë / përmasa: A / 315/80 R 22.5; B / 315/70 R 22.5; C / 295/70 R 22.5.",
+ "c-rf-axle": "Peshorja e ngarkesës për rrotë, montim me goma teke. Majtas / djathtas / gjithsej: 3450 kg / 3850 kg / 7300 kg.",
+ "c-rf-schedule": "Matje në një kanal të profilit. Kilometrazhi / thellësia e profilit: 162 000 km / 6,4 mm; 182 000 km / 4,8 mm.",
+ "c-rf-units": "Kontrolli i presionit. Presioni i përcaktuar për gomën e ftohtë¹ / njësia në pajisje: 7,5 bar / kPa."
+}

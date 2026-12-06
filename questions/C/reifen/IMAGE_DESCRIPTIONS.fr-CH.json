@@ -1,0 +1,23 @@
+{
+ "c-rf-mass": "Flanc du pneu ; inscription : 315/70 R 22.5.",
+ "c-rf-date": "Marquage de fabrication. Pneu A / pneu B : 4824 / 0225.",
+ "c-rf-load": "Description de service : 154/150 L. Indice / capacité de charge nominale par pneu : 150 / 3350 kg ; 154 / 3750 kg.",
+ "c-rf-speed": "Description de service : 154/150 L. Symbole / catégorie de vitesse : K / 110 km/h ; L / 120 km/h ; M / 130 km/h.",
+ "c-rf-labels": "Extraits de flancs de pneus. Position / inscription : I / TUBELESS ; II / REGROOVABLE ; III / RADIAL.",
+ "c-rf-layers": "Sommet du pneu en coupe : bande de roulement (1), trois nappes de ceinture (2), nappe de carcasse (3).",
+ "c-rf-depth": "Profondeur des sculptures sur la largeur du pneu. Intérieur / milieu / extérieur : 1,4 mm / 3,8 mm / 3,6 mm.",
+ "c-rf-policy": "Contrôle en service, pneus d’été. Critère / valeur : profondeur minimale mesurée des sculptures / 2,3 mm ; minimum de l’entreprise / 3,0 mm.",
+ "c-rf-steg": "Rainure de la bande de roulement en coupe longitudinale. P au fond de la rainure, Q sur le relief.",
+ "c-rf-wear": "Essieu avant, profondeur des sculptures. Pneu / intérieur / milieu / extérieur : gauche / 6,0 mm / 6,1 mm / 6,0 mm ; droit / 2,2 mm / 4,8 mm / 6,0 mm.",
+ "c-rf-cold": "Série de mesures sur le même pneu. Heure / conditions / pression : 06.00 / stationné toute la nuit / 7,5 bar ; 08.00 / après 120 km de trajet / 8,2 bar.",
+ "c-rf-plan": "Fiche de contrôle pour le chargement du jour. Position / pression prescrite à froid¹ : essieu directeur / 8,0 bar ; essieu moteur / 7,5 bar.",
+ "c-rf-delta": "Essieu avant, avant le départ. Valeur prescrite¹ / mesure à gauche / mesure à droite : 8,0 bar / 7,8 bar / 7,4 bar.",
+ "c-rf-trend": "Trois contrôles du même pneu. Jour / mesure à froid / après correction : lundi / 7,1 bar / 7,5 bar ; mardi / 7,1 bar / 7,5 bar ; mercredi / 7,0 bar / –.",
+ "c-rf-twin": "Essieu arrière, côté droit. Pneu / pression mesurée à froid : extérieur / 7,2 bar ; intérieur / –.",
+ "c-rf-cut": "Contrôle visuel du flanc. Critère / constat : profondeur minimale des sculptures / 6,0 mm ; coupure du flanc / fils de la toile visibles.",
+ "c-rf-puncture": "Contrôle de la bande de roulement avant le départ. Tête de vis dans un pavé de sculpture ; profondeur de pénétration non visible de l’extérieur.",
+ "c-rf-fit": "Dimension approuvée : 315/70 R 22.5. Emplacement / dimension du pneu : A / 315/80 R 22.5 ; B / 315/70 R 22.5 ; C / 295/70 R 22.5.",
+ "c-rf-axle": "Balance par roue, montage simple. Gauche / droite / somme : 3450 kg / 3850 kg / 7300 kg.",
+ "c-rf-schedule": "Série de mesures dans une même rainure. Kilométrage / profondeur des sculptures : 162 000 km / 6,4 mm ; 182 000 km / 4,8 mm.",
+ "c-rf-units": "Contrôle de pression, appareil de mesure. Pression prescrite à froid¹ / unité de l’appareil : 7,5 bar / kPa."
+}

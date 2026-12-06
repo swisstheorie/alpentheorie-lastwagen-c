@@ -1,0 +1,1057 @@
+[
+ {
+  "id": "C-RF-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Nennbreite",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Porositni një gomë me përmasat e treguara në figurë. Çfarë vlere jepni si gjerësi nominale?",
+  "options": [
+   "70 mm",
+   "315 mm",
+   "225 mm"
+  ],
+  "correct_index": 1,
+  "explanation": "Numri i parë tregon gjerësinë nominale të prerjes tërthore të gomës në milimetra.",
+  "option_explanations": [
+   "Numri i dytë tregon raportin e lartësisë me gjerësinë, në përqindje.",
+   "Numri i parë tregon gjerësinë nominale të prerjes tërthore të gomës në milimetra.",
+   "22.5 tregon diametrin e felgës në inç."
+  ],
+  "image_id": "c-rf-mass",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Querschnittshöhe",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Cila është lartësia nominale e prerjes tërthore sipas shënimit të përmasave në faqen anësore të gomës?",
+  "options": [
+   "220,5 mm",
+   "157,5 mm",
+   "450 mm"
+  ],
+  "correct_index": 0,
+  "explanation": "70 % e 315 mm japin 0,70 × 315 mm = 220,5 mm.",
+  "option_explanations": [
+   "70 % e 315 mm japin 0,70 × 315 mm = 220,5 mm.",
+   "Kjo do të ishte gjysma e gjerësisë nominale dhe do t’i përgjigjej një raporti prej 50 %.",
+   "315 mm pjesëtuar me 0,70 japin 450 mm. Por kërkohet një pjesë e gjerësisë."
+  ],
+  "image_id": "c-rf-mass",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Felgensitzdurchmesser",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Krahasoni shënimin në gomë me fletën teknike të felgës. Cila vlerë duhet të përputhet për diametrin e folesë ku ulet goma?",
+  "options": [
+   "22,5 inç",
+   "22,5 cm",
+   "31,5 cm"
+  ],
+  "correct_index": 0,
+  "explanation": "Numri pas simbolit të konstruksionit tregon diametrin nominal të folesë ku ulet goma në felgë.",
+  "option_explanations": [
+   "Numri pas simbolit të konstruksionit tregon diametrin nominal të folesë ku ulet goma në felgë.",
+   "Vlera numerike është e saktë, por njësia është inçi.",
+   "Kjo është gjerësia nominale e prerjes tërthore të gomës, e shprehur në centimetra."
+  ],
+  "image_id": "c-rf-mass",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Herstellungszeitpunkt",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Për dokumentimin e gomave duhet të përcaktoni kohën e prodhimit të secilës. Cila është prodhuar më vonë?",
+  "options": [
+   "Goma A, në javën e 48-të të vitit 2024.",
+   "Goma B, në javën e dytë të vitit 2025.",
+   "Goma B, në shkurt 2025."
+  ],
+  "correct_index": 1,
+  "explanation": "0225 tregon javën 02 të vitit 2025. Ajo vjen pas javës 48 të vitit 2024.",
+  "option_explanations": [
+   "Këtu numri më i madh i javës i përket vitit më të hershëm.",
+   "0225 tregon javën 02 të vitit 2025. Ajo vjen pas javës 48 të vitit 2024.",
+   "Dy shifrat e para tregojnë javën kalendarike."
+  ],
+  "image_id": "c-rf-date",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Tragkraft bei Zwillingsbereifung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Goma e paraqitur është njëra nga dy gomat dyshe në të njëjtën anë të aksit. Sipas tabelës, cili është kapaciteti nominal mbajtës i kësaj gome?",
+  "options": [
+   "3350 kg",
+   "3750 kg",
+   "6700 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "Për montim dysh zbatohet indeksi i dytë. Indeksi 150 përkon me 3350 kg për gomë.",
+  "option_explanations": [
+   "Për montim dysh zbatohet indeksi i dytë. Indeksi 150 përkon me 3350 kg për gomë.",
+   "Indeksi i parë, 154, vlen këtu për montim tek.",
+   "Ky është totali për dy goma të ngarkuara njësoj, me nga 3350 kg secila."
+  ],
+  "image_id": "c-rf-load",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK",
+   "RF27-LI"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Tragfähigkeit einer Einzelbereifung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Një aks me goma teke mban 7200 kg, të shpërndara njësoj në të dyja anët. Presioni dhe shpejtësia u përgjigjen kushteve nominale. Sa rezervë mbajtëse mbetet për secilën gomë sipas figurës?",
+  "options": [
+   "300 kg",
+   "Asnjë; ngarkesa në rrotë e tejkalon kapacitetin mbajtës me 250 kg.",
+   "150 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "7200 kg ÷ 2 = 3600 kg për gomë. Për indeksin 154 të montimit tek, rezerva është 3750 − 3600 = 150 kg.",
+  "option_explanations": [
+   "Kjo është rezerva e përbashkët e dy gomave në aks.",
+   "Në këtë llogaritje është përdorur kapaciteti për goma dyshe.",
+   "7200 kg ÷ 2 = 3600 kg për gomë. Për indeksin 154 të montimit tek, rezerva është 3750 − 3600 = 150 kg."
+  ],
+  "image_id": "c-rf-load",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK",
+   "RF27-LI"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Geschwindigkeitssymbol",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë tregon simboli i shpejtësisë në shënimin e paraqitur, ku jepet së bashku me indeksin e ngarkesës?",
+  "options": [
+   "Me këto goma, kamioni lejohet të ecë në autostradë me 120 km/h.",
+   "Numri 150 jep një shpejtësi kufi teknike prej 150 km/h.",
+   "Goma i përket kategorisë së shpejtësisë deri në 120 km/h në kushtet përkatëse të përdorimit."
+  ],
+  "correct_index": 2,
+  "explanation": "L tregon kategorinë teknike të shpejtësisë 120 km/h.",
+  "option_explanations": [
+   "Shënimi nuk përcakton shpejtësinë e lejuar të qarkullimit në rrugë.",
+   "150 është një indeks ngarkese.",
+   "L tregon kategorinë teknike të shpejtësisë 120 km/h."
+  ],
+  "image_id": "c-rf-speed",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-R54"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Nachschneidbarkeit",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Punishtja po kontrollon se cilën gomë ka shënuar prodhuesi si të përshtatshme për rithellimin e kanaleve. Cili mbishkrim e tregon këtë?",
+  "options": [
+   "Mbishkrimi I",
+   "Mbishkrimi II",
+   "Mbishkrimi III"
+  ],
+  "correct_index": 1,
+  "explanation": "REGROOVABLE tregon se goma është projektuar për rithellimin e kanaleve. Duhet të kontrollohen gjithashtu gjendja e gomës dhe udhëzimet e prodhuesit.",
+  "option_explanations": [
+   "TUBELESS tregon një gomë pa dhomë ajri të veçantë.",
+   "REGROOVABLE tregon se goma është projektuar për rithellimin e kanaleve. Duhet të kontrollohen gjithashtu gjendja e gomës dhe udhëzimet e prodhuesit.",
+   "RADIAL tregon llojin e konstruksionit të karkasës."
+  ],
+  "image_id": "c-rf-labels",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-GROOVE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Gürtelpaket",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Prerja tregon konstruksionin nën sipërfaqen e shkeljes së një gome radiale. Cila zonë e stabilizon sipërfaqen e shkeljes si brez çeliku me disa shtresa?",
+  "options": [
+   "Zona 2",
+   "Zona 1",
+   "Zona 3"
+  ],
+  "correct_index": 0,
+  "explanation": "Shtresat e brezit ndodhen menjëherë nën brezin e shkeljes.",
+  "option_explanations": [
+   "Shtresat e brezit ndodhen menjëherë nën brezin e shkeljes.",
+   "Ky është brezi i shkeljes prej gome me profil.",
+   "Këtu paraqitet shtresa e karkasës që ndodhet më thellë."
+  ],
+  "image_id": "c-rf-layers",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PART"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Verschleiss an der Innenseite",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Procesverbali tregon matje në kanalet e profilit në tri pika të së njëjtës sipërfaqe shkeljeje. Si e vlerësoni gomën para nisjes?",
+  "options": [
+   "Matja në pikën e mesit mjafton për të lejuar përdorimin e gomës.",
+   "Mesatarja e tri vlerave të matura mjafton për të lejuar përdorimin e gomës.",
+   "Matja në pikën nga ana e brendshme është nën thellësinë minimale ligjore."
+  ],
+  "correct_index": 2,
+  "explanation": "1,4 mm janë më pak se 1,6 mm. Rregulli vlen në të gjithë sipërfaqen e shkeljes.",
+  "option_explanations": [
+   "Një matje e mjaftueshme në mes nuk e kompenson vlerën nën kufi në anën e brendshme.",
+   "Vendimtare është që të respektohet minimumi në të gjithë sipërfaqen e shkeljes.",
+   "1,4 mm janë më pak se 1,6 mm. Rregulli vlen në të gjithë sipërfaqen e shkeljes."
+  ],
+  "image_id": "c-rf-depth",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Gesetz und Betriebsgrenze",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Jepen matja më e vogël e një gome vere të padëmtuar dhe kufiri i brendshëm i ndërmarrjes për përdorim. Cili vlerësim është i saktë vetëm për thellësinë e profilit?",
+  "options": [
+   "Thellësia është 0,7 mm nën minimumin ligjor.",
+   "Respektohen të dyja vlerat minimale.",
+   "Minimumi ligjor respektohet, por nuk arrihet kufiri i përdorimit i ndërmarrjes."
+  ],
+  "correct_index": 2,
+  "explanation": "2,3 mm janë mbi 1,6 mm, por nën minimumin prej 3,0 mm të vendosur nga ndërmarrja.",
+  "option_explanations": [
+   "3,0 mm është minimumi i vendosur nga vetë ndërmarrja.",
+   "Për përdorim sipas rregullores së ndërmarrjes mungojnë 3,0 − 2,3 = 0,7 mm.",
+   "2,3 mm janë mbi 1,6 mm, por nën minimumin prej 3,0 mm të vendosur nga ndërmarrja."
+  ],
+  "image_id": "c-rf-policy",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Messpunkt in der Profilrille",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Sonda e matësit të thellësisë së profilit duhet të arrijë në fundin e kanalit të pastruar. Në cilën pikë matni në prerjen gjatësore të paraqitur?",
+  "options": [
+   "Në pikën Q.",
+   "Në pikën P.",
+   "Në lartësinë e skajit të sipërm të bllokut të profilit."
+  ],
+  "correct_index": 1,
+  "explanation": "Në P, sonda prek fundin e kanalit pranë treguesit të konsumimit.",
+  "option_explanations": [
+   "Këtu sonda do të mbështetej mbi treguesin e ngritur të konsumimit.",
+   "Në P, sonda prek fundin e kanalit pranë treguesit të konsumimit.",
+   "Kjo lartësi është rrafshi i referimit për bazën e aparatit, jo pika ku duhet të arrijë sonda."
+  ],
+  "image_id": "c-rf-steg",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Einseitiger Abrieb",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Kur ishin të reja, të dyja gomat e përparme kishin profil të njëtrajtshëm. Tani konsumimi i paraqitur shihet vetëm në të djathtën. Presionet në të ftohtë janë të sakta. Cili kontroll është më i arsyeshëm?",
+  "options": [
+   "Për shkak të konsumimit, të rritet fillimisht presioni i përcaktuar për të dyja gomat e përparme.",
+   "Të krahasohen datat e prodhimit dhe të merret goma më e vjetër si shkak.",
+   "Të kontrollohet gjeometria e aksit."
+  ],
+  "correct_index": 2,
+  "explanation": "Konsumimi i dukshëm nga njëra anë mund të lidhet me pozicionin e rrotave. Vetëm figura nuk e provon shkakun.",
+  "option_explanations": [
+   "Presionet e matura përputhen tashmë me vlerat e përcaktuara.",
+   "Data e prodhimit nuk e shpjegon konsumimin vetëm nga njëra anë.",
+   "Konsumimi i dukshëm nga njëra anë mund të lidhet me pozicionin e rrotave. Vetëm figura nuk e provon shkakun."
+  ],
+  "image_id": "c-rf-wear",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-WEAR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Zeitpunkt der Druckmessung",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Cili presion i regjistruar mund të krahasohet drejtpërdrejt me presionin e përcaktuar për gomën e ftohtë?",
+  "options": [
+   "Vlera e matur në orën 06:00.",
+   "Vlera e matur në orën 08:00.",
+   "Mesatarja e të dyja matjeve."
+  ],
+  "correct_index": 0,
+  "explanation": "Pas qëndrimit gjatë natës dhe para nisjes, goma është e ftohtë.",
+  "option_explanations": [
+   "Pas qëndrimit gjatë natës dhe para nisjes, goma është e ftohtë.",
+   "Pas udhëtimit në autostradë, goma është ngrohur.",
+   "Mesatarja bashkon dy gjendje të ndryshme pune."
+  ],
+  "image_id": "c-rf-cold",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Achsspezifischer Sollwert",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Fleta e kontrollit në figurë jep presionet e përcaktuara për goma të ftohta me ngarkesën e sotme. Cilën vlerë përdorni për aksin lëvizës?",
+  "options": [
+   "8,0 bar",
+   "7,75 bar",
+   "7,5 bar"
+  ],
+  "correct_index": 2,
+  "explanation": "Rreshti i aksit lëvizës përcakton 7,5 bar për këtë konfigurim.",
+  "option_explanations": [
+   "Kjo vlerë i përket këtu aksit drejtues.",
+   "Mesatarja e të dy akseve nuk e zëvendëson asnjërën nga vlerat e përcaktuara.",
+   "Rreshti i aksit lëvizës përcakton 7,5 bar për këtë konfigurim."
+  ],
+  "image_id": "c-rf-plan",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Druckabweichung berechnen",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Krahasoni presionin e gomave të përparme të ftohta me vlerën e përcaktuar. Sa më i ulët është presioni i gomës së përparme djathtas?",
+  "options": [
+   "0,4 bar",
+   "0,6 bar",
+   "0,2 bar"
+  ],
+  "correct_index": 1,
+  "explanation": "8,0 − 7,4 = 0,6 bar.",
+  "option_explanations": [
+   "Ky është ndryshimi mes matjeve majtas dhe djathtas.",
+   "8,0 − 7,4 = 0,6 bar.",
+   "Ky është ndryshimi mes matjes te goma e majtë dhe vlerës së përcaktuar."
+  ],
+  "image_id": "c-rf-delta",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Wiederkehrender Druckverlust",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Temperatura, ngarkesa dhe matësi mbeten të njëjtë. Çfarë duhet bërë sipas matjeve të përsëritura në të njëjtën gomë?",
+  "options": [
+   "Presioni i përcaktuar për këtë gomë të ulet në nivelin e matjes së fundit.",
+   "Para përdorimit të radhës, një specialist të hetojë humbjen e përsëritur të presionit.",
+   "Vlerat të konsiderohen pasojë normale e ngrohjes gjatë udhëtimit."
+  ],
+  "correct_index": 1,
+  "explanation": "Pas çdo rregullimi, presioni në të ftohtë bie sërish. Duhet të gjendet shkaku.",
+  "option_explanations": [
+   "Një matje e ulët e përsëritur nuk përligj caktimin e një vlere të re.",
+   "Pas çdo rregullimi, presioni në të ftohtë bie sërish. Duhet të gjendet shkaku.",
+   "Të gjitha matjet u bënë para nisjes, me gomën të ftohtë."
+  ],
+  "image_id": "c-rf-trend",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS",
+   "RF27-REPAIR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Kontrolle des inneren Zwillingsreifens",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Fleta e kontrollit i përket njërës anë të aksit të pasmë me goma dyshe. Cila matje mungon për të vlerësuar atë anë të aksit?",
+  "options": [
+   "Presioni te goma e brendshme.",
+   "Presioni te goma e jashtme pas udhëtimit.",
+   "Një matje e dytë te e njëjta valvulë e gomës së jashtme."
+  ],
+  "correct_index": 0,
+  "explanation": "Të dyja gomat kanë dhoma të veçanta ajri. Matja e gomës së jashtme nuk jep informacion të sigurt për gomën e brendshme.",
+  "option_explanations": [
+   "Të dyja gomat kanë dhoma të veçanta ajri. Matja e gomës së jashtme nuk jep informacion të sigurt për gomën e brendshme.",
+   "Matja e gomës së jashtme në të ngrohtë nuk e plotëson matjen që mungon në gomën e brendshme të ftohtë.",
+   "Kështu do të kontrollohej përsëri e njëjta dhomë ajri."
+  ],
+  "image_id": "c-rf-twin",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Freiliegendes Gewebe",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Konstatimi në fletën e kontrollit i përket një gome me thellësi të mjaftueshme profili. Cili vendim është i drejtë?",
+  "options": [
+   "Të mos përdoret kamioni me këtë gomë.",
+   "Goma të përdoret vetëm për udhëtime pa ngarkesë.",
+   "Të lejohet përdorimi deri në kontrollin e ardhshëm të presionit."
+  ],
+  "correct_index": 0,
+  "explanation": "Pëlhura e ekspozuar e karkasës nuk lejohet edhe kur thellësia e profilit është e mjaftueshme.",
+  "option_explanations": [
+   "Pëlhura e ekspozuar e karkasës nuk lejohet edhe kur thellësia e profilit është e mjaftueshme.",
+   "Rregulli për pëlhurën e ekspozuar vlen edhe gjatë udhëtimit pa ngarkesë.",
+   "Presioni i qëndrueshëm nuk e mënjanon dëmtimin e dukshëm strukturor."
+  ],
+  "image_id": "c-rf-cut",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Durchstich beurteilen",
+  "type": "Bildinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Gjatë kontrollit para nisjes zbuloni vidën e paraqitur. Presioni përputhet ende me vlerën e përcaktuar. Çfarë mund të konstatoni me siguri në vend?",
+  "options": [
+   "Presioni nuk mjafton për të lejuar përdorimin. Goma duhet të vlerësohet nga një specialist.",
+   "Meqë presioni është i saktë, shpimi arrin vetëm deri në profil.",
+   "Pozicioni në profil provon se mjafton riparimi nga jashtë."
+  ],
+  "correct_index": 0,
+  "explanation": "Një trup i huaj mund ta mbyllë përkohësisht vrimën. Shkalla e dëmtimit nuk mund të përcaktohet me siguri nga jashtë.",
+  "option_explanations": [
+   "Një trup i huaj mund ta mbyllë përkohësisht vrimën. Shkalla e dëmtimit nuk mund të përcaktohet me siguri nga jashtë.",
+   "Një matje e çastit e presionit nuk tregon thellësinë e shpimit.",
+   "Punishtja e specializuar vendos pas kontrollit nëse goma mund të riparohet."
+  ],
+  "image_id": "c-rf-puncture",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-REPAIR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Freigegebene Dimension",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Dokumentet e automjetit përcaktojnë vetëm përmasën në krye të tabelës për këtë aks. Cila gomë në magazinë përputhet në të tria vlerat e përmasës?",
+  "options": [
+   "Goma A",
+   "Goma B",
+   "Goma C"
+  ],
+  "correct_index": 1,
+  "explanation": "Gjerësia, raporti i prerjes tërthore dhe diametri i felgës përputhen me vlerat e përcaktuara.",
+  "option_explanations": [
+   "Raporti i prerjes tërthore te A është i ndryshëm.",
+   "Gjerësia, raporti i prerjes tërthore dhe diametri i felgës përputhen me vlerat e përcaktuara.",
+   "Gjerësia nominale te C është e ndryshme."
+  ],
+  "image_id": "c-rf-fit",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Ungleiche Radlast",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Në kushtet e përdorimit, kapaciteti mbajtës i secilës prej dy gomave teke është 3750 kg. Çfarë tregon peshimi i bërë veçmas për secilën anë?",
+  "options": [
+   "Të dyja gomat janë brenda kapacitetit mbajtës, sepse totali i aksit nuk e kalon kufirin.",
+   "Goma e majtë është e mbingarkuar me 100 kg.",
+   "Goma e djathtë është e mbingarkuar me 100 kg."
+  ],
+  "correct_index": 2,
+  "explanation": "3850 − 3750 = 100 kg. Çdo gomë duhet të jetë në gjendje të mbajë ngarkesën e rrotës së vet.",
+  "option_explanations": [
+   "Totali i kapaciteteve mbajtëse fsheh mbingarkesën në anën e djathtë.",
+   "Në anën e majtë ngarkesa është 3450 kg, pra 300 kg nën kufi.",
+   "3850 − 3750 = 100 kg. Çdo gomë duhet të jetë në gjendje të mbajë ngarkesën e rrotës së vet."
+  ],
+  "image_id": "c-rf-axle",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-LI",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Verschleissrate im Kontrollintervall",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Punishtja po krahason dy matje në të njëjtin kanal të profilit. Sa është zvogëluar mesatarisht thellësia e profilit për çdo 10 000 km në këtë interval?",
+  "options": [
+   "0,8 mm",
+   "1,6 mm",
+   "2,4 mm"
+  ],
+  "correct_index": 0,
+  "explanation": "Në 20 000 km thellësia u zvogëlua me 6,4 − 4,8 = 1,6 mm. Për 10 000 km, zvogëlimi mesatar është 0,8 mm.",
+  "option_explanations": [
+   "Në 20 000 km thellësia u zvogëlua me 6,4 − 4,8 = 1,6 mm. Për 10 000 km, zvogëlimi mesatar është 0,8 mm.",
+   "Ky është zvogëlimi gjatë gjithë distancës prej 20 000 km.",
+   "Gjysma e thellësisë aktuale të profilit nuk tregon shkallën e konsumimit gjatë intervalit."
+  ],
+  "image_id": "c-rf-schedule",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Druckanzeige in anderer Einheit",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Matësi është vendosur në kPa. Cila vlerë i përgjigjet presionit të përcaktuar në fletën e kontrollit për gomën e ftohtë?",
+  "options": [
+   "75 kPa",
+   "750 kPa",
+   "7500 kPa"
+  ],
+  "correct_index": 1,
+  "explanation": "1 bar është i barabartë me 100 kPa. 7,5 × 100 = 750 kPa.",
+  "option_explanations": [
+   "Kjo vlerë i përgjigjet 0,75 bar.",
+   "1 bar është i barabartë me 100 kPa. 7,5 × 100 = 750 kPa.",
+   "Kjo vlerë i përgjigjet 75 bar."
+  ],
+  "image_id": "c-rf-units",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Schlauchlose Bauweise",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Cila pjesë siguron hermeticitetin në brendësi të një gome kamioni pa dhomë ajri të veçantë?",
+  "options": [
+   "Paketa e brezave të çelikut.",
+   "Blloqet e profilit.",
+   "Shtresa e brendshme e papërshkueshme nga ajri."
+  ],
+  "correct_index": 2,
+  "explanation": "Ajo kufizon humbjen e ajrit përmes trupit të gomës.",
+  "option_explanations": [
+   "Brezi stabilizon zonën nën sipërfaqen e shkeljes.",
+   "Ato krijojnë kontaktin me sipërfaqen ku qarkullojnë mjetet.",
+   "Ajo kufizon humbjen e ajrit përmes trupit të gomës."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK",
+   "RF27-PART"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Radiale Karkasse",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Si ndryshon orientimi i fijeve mbajtëse të karkasës së një gome radiale nga ai i një gome diagonale?",
+  "options": [
+   "Te goma radiale, fijet shtrihen përreth gomës, paralelisht me drejtimin e rrotullimit.",
+   "Te goma radiale, fijet shtrihen nga njëri talon te tjetri, pothuajse tërthorazi me drejtimin e rrotullimit.",
+   "Te goma radiale, fijet kryqëzohen në disa shtresa të pjerrëta të karkasës."
+  ],
+  "correct_index": 1,
+  "explanation": "Orientimi radial i referohet karkasës.",
+  "option_explanations": [
+   "Kjo nuk përshkruan një shtresë radiale të karkasës që shtrihet nga njëri talon te tjetri.",
+   "Orientimi radial i referohet karkasës.",
+   "Shtresat e pjerrëta e të kryqëzuara të karkasës karakterizojnë konstruksionin diagonal."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PART"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Wärmeentwicklung bei Unterdruck",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Një kamion i ngarkuar lëviz për një kohë të gjatë me presion shumë të ulët të gomave. Pse mund të dëmtohet goma edhe nga brenda?",
+  "options": [
+   "Me çdo rrotullim, faqet anësore deformohen më shumë dhe nxehen.",
+   "Me presion më të ulët, karkasa bëhet më e ngurtë dhe pothuajse nuk deformohet.",
+   "Ulja e presionit e ul temperaturën e gomës dhe e bën brezin të brishtë."
+  ],
+  "correct_index": 0,
+  "explanation": "Deformimi i shtuar e ngarkon nga ana termike strukturën e gomës.",
+  "option_explanations": [
+   "Deformimi i shtuar e ngarkon nga ana termike strukturën e gomës.",
+   "Me të njëjtën ngarkesë, presioni i ulët sjell deformim më të madh.",
+   "Presioni i ulët mund ta rrisë temperaturën e punës për shkak të deformimit të përsëritur."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Warmer Reifen über Kalt-Sollwert",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Presioni në të ftohtë ishte i saktë para nisjes. Pas një udhëtimi të gjatë në autostradë, presioni në të dyja gomat e të njëjtit aks është rritur njësoj. Nuk ka shenja defekti. Si veproni me vlerën më të lartë?",
+  "options": [
+   "Ua ul menjëherë presionin të dyja gomave të ngrohta në vlerën e përcaktuar për goma të ftohta.",
+   "Vlerën e matur në të ngrohtë e përdor në të ardhmen si vlerë të përcaktuar në të ftohtë.",
+   "I lë gomat të ftohen dhe e krahasoj presionin në të ftohtë me vlerën e përcaktuar."
+  ],
+  "correct_index": 2,
+  "explanation": "Ngrohja e shpjegon rritjen e presionit. Për krahasim vlen gjendja e ftohtë.",
+  "option_explanations": [
+   "Pas ftohjes, presioni do të ishte tepër i ulët.",
+   "Matja në të ngrohtë nuk e ndryshon vlerën e përcaktuar për goma të ftohta.",
+   "Ngrohja e shpjegon rritjen e presionit. Për krahasim vlen gjendja e ftohtë."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Einsatz nach Druckverlust",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Një gomë është përdorur për një kohë të gjatë me presion shumë të ulët. Pas fryrjes, ajo e mban presionin. Çfarë është vendimtare para se të përdoret përsëri?",
+  "options": [
+   "Një matje e dytë e presionit menjëherë pas fryrjes.",
+   "Një kontroll nga specialisti për dëmtime të brendshme të shkaktuara nga përdorimi.",
+   "Një kanal profili me thellësi të mjaftueshme në shpatullën e gomës."
+  ],
+  "correct_index": 1,
+  "explanation": "Deformimi i tepërt mund të lërë dëmtime të padukshme që nuk ndreqen me fryrje.",
+  "option_explanations": [
+   "Matja konfirmon në rastin më të mirë vetëm presionin e çastit, jo që struktura është e padëmtuar.",
+   "Deformimi i tepërt mund të lërë dëmtime të padukshme që nuk ndreqen me fryrje.",
+   "Thellësia e profilit në atë pikë nuk tregon nëse ka dëmtime të brendshme."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-REPAIR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-RF-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Auswahl des richtigen Druckwerts",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Dy kamionë kanë goma me të njëjtat përmasa, por ngarkesa të ndryshme për aks dhe konfigurime të ndryshme gomash. Në çfarë bazoheni për të përcaktuar presionin?",
+  "options": [
+   "Te më i larti i dy presioneve të matura deri tani, për të gjitha pozicionet e rrotave.",
+   "Te një vlerë ligjore e njëjtë në bar për këtë gjerësi nominale.",
+   "Te udhëzimet e prodhuesit për gomën, ngarkesën e aksit dhe konfigurimin e gomave."
+  ],
+  "correct_index": 2,
+  "explanation": "Presioni i nevojshëm varet nga përdorimi konkret dhe ngarkesa që duhet mbajtur.",
+  "option_explanations": [
+   "Një vlerë e matur nuk është udhëzim për përdorimin.",
+   "Vetëm nga gjerësia nominale nuk mund të nxirret një vlerë e përgjithshme zvicerane për presionin në të ftohtë.",
+   "Presioni i nevojshëm varet nga përdorimi konkret dhe ngarkesa që duhet mbajtur."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "c-sbh-001": "Ligne de visée directe la plus basse, de l’œil par-dessus le bord avant. I et II sont avant son point d’intersection avec le sol ; III est au-delà.",
+ "c-sbh-002": "L’œil, le montant et II sont alignés ; I et III sont décalés sur le côté.",
+ "c-sbh-003": "I se trouve devant le véhicule, II du côté passager près de la porte, III à gauche derrière la cabine.",
+ "c-sbh-004": "Vue de dessus à droite de la cabine. À hauteur des trois points, de gauche à droite : I, bord gauche de la zone ocre, II, bord droit de la zone bleue, III.",
+ "c-sbh-005": "Deux vues schématiques dans un rétroviseur extérieur. Au bord intérieur, une bande du flanc du véhicule est large dans l’une, étroite dans l’autre.",
+ "c-sbh-006": "Deux écrans de même taille. Le cadrage standard montre une voiture plus grande ; le cadrage plus large montre la même voiture plus petite.",
+ "c-sbh-007": "Deux vues de dessus successives. Le vélo part de l’arrière droit et arrive à hauteur de la cabine.",
+ "c-sbh-008": "Trajectoire de marche arrière derrière le camion. I est à gauche de la trajectoire et en contact visuel ; II est dans la trajectoire ; un mur sépare III de la cabine.",
+ "c-sbh-009": "Deux trajectoires de roues schématiques et concentriques en virage stabilisé. I est sur la ligne extérieure, II sur la ligne intérieure, III à l’extérieur des deux lignes.",
+ "c-sbh-010": "Vue de dessus, avant du véhicule en haut. Le champ de la caméra s’élargit vers l’arrière. À hauteur de I, sa limite gauche est à droite du point. II est près de l’axe médian ; III est plus à droite dans la partie plus large.",
+ "c-sbh-011": "Trois images schématiques de rétroviseur : le cercle, le triangle et les deux repères à la fois.",
+ "c-sbh-012": "En vue latérale, l’objet d’essai haut coupe la ligne de l’œil à la chaussée. Le sommet de l’objet d’essai bas reste à distance de cette ligne.",
+ "c-res-spiegel": "Réglage I : 120 m à gauche et 90 m à droite. Réglage II : 100 m à gauche et à droite."
+}

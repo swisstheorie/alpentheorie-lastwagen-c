@@ -1,0 +1,527 @@
+[
+ {
+  "id": "C-RAD-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Standplatz",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Kamyon görseldeki zeminde duruyor ve güvenli biçimde başka yere alınamıyor. Tekerleği değiştirmeden önce ne yaparsınız?",
+  "options": [
+   "Krikoyu eğik yerleştirerek eğimi dengelerim.",
+   "Aracı emniyete alır ve yol yardımını çağırırım.",
+   "Krikoyu yokuşun aşağı tarafına yerleştirip aracı yavaşça kaldırırım."
+  ],
+  "correct_index": 1,
+  "explanation": "Eğimli zeminde krikoyu düz yerleştirebileceğiniz yatay bir alan yoktur.",
+  "option_explanations": [
+   "Eğik yerleştirilen kriko yük altında kayabilir.",
+   "Eğimli zeminde krikoyu düz yerleştirebileceğiniz yatay bir alan yoktur.",
+   "Yokuşun aşağı tarafında da krikonun oturacağı zemin eğimlidir."
+  ],
+  "image_id": "c-rad-001",
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-RAD-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Wegrollsicherung",
+  "type": "Situation",
+  "difficulty": "Grundwissen",
+  "question": "Park freni çekili. Görseldeki parça, kullanım kılavuzuna uygun olarak yere basan tekerleğe dayandığında ne işe yarar?",
+  "options": [
+   "Aracın istemeden yuvarlanmasını önlemeye yardımcı olur.",
+   "Araç kaldırıldıktan sonra dingili destekler.",
+   "Kaldırma kuvvetini dingil gövdesine dağıtır."
+  ],
+  "correct_index": 0,
+  "explanation": "Takoz, yere basan tekerleğin dönmesini engeller.",
+  "option_explanations": [
+   "Takoz, yere basan tekerleğin dönmesini engeller.",
+   "Tekerleğe dayanan takoz kaldırılmış dingili taşımaz.",
+   "Kaldırma kuvveti krikonun dayandığı noktaya uygulanır."
+  ],
+  "image_id": "c-rad-002",
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-RAD-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Bodenfreiheit",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Kroki, öngörülen kriko noktasını ve tamamen indirilmiş krikoyu gösteriyor. Ne yaparsınız?",
+  "options": [
+   "Aracı daha yüksekteki komşu parçadan kaldırırım.",
+   "Krikoyu eğik biçimde altına sürerim ve yük altındayken dik konuma getiririm.",
+   "Aracı kaldırmam ve uygun yol yardımı isterim."
+  ],
+  "correct_index": 2,
+  "explanation": "Boşluk 170 mm, krikonun yüksekliği 190 mm olduğundan kriko izin verilen noktaya sığmaz.",
+  "option_explanations": [
+   "Komşu parçanın daha yüksekte olması, yükü taşıyabileceğini göstermez.",
+   "Eğik konumda yük binen kriko devrilebilir.",
+   "Boşluk 170 mm, krikonun yüksekliği 190 mm olduğundan kriko izin verilen noktaya sığmaz."
+  ],
+  "image_id": "c-rad-003",
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-RAD-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Niveauregulierung",
+  "type": "Situation",
+  "difficulty": "Grundwissen",
+  "question": "Havalı süspansiyonlu kamyon tekerlek değişimine hazırlandı. Tekerlek görseldeki konumda. Bir iş arkadaşınız daha önce kapatılan seviye ayar sistemini açmak istiyor. Ne yaparsınız?",
+  "options": [
+   "Tekerlek yerden kesilir kesilmez sistemi açarım.",
+   "Bijon somunları çıkarılmadan önce sistemi sürüş yüksekliğine ayarlarım.",
+   "Tekerlek değişimi boyunca sistemi kapalı tutarım."
+  ],
+  "correct_index": 2,
+  "explanation": "Havalı süspansiyonun yüksekliği düzeltmesi, kaldırılmış aracın kriko üstündeki dengesini bozabilir.",
+  "option_explanations": [
+   "Tekerlek yerden kesilmiş olsa da yükseklik değişikliği aracın sağlam duruşunu bozabilir.",
+   "Sürüş yüksekliğine ayarlamak tekerlek değişimi sırasında istenmeyen harekete yol açabilir.",
+   "Havalı süspansiyonun yüksekliği düzeltmesi, kaldırılmış aracın kriko üstündeki dengesini bozabilir."
+  ],
+  "image_id": "c-rad-004",
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-RAD-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Zentrierhülsen",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Kılavuz, karşılıklı iki bijon saplamasına birer merkezleme kovanı takılmasını istiyor. İlki P’de. İkincisi nereye takılmalıdır?",
+  "options": [
+   "Q’ya.",
+   "R’ye.",
+   "S’ye."
+  ],
+  "correct_index": 1,
+  "explanation": "R, aynı çap çizgisi üzerinde P’nin tam karşısındadır.",
+  "option_explanations": [
+   "Q, P’nin yanındaki ilk saplamadır.",
+   "R, aynı çap çizgisi üzerinde P’nin tam karşısındadır.",
+   "S, P’nin karşısında değil, yana kaymış konumdadır."
+  ],
+  "image_id": "c-rad-005",
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-RAD-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Anlageflächen",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Tekerlek göbeğinin işaretli oturma yüzeyinde gevşek pas var. Yedek tekerleği takmadan önce ne yapılmalıdır?",
+  "options": [
+   "İki oturma yüzeyini de temizleyip birbirine düz ve kuru biçimde oturduklarını kontrol etmek.",
+   "Yalnızca bijon saplamalarını temizleyip tekerleği takmak.",
+   "Pası montaj gresiyle tutturup tekerleği takmak."
+  ],
+  "correct_index": 0,
+  "explanation": "Jant ile göbek yüzeyleri temiz olmalı ve tüm yüzeyleriyle temas etmelidir.",
+  "option_explanations": [
+   "Jant ile göbek yüzeyleri temiz olmalı ve tüm yüzeyleriyle temas etmelidir.",
+   "Dişlerin temiz olması, oturma yüzeyleri arasındaki pas tabakasını gidermez.",
+   "Gres pası gidermez ve bu oturma yüzeylerine sürülmemelidir."
+  ],
+  "image_id": "c-rad-006",
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-RAD-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Beschädigtes Gewinde",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Tekerleği söktükten sonra bir bijon saplamasında görseldeki hasarı fark ediyorsunuz. Yola devam etme konusunda ne yaparsınız?",
+  "options": [
+   "Yeni bir somunu daha yüksek torkla sıkarım.",
+   "Yola çıkmadan önce hasarlı saplamayı usulüne uygun şekilde değiştirtirim.",
+   "O saplamaya somun takmam ve kalanları yeniden sıkarım."
+  ],
+  "correct_index": 1,
+  "explanation": "Hasarlı diş, gerekli sabitlemeyi sağlayamaz.",
+  "option_explanations": [
+   "Daha yüksek tork hasarlı dişi onarmaz.",
+   "Hasarlı diş, gerekli sabitlemeyi sağlayamaz.",
+   "Kalan bağlantılar, bu saplamadaki sıkma kuvvetinin yokluğunu telafi etmez."
+  ],
+  "image_id": "c-rad-007",
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-RAD-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Druckteller",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Kılavuza göre bijon somununun işaretli baskı pulu hareket edebilmelidir. Öngörülen bakımdan sonra bile pul sıkışmış durumda. Ne yaparsınız?",
+  "options": [
+   "Saplamanın dişlerine biraz daha yağ sürerim.",
+   "Somunu daha yüksek torkla sıkarım.",
+   "Bijon somununu değiştiririm."
+  ],
+  "correct_index": 2,
+  "explanation": "Baskı pulu hareket etmiyorsa bu somun değiştirilmelidir.",
+  "option_explanations": [
+   "Dişleri yağlamak sıkışmış pulu düzeltmez ve sürtünmeyi değiştirir.",
+   "Torku artırmak arızayı gidermez ve saplamaya aşırı yük bindirebilir.",
+   "Baskı pulu hareket etmiyorsa bu somun değiştirilmelidir."
+  ],
+  "image_id": "c-rad-008",
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-RAD-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Anziehfolge",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Montaj planı bijonların çapraz sırayla sıkılmasını öngörüyor. Görselde hangi sıra, bu sıkma turunda sıkılacak ilk iki somunu gösteriyor?",
+  "options": [
+   "II. sıra.",
+   "I. sıra.",
+   "III. sıra."
+  ],
+  "correct_index": 0,
+  "explanation": "II. sırada ikinci somun birincinin karşısındadır. Böylece tekerlek yüzeye dengeli oturur.",
+  "option_explanations": [
+   "II. sırada ikinci somun birincinin karşısındadır. Böylece tekerlek yüzeye dengeli oturur.",
+   "I. sırada hemen yandaki somuna geçilir.",
+   "III. sırada bir somun atlanır, ancak ikinci somun yine tekerleğin aynı yarısındadır."
+  ],
+  "image_id": "c-rad-009",
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-RAD-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Anzugsdrehmoment",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Tablo kesiti bu örnekteki MAN kamyon için geçerlidir. Görseldeki tekerleğin bijon somunları için 30 mm ağızlı anahtar kullanılıyor. Nihai sıkma torku kaçtır?",
+  "options": [
+   "400 Nm.",
+   "600 Nm.",
+   "500 Nm."
+  ],
+  "correct_index": 2,
+  "explanation": "Tabloya göre sekiz bağlantı noktası ve 30 mm anahtar ağzı ölçüsü için değer 500 Nm’dir.",
+  "option_explanations": [
+   "Burada 400 Nm, anahtar ağzı ölçüsü 27 mm olan altı delikli model içindir.",
+   "Burada 600 Nm, anahtar ağzı ölçüsü 32 mm olan on delikli model içindir.",
+   "Tabloya göre sekiz bağlantı noktası ve 30 mm anahtar ağzı ölçüsü için değer 500 Nm’dir."
+  ],
+  "image_id": "c-rad-010",
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-RAD-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Werkzeugauswahl",
+  "type": "Situation",
+  "difficulty": "Grundwissen",
+  "question": "Bu tekerlek için 500 Nm öngörülüyor. Üç tork anahtarı da kontrol edilmiş ve lokmaya uyuyor. Hangisi uygundur?",
+  "options": [
+   "M anahtarı.",
+   "L anahtarı.",
+   "N anahtarı."
+  ],
+  "correct_index": 0,
+  "explanation": "500 Nm, M anahtarının ayar aralığındadır.",
+  "option_explanations": [
+   "500 Nm, M anahtarının ayar aralığındadır.",
+   "500 Nm, L’nin üst sınırını aşar.",
+   "500 Nm, N’nin alt sınırının altında kalır."
+  ],
+  "image_id": "c-rad-011",
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-RAD-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Nachkontrolle",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Bu kamyonda tekerlek değişiminden 50 ila 150 km sonra tekrar kontrol öngörülüyor. Görseldeki kilometre değerlerine göre ne yapmalısınız?",
+  "options": [
+   "Tekrar kontrolü en erken 50 km daha yol yaptıktan sonra yapmak.",
+   "Bijon somunlarını şimdi üreticinin talimatına göre kontrol edip yeniden sıkmak.",
+   "Tekrar kontrolü bir sonraki düzenli bakıma ertelemek."
+  ],
+  "correct_index": 1,
+  "explanation": "42 480 eksi 42 360, 120 km eder. Kat edilen mesafe öngörülen kontrol aralığındadır.",
+  "option_explanations": [
+   "50 km daha gidilirse toplam 170 km kat edilmiş olur ve kontrol aralığı aşılır.",
+   "42 480 eksi 42 360, 120 km eder. Kat edilen mesafe öngörülen kontrol aralığındadır.",
+   "Mesafeye bağlı kontrolün zamanı gelmiştir."
+  ],
+  "image_id": "c-rad-012",
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-RAD-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Zwillingsräder",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "İkiz tekerleklerin dıştaki tekerleğini takarken göbekteki oturma yüzeyi zaten temiz. Başka hangi temas noktasını kontrol edersiniz?",
+  "options": [
+   "İki jantın birbirine bakan oturma yüzeylerini.",
+   "İki lastiğin orta oluğu boyunca uzanan sırt yüzeylerini.",
+   "Bijon somunu kapağının dış yüzeyini."
+  ],
+  "correct_index": 0,
+  "explanation": "İki jant da temas yüzeylerinden birbirine temiz ve düz biçimde oturmalıdır.",
+  "option_explanations": [
+   "İki jant da temas yüzeylerinden birbirine temiz ve düz biçimde oturmalıdır.",
+   "Orta oluk, tekerlek bağlantısının temas noktası değildir.",
+   "Kapak, jantları birbirine bağlayan bölümün dışındadır."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-RAD-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Ventilverlängerung",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "İkiz tekerlekler takıldıktan sonra sibop uzatması yeniden bağlanıyor. Dişli bağlantının üzerinde doğrudan neyi kontrol edersiniz?",
+  "options": [
+   "Uzatmanın bijon somunuyla aynı torka sıkılıp sıkılmadığını.",
+   "Bağlantıdan hava kaçıp kaçmadığını.",
+   "Uzatmanın sibop kapağının bijon somununa değip değmediğini."
+  ],
+  "correct_index": 1,
+  "explanation": "Dişli bağlantı sızdırıyorsa içteki lastik hava kaybeder.",
+  "option_explanations": [
+   "Bijon somununa uygulanan tork bu dişli bağlantıya uygun değildir.",
+   "Dişli bağlantı sızdırıyorsa içteki lastik hava kaybeder.",
+   "Kapağın bijon somununa göre konumu, sızdırmazlık hakkında bilgi vermez."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-RAD-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.4",
+  "topic": "Endanzug",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Son sıkma sırasında bir iş arkadaşınız, kamyon tam yüklü olduğu için torku artırmayı öneriyor. Ne yaparsınız?",
+  "options": [
+   "Torku mevcut dingil yüküyle orantılı olarak artırırım.",
+   "Torku yalnızca tahrik dingilindeki somunlarda artırırım.",
+   "Bu tekerlek bağlantısı için öngörülen torku uygularım."
+  ],
+  "correct_index": 2,
+  "explanation": "Üreticinin talimatı, söz konusu tekerlek bağlantısı için geçerlidir. Kendi kararınızla torku artırmak saplamalara aşırı yük bindirebilir.",
+  "option_explanations": [
+   "Mevcut dingil yükü, sıkma torkunu hesaplamak için kullanılan bir katsayı değildir.",
+   "Torku artırmak tahrik dingilindeki saplamalara da zarar verebilir.",
+   "Üreticinin talimatı, söz konusu tekerlek bağlantısı için geçerlidir. Kendi kararınızla torku artırmak saplamalara aşırı yük bindirebilir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.4",
+   "RAD-ASA-2.3",
+   "RAD-MAN-TG3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ }
+]

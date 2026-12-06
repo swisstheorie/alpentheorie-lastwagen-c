@@ -1,0 +1,23 @@
+{
+ "c-rf-mass": "Fianco dello pneumatico; scritta: 315/70 R 22.5.",
+ "c-rf-date": "Marcatura di fabbricazione. Pneumatico A / pneumatico B: 4824 / 0225.",
+ "c-rf-load": "Descrizione di servizio: 154/150 L. Indice / portata nominale per pneumatico: 150 / 3350 kg; 154 / 3750 kg.",
+ "c-rf-speed": "Descrizione di servizio: 154/150 L. Simbolo / categoria di velocità: K / 110 km/h; L / 120 km/h; M / 130 km/h.",
+ "c-rf-labels": "Dettagli dei fianchi degli pneumatici. Posizione / scritta: I / TUBELESS; II / REGROOVABLE; III / RADIAL.",
+ "c-rf-layers": "Parte superiore dello pneumatico in sezione: battistrada (1), tre strati di cintura (2), tela della carcassa (3).",
+ "c-rf-depth": "Profondità delle scanalature lungo la larghezza dello pneumatico. Interno / centro / esterno: 1,4 mm / 3,8 mm / 3,6 mm.",
+ "c-rf-policy": "Controllo d’impiego, pneumatici estivi. Caratteristica / valore: profondità minima misurata delle scanalature / 2,3 mm; minimo aziendale / 3,0 mm.",
+ "c-rf-steg": "Scanalatura del battistrada in sezione longitudinale. P sul fondo della scanalatura, Q sul risalto.",
+ "c-rf-wear": "Asse anteriore, profondità delle scanalature. Pneumatico / interno / centro / esterno: sinistro / 6,0 mm / 6,1 mm / 6,0 mm; destro / 2,2 mm / 4,8 mm / 6,0 mm.",
+ "c-rf-cold": "Serie di misure sullo stesso pneumatico. Ora / condizioni / pressione: 06.00 / in sosta tutta la notte / 7,5 bar; 08.00 / dopo 120 km di marcia / 8,2 bar.",
+ "c-rf-plan": "Scheda di controllo per il carico odierno. Posizione / pressione prescritta a freddo¹: asse sterzante / 8,0 bar; asse motore / 7,5 bar.",
+ "c-rf-delta": "Asse anteriore, prima della partenza. Valore prescritto¹ / misura a sinistra / misura a destra: 8,0 bar / 7,8 bar / 7,4 bar.",
+ "c-rf-trend": "Tre controlli dello stesso pneumatico. Giorno / misura a freddo / dopo la correzione: lunedì / 7,1 bar / 7,5 bar; martedì / 7,1 bar / 7,5 bar; mercoledì / 7,0 bar / –.",
+ "c-rf-twin": "Asse posteriore, lato destro. Pneumatico / pressione misurata a freddo: esterno / 7,2 bar; interno / –.",
+ "c-rf-cut": "Controllo visivo del fianco. Caratteristica / esito: profondità minima delle scanalature / 6,0 mm; taglio sul fianco / fili della carcassa visibili.",
+ "c-rf-puncture": "Controllo del battistrada prima della partenza. Testa di vite in un tassello; profondità della perforazione non visibile dall’esterno.",
+ "c-rf-fit": "Misura approvata: 315/70 R 22.5. Posizione in magazzino / dimensione dello pneumatico: A / 315/80 R 22.5; B / 315/70 R 22.5; C / 295/70 R 22.5.",
+ "c-rf-axle": "Bilancia per ruota, pneumatici singoli. Sinistra / destra / totale: 3450 kg / 3850 kg / 7300 kg.",
+ "c-rf-schedule": "Serie di misure nella stessa scanalatura. Chilometraggio / profondità: 162 000 km / 6,4 mm; 182 000 km / 4,8 mm.",
+ "c-rf-units": "Controllo della pressione, apparecchio di misura. Pressione prescritta a freddo¹ / unità dell’apparecchio: 7,5 bar / kPa."
+}
