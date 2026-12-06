@@ -1,0 +1,3036 @@
+[
+ {
+  "id": "C-AGS-001",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Viertaktverfahren",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "In welcher Phase saugt der gezeigte Viertaktdiesel Frischluft an?",
+  "options": [
+   "I",
+   "II",
+   "IV"
+  ],
+  "correct_index": 0,
+  "explanation": "Das Einlassventil ist offen und der abwärtslaufende Kolben vergrössert den Zylinderraum.",
+  "option_explanations": [
+   "Das Einlassventil ist offen und der abwärtslaufende Kolben vergrössert den Zylinderraum.",
+   "Bei geschlossenen Ventilen verdichtet der aufwärtslaufende Kolben die eingeschlossene Luft.",
+   "Das offene Auslassventil lässt beim Aufwärtshub Abgas austreten."
+  ],
+  "image_id": "c-ags-001",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viertaktverfahren"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-002",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Viertaktverfahren",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Warum erwärmt sich die Luft während Phase II schon vor der Einspritzung?",
+  "options": [
+   "Das Auslassventil leitet heisses Abgas zurück.",
+   "Der Kolben verrichtet beim Verdichten Arbeit an der Luft.",
+   "Die Einspritzdüse erwärmt die Luft mit einem Funken."
+  ],
+  "correct_index": 1,
+  "explanation": "Das Volumen nimmt bei geschlossenen Ventilen ab und die Temperatur steigt.",
+  "option_explanations": [
+   "In der dargestellten Phase ist das Auslassventil geschlossen.",
+   "Das Volumen nimmt bei geschlossenen Ventilen ab und die Temperatur steigt.",
+   "Eine Dieseleinspritzdüse dosiert Treibstoff und erzeugt keinen Zündfunken."
+  ],
+  "image_id": "c-ags-001",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viertaktverfahren"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-003",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Viertaktverfahren",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "In den Phasen I und III läuft der Kolben abwärts. Was unterscheidet Phase III von Phase I?",
+  "options": [
+   "Das expandierende Verbrennungsgas treibt den Kolben an.",
+   "Der Kolben zieht Frischluft durch das offene Einlassventil.",
+   "Der Kolben schiebt das Abgas durch das offene Auslassventil."
+  ],
+  "correct_index": 0,
+  "explanation": "Im Arbeitstakt gibt das Gas Energie an den Kurbeltrieb ab.",
+  "option_explanations": [
+   "Im Arbeitstakt gibt das Gas Energie an den Kurbeltrieb ab.",
+   "Das beschreibt Phase I.",
+   "Das geschieht beim Aufwärtshub in Phase IV."
+  ],
+  "image_id": "c-ags-001",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viertaktverfahren"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-004",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kurbeltrieb",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Welches Bauteil verbindet im Schnittbild den Kolbenbolzen mit dem Hubzapfen?",
+  "options": [
+   "I",
+   "III",
+   "II"
+  ],
+  "correct_index": 2,
+  "explanation": "Das Pleuel verbindet den Kolben mit dem versetzten Zapfen der Kurbelwelle.",
+  "option_explanations": [
+   "Der Kolben nimmt den Gasdruck auf. Er reicht nicht bis zum Hubzapfen.",
+   "Die Kurbelwelle trägt den Hubzapfen und bildet den drehenden Abtrieb.",
+   "Das Pleuel verbindet den Kolben mit dem versetzten Zapfen der Kurbelwelle."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kurbeltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-005",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kurbeltrieb",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Was bewirkt der seitliche Versatz des Hubzapfens gegenüber der Drehachse III?",
+  "options": [
+   "Die Pleuelkraft kann ein Drehmoment an der Kurbelwelle erzeugen.",
+   "Er legt die Öffnungsdauer der Ventile fest.",
+   "Er dosiert die eingespritzte Treibstoffmenge."
+  ],
+  "correct_index": 0,
+  "explanation": "Der versetzte Zapfen gibt der Kraft ausserhalb der Totpunkte einen wirksamen Hebelarm.",
+  "option_explanations": [
+   "Der versetzte Zapfen gibt der Kraft ausserhalb der Totpunkte einen wirksamen Hebelarm.",
+   "Die Ventilsteuerung bestimmt die Öffnungsdauer.",
+   "Die Dosierung erfolgt über das Einspritzsystem."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kurbeltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-006",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kurbeltrieb",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Was geschieht mit Bauteil I, wenn die Kurbelwelle bei einem vollständigen Viertaktzyklus zwei Umdrehungen macht?",
+  "options": [
+   "Es führt zwei Hübe aus.",
+   "Es führt acht Hübe aus.",
+   "Es führt vier Hübe aus."
+  ],
+  "correct_index": 2,
+  "explanation": "Pro Kurbelwellenumdrehung bewegt sich der Kolben einmal auf und einmal ab. 2 × 2 = 4 Hübe.",
+  "option_explanations": [
+   "Zwei Hübe entsprechen erst einer Kurbelwellenumdrehung.",
+   "Acht Hübe würden vier Kurbelwellenumdrehungen benötigen.",
+   "Pro Kurbelwellenumdrehung bewegt sich der Kolben einmal auf und einmal ab. 2 × 2 = 4 Hübe."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kurbeltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-007",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Abgasturbolader und Ladeluft",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Welcher Stoffstrom treibt im Schema das Turbinenrad an?",
+  "options": [
+   "Das Abgas aus dem Zylinder.",
+   "Die Frischluft aus dem Luftfilter.",
+   "Die Ladeluft nach dem Kühler."
+  ],
+  "correct_index": 0,
+  "explanation": "Das ausströmende Gas überträgt Energie auf die Turbine.",
+  "option_explanations": [
+   "Das ausströmende Gas überträgt Energie auf die Turbine.",
+   "Sie strömt zum Verdichter und wird dort verdichtet.",
+   "Sie fliesst zum Einlass und treibt die Turbine nicht an."
+  ],
+  "image_id": "c-ags-003",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TURBO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasturbolader und Ladeluft"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-008",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Abgasturbolader und Ladeluft",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Was überträgt die gestrichelte Verbindung zwischen den beiden Rädern?",
+  "options": [
+   "Drehmoment über eine gemeinsame Welle.",
+   "Abgasdruck durch einen Verbindungskanal.",
+   "Ladeluft zurück auf die Abgasseite."
+  ],
+  "correct_index": 0,
+  "explanation": "Die Turbine treibt den Verdichter mechanisch an.",
+  "option_explanations": [
+   "Die Turbine treibt den Verdichter mechanisch an.",
+   "Die Gaspfade sind hier voneinander getrennt.",
+   "Die Welle ist keine Luftleitung."
+  ],
+  "image_id": "c-ags-003",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TURBO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasturbolader und Ladeluft"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-009",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Abgasturbolader und Ladeluft",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Welche Wirkung hat der Kühler im türkis markierten Luftpfad bei annähernd gleichem Druck?",
+  "options": [
+   "Der Kühler ersetzt die Verdichtung der Ansaugluft.",
+   "Die abgekühlte Ladeluft hat eine höhere Dichte.",
+   "Die abgekühlte Ladeluft hat einen höheren Sauerstoffanteil in Prozent."
+  ],
+  "correct_index": 1,
+  "explanation": "In dasselbe Volumen passt dadurch mehr Luftmasse.",
+  "option_explanations": [
+   "Den Druckaufbau übernimmt das Verdichterrad.",
+   "In dasselbe Volumen passt dadurch mehr Luftmasse.",
+   "Kühlen ändert hier die Dichte, nicht die Zusammensetzung der trockenen Luft."
+  ],
+  "image_id": "c-ags-003",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TURBO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasturbolader und Ladeluft"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-010",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Common-Rail-Einspritzung",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Bauteil I fördert bei diesem Common-Rail-System keinen Treibstoff mehr. Was geschieht bei laufendem Einspritzvorgang mit dem Druck im Rail?",
+  "options": [
+   "Er steigt, weil die Injektoren Treibstoff abgeben.",
+   "Er bleibt dank des Speichervolumens dauerhaft konstant.",
+   "Er sinkt, weil Treibstoff entnommen und nicht nachgefördert wird."
+  ],
+  "correct_index": 2,
+  "explanation": "Ohne Nachförderung aus der Hochdruckpumpe sinkt der Druck bei weiterer Entnahme.",
+  "option_explanations": [
+   "Die Entnahme erhöht den Druck im Speicher nicht.",
+   "Das Rail puffert Druckschwankungen, ersetzt die Förderung aber nicht.",
+   "Ohne Nachförderung aus der Hochdruckpumpe sinkt der Druck bei weiterer Entnahme."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL",
+   "AGS-PUMPE",
+   "AGS-INJEKT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Common-Rail-Einspritzung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-011",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Common-Rail-Einspritzung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Welche Aufgabe erfüllt II zwischen einer Pumpe und mehreren Injektoren?",
+  "options": [
+   "Jedem Zylinder einen eigenen Pumpenhub mechanisch zuordnen.",
+   "Druckbeaufschlagten Treibstoff gemeinsam bereitstellen.",
+   "Die Luftmenge für jeden Zylinder aufteilen."
+  ],
+  "correct_index": 1,
+  "explanation": "Das Rail speichert Treibstoff und versorgt mehrere Abgänge.",
+  "option_explanations": [
+   "Beim Common-Rail-System sind Druckerzeugung und Einspritzvorgang getrennt.",
+   "Das Rail speichert Treibstoff und versorgt mehrere Abgänge.",
+   "Die gezeichneten Leitungen führen Diesel."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL",
+   "AGS-PUMPE",
+   "AGS-INJEKT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Common-Rail-Einspritzung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-012",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Common-Rail-Einspritzung",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Der Motor soll bei gleichem Raildruck zu einem anderen Zeitpunkt einspritzen. Welcher Vorgang muss sich zeitlich verschieben?",
+  "options": [
+   "Das Öffnen des betreffenden Injektors.",
+   "Der Förderbeginn der Vorförderpumpe.",
+   "Das Öffnen des Einlassventils."
+  ],
+  "correct_index": 0,
+  "explanation": "Seine Ansteuerung legt den Einspritzbeginn fest.",
+  "option_explanations": [
+   "Seine Ansteuerung legt den Einspritzbeginn fest.",
+   "Die Vorförderpumpe sichert die Versorgung und löst keine einzelne Einspritzung aus.",
+   "Die Ventilsteuerung gibt die Gaswechselzeiten vor, nicht den Befehl an den Injektor."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL",
+   "AGS-PUMPE",
+   "AGS-INJEKT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Common-Rail-Einspritzung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-013",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Treibstoffaufbereitung",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Was bleibt im Filtermedium an Stelle I zurück?",
+  "options": [
+   "Feste Schmutzteilchen aus dem Diesel.",
+   "Der gesamte flüssige Treibstoff.",
+   "Die angesaugte Verbrennungsluft."
+  ],
+  "correct_index": 0,
+  "explanation": "Das Medium hält Partikel zurück, die das Einspritzsystem belasten würden.",
+  "option_explanations": [
+   "Das Medium hält Partikel zurück, die das Einspritzsystem belasten würden.",
+   "Gereinigter Diesel muss das Medium passieren können.",
+   "Der Luftstrom verläuft nicht durch den Dieselfilter."
+  ],
+  "image_id": "c-ags-005",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FILTER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffaufbereitung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-014",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Treibstoffaufbereitung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Welche Flüssigkeit sammelt sich bestimmungsgemäss in Kammer II?",
+  "options": [
+   "Abgeschiedenes Wasser.",
+   "Gereinigter Diesel für die Einspritzung.",
+   "Kondensat aus dem Ladeluftkühler."
+  ],
+  "correct_index": 0,
+  "explanation": "Der Abscheider trennt Wasser aus dem Treibstoff und sammelt es separat.",
+  "option_explanations": [
+   "Der Abscheider trennt Wasser aus dem Treibstoff und sammelt es separat.",
+   "Dieser verlässt die Filtereinheit über den Reinseitenausgang.",
+   "Die Kammer gehört zum Treibstoffpfad."
+  ],
+  "image_id": "c-ags-005",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FILTER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffaufbereitung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-015",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Treibstoffaufbereitung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Warum liegt die gezeigte Einheit auf dem Weg zum Einspritzsystem?",
+  "options": [
+   "Sie schützt nachfolgende Präzisionsbauteile vor Partikeln und Wasser.",
+   "Sie erzeugt hinter dem Filter den Einspritzdruck.",
+   "Sie legt hinter dem Filter die Einspritzmenge fest."
+  ],
+  "correct_index": 0,
+  "explanation": "Beides wird entfernt, bevor der Diesel zu diesen Bauteilen gelangt.",
+  "option_explanations": [
+   "Beides wird entfernt, bevor der Diesel zu diesen Bauteilen gelangt.",
+   "Für den Druckaufbau ist eine Pumpe erforderlich.",
+   "Die Einspritzmenge wird am Einspritzsystem dosiert."
+  ],
+  "image_id": "c-ags-005",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FILTER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffaufbereitung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-016",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kühlmittelkreislauf",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Welchen Weg lässt das Thermostat bei kaltem Motor im gezeigten Zweikreissystem zunächst weitgehend geschlossen?",
+  "options": [
+   "Den gesamten Weg durch den Motor.",
+   "Den Weg durch den Fahrzeugkühler.",
+   "Den Rückweg vom Bypass zur Pumpe."
+  ],
+  "correct_index": 1,
+  "explanation": "So gibt der Motor beim Warmlaufen weniger Wärme über den grossen Kühler ab.",
+  "option_explanations": [
+   "Das Kühlmittel soll auch im kleinen Kreislauf zirkulieren.",
+   "So gibt der Motor beim Warmlaufen weniger Wärme über den grossen Kühler ab.",
+   "Dieser Weg gehört hier zum kleinen Kreislauf."
+  ],
+  "image_id": "c-ags-006",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelkreislauf"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-017",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kühlmittelkreislauf",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Welche Komponente hält die Flüssigkeit auch bei geschlossenem Kühlerzweig in Bewegung?",
+  "options": [
+   "Die Kühlmittelpumpe.",
+   "Das Thermostat.",
+   "Der Kühlerlüfter."
+  ],
+  "correct_index": 0,
+  "explanation": "Sie fördert durch den verbleibenden kleinen Kreislauf.",
+  "option_explanations": [
+   "Sie fördert durch den verbleibenden kleinen Kreislauf.",
+   "Es verändert den Durchflussweg, übernimmt aber keine Pumpenarbeit.",
+   "Er bewegt Luft, nicht das Kühlmittel im Motor."
+  ],
+  "image_id": "c-ags-006",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelkreislauf"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-018",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kühlmittelkreislauf",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Bei steigender Temperatur öffnet der Regler den oberen Zweig weiter. Was verändert sich unmittelbar?",
+  "options": [
+   "Der Lüfter muss mit derselben Drehzahl wie die Pumpe laufen.",
+   "Mehr Kühlmittel kann durch den Fahrzeugkühler strömen.",
+   "Der Kühlmittelvorrat im System nimmt zu."
+  ],
+  "correct_index": 1,
+  "explanation": "Der grössere Durchlass ermöglicht mehr Wärmeabgabe über den Kühler.",
+  "option_explanations": [
+   "Die hydraulische Wegefreigabe koppelt die Drehzahlen nicht.",
+   "Der grössere Durchlass ermöglicht mehr Wärmeabgabe über den Kühler.",
+   "Ein geöffneter Zweig fügt dem geschlossenen System keine Flüssigkeit hinzu."
+  ],
+  "image_id": "c-ags-006",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelkreislauf"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-019",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Wärmeabgabe am Kühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "In welche Richtung wird bei den gezeigten Eintrittstemperaturen Wärme übertragen?",
+  "options": [
+   "Von der Luft zum heisseren Kühlmittel.",
+   "Vom Kühlernetz zur Luft.",
+   "Es wird keine Wärme übertragen, solange sich die Medien nicht mischen."
+  ],
+  "correct_index": 1,
+  "explanation": "Das wärmere Kühlmittel gibt Wärme über die Kühlerwand an die Umgebungsluft ab.",
+  "option_explanations": [
+   "Dies wäre die entgegengesetzte Wärmestromrichtung.",
+   "Das wärmere Kühlmittel gibt Wärme über die Kühlerwand an die Umgebungsluft ab.",
+   "Wärme gelangt auch durch die trennenden Rohrwände und die Lamellen zur Luft."
+  ],
+  "image_id": "c-ags-007",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wärmeabgabe am Kühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-020",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Wärmeabgabe am Kühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Der Lastwagen steht bei laufendem Motor. Welches Teil kann den eingezeichneten Luftstrom auch ohne Fahrtwind aufrechterhalten?",
+  "options": [
+   "Die Kühlmittelpumpe.",
+   "Der zugeschaltete Lüfter.",
+   "Der Ausgleichsbehälter."
+  ],
+  "correct_index": 1,
+  "explanation": "Sein Luftstrom ist auch ohne Fahrtwind wirksam.",
+  "option_explanations": [
+   "Sie bewegt die Flüssigkeit im Kühlsystem.",
+   "Sein Luftstrom ist auch ohne Fahrtwind wirksam.",
+   "Er schafft Raum für Volumenänderungen des Kühlmittels."
+  ],
+  "image_id": "c-ags-007",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wärmeabgabe am Kühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-021",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Wärmeabgabe am Kühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Weshalb ist zwischen den Kühlmittelrohren eine grosse Lamellenfläche sinnvoll?",
+  "options": [
+   "Sie vergrössert den Flüssigkeitsvorrat in der gleichen Weise.",
+   "Sie erhöht als Pumpe den Kühlmitteldruck.",
+   "Sie vergrössert die Fläche für den Wärmeaustausch mit Luft."
+  ],
+  "correct_index": 2,
+  "explanation": "Mehr wirksame Oberfläche unterstützt die Wärmeabgabe.",
+  "option_explanations": [
+   "Die Lamellen liegen auf der Luftseite und bilden keinen zusätzlichen Kühlmittelbehälter.",
+   "Lamellen sind passive Wärmeübertragungsflächen.",
+   "Mehr wirksame Oberfläche unterstützt die Wärmeabgabe."
+  ],
+  "image_id": "c-ags-007",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wärmeabgabe am Kühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-022",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Druckumlaufschmierung",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Aus welchem Bereich saugt die Pumpe im gezeigten Nasssumpfsystem an?",
+  "options": [
+   "Aus der Ölwanne.",
+   "Aus dem Luftfiltergehäuse.",
+   "Aus dem Kühlmittelausgleichsbehälter."
+  ],
+  "correct_index": 0,
+  "explanation": "Dort sammelt sich das aus dem Motor zurücklaufende Öl.",
+  "option_explanations": [
+   "Dort sammelt sich das aus dem Motor zurücklaufende Öl.",
+   "Der Luftfilter ist Teil des Ansaugwegs.",
+   "Dieser enthält Kühlmittel und gehört zu einem getrennten Kreislauf."
+  ],
+  "image_id": "c-ags-008",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckumlaufschmierung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-023",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Druckumlaufschmierung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Welchen Zweck hat der Filter im dargestellten Förderweg?",
+  "options": [
+   "Er hält mitgeführte Partikel vor den Schmierstellen zurück.",
+   "Er trennt den Ölstrom vollständig vom Lager.",
+   "Er sorgt für die Drehbewegung der Ölpumpe."
+  ],
+  "correct_index": 0,
+  "explanation": "Durch das Filtermedium strömt gereinigtes Öl weiter zu den Lagern.",
+  "option_explanations": [
+   "Durch das Filtermedium strömt gereinigtes Öl weiter zu den Lagern.",
+   "Ein unterbrochener Förderweg würde die Schmierung verhindern.",
+   "Der Filter leistet keine mechanische Antriebsarbeit."
+  ],
+  "image_id": "c-ags-008",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckumlaufschmierung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-024",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Druckumlaufschmierung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Welche Wirkung soll das zugeführte Öl zwischen den bewegten Lagerflächen erzielen?",
+  "options": [
+   "Den Öldruck für alle Lager auf einen festen Wert begrenzen.",
+   "Einen tragenden Schmierfilm aufbauen.",
+   "Verschleisspartikel im Lagerspalt zurückhalten."
+  ],
+  "correct_index": 1,
+  "explanation": "Der Film vermindert direkten Kontakt und Verschleiss.",
+  "option_explanations": [
+   "Die Druckbegrenzung erfolgt im Ölkreislauf, nicht im Schmierspalt als dessen Hauptaufgabe.",
+   "Der Film vermindert direkten Kontakt und Verschleiss.",
+   "Partikel sollen ausgetragen und vom Filter zurückgehalten werden."
+  ],
+  "image_id": "c-ags-008",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckumlaufschmierung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-025",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorölkühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Welche beiden Medien durchströmen den dargestellten Motorölkühler?",
+  "options": [
+   "Motoröl und Kühlmittel.",
+   "Motoröl und Ansaugluft.",
+   "Diesel und Kühlmittel."
+  ],
+  "correct_index": 0,
+  "explanation": "Die zwei getrennten Kanäle sind diesen Medien zugeordnet.",
+  "option_explanations": [
+   "Die zwei getrennten Kanäle sind diesen Medien zugeordnet.",
+   "Der zweite Kanal führt in diesem Beispiel Flüssigkeit aus dem Kühlsystem.",
+   "Der heisse Kanal ist mit dem Schmierkreislauf verbunden."
+  ],
+  "image_id": "c-ags-009",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TAUSCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorölkühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-026",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorölkühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Das Öl tritt wärmer ein als das Kühlmittel. In welche Richtung fliesst Wärme über die Trennwand?",
+  "options": [
+   "Vom Kühlmittel zum wärmeren Öl.",
+   "Vom Öl zum Kühlmittel.",
+   "Ausschliesslich in Strömungsrichtung des Öls."
+  ],
+  "correct_index": 1,
+  "explanation": "Die Temperaturdifferenz treibt den Wärmestrom vom wärmeren zum kälteren Medium.",
+  "option_explanations": [
+   "Das würde der angegebenen Temperaturdifferenz widersprechen.",
+   "Die Temperaturdifferenz treibt den Wärmestrom vom wärmeren zum kälteren Medium.",
+   "Wärme kann quer zur Strömung durch die Wand übertragen werden."
+  ],
+  "image_id": "c-ags-009",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TAUSCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorölkühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-027",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorölkühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Was bedeutet die durchgehende Trennwand für den normalen Betrieb?",
+  "options": [
+   "Wärme kann übertreten, die beiden Medien bleiben getrennt.",
+   "Öl muss in kleinen Mengen in den Kühlkanal übertreten.",
+   "Beide Medien müssen denselben Betriebsdruck haben."
+  ],
+  "correct_index": 0,
+  "explanation": "Ein Wärmetauscher benötigt für den Wärmeaustausch keine Vermischung.",
+  "option_explanations": [
+   "Ein Wärmetauscher benötigt für den Wärmeaustausch keine Vermischung.",
+   "Ein Stoffaustausch ist hier nicht vorgesehen.",
+   "Getrennte Kreise können verschiedene Drücke aufweisen."
+  ],
+  "image_id": "c-ags-009",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TAUSCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorölkühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-028",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Reibkupplung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "In welcher Messphase besteht bei übertragener Last kein Drehzahlunterschied über der Reibkupplung?",
+  "options": [
+   "I",
+   "III",
+   "II"
+  ],
+  "correct_index": 1,
+  "explanation": "In III drehen beide Seiten mit 1200 U/min. Die Kupplung ist laut Versuch geschlossen.",
+  "option_explanations": [
+   "Die Motorseite dreht bei stillstehender Getriebeseite.",
+   "In III drehen beide Seiten mit 1200 U/min. Die Kupplung ist laut Versuch geschlossen.",
+   "Zwischen 1100 und 600 U/min besteht noch Schlupf."
+  ],
+  "image_id": "c-ags-010",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Reibkupplung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-029",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Reibkupplung",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "In Phase II überträgt die Kupplung Drehmoment. Wo wird wegen der unterschiedlichen Drehzahlen ein Teil der Energie in Wärme umgesetzt?",
+  "options": [
+   "Nur an den miteinander kämmenden Getriebezähnen.",
+   "Nur im Schwungrad als zusätzliche Drehenergie.",
+   "An den gegeneinander gleitenden Reibflächen."
+  ],
+  "correct_index": 2,
+  "explanation": "Schlupf unter Last erzeugt Reibungswärme.",
+  "option_explanations": [
+   "Der gemessene Drehzahlunterschied besteht bereits über der Kupplung.",
+   "Das Schwungrad speichert Energie als Drehbewegung. Reibungswärme entsteht dort, wo die Kupplungsflächen unter Last gegeneinander gleiten.",
+   "Schlupf unter Last erzeugt Reibungswärme."
+  ],
+  "image_id": "c-ags-010",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Reibkupplung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-030",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Reibkupplung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "In Phase I ist die Kupplung ganz geöffnet. Ein Fahrgang ist eingelegt und der Motor läuft. Warum kann das Fahrzeug trotzdem stehen?",
+  "options": [
+   "Die Achsübersetzung setzt die Drehzahl am Rad auf null.",
+   "Die Kupplung bremst die Kurbelwelle auf null ab.",
+   "Zwischen Motor und Getriebeeingang wird kein Antriebsmoment übertragen."
+  ],
+  "correct_index": 2,
+  "explanation": "Die getrennten Reibflächen lassen den Motor unabhängig vom stehenden Antriebsstrang laufen.",
+  "option_explanations": [
+   "Eine feste Achsübersetzung trennt den Antrieb nicht.",
+   "Der Motor läuft weiter. Die geöffnete Kupplung hält seine Kurbelwelle nicht an.",
+   "Die getrennten Reibflächen lassen den Motor unabhängig vom stehenden Antriebsstrang laufen."
+  ],
+  "image_id": "c-ags-010",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Reibkupplung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-031",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Mechanischer Kraftweg",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "An welcher Stelle des gezeigten Hinterradantriebs liegt die trennbare Verbindung direkt vor dem Schaltgetriebe?",
+  "options": [
+   "Bei II",
+   "Bei I",
+   "Bei III"
+  ],
+  "correct_index": 1,
+  "explanation": "I steht zwischen Motor und Schaltgetriebe für die Kupplung.",
+  "option_explanations": [
+   "II überbrückt die Strecke zwischen Getriebe und Achsantrieb.",
+   "I steht zwischen Motor und Schaltgetriebe für die Kupplung.",
+   "III liegt im Bereich des Achsantriebs."
+  ],
+  "image_id": "c-ags-011",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WELLE",
+   "AGS-DIFF",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Mechanischer Kraftweg"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-032",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Mechanischer Kraftweg",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Welches Bauteil überträgt in Abschnitt II das Drehmoment längs zum Hinterachsantrieb?",
+  "options": [
+   "Die Nockenwelle.",
+   "Die Gelenkwelle.",
+   "Die seitliche Achswelle."
+  ],
+  "correct_index": 1,
+  "explanation": "Sie verbindet den Getriebeausgang mit dem räumlich entfernten Achsantrieb.",
+  "option_explanations": [
+   "Sie gehört zur Ventilsteuerung des Motors.",
+   "Sie verbindet den Getriebeausgang mit dem räumlich entfernten Achsantrieb.",
+   "Diese führt vom Achsdifferenzial zum Rad."
+  ],
+  "image_id": "c-ags-011",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WELLE",
+   "AGS-DIFF",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Mechanischer Kraftweg"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-033",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Mechanischer Kraftweg",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Nach III verzweigt sich der Kraftweg. Welche Teile leiten das Drehmoment von dort zu den beiden Rädern?",
+  "options": [
+   "Die Eingangs- und die Ausgangswelle des Schaltgetriebes.",
+   "Die Einlass- und die Auslassnockenwelle.",
+   "Die linke und die rechte Achswelle."
+  ],
+  "correct_index": 2,
+  "explanation": "Jedes angetriebene Rad ist über seine Achswelle mit dem Differenzial verbunden.",
+  "option_explanations": [
+   "Diese Wellen liegen vor der Gelenkwelle.",
+   "Diese Wellen steuern Ventile und treiben keine Räder an.",
+   "Jedes angetriebene Rad ist über seine Achswelle mit dem Differenzial verbunden."
+  ],
+  "image_id": "c-ags-011",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WELLE",
+   "AGS-DIFF",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Mechanischer Kraftweg"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-034",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Zahnradpaar",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Welche Drehzahl hat Rad II, wenn das kleinere Rad I mit 1200 U/min antreibt?",
+  "options": [
+   "400 U/min",
+   "600 U/min",
+   "3600 U/min"
+  ],
+  "correct_index": 0,
+  "explanation": "Das Verhältnis beträgt 60 : 20 = 3. Der Abtrieb dreht mit 1200 ÷ 3 = 400 U/min.",
+  "option_explanations": [
+   "Das Verhältnis beträgt 60 : 20 = 3. Der Abtrieb dreht mit 1200 ÷ 3 = 400 U/min.",
+   "Dafür wäre eine Untersetzung von 2 statt 3 erforderlich.",
+   "Dieser Wert entsteht beim Vertauschen von Antrieb und Abtrieb."
+  ],
+  "image_id": "c-ags-012",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Zahnradpaar"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-035",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Zahnradpaar",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Welches Drehmoment liegt bei 150 Nm an Rad I idealisiert an Rad II an?",
+  "options": [
+   "50 Nm",
+   "150 Nm",
+   "450 Nm"
+  ],
+  "correct_index": 2,
+  "explanation": "Ohne Verluste steigt das Drehmoment um den Faktor 60 ÷ 20 = 3. Somit ergeben sich 150 × 3 = 450 Nm.",
+  "option_explanations": [
+   "Das Teilen durch drei beschreibt die umgekehrte Übersetzung.",
+   "Gleiches Drehmoment wäre hier bei einer verlustfreien Übersetzung von 1 : 1 zu erwarten.",
+   "Ohne Verluste steigt das Drehmoment um den Faktor 60 ÷ 20 = 3. Somit ergeben sich 150 × 3 = 450 Nm."
+  ],
+  "image_id": "c-ags-012",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Zahnradpaar"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-036",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Zahnradpaar",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Wie drehen sich die zwei dargestellten aussenverzahnten Räder beim direkten Eingriff?",
+  "options": [
+   "In entgegengesetzte Richtungen.",
+   "In dieselbe Richtung mit verschiedenen Drehzahlen.",
+   "Abwechselnd, wobei eines jeweils stillsteht."
+  ],
+  "correct_index": 0,
+  "explanation": "Ein Zahn schiebt das Gegenrad am gemeinsamen Eingriffspunkt in entgegengesetztem Drehsinn an.",
+  "option_explanations": [
+   "Ein Zahn schiebt das Gegenrad am gemeinsamen Eingriffspunkt in entgegengesetztem Drehsinn an.",
+   "Verschiedene Drehzahlen stimmen, der Drehsinn ist jedoch entgegengesetzt.",
+   "Im laufenden Eingriff bewegen sich beide Räder gleichzeitig."
+  ],
+  "image_id": "c-ags-012",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Zahnradpaar"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-037",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Getriebestufen",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Welche Stufe liefert bei gleichem Eingangsdrehmoment idealisiert das grösste Ausgangsdrehmoment?",
+  "options": [
+   "Stufe I",
+   "Stufe II",
+   "Stufe III"
+  ],
+  "correct_index": 0,
+  "explanation": "Die grösste Untersetzung vervielfacht das Drehmoment am stärksten.",
+  "option_explanations": [
+   "Die grösste Untersetzung vervielfacht das Drehmoment am stärksten.",
+   "Die mittlere Untersetzung liefert eine kleinere Drehmomentvervielfachung als Stufe I.",
+   "Bei 1 : 1 wird das Drehmoment idealisiert unverändert weitergegeben."
+  ],
+  "image_id": "c-ags-013",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Getriebestufen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-038",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Getriebestufen",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Beim Hochschalten von II nach III bleibt die Abtriebsdrehzahl gleich. Wie ändert sich die nötige Eingangsdrehzahl?",
+  "options": [
+   "Sie verdoppelt sich.",
+   "Sie bleibt gleich.",
+   "Sie halbiert sich."
+  ],
+  "correct_index": 2,
+  "explanation": "Das Verhältnis sinkt von 2 : 1 auf 1 : 1. Für dieselbe Abtriebsdrehzahl ist die halbe Eingangsdrehzahl nötig.",
+  "option_explanations": [
+   "Das träfe auf den umgekehrten Wechsel von III nach II zu.",
+   "Die veränderte Übersetzung verlangt bei gleichem Abtrieb eine andere Eingangsdrehzahl.",
+   "Das Verhältnis sinkt von 2 : 1 auf 1 : 1. Für dieselbe Abtriebsdrehzahl ist die halbe Eingangsdrehzahl nötig."
+  ],
+  "image_id": "c-ags-013",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Getriebestufen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-039",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Getriebestufen",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Welche Stufe lässt Eingangs- und Ausgangswelle mit derselben Drehzahl laufen?",
+  "options": [
+   "III",
+   "II",
+   "I"
+  ],
+  "correct_index": 0,
+  "explanation": "Die Tabelle weist für III das Verhältnis 1 : 1 aus.",
+  "option_explanations": [
+   "Die Tabelle weist für III das Verhältnis 1 : 1 aus.",
+   "Bei 2 : 1 dreht der Eingang doppelt so schnell wie der Ausgang.",
+   "Bei 4 : 1 dreht der Eingang viermal so schnell."
+  ],
+  "image_id": "c-ags-013",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Getriebestufen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-040",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Achsdifferenzial",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Welches Rad der angetriebenen Achse legt im gezeigten Linksbogen den längeren Weg zurück?",
+  "options": [
+   "Das linke Rad.",
+   "Beide legen gleich lange Wege zurück.",
+   "Das rechte Rad."
+  ],
+  "correct_index": 2,
+  "explanation": "Es läuft auf dem äusseren Kreisbogen mit grösserem Radius.",
+  "option_explanations": [
+   "Es liegt näher am Kurvenmittelpunkt.",
+   "Gleiche Fahrzeit bedeutet bei verschiedenen Radien nicht gleiche Wegstrecke.",
+   "Es läuft auf dem äusseren Kreisbogen mit grösserem Radius."
+  ],
+  "image_id": "c-ags-014",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-DIFF"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Achsdifferenzial"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-041",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Achsdifferenzial",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Wie ermöglicht das offene Achsdifferenzial die gezeigte Kurvenfahrt bei gleich grossen, schlupffrei rollenden Reifen?",
+  "options": [
+   "Es zwingt beide Räder auf die gleiche Drehzahl.",
+   "Es lässt unterschiedliche Raddrehzahlen zu.",
+   "Es trennt das kurveninnere Rad vollständig vom Antrieb."
+  ],
+  "correct_index": 1,
+  "explanation": "Das äussere Rad kann in derselben Zeit mehr Umdrehungen ausführen.",
+  "option_explanations": [
+   "Dann könnten beide angegebenen Wege nicht schlupffrei zurückgelegt werden.",
+   "Das äussere Rad kann in derselben Zeit mehr Umdrehungen ausführen.",
+   "Der Drehzahlausgleich erfordert keine solche Trennung."
+  ],
+  "image_id": "c-ags-014",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-DIFF"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Achsdifferenzial"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-042",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Achsdifferenzial",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Welche Folge hätte eine starre Quersperre auf derselben Kurve bei griffiger Fahrbahn?",
+  "options": [
+   "Das äussere Rad könnte unabhängig noch schneller drehen.",
+   "Der Kurvenradius beider Radspuren würde gleich.",
+   "Der nötige Drehzahlausgleich wäre blockiert."
+  ],
+  "correct_index": 2,
+  "explanation": "Die unterschiedlichen Wege müssten durch Reifenschlupf oder Verspannung im Antrieb ausgeglichen werden.",
+  "option_explanations": [
+   "Die Sperre bindet beide Achswellen an dieselbe Drehzahl.",
+   "Die Spurweite bleibt auch mit gesperrtem Differenzial bestehen.",
+   "Die unterschiedlichen Wege müssten durch Reifenschlupf oder Verspannung im Antrieb ausgeglichen werden."
+  ],
+  "image_id": "c-ags-014",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-DIFF"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Achsdifferenzial"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-043",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Automatisiertes Schaltgetriebe",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Welcher Baustein entscheidet im Schema des automatisierten Schaltgetriebes anhand von Betriebsdaten über die Schaltanforderung?",
+  "options": [
+   "Der Kupplungsaktuator.",
+   "Das Steuergerät.",
+   "Die Schaltgabel."
+  ],
+  "correct_index": 1,
+  "explanation": "Es verarbeitet die Eingangssignale und steuert die Aktuatoren an.",
+  "option_explanations": [
+   "Er setzt den Stellbefehl für die Kupplung um.",
+   "Es verarbeitet die Eingangssignale und steuert die Aktuatoren an.",
+   "Sie führt eine mechanische Bewegung im Getriebe aus."
+  ],
+  "image_id": "c-ags-015",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-AMT",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Automatisiertes Schaltgetriebe"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-044",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Automatisiertes Schaltgetriebe",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Welches Stellglied bewegt bei diesem System die Kupplungsbetätigung?",
+  "options": [
+   "Aktuator II.",
+   "Der Drehzahlsensor.",
+   "Aktuator I."
+  ],
+  "correct_index": 2,
+  "explanation": "I ist mit dem Ausrücksystem verbunden.",
+  "option_explanations": [
+   "II ist mit der Gangbetätigung verbunden.",
+   "Er meldet einen Messwert und bewegt keine Kupplung.",
+   "I ist mit dem Ausrücksystem verbunden."
+  ],
+  "image_id": "c-ags-015",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-AMT",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Automatisiertes Schaltgetriebe"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-045",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Automatisiertes Schaltgetriebe",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Weshalb braucht dieses automatisierte Schaltgetriebe trotz fehlendem Kupplungspedal eine Kupplung?",
+  "options": [
+   "Zum dauernden Festlegen der Achsübersetzung.",
+   "Zum Ersetzen aller schaltbaren Zahnradstufen.",
+   "Zum Trennen und Herstellen des Kraftflusses beim Anfahren und Schalten."
+  ],
+  "correct_index": 2,
+  "explanation": "Beim Anfahren stellt die Kupplung die Verbindung dosiert her. Beim Gangwechsel kann das Stellglied den Kraftfluss unterbrechen und wieder schliessen.",
+  "option_explanations": [
+   "Die Übersetzung entsteht durch die Verzahnungen.",
+   "Die schaltbaren Stufen bleiben Bestandteil des Getriebes.",
+   "Beim Anfahren stellt die Kupplung die Verbindung dosiert her. Beim Gangwechsel kann das Stellglied den Kraftfluss unterbrechen und wieder schliessen."
+  ],
+  "image_id": "c-ags-015",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-AMT",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Automatisiertes Schaltgetriebe"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-046",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Batteriesatz",
+  "type": "Berechnung",
+  "difficulty": "Grundlagen",
+  "question": "Welche Nennspannung liegt zwischen den beiden äusseren Polen der gezeigten Reihenschaltung?",
+  "options": [
+   "12 V",
+   "48 V",
+   "24 V"
+  ],
+  "correct_index": 2,
+  "explanation": "Bei gleichgerichteter Reihenschaltung addieren sich 12 V + 12 V = 24 V.",
+  "option_explanations": [
+   "Das ist die Nennspannung einer einzelnen Batterie.",
+   "Dafür wären vier solche Batterien in Reihe nötig.",
+   "Bei gleichgerichteter Reihenschaltung addieren sich 12 V + 12 V = 24 V."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Batteriesatz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-047",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Batteriesatz",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Welche Nennkapazität in Ah hat der dargestellte Batteriesatz aus zwei gleichen Batterien?",
+  "options": [
+   "200 Ah",
+   "100 Ah",
+   "50 Ah"
+  ],
+  "correct_index": 1,
+  "explanation": "Bei Reihenschaltung fliesst derselbe Strom durch beide Batterien. Die Ah-Kapazität bleibt bei 100 Ah.",
+  "option_explanations": [
+   "Die Ah-Werte würden sich bei Parallelschaltung addieren.",
+   "Bei Reihenschaltung fliesst derselbe Strom durch beide Batterien. Die Ah-Kapazität bleibt bei 100 Ah.",
+   "Die Reihenschaltung halbiert die Ah-Kapazität nicht."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Batteriesatz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-048",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Batteriesatz",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Welchen Nennenergieinhalt ergibt der gesamte gezeigte Satz rechnerisch?",
+  "options": [
+   "1,2 kWh",
+   "4,8 kWh",
+   "2,4 kWh"
+  ],
+  "correct_index": 2,
+  "explanation": "24 V × 100 Ah = 2400 Wh = 2,4 kWh.",
+  "option_explanations": [
+   "12 V × 100 Ah beschreibt nur eine der beiden Batterien.",
+   "Die Rechnung mit 24 V und 200 Ah würde Spannung und Kapazität zugleich verdoppeln.",
+   "24 V × 100 Ah = 2400 Wh = 2,4 kWh."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Batteriesatz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-049",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Start- und Ladesystem",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Der Dieselmotor steht. Beim Startversuch dreht der Starter die Kurbelwelle. Welche Energieumwandlung findet dabei im Starter statt?",
+  "options": [
+   "Mechanische Drehenergie wird in elektrische Energie umgewandelt.",
+   "Chemische Energie des Diesels wird in Drehenergie umgewandelt.",
+   "Elektrische Energie wird in mechanische Drehenergie umgewandelt."
+  ],
+  "correct_index": 2,
+  "explanation": "Der Elektromotor des Starters liefert aus der Batterie gespeistes Drehmoment.",
+  "option_explanations": [
+   "Diese Richtung ist für den Generatorbetrieb typisch.",
+   "Der Starter verbrennt keinen Treibstoff.",
+   "Der Elektromotor des Starters liefert aus der Batterie gespeistes Drehmoment."
+  ],
+  "image_id": "c-ags-017",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-GEN",
+   "AGS-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Start- und Ladesystem"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-050",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Start- und Ladesystem",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Was geschieht im Generator des dargestellten Ladesystems?",
+  "options": [
+   "Elektrische Leistung wird zum Andrehen der Kurbelwelle genutzt.",
+   "Elektrische Energie wird für den nächsten Start chemisch gespeichert.",
+   "Mechanische Antriebsleistung wird in elektrische Leistung umgewandelt."
+  ],
+  "correct_index": 2,
+  "explanation": "Die Kurbelwelle treibt den Generator an, der das Bordnetz versorgt.",
+  "option_explanations": [
+   "Dies ist die Aufgabe des Starters.",
+   "Das ist die Aufgabe der Batterie beim Laden.",
+   "Die Kurbelwelle treibt den Generator an, der das Bordnetz versorgt."
+  ],
+  "image_id": "c-ags-017",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-GEN",
+   "AGS-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Start- und Ladesystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-051",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Start- und Ladesystem",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Der Motor läuft und der Generator liefert mehr Strom, als die übrigen Verbraucher benötigen. Wohin kann der Überschuss bei aufnahmefähiger Batterie fliessen?",
+  "options": [
+   "In das dauerhaft mitlaufende Starterritzel.",
+   "In die Batterie als Ladestrom.",
+   "In den Masseanschluss als elektrischen Energiespeicher."
+  ],
+  "correct_index": 1,
+  "explanation": "Die Batterie kann die zugeführte Energie chemisch speichern.",
+  "option_explanations": [
+   "Der Starter ist nach dem Start ausgekuppelt.",
+   "Die Batterie kann die zugeführte Energie chemisch speichern.",
+   "Die Masseverbindung bildet einen Rückleiter und speichert keine Ladeenergie."
+  ],
+  "image_id": "c-ags-017",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-GEN",
+   "AGS-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Start- und Ladesystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-052",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Verbraucher am Bordnetz",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Welche Spannung liegt bei idealen Leitungen an jeder der zwei eingeschalteten Leuchten?",
+  "options": [
+   "Je 12 V.",
+   "Je 48 V.",
+   "Je 24 V."
+  ],
+  "correct_index": 2,
+  "explanation": "Beide Zweige liegen direkt zwischen denselben Versorgungsschienen.",
+  "option_explanations": [
+   "Eine Spannungsteilung wäre bei zwei gleichen Verbrauchern in Reihe zu erwarten.",
+   "Parallele Verbraucher erhöhen die Versorgungsspannung nicht.",
+   "Beide Zweige liegen direkt zwischen denselben Versorgungsschienen."
+  ],
+  "image_id": "c-ags-018",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-STROM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Verbraucher am Bordnetz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-053",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Verbraucher am Bordnetz",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Schalter I wird geöffnet, Schalter II bleibt geschlossen. Was geschieht im gezeigten Stromkreis?",
+  "options": [
+   "Beide Leuchten erlöschen.",
+   "Leuchte II leuchtet nun mit der doppelten Spannung.",
+   "Nur Leuchte II bleibt eingeschaltet."
+  ],
+  "correct_index": 2,
+  "explanation": "Ihr paralleler Zweig hat weiterhin einen geschlossenen Stromweg.",
+  "option_explanations": [
+   "Schalter I unterbricht nur seinen eigenen Zweig.",
+   "Die Spannung zwischen den Schienen bleibt unverändert.",
+   "Ihr paralleler Zweig hat weiterhin einen geschlossenen Stromweg."
+  ],
+  "image_id": "c-ags-018",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-STROM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Verbraucher am Bordnetz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-054",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Verbraucher am Bordnetz",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Welche Stromstärke führt die gemeinsame Zuleitung, wenn Zweig I 2 A und Zweig II 3 A aufnimmt?",
+  "options": [
+   "5 A",
+   "3 A",
+   "1 A"
+  ],
+  "correct_index": 0,
+  "explanation": "Die Zweigströme addieren sich zu 2 + 3 = 5 A.",
+  "option_explanations": [
+   "Die Zweigströme addieren sich zu 2 + 3 = 5 A.",
+   "Der grössere Einzelstrom erfasst nicht den Verbrauch beider Zweige.",
+   "Die Ströme fliessen zu den Verbrauchern und werden nicht voneinander abgezogen."
+  ],
+  "image_id": "c-ags-018",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-STROM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Verbraucher am Bordnetz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-055",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Scheibenwaschanlage",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Welches Teil fördert im Schema Flüssigkeit aus dem Vorrat zur Frontscheibe?",
+  "options": [
+   "Die elektrische Wascherpumpe.",
+   "Der Wischermotor.",
+   "Die Spritzdüse."
+  ],
+  "correct_index": 0,
+  "explanation": "Sie erzeugt den Förderstrom vom Behälter zu den Düsen.",
+  "option_explanations": [
+   "Sie erzeugt den Förderstrom vom Behälter zu den Düsen.",
+   "Er bewegt das Wischergestänge und fördert keine Flüssigkeit.",
+   "Sie formt den austretenden Strahl, treibt den Förderstrom aber nicht an."
+  ],
+  "image_id": "c-ags-019",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-WASCH",
+   "AGS-WISCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-056",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Scheibenwaschanlage",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Welche Aufgabe erfüllt das letzte Bauteil im Flüssigkeitspfad?",
+  "options": [
+   "Die Waschflüssigkeit auf die Scheibe richten und verteilen.",
+   "Das Wischerblatt über die Scheibe bewegen.",
+   "Waschflüssigkeit nach Gebrauch wieder sammeln."
+  ],
+  "correct_index": 0,
+  "explanation": "Die Düse bestimmt das Spritzbild am Austritt.",
+  "option_explanations": [
+   "Die Düse bestimmt das Spritzbild am Austritt.",
+   "Dazu dient der separate mechanische Antrieb.",
+   "Der dargestellte Pfad endet an der Scheibe."
+  ],
+  "image_id": "c-ags-019",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-WASCH",
+   "AGS-WISCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-057",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Scheibenwaschanlage",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Weshalb zeigt der Plan zwei Wege zur Scheibe, obwohl die Reinigung gemeinsam ausgelöst wird?",
+  "options": [
+   "Das Wischerblatt wird vom Druck der Waschflüssigkeit angetrieben.",
+   "Die Düse wird über das Wischergestänge mit Flüssigkeit versorgt.",
+   "Die Flüssigkeit wird gefördert, das Wischerblatt wird mechanisch bewegt."
+  ],
+  "correct_index": 2,
+  "explanation": "Die beiden Funktionen unterstützen sich, benötigen aber unterschiedliche Antriebswege.",
+  "option_explanations": [
+   "Seine Bewegung kommt im Schema vom Wischermotor.",
+   "Der Schlauch von der Pumpe führt die Flüssigkeit zu.",
+   "Die beiden Funktionen unterstützen sich, benötigen aber unterschiedliche Antriebswege."
+  ],
+  "image_id": "c-ags-019",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-WASCH",
+   "AGS-WISCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-058",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorcharakteristik",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "An welchem Betriebspunkt liefert der Motor laut Kennwerttabelle das grösste Drehmoment?",
+  "options": [
+   "Bei I.",
+   "Bei II.",
+   "Bei III."
+  ],
+  "correct_index": 1,
+  "explanation": "1800 Nm übertreffen sowohl 1400 als auch 1500 Nm.",
+  "option_explanations": [
+   "1400 Nm sind kleiner als die 1800 Nm bei II.",
+   "1800 Nm übertreffen sowohl 1400 als auch 1500 Nm.",
+   "Eine höhere Drehzahl bedeutet nicht automatisch ein höheres Drehmoment."
+  ],
+  "image_id": "c-ags-020",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ASA34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorcharakteristik"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-059",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorcharakteristik",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Wie verhält sich die Motorleistung bei III zu jener bei II? Vergleichen Sie Drehmoment × Drehzahl.",
+  "options": [
+   "Sie ist bei III kleiner.",
+   "Sie ist bei III grösser.",
+   "Sie ist gleich gross."
+  ],
+  "correct_index": 1,
+  "explanation": "1500 × 1800 = 2 700 000 gegenüber 1800 × 1200 = 2 160 000. Der Umrechnungsfaktor ist gleich.",
+  "option_explanations": [
+   "Das kleinere Drehmoment wird durch die höhere Drehzahl mehr als ausgeglichen.",
+   "1500 × 1800 = 2 700 000 gegenüber 1800 × 1200 = 2 160 000. Der Umrechnungsfaktor ist gleich.",
+   "Die Produkte aus Drehmoment und Drehzahl unterscheiden sich."
+  ],
+  "image_id": "c-ags-020",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ASA34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorcharakteristik"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-060",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorcharakteristik",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Bei welchem Betriebspunkt gibt der Motor pro Kurbelwellenumdrehung mehr mechanische Arbeit ab? Das jeweilige Drehmoment bleibt während der Umdrehung konstant.",
+  "options": [
+   "Bei beiden gleich viel.",
+   "Bei I mehr als bei II.",
+   "Bei II mehr als bei I."
+  ],
+  "correct_index": 2,
+  "explanation": "Bei gleichem Drehwinkel wächst die Arbeit mit dem Drehmoment. 1800 Nm sind mehr als 1400 Nm.",
+  "option_explanations": [
+   "Der gleiche Drehwinkel allein legt die Arbeit nicht fest.",
+   "Das kleinere Drehmoment bei I ergibt bei gleichem Winkel weniger Arbeit.",
+   "Bei gleichem Drehwinkel wächst die Arbeit mit dem Drehmoment. 1800 Nm sind mehr als 1400 Nm."
+  ],
+  "image_id": "c-ags-020",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ASA34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorcharakteristik"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-061",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Selbstzündung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Ein Dieselmotor verdichtet beim Start zunächst nur Luft. Was löst später die Verbrennung des eingespritzten Diesels aus?",
+  "options": [
+   "Ein Funke an der Einspritzdüse.",
+   "Der Druck im Treibstofftank.",
+   "Die hohe Temperatur der verdichteten Luft."
+  ],
+  "correct_index": 2,
+  "explanation": "Der fein eingespritzte Diesel entzündet sich nach kurzer Verzögerung in der heissen Luft.",
+  "option_explanations": [
+   "Die Düse zerstäubt Treibstoff und bildet keine Funkenstrecke.",
+   "Der Tankdruck erhitzt die Luft im Zylinder nicht auf Zündtemperatur.",
+   "Der fein eingespritzte Diesel entzündet sich nach kurzer Verzögerung in der heissen Luft."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR",
+   "AGS-GLUEH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Selbstzündung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-062",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Glühkerze",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundlagen",
+  "question": "Welche Aufgabe hat eine Glühkerze bei einem dafür ausgerüsteten Dieselmotor während des Kaltstarts?",
+  "options": [
+   "Sie zündet jede einzelne Einspritzung mit einem Funken.",
+   "Sie stellt zusätzliche Wärme für die Selbstzündung bereit.",
+   "Sie spritzt eine kleine Startmenge Diesel ein."
+  ],
+  "correct_index": 1,
+  "explanation": "Das Heizelement erleichtert die Verbrennung unter kalten Startbedingungen.",
+  "option_explanations": [
+   "Eine Glühkerze erhitzt ihre Oberfläche und erzeugt keinen getakteten Zündfunken.",
+   "Das Heizelement erleichtert die Verbrennung unter kalten Startbedingungen.",
+   "Das Dosieren und Einspritzen übernimmt der Injektor."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-GLUEH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Glühkerze"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-063",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Fremdzündung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Ein gasbetriebener Lastwagen hat laut Fahrzeugbeschreibung einen fremdgezündeten Ottomotor. Was leitet dort die reguläre Verbrennung ein?",
+  "options": [
+   "Die Glühkerze als dauernde offene Flamme.",
+   "Die Selbstzündung des Gases allein durch Verdichten.",
+   "Ein zeitlich gesteuerter Funke an der Zündkerze."
+  ],
+  "correct_index": 2,
+  "explanation": "Er entzündet das zündfähige Gas-Luft-Gemisch.",
+  "option_explanations": [
+   "Glühen ist keine offene Flamme und hier nicht das vorgesehene Zündverfahren.",
+   "Der beschriebene Motor arbeitet mit Fremdzündung.",
+   "Er entzündet das zündfähige Gas-Luft-Gemisch."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FUNK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Fremdzündung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-064",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Schwungrad",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Zwischen zwei Arbeitstakten gibt der Zylinder keine neue Verbrennungsarbeit ab. Was trägt zum gleichmässigeren Weiterdrehen der Kurbelwelle bei?",
+  "options": [
+   "Der Treibstoffvorrat im Rail.",
+   "Die im Schwungrad gespeicherte Bewegungsenergie.",
+   "Die Vorspannung der Ventilfedern allein."
+  ],
+  "correct_index": 1,
+  "explanation": "Die rotierende Masse nimmt Energie auf und gibt sie während des Zyklus wieder ab.",
+  "option_explanations": [
+   "Er speichert Treibstoff unter Druck, aber keine Drehbewegung der Kurbelwelle.",
+   "Die rotierende Masse nimmt Energie auf und gibt sie während des Zyklus wieder ab.",
+   "Ventilfedern schliessen Ventile und ersetzen die Schwungmasse nicht."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-SCHWUNG"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Schwungrad"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-065",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Ventiltrieb",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Womit stimmt ein mechanischer Ventiltrieb die Öffnung der Ventile auf die Kolbenbewegung ab?",
+  "options": [
+   "Mit der zur Raddrehzahl synchronisierten Gelenkwelle.",
+   "Mit der zur Kurbelwelle synchronisierten Nockenwelle.",
+   "Mit der Drehzahl des Kühlerlüfters."
+  ],
+  "correct_index": 1,
+  "explanation": "Die Lage der Nocken bestimmt die Ventilbetätigung im Arbeitsspiel.",
+  "option_explanations": [
+   "Die Raddrehzahl kann sich durch Gangwahl unabhängig von der Motorsteuerzeit ändern.",
+   "Die Lage der Nocken bestimmt die Ventilbetätigung im Arbeitsspiel.",
+   "Der Kühlluftbedarf bestimmt keine Ventilsteuerzeit."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Ventiltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-066",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Viskosität",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundlagen",
+  "question": "Welche Eigenschaft ist mit der Viskosität eines Motoröls gemeint?",
+  "options": [
+   "Seine Wärmekapazität pro Kilogramm.",
+   "Sein Widerstand gegen das Fliessen.",
+   "Seine Masse pro Liter."
+  ],
+  "correct_index": 1,
+  "explanation": "Die Viskosität beschreibt das Fliessverhalten bei einer bestimmten Temperatur.",
+  "option_explanations": [
+   "Diese beschreibt die zur Temperaturänderung benötigte Wärme.",
+   "Die Viskosität beschreibt das Fliessverhalten bei einer bestimmten Temperatur.",
+   "Masse je Volumen bezeichnet die Dichte."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-VISKO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viskosität"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-067",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Ausgleichsbehälter",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Warum enthält ein geschlossenes Kühlsystem einen Ausgleichsbehälter mit Ausdehnungsraum?",
+  "options": [
+   "Der Behälter muss die gesamte Motorwärme an die Luft abgeben.",
+   "Der Behälter bestimmt den Öffnungszeitpunkt der Motorventile.",
+   "Das Kühlmittel kann beim Erwärmen an Volumen zunehmen."
+  ],
+  "correct_index": 2,
+  "explanation": "Der Ausdehnungsraum nimmt die Volumenänderung des Kreislaufs auf.",
+  "option_explanations": [
+   "Die Hauptwärmeabgabe an die Luft erfolgt über den Kühler.",
+   "Diesen Zeitpunkt steuert der Ventiltrieb.",
+   "Der Ausdehnungsraum nimmt die Volumenänderung des Kreislaufs auf."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Ausgleichsbehälter"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-068",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kühlmittelzusätze",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Welche zwei Aufgaben erfüllt ein dafür freigegebener Kühlmittelzusatz neben dem Wärmetransport des Gemischs?",
+  "options": [
+   "Frostschutz und Korrosionsschutz.",
+   "Regelung der Pumpendrehzahl und des Systemdrucks.",
+   "Steuerung des Lüfters und des Thermostats."
+  ],
+  "correct_index": 0,
+  "explanation": "Eine geeignete Mischung schützt vor Gefrieren und schützt Werkstoffe im Kühlkreislauf.",
+  "option_explanations": [
+   "Eine geeignete Mischung schützt vor Gefrieren und schützt Werkstoffe im Kühlkreislauf.",
+   "Pumpenantrieb und Druckregelung sind Aufgaben von Bauteilen.",
+   "Die Temperaturregelung erfolgt durch die dafür vorgesehenen Bauteile."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelzusätze"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-069",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Drehmomentwandler",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Worin unterscheidet sich die Aufgabe eines Wandler-Pumpenrads von jener einer trockenen Reibscheibe?",
+  "options": [
+   "Das Pumpenrad beschleunigt Öl und überträgt so Leistung auf das Turbinenrad.",
+   "Das Pumpenrad presst trockene Beläge auf das Turbinenrad.",
+   "Das Pumpenrad wählt durch Verschieben ein Zahnradpaar aus."
+  ],
+  "correct_index": 0,
+  "explanation": "Beim offenen Wandler erfolgt die Übertragung über bewegte Flüssigkeit.",
+  "option_explanations": [
+   "Beim offenen Wandler erfolgt die Übertragung über bewegte Flüssigkeit.",
+   "Das ist nicht das hydrodynamische Funktionsprinzip.",
+   "Die Gangwahl ist eine andere Aufgabe als die Leistungsübertragung im Wandler."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WANDLER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Drehmomentwandler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-070",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Wandlerüberbrückung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Welche Wirkung hat die vollständig geschlossene Überbrückungskupplung eines Drehmomentwandlers?",
+  "options": [
+   "Sie erhöht den Schlupf zwischen Pumpen- und Turbinenrad.",
+   "Sie verbindet Ein- und Ausgang mechanisch und vermeidet Wandlerschlupf.",
+   "Sie trennt den Motor vollständig vom Getriebe."
+  ],
+  "correct_index": 1,
+  "explanation": "Der Kraftfluss kann den hydrodynamischen Übertragungsweg umgehen.",
+  "option_explanations": [
+   "Eine geschlossene mechanische Verbindung gleicht die Drehzahlen an.",
+   "Der Kraftfluss kann den hydrodynamischen Übertragungsweg umgehen.",
+   "Überbrücken stellt gerade eine mechanische Verbindung her."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WANDLER",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wandlerüberbrückung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-071",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Neutralstellung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Der Motor läuft, die Kupplung ist geschlossen und das Schaltgetriebe steht in Neutralstellung. Warum entsteht kein durchgehender Antrieb bis zu den Rädern?",
+  "options": [
+   "Das Differenzial trennt in Neutralstellung beide Achswellen.",
+   "Kein Fahrgang verbindet die Getriebeeingangswelle mit dem Abtrieb.",
+   "Die Kurbelwelle bleibt bei laufendem Motor stehen."
+  ],
+  "correct_index": 1,
+  "explanation": "Die Eingangswelle dreht sich mit dem Motor. In Neutralstellung überträgt kein Fahrgang ihr Drehmoment auf die Abtriebswelle.",
+  "option_explanations": [
+   "Die Unterbrechung entsteht bereits im Getriebe.",
+   "Die Eingangswelle dreht sich mit dem Motor. In Neutralstellung überträgt kein Fahrgang ihr Drehmoment auf die Abtriebswelle.",
+   "Ein laufender Hubkolbenmotor dreht seine Kurbelwelle."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Neutralstellung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-072",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Leitungsschutz",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Wozu dient eine passend ausgelegte Schmelzsicherung im Leitungszweig eines elektrischen Verbrauchers?",
+  "options": [
+   "Sie begrenzt die Spannung fortlaufend auf den aufgedruckten Amperewert.",
+   "Sie speichert kurzzeitig Strom für das Einschalten.",
+   "Sie unterbricht den Stromkreis bei hinreichend grossem und langem Überstrom."
+  ],
+  "correct_index": 2,
+  "explanation": "Das schützt die Leitung vor unzulässiger Erwärmung.",
+  "option_explanations": [
+   "Ampere bezeichnet Stromstärke. Eine Schmelzsicherung ist kein Spannungsregler.",
+   "Sie ist kein Energiespeicher.",
+   "Das schützt die Leitung vor unzulässiger Erwärmung."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-SICH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Leitungsschutz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-073",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Spannungsregelung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Welche Grösse beeinflusst der Generatorregler, damit die elektrische Versorgung bei wechselnder Motordrehzahl geeignet bleibt?",
+  "options": [
+   "Die Erregung des Generators und damit seine Ausgangsspannung.",
+   "Die Übersetzung des eingelegten Fahrgangs.",
+   "Das Übersetzungsverhältnis des Starterritzels."
+  ],
+  "correct_index": 0,
+  "explanation": "Der Regler passt die Generatorleistung an die Betriebsbedingungen an.",
+  "option_explanations": [
+   "Der Regler passt die Generatorleistung an die Betriebsbedingungen an.",
+   "Diese ist eine Funktion des Getriebes.",
+   "Der Starter ist im normalen Fahrbetrieb nicht im Eingriff."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-REGLER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Spannungsregelung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-074",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Masseverbindung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Bei einem Lastwagen mit Minus an Masse führt nur eine Plusleitung zu einer Leuchte. Wie kann ein geschlossener Stromweg entstehen?",
+  "options": [
+   "Über eine leitende Masseverbindung zurück zum Minuspol.",
+   "Über den Reifen zur Fahrbahn und von dort zur Batterie.",
+   "Über die Plusleitung ohne Verbindung zur zweiten Batterieklemme."
+  ],
+  "correct_index": 0,
+  "explanation": "Fahrzeugmasse und Masseleitung bilden den Rückleiter.",
+  "option_explanations": [
+   "Fahrzeugmasse und Masseleitung bilden den Rückleiter.",
+   "Ein Rückweg über die Strasse ist für den Bordstromkreis nicht vorgesehen.",
+   "Ein einzelner Anschluss ohne Rückleiter schliesst den Stromkreis nicht."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-MASSE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Masseverbindung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-075",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Gesamtübersetzung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Ein Fahrgang hat eine Untersetzung von 3 : 1, der nachgeschaltete Achsantrieb von 4 : 1. Wie viele Umdrehungen macht der Getriebeeingang bei Geradeausfahrt pro Radumdrehung?",
+  "options": [
+   "7 Umdrehungen.",
+   "12 Umdrehungen.",
+   "4 Umdrehungen."
+  ],
+  "correct_index": 1,
+  "explanation": "Die Untersetzungen wirken nacheinander. 3 × 4 = 12 Eingangsumdrehungen pro Radumdrehung.",
+  "option_explanations": [
+   "Die Stufen werden multipliziert. Die Summe 3 + 4 beschreibt den Kraftweg nicht.",
+   "Die Untersetzungen wirken nacheinander. 3 × 4 = 12 Eingangsumdrehungen pro Radumdrehung.",
+   "Das berücksichtigt nur den Achsantrieb und lässt den eingelegten Gang aus."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Gesamtübersetzung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-076",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Druckrückmeldung beim Common Rail",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Das Steuergerät soll den tatsächlichen Druck im gemeinsamen Speicher mit dem Sollwert vergleichen. An welchem markierten Bauteil erfasst der Raildrucksensor diesen Wert?",
+  "options": [
+   "An Messstelle I.",
+   "An Messstelle II.",
+   "An Messstelle III."
+  ],
+  "correct_index": 1,
+  "explanation": "II bezeichnet das Rail. Der dort erfasste Druck ist die Rückmeldung für die Regelung.",
+  "option_explanations": [
+   "Der Pumpeneintritt liegt vor der Hochdruckerzeugung.",
+   "II bezeichnet das Rail. Der dort erfasste Druck ist die Rückmeldung für die Regelung.",
+   "Der Düsenaustritt ist nicht der Messort für den Druck im gemeinsamen Speicher."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckrückmeldung beim Common Rail"
+  ]
+ },
+ {
+  "id": "C-AGS-077",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Voreinspritzung im Dieselmotor",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Das Diagramm zeigt zwei Einspritzimpulse desselben Injektors in einem Arbeitsspiel. Was bezweckt die kleine Menge in Impuls I vor der Hauptmenge?",
+  "options": [
+   "Nach abgeschlossener Hauptverbrennung die Abgastemperatur anheben.",
+   "Den gesamten für diesen Takt vorgesehenen Diesel bereits einspritzen.",
+   "Den Verbrennungsbeginn der Hauptmenge weicher gestalten."
+  ],
+  "correct_index": 2,
+  "explanation": "Eine kleine Voreinspritzung kann den Druckanstieg bei der Hauptverbrennung und das Verbrennungsgeräusch mindern.",
+  "option_explanations": [
+   "Eine Nacheinspritzung läge zeitlich hinter der Hauptmenge.",
+   "Den grössten Anteil liefert im Diagramm erst Impuls II.",
+   "Eine kleine Voreinspritzung kann den Druckanstieg bei der Hauptverbrennung und das Verbrennungsgeräusch mindern."
+  ],
+  "image_id": "c-res-impuls",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "RES-PILOT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Voreinspritzung im Dieselmotor"
+  ]
+ },
+ {
+  "id": "C-AGS-078",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Ölkühlung des Kolbens",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Ein Ölstrahl trifft von unten auf das Bauteil I. Weshalb wird Öl an diese Stelle geführt?",
+  "options": [
+   "Es dichtet den Brennraum gegen den Ansaugkanal ab.",
+   "Es stellt den Einspritzdruck im Brennraum ein.",
+   "Es nimmt Wärme an der Kolbenunterseite auf."
+  ],
+  "correct_index": 2,
+  "explanation": "Öl führt Wärme vom heissen Kolben ab und fliesst in den Schmierkreislauf zurück.",
+  "option_explanations": [
+   "Der Ölstrahl übernimmt keine Ventilabdichtung.",
+   "Den Einspritzdruck erzeugt das Kraftstoffsystem.",
+   "Öl führt Wärme vom heissen Kolben ab und fliesst in den Schmierkreislauf zurück."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "RES-KOLBEN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Ölkühlung des Kolbens"
+  ]
+ },
+ {
+  "id": "C-AGS-079",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Unsymmetrische Belastung der Starterbatterien",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Für einen 12-V-Verbraucher wird ein Anschluss nur an die linke Batterie des abgebildeten Satzes vorgeschlagen. Warum ist die dafür vorgesehene 24/12-V-Versorgung des Fahrzeugs vorzuziehen?",
+  "options": [
+   "Der Einzelabgriff entlädt die beiden Batterien unterschiedlich.",
+   "Der Einzelabgriff legt die vollen 24 V an den 12-V-Verbraucher.",
+   "Der Einzelabgriff schaltet beide Batterien für alle Verbraucher parallel."
+  ],
+  "correct_index": 0,
+  "explanation": "Nur die linke Batterie würde den zusätzlichen Strom liefern. Der geeignete Wandler nutzt dagegen den ganzen Satz.",
+  "option_explanations": [
+   "Nur die linke Batterie würde den zusätzlichen Strom liefern. Der geeignete Wandler nutzt dagegen den ganzen Satz.",
+   "An den Polen einer einzelnen Batterie liegt hier deren Nennspannung von 12 V.",
+   "Ein zusätzlicher Verbraucher an einer Batterie ändert die Verbindung zwischen den Batterien nicht in eine Parallelschaltung."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "RES-BATT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Unsymmetrische Belastung der Starterbatterien"
+  ]
+ }
+]

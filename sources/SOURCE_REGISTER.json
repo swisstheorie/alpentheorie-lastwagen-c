@@ -1,0 +1,1914 @@
+{
+ "ASA-6.1": {
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=57",
+  "title": "asa Katalog der Handlungskompetenzen und Lernziele",
+  "provision": "6.1, S. 56–57 (CZV)",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "related_objective": "CZV scope comparison only",
+  "reuse_conditions": "Referenz und eigene Zusammenfassung. Nachdruck nur mit ausdrücklicher Genehmigung der asa.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "ASA-6.2": {
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=58",
+  "title": "asa Katalog der Handlungskompetenzen und Lernziele",
+  "provision": "6.2, S. 56 und 58 (VZV/CZV)",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "related_objective": "6.2",
+  "reuse_conditions": "Referenz und eigene Zusammenfassung. Nachdruck nur mit ausdrücklicher Genehmigung der asa.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "VZV-AN11-II-2.1": {
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+  "title": "Verkehrszulassungsverordnung (VZV), SR 741.51",
+  "provision": "Art. 21 Abs. 1 und Anhang 11 Ziff. II.2.1",
+  "version": "20260101",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.1",
+  "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "VDO-DTCO41-P34": {
+  "url": "https://www.fleet.vdo.de/media/w5clxhaa/ba_dtco_41_de_web_2023-02-06.pdf#page=34",
+  "title": "VDO DTCO 4.1 Betriebsanleitung",
+  "provision": "S. 34, Piktogramme (Übersicht)",
+  "version": "Dateifassung 2023-02-06",
+  "verified_on": "2026-12-05",
+  "related_objective": "6.2",
+  "reuse_conditions": "Technischer Vergleich. Keine Herstellerabbildung übernommen.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "ARV1-A3": {
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+  "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+  "provision": "Art. 3 Abs. 1 Bst. a",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.1",
+  "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "ARV1-A4": {
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+  "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+  "provision": "Art. 4 Abs. 1 Bst. a, f, h und k sowie Abs. 4",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.1",
+  "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "ARV1-A14": {
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+  "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+  "provision": "Art. 14 Abs. 1",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "related_objective": "6.2",
+  "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "ARV1-A14A": {
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+  "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+  "provision": "Art. 14a Abs. 1 Bst. a–e und Abs. 4–5",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "related_objective": "6.2",
+  "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "ARV1-A14B": {
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+  "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+  "provision": "Art. 14b Abs. 1–6",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "related_objective": "6.2",
+  "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "ARV1-A14C": {
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+  "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+  "provision": "Art. 14c Abs. 1–3",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "related_objective": "6.2",
+  "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "ARV1-A2": {
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+  "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+  "provision": "Art. 2 Bst. f, g und l",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "related_objective": "6.2",
+  "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "ARV1-A13B": {
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+  "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+  "provision": "Art. 13b Abs. 4",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "related_objective": "6.2",
+  "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "ARV1-A18": {
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+  "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+  "provision": "Art. 18 Abs. 1",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "related_objective": "6.2",
+  "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "VTS-A9A": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1995/4425_4425_4425/de",
+  "title": "Verordnung über die technischen Anforderungen an Strassenfahrzeuge (VTS), SR 741.41",
+  "provision": "Art. 9a Abs. 2",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.1",
+  "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "ASTRA-FT": {
+  "url": "https://www.astra.admin.ch/de/fahrtschreiber",
+  "title": "ASTRA: Fahrtschreiber",
+  "provision": "Digitaler Fahrtschreiber: Fahrer und Vollzugsbeamter",
+  "version": "Abrufstand 2026-12-05",
+  "verified_on": "2026-12-05",
+  "related_objective": "6.2",
+  "reuse_conditions": "Referenz und eigene Zusammenfassung. Keine Abbildung übernommen.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "VDO-DTCO41-P33": {
+  "url": "https://www.fleet.vdo.de/media/w5clxhaa/ba_dtco_41_de_web_2023-02-06.pdf#page=33",
+  "title": "VDO DTCO 4.1 Betriebsanleitung",
+  "provision": "S. 33, Piktogramme der Aktivitäten",
+  "version": "Dateifassung 2023-02-06",
+  "verified_on": "2026-12-05",
+  "related_objective": "6.2",
+  "reuse_conditions": "Technischer Vergleich. Keine Herstellerabbildung übernommen.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "TRV-VZV-22": {
+  "title": "Verkehrszulassungsverordnung (SR 741.51)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de",
+  "provision": "Anhang 11 Ziff. II.2.2",
+  "version": "20260101",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "TRV-ASA-15": {
+  "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=13",
+  "provision": "1.5 Allgemeine Vorschriften, S. 13",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "TRV-VRV-60": {
+  "title": "Verkehrsregelnverordnung (SR 741.11)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_60",
+  "provision": "Art. 60 Abs. 2 und 4",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "text_crosscheck": "https://juriup.ch/de/gesetze/vrv/art-60/"
+ },
+ "TRV-VRV-61": {
+  "title": "Verkehrsregelnverordnung (SR 741.11)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_61",
+  "provision": "Art. 61 Abs. 1, 3–5",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "text_crosscheck": "https://juriup.ch/de/gesetze/vrv/art-61/"
+ },
+ "TRV-VRV-41": {
+  "title": "Verkehrsregelnverordnung (SR 741.11)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_41",
+  "provision": "Art. 41 Abs. 1bis und 2",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "text_crosscheck": "https://juriup.ch/de/gesetze/vrv/art-41/"
+ },
+ "TRV-VRV-21": {
+  "title": "Verkehrsregelnverordnung (SR 741.11)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_21",
+  "provision": "Art. 21 Abs. 1–3",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "text_crosscheck": "https://juriup.ch/de/gesetze/vrv/art-21/"
+ },
+ "TRV-VRV-91": {
+  "title": "Verkehrsregelnverordnung (SR 741.11)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_91",
+  "provision": "Art. 91 Abs. 1–3",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "text_crosscheck": "https://juriup.ch/de/gesetze/vrv/art-91/"
+ },
+ "TRV-VRV-91a": {
+  "title": "Verkehrsregelnverordnung (SR 741.11)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_91a",
+  "provision": "Art. 91a Abs. 1 Bst. d, g, h, j und o, Abs. 2bis–4",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "text_crosscheck": "https://juriup.ch/de/gesetze/vrv/art-91a/"
+ },
+ "TRV-VRV-92": {
+  "title": "Verkehrsregelnverordnung (SR 741.11)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_92",
+  "provision": "Art. 92 Abs. 1 und 2 Bst. b",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "text_crosscheck": "https://juriup.ch/de/gesetze/vrv/art-92/"
+ },
+ "UV23-VZV": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de",
+  "provision": "VZV, Art. 21 und Anhang 11 II.2.3",
+  "version": "20260101",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verkehrszulassungsverordnung (VZV), SR 741.51"
+ },
+ "UV23-ASA": {
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=65",
+  "provision": "asa, Kapitel 7.2, S. 65 und 67, VZV/CZV; Kap. 7.2, S. 67",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Katalog der Handlungskompetenzen und Lernziele für Lenker/innen schwerer Motorfahrzeuge"
+ },
+ "UV23-V23": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_23",
+  "provision": "VRV, Art. 23",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verkehrsregelnverordnung (VRV), SR 741.11"
+ },
+ "UV23-V54": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_54",
+  "provision": "VRV, Art. 54",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verkehrsregelnverordnung (VRV), SR 741.11"
+ },
+ "UV23-V55": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_55",
+  "provision": "VRV, Art. 55",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verkehrsregelnverordnung (VRV), SR 741.11"
+ },
+ "UV23-V56": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_56",
+  "provision": "VRV Art. 56 Abs. 1 und 2; für C-UV-025 insbesondere Abs. 4 (nachträgliche Kenntnis).",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verkehrsregelnverordnung (VRV), SR 741.11"
+ },
+ "UV23-SVG": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1959/679_705_685/de#art_51",
+  "provision": "SVG, Art. 51",
+  "version": "20260701",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Strassenverkehrsgesetz (SVG), SR 741.01"
+ },
+ "UV23-BR": {
+  "url": "https://www.astra.admin.ch/de/verhaltensregeln",
+  "provision": "ASTRA, Verhalten bei Brand im Tunnel",
+  "version": "Webfassung",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "ASTRA – Verhaltensregeln"
+ },
+ "UV23-TUN": {
+  "url": "https://blog.astra.admin.ch/wie-erkenne-ich-gefahr-im-tunnel/",
+  "provision": "SOS-Nische, Standortermittlung. Ergänzend ASTRA-Broschüre: Unfall im Tunnel, mit Abstand rechts anhalten.",
+  "version": "Webfassung, Abruf 06.12.2026",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "title": "ASTRA – Wie erkenne ich Gefahr im Tunnel?",
+  "original_url": "https://www.astra.admin.ch/dam/astra/de/dokumente/abteilung_strasseninfrastrukturallgemein/broschuere_sicherheitimtunnel.pdf.download.pdf/broschuere_sicherheitimtunnel.pdf",
+  "supporting_urls": [
+   "https://www.tcs.ch/de/testberichte-ratgeber/ratgeber/verkehrsregeln/tunnel.php",
+   "https://www.tcs.ch/mam/Verkehrssicherheit/PDF/Booklets/broschuere-autobahn.pdf#page=25"
+  ]
+ },
+ "VZV-AN11-II-2.4": {
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+  "title": "VZV, SR 741.51",
+  "provision": "Anhang 11 II.2.4, S. 132",
+  "version": "20260101",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.4",
+  "expert_review": "pending"
+ },
+ "RAD-ASA-2.3": {
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=18",
+  "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+  "provision": "2.3, S. 15 und 18. Radwechsel unter Einhaltung der Reihenfolge und Sicherheitsmassnahmen (K2).",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.4",
+  "expert_review": "pending"
+ },
+ "RAD-MAN-TG3": {
+  "url": "https://public.man.eu/media/service/asp/media/de/899275.pdf",
+  "title": "MAN Truck & Bus, Pannenhilfe, Bergen und Abschleppen",
+  "provision": "Radwechsel und Reifendruck, S. 97–109. Ausstattungsabhängige Beispiele.",
+  "version": "DI.99185-1067",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.4",
+  "expert_review": "pending"
+ },
+ "VZV-AN11-II-2.5": {
+  "title": "Verkehrszulassungsverordnung (SR 741.51)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de",
+  "version": "20260101",
+  "provision": "Anhang 11 II.2.5, Kategorie C",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.5",
+  "expert_review": "pending"
+ },
+ "GAM-ASA-1.5": {
+  "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=13",
+  "version": "07.09.2023",
+  "provision": "1.5, erlaubte Masse und Gewichte schwerer Motorwagen und Anhänger",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.5",
+  "expert_review": "pending"
+ },
+ "GAM-VTS-7": {
+  "title": "VTS (SR 741.41)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1995/4425_4425_4425/de#art_7",
+  "version": "20261001",
+  "provision": "Art. 7",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.5",
+  "expert_review": "pending"
+ },
+ "GAM-VTS-8": {
+  "title": "VTS (SR 741.41)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1995/4425_4425_4425/de#art_8",
+  "version": "20261001",
+  "provision": "Art. 8",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.5",
+  "expert_review": "pending"
+ },
+ "GAM-VRV-64": {
+  "title": "VRV (SR 741.11)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_64",
+  "version": "20261001",
+  "provision": "Art. 64",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.5",
+  "expert_review": "pending"
+ },
+ "GAM-VRV-65": {
+  "title": "VRV (SR 741.11)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_65",
+  "version": "20261001",
+  "provision": "Art. 65",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.5",
+  "expert_review": "pending"
+ },
+ "GAM-VRV-65A": {
+  "title": "VRV (SR 741.11)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_65a",
+  "version": "20261001",
+  "provision": "Art. 65a",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.5",
+  "expert_review": "pending"
+ },
+ "GAM-VRV-66": {
+  "title": "VRV (SR 741.11)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_66",
+  "version": "20261001",
+  "provision": "Art. 66",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.5",
+  "expert_review": "pending"
+ },
+ "GAM-VRV-67": {
+  "title": "VRV (SR 741.11)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_67",
+  "version": "20261001",
+  "provision": "Art. 67",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.5",
+  "expert_review": "pending"
+ },
+ "SBH-VZV26": {
+  "title": "Verkehrszulassungsverordnung, SR 741.51",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de",
+  "provision": "Anhang 11 II Ziff. 2.6, bauartbedingte Sichtbehinderung",
+  "version": "20260101",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "reviewer": "Interner Quellenabgleich"
+ },
+ "SBH-ASA31": {
+  "title": "asa: Katalog der Handlungskompetenzen und Lernziele",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=23",
+  "provision": "3.1 Vorbereitung zur Fahrt; VZV-Zuordnung S. 22",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "reviewer": "Interner Quellenabgleich"
+ },
+ "SBH-ASA33": {
+  "title": "asa: Katalog der Handlungskompetenzen und Lernziele",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=26",
+  "provision": "3.3 Verhalten im Strassenverkehr; VZV-Zuordnung S. 22",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "reviewer": "Interner Quellenabgleich"
+ },
+ "SBH-VRV17": {
+  "title": "Verkehrsregelnverordnung, SR 741.11",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_17",
+  "provision": "Art. 17 Abs. 1 und 2",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "reviewer": "Interner Quellenabgleich"
+ },
+ "SBH-SPIEGEL": {
+  "title": "BG Verkehr: Gebrauchsanleitung Spiegeleinstellplanen",
+  "url": "https://www.bg-verkehr.de/redaktion/medien-und-downloads/informationen/branchen/gueterkraftverkehr/spiegeleinstellplanen_gebrauchsanleitung_nach_8_21.pdf",
+  "provision": "Abschnitt 3: Einstellen der Spiegel. Technische Referenz, keine Schweizer Zulassungsvorgabe.",
+  "version": "Planen ab August 2021",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "reviewer": "Interner Quellenabgleich"
+ },
+ "SBH-OPTIK": {
+  "title": "University of Texas – Electromagnetism and Optics",
+  "url": "https://farside.ph.utexas.edu/teaching/316/316.pdf#page=222",
+  "provision": "Kap. 13: Konvexspiegel, Bildgrösse und Sichtfeld. Kamera: siehe Zusatzbelege, Bildfeld und Fehlerbilder.",
+  "version": "Webfassung, Abruf 06.12.2026",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "reviewer": "Interner Quellenabgleich",
+  "original_url": "https://www.volvotrucks.ch/de-ch/news/insights/articles/2024/jan/driving-with-a-camera-monitor-system-or-mirrors_msm_moved.html",
+  "supporting_urls": [
+   "https://www.volvotrucks.com/en-en/news-stories/insights/articles/2024/jan/driving-with-a-camera-monitor-system-or-mirrors.html",
+   "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/2016/R046r6e.pdf#page=90",
+   "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V017-5599.pdf#page=2",
+   "https://downloads.regulations.gov/NHTSA-2018-0067-12540/attachment_1.pdf#page=146"
+  ]
+ },
+ "SBH-BERN": {
+  "title": "Kantonspolizei Bern: Unsichtbar im toten Winkel",
+  "url": "https://www.blog.police.be.ch/2019/08/08/unsichtbar-im-toten-winkel/",
+  "provision": "Sichtlücken neben Lastwagen und Gefährdung beim Abbiegen",
+  "version": "2019-08-08",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "reviewer": "Interner Quellenabgleich"
+ },
+ "SBH-BG-RANG": {
+  "title": "BG Verkehr: Rangieren, Rückwärtsfahren und Einweisen",
+  "url": "https://www.bg-verkehr.de/arbeitssicherheit-gesundheit/branchen/gueterkraftverkehr/rund-ums-fahren/rangieren-rueckwaertsfahren-und-einweisen",
+  "provision": "Manöverplanung, Einweisen, Kamera-Monitor-Systeme",
+  "version": "Webfassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "reviewer": "Interner Quellenabgleich"
+ },
+ "SBH-SUVA": {
+  "title": "Suva: Gefahr im Griff",
+  "url": "https://pksc.ch/uploads/seminare/gefahr_im_griff.pdf#page=21",
+  "provision": "Einweisen von Lastwagen; sichere Position und Kontakt zum Chauffeur",
+  "version": "PDF-Fassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "reviewer": "Interner Quellenabgleich"
+ },
+ "SBH-ASTRA": {
+  "title": "ASTRA: Fahrassistenzsysteme für Lastwagen, Busse und Gesellschaftswagen",
+  "url": "https://www.astra.admin.ch/de/fahrassistenzsysteme-fuer-lastwagen-busse-und-gesellschaftswagen",
+  "provision": "Totwinkelassistent als Kollisionswarnsystem beim Abbiegen",
+  "version": "Webfassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "reviewer": "Interner Quellenabgleich"
+ },
+ "SBH-BFU": {
+  "title": "BFU: Sorgfaltspflichten des Lastwagenfahrers beim Abbiegen",
+  "url": "https://www.bfu.ch/de/services/gerichtsentscheide/sorgfaltspflichten-des-lastwagenfahrers-beim-abbiegen-wenn-die-sicht-durch-den-toten-winkel-beschraenkt-ist",
+  "provision": "BGE 127 IV 34: verdecktes Velo beim Rechtsabbiegen",
+  "version": "Urteilsbesprechung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "reviewer": "Interner Quellenabgleich"
+ },
+ "RF27-MESS": {
+  "url": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifenprofil/",
+  "provision": "ADAC, Messstelle neben dem Verschleissanzeiger; nur Messmethode",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Mindestprofiltiefe Reifen: Wann es gefährlich wird",
+  "version": "19.05.2026"
+ },
+ "RF27-VZV": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de",
+  "provision": "VZV, Art. 21 und Anhang 11 II.2.7",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verkehrszulassungsverordnung (VZV), SR 741.51",
+  "version": "20260101"
+ },
+ "RF27-ASA": {
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=18",
+  "provision": "asa, Katalog vom 7. September 2023, S. 15 und 18, 2.3 Räder, Reifen, Federung (VZV)",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Katalog der Handlungskompetenzen und Lernziele für Lenker/innen schwerer Motorfahrzeuge",
+  "version": "07.09.2023"
+ },
+ "RF27-LAW": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1995/4425_4425_4425/de#art_58",
+  "provision": "VTS, Art. 58 Abs. 1, 4 und 6",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verordnung über die technischen Anforderungen an Strassenfahrzeuge (VTS), SR 741.41",
+  "version": "20261001"
+ },
+ "RF27-MARK": {
+  "url": "https://business.michelin.de/help-advice/truck/tyre-basics-what-tyre-size-for-truck",
+  "provision": "Michelin, Grössen- und Betriebskennzeichnung, Lastindex und Fertigungsdatum",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Welche Reifengröße brauche ich für meinen Lkw?",
+  "version": "Ohne ausgewiesene Ausgabe, Abruf 06.12.2026"
+ },
+ "RF27-R54": {
+  "url": "https://www.unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/2013/R054r3e.pdf#page=7",
+  "provision": "§2.28, Geschwindigkeitskategorie L",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "title": "UN Regulation No. 54 – Pneumatic tyres for commercial vehicles and their trailers",
+  "version": "Revision 3, einschliesslich Supplement 28",
+  "original_url": "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/r054r2e.pdf",
+  "supporting_urls": [
+   "https://treaties.un.org/doc/Publication/CN/2026/CN.27.2026-Eng.pdf",
+   "https://unece.org/sites/default/files/2025-04/ECE-TRANS-WP.29-2025-71e.pdf"
+  ]
+ },
+ "RF27-LI": {
+  "url": "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/2020/R054r3am5e.pdf#page=23",
+  "provision": "Annex 4, LI 150 und 154",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "title": "UN Regulation No. 54 – Pneumatic tyres for commercial vehicles and their trailers",
+  "version": "Revision 3, einschliesslich Supplement 28",
+  "original_url": "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/r054r2e.pdf",
+  "supporting_urls": [
+   "https://treaties.un.org/doc/Publication/CN/2026/CN.27.2026-Eng.pdf",
+   "https://unece.org/sites/default/files/2025-04/ECE-TRANS-WP.29-2025-71e.pdf"
+  ]
+ },
+ "RF27-GROOVE": {
+  "url": "https://business.michelin.de/reifen-nachschneiden",
+  "provision": "Michelin, Kennzeichnung und Voraussetzungen für das Nachschneiden",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Was passiert beim Nachschneiden von Reifen?",
+  "version": "Ohne ausgewiesene Ausgabe, Abruf 06.12.2026"
+ },
+ "RF27-PART": {
+  "url": "https://www.continental-tires.com/content/dam/conti-tires-cms/continental/b2b/truck/generation-5/continental-whitepaper-tires.pdf.coredownload.pdf",
+  "provision": "Continental, White Paper Commercial Vehicle Tires, Aufbau des Nutzfahrzeugreifens",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "White Paper: Commercial Vehicle Tires",
+  "version": "© 2020"
+ },
+ "RF27-WEAR": {
+  "url": "https://business.michelin.de/blog/articles/lkw-reifenrotation-die-antworten-auf-die-fragen",
+  "provision": "Michelin, Warnzeichen für unregelmässigen Reifenverschleiss",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Positionswechsel: Wichtige FAQs zur Langlebigkeit von Reifen",
+  "version": "Ohne ausgewiesene Ausgabe, Abruf 06.12.2026"
+ },
+ "RF27-PRESS": {
+  "url": "https://business.michelin.de/hilfe-ratgeber/lkw/wie-und-wann-lkw-reifendruck-pruefen",
+  "provision": "Michelin, Kaltdruckmessung, Druckvorgaben, Unterdruck und Wärmeentwicklung",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Wie und wann Sie den Luftdruck Ihrer Lkw-Reifen prüfen sollten",
+  "version": "Ohne ausgewiesene Ausgabe, Abruf 06.12.2026"
+ },
+ "RF27-REPAIR": {
+  "url": "https://business.michelin.de/help-advice/truck/tyre-wear-truck-tyre-repair",
+  "provision": "Michelin, Druckverlust und fachliche Beurteilung von Reifenschäden",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Reparatur von Lkw-Reifen und Vermeidung von Reifenschäden",
+  "version": "Ohne ausgewiesene Ausgabe, Abruf 06.12.2026"
+ },
+ "AK28-VZV": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de",
+  "provision": "VZV Art. 21, Anhang 11 II.2.8; theoretische Kenntnisse der Kategorie C.",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verkehrszulassungsverordnung (VZV), SR 741.51",
+  "version": "20260101"
+ },
+ "AK28-ASA": {
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf",
+  "provision": "asa 07.09.2023, S. 15 und 21, 2.6; S. 37, 3.12 nur Systeme, Verschluss und Sicherheitskontrollen.",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Katalog der Handlungskompetenzen und Lernziele für Lenker/innen schwerer Motorfahrzeuge",
+  "version": "07.09.2023"
+ },
+ "AK28-R55": {
+  "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ%3AL_202600275",
+  "provision": "Abschnitte 2.6 und 2.11, Anhänge 4 und 5. Bauarten, S-Wert und Kennzeichnung.",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "version": "ABl. L 2026/275, Änderungsserie 03",
+  "original_url": "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/2015/r055r2e.pdf",
+  "title": "UN-Regelung Nr. 55 – Mechanische Verbindungseinrichtungen",
+  "supporting_urls": [
+   "https://unece.org/sites/default/files/2025-05/R055r3e.pdf",
+   "https://unece.org/sites/default/files/2025-02/R055r3am3E.pdf"
+  ]
+ },
+ "AK28-RO": {
+  "url": "https://www.hirschi.com/media/itemfile/2022-06/284_211_1.pdf",
+  "provision": "ROCKINGER RO 400, Montage- und Betriebsanleitung, Geltungsbereich und Abschnitte 2 und 3. Modellbezogene Werte.",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "ROCKINGER RO★400 – Montage- und Betriebsanleitung",
+  "version": "MuB 016 007 M20, Rev. 01, 01/2021"
+ },
+ "AK28-JSK": {
+  "url": "https://www.hirschi.com/media/itemfile/2022-06/8390_211_2.pdf",
+  "provision": "Herstelleranleitung, französische Ausgabe. Kap. 4 Verschluss und Betrieb, Kap. 6 Wartung, nach Ausführung.",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "version": "MUB 002 004 M01 Rev. E, 03/2021",
+  "original_url": "https://www.hirschi.com/media/itemfile/2022-06/8399_211_1.pdf",
+  "title": "JOST – JSK 36 & JSK 37"
+ },
+ "AK28-AK": {
+  "url": "https://www.esselmann-shop.de/WebRoot/Store26/Shops/90343984/64B1/0110/A20C/9E66/5560/0A0C/6D12/568B/Montage_AK161-270.pdf#page=8",
+  "provision": "Kap. 4, S. 8: Verschleissanzeige für Kugel und Kopf. Herstellerbeschreibung zur separaten Sicherheitsanzeige siehe Produktbeleg.",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "title": "AL-KO – Servicehandbuch Zugkugelkupplung AK 161/270",
+  "version": "695096_a, 07/2015",
+  "supporting_urls": [
+   "https://ep.alko-tech.com/al-ko/de_at/produkte/kugelkupplung-ak-161-ak-270_pdt_641",
+   "https://bremsen-schoebel.de/wp-content/uploads/2025/08/Anhaenger_Katalog_BSN_08_2025.pdf#page=11"
+  ],
+  "original_url": "https://www.alko-tech.com/de_DE/get-download-file-data/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6IjI2OTEyIn0.n-hZg_kporOkMtDPkLD6YSdLAGPcEc7qg_k3fytJRxE#page=12"
+ },
+ "AK28-AKS": {
+  "url": "https://store.alko-tech.com/product/attachment/1225763/Manual_1.PDF",
+  "provision": "AL-KO AKS Sicherheitskupplung, Bedienung und Wartung, Reibbeläge und fettfreie Kugel.",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "AL-KO Sicherheitskupplung AKS 3004/3504",
+  "version": "1367804_f, 04/2019"
+ },
+ "STO-VZV": {
+  "title": "Verkehrszulassungsverordnung (VZV), SR 741.51",
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+  "provision": "Anhang 11 Ziff. II.2.9 (Lokalisierung von Störungen), Art. 21",
+  "version": "20260101",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "ASA22": {
+  "title": "asa: Kompetenzenkatalog Lenkerinnen und Lenker schwerer Motorfahrzeuge",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=17",
+  "provision": "S. 15/17, Ziff. 2.2 VZV: Kontrollen und Wartung, K3 Anzeigen und Massnahmen, K4 Beurteilung technischer Störungen",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "ASA24": {
+  "title": "asa: Kompetenzenkatalog Lenkerinnen und Lenker schwerer Motorfahrzeuge",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=19",
+  "provision": "S. 15/19, Ziff. 2.4 VZV: Überwachen von Motor/Getriebe, Fehlfunktionen erkennen (K4)",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "SVG29": {
+  "title": "Strassenverkehrsgesetz (SVG), SR 741.01",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1959/679_705_685/de#art_29",
+  "provision": "Art. 29 SVG (Betriebssicherheit)",
+  "version": "20260701",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "VG-FL": {
+  "title": "Volvo Trucks Driver Guide, Demo FL – Gauges",
+  "url": "https://driverguide.volvotrucks.com/lang/en/chassi/Z0000FL/topic/256503",
+  "provision": "Öldruckwarnung und fahrzeugspezifische Filterbeladungsanzeigen; Lehrgrafik ist kein Abbild des Herstellerdisplays",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "VG-COOL": {
+  "title": "Volvo Trucks Driver Guide, NRVNL440 – Coolant",
+  "url": "https://driverguide.volvotrucks.us/lang/en/chassi/NRVNL440/topic/296597/",
+  "provision": "Warnhinweis: Deckel bei heissem Motor/Kühler nicht entfernen; Lehrspur als vereinfachter Beobachtungsfall",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://dtnacontent-dtna.prd.freightliner.com/content/dam/public/dtna-servicelit/dtna/pdfs/en_us/freightliner/drivers-manuals/EconicSD%20Operator%27s%20Manual.pdf#page=163"
+  ]
+ },
+ "STO-AIR": {
+  "title": "Health and Safety Executive: Air suspension systems on vehicles",
+  "url": "https://www.hse.gov.uk/safetybulletins/air-suspension-systems-on-vehicles.htm",
+  "provision": "Absenkgefahr luftgefederter Fahrzeuge; Fahrzeugniveau ist kein Personenschutz",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "VG-BAT": {
+  "title": "Volvo Trucks Driver Guide, Demo FH – Batteries status check",
+  "url": "https://driverguide.volvotrucks.com/lang/en/chassi/A0000FH/topic/68106",
+  "provision": "Batterie- und Spannungsanzeige; gespeicherte Meldungen als Hilfsmittel bei der Fehlersuche, ohne modellübergreifende Schwellwerte",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.hella.com/partnerworld/assets/documents/1694_Broschuere_Starter_und_Generatoren_HELLA_DE.pdf#page=13",
+   "https://jatonkam35s.com/M915TMs/m915_TM%209-2320-302-20.pdf#page=133"
+  ]
+ },
+ "VG-CAM": {
+  "title": "Volvo Trucks – Driving with a camera monitor system or mirrors",
+  "url": "https://www.volvotrucks.com/en-en/news-stories/insights/articles/2024/jan/driving-with-a-camera-monitor-system-or-mirrors.html",
+  "provision": "Indirekte Sicht, Seitenkamera/Monitor und Reinigung der Kameralinse",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.gov.uk/guidance/carry-out-daily-heavy-goods-vehicle-hgv-walkaround-checks",
+   "https://downloads.regulations.gov/NHTSA-2018-0067-12540/attachment_1.pdf#page=146"
+  ]
+ },
+ "ZF-CLUTCH": {
+  "title": "ZF Aftermarket – Clutch slipping",
+  "url": "https://aftermarket.zf.com/en/aftermarket-portal/for-workshops/useful-tips/clutches/clutch-slipping/",
+  "provision": "Kupplungsschlupf und mehrere mögliche technische Ursachen; kein Reparaturverfahren",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "VG-FUSE": {
+  "title": "Volvo Trucks Driver Guide, NRVNL860 – Fuses",
+  "url": "https://driverguide.volvotrucks.us/lang/en/chassi/NRVNL860/topic/297475/",
+  "provision": "Schutz des Stromkreises, keine Sicherung mit höherem Nennstrom, Werkstattabklärung; 10/15/20 A im Bild sind fiktive Angaben",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "VG-START": {
+  "title": "Volvo Trucks Driver Guide, NRVNL440 – Starting",
+  "url": "https://driverguide.volvotrucks.us/lang/en/chassi/NRVNL440/topic/296503",
+  "provision": "Beispiel eines Startsystems, das Getriebeneutralstellung voraussetzt",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.eaton.com/content/dam/eaton/products/transmissions/vehicle-transmissions/driver-instructions/eaton-autoshift-gen-3-transmission-driver-instructions-trdr0930-en-us.pdf#page=16"
+  ]
+ },
+ "VG-CAB": {
+  "title": "Volvo Trucks Driver Guide, AA000FHA – Cab tilt",
+  "url": "https://driverguide.volvotrucks.com/lang/en/chassi/AA000FHA/topic/95811",
+  "provision": "Prüfung auf Meldung einer nicht verriegelten Kippkabine nach dem Absenken",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.udtrucks.com/sites/default/files/2024-07/Quon%20Owners%20Manual%20-%20Nov%2023.pdf#page=318"
+  ]
+ },
+ "VG-HV": {
+  "title": "Volvo Trucks – Product information for emergency services personnel: Alternative fuels FM/FH/FE",
+  "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/about-us/safety/product-information/Alternative-fuels-FM-FH-FE-English.pdf.coredownload.pdf#page=8",
+  "provision": "Berühren, Schneiden und Öffnen von orangefarbenen Hochvoltkabeln vermeiden",
+  "version": "Volvo Group, Onlinefassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/global/classic/our-values/safety/emergency-information/FL-Electric-and-FE-Electric-English.pdf#page=4"
+  ]
+ },
+ "FZW-VZV-2.10": {
+  "title": "Verkehrszulassungsverordnung (VZV), SR 741.51",
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+  "provision": "Art. 21 Abs. 1; Anhang 11 II Ziff. 2.10 (vorbeugende Wartung und rechtzeitige Veranlassung von Reparaturen)",
+  "version": "20260101",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "FZW-ASA-2.2": {
+  "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=17",
+  "provision": "2.2 Kontrollen und Wartung, VZV, insbesondere K2/K3",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "FZW-ASA-3.1": {
+  "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=23",
+  "provision": "3.1 Vorbereitung zur Fahrt; Rundum- und Abfahrtskontrolle",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "FZW-VRV-57": {
+  "title": "Verkehrsregelnverordnung (VRV), SR 741.11",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_57",
+  "provision": "Art. 57 Abs. 1 und 2 (Betriebssicherheit, Lesbarkeit, Sauberkeit)",
+  "version": "20261001",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "FZW-SVG-29": {
+  "title": "Strassenverkehrsgesetz (SVG), SR 741.01",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1959/679_705_685/de#art_29",
+  "provision": "Art. 29 Betriebssicherheit",
+  "version": "20260701",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "FZW-VOLVO-KONTROLLE": {
+  "title": "Volvo Trucks Driver Guide, Pre-Trip Inspection and Daily Maintenance",
+  "url": "https://driverguide.volvotrucks.us/lang/en/chassi/NRVNL840/topic/296576/",
+  "provision": "Exterior lights, oil/coolant/washer fluid and wipers; technische Referenz, keine Übernahme von Modellwerten",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.gov.uk/guidance/carry-out-daily-heavy-goods-vehicle-hgv-walkaround-checks",
+   "https://dtnacontent-dtna.prd.freightliner.com/content/dam/public/dtna-servicelit/dtna/pdfs/en_us/freightliner/drivers-manuals/EconicSD%20Operator%27s%20Manual.pdf#page=163",
+   "https://www.rubag.ch/sites/default/files/2025-04/ba_schaeffer_2430-2-typ-3024-de_compressed.pdf#page=144"
+  ]
+ },
+ "FZW-SCANIA-OEL": {
+  "title": "Scania, Bedienungsanleitung OPM 110 en-GB",
+  "url": "https://til.scania.com/idcplg?IdcService=GET_FILE&allowInterrupt=1&dDocName=OPM_0000784_01&dID=778046#page=25",
+  "provision": "Checking the oil level: Messbedingungen, Peilstab und Grenzen; keine Übernahme von Modellspezifikationen",
+  "version": "OPM 110 en-GB 11",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "FZW-SCANIA-KUEHL": {
+  "title": "Scania, Bedienungsanleitung OPM 110 en-GB",
+  "url": "https://til.scania.com/groups/opm_pub/documents/opm/xzaw/mda3/~edisp/opm_0000784_01~1.pdf#page=45",
+  "provision": "Checking the coolant level; Coolant und Antifreeze and corrosion protection; keine Übernahme von Modellwerten",
+  "version": "OPM 110 en-GB 11",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "FZW-SCANIA-PLAN": {
+  "title": "Scania, Vehicle services",
+  "url": "https://www.scania.com/group/en/home/products-and-services/services/vehicle-services.html",
+  "provision": "The optimal service solution; individuelle Wartungsplanung nach Nutzung und Vorgaben, keine Übernahme von Modellintervallen",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "FZW-DVSA-KONTROLLE": {
+  "title": "Driver and Vehicle Standards Agency, Carry out HGV daily walkaround checks",
+  "url": "https://www.gov.uk/guidance/carry-out-daily-heavy-goods-vehicle-hgv-walkaround-checks",
+  "provision": "Visuelle Beispiele für Batterie, Wischer, Leuchten und Aufbau; Mängelmeldung. Nur technische Referenz, keine Übernahme britischer Rechtsvorschriften.",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "FZW-SUVA-SICHERN": {
+  "title": "Suva, Zehn lebenswichtige Regeln für Gewerbe und Industrie",
+  "url": "https://lernprogramme-lwr.suva.ch/TOP/de/02_gefahrensituationen.php",
+  "provision": "Sichere Verkehrswege, Anlagen ausschalten und sichern, Absturz vermeiden",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "AGS-MOTOR": {
+  "title": "US DOE – Mechanical Science, Volume 1",
+  "url": "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42",
+  "provision": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle.",
+  "version": "DOE-HDBK-1018/1-93",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "original_url": "https://feuerwehr-lernbar.bayern/fileadmin/downloads/Merkblaetter_und_Broschueren/Fahrzeug-_und_Geraetekunde/Feuerloeschkreiselpumpen_und_Entlueftungseinrichtungen_Version-4.0/08.006_Feuerl%C3%B6schkreiselpumpen_20210825_Web.pdf#page=49"
+ },
+ "AGS-TURBO": {
+  "title": "Garrett: Turbo Tech 101 – Basic",
+  "url": "https://www.garrettmotion.com/wp-content/uploads/2019/10/GAM_Turbo-Tech-101_BASIC.pdf#page=2",
+  "provision": "Turbo Tech 101, Gaswege und Ladeluftkühlung",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-RAIL": {
+  "title": "Hochdruckrail für Common-Rail-Systeme",
+  "url": "https://www.bosch-mobility.com/de/loesungen/kraftstoffversorgung/hochdruckrail-fuer-common-rail-systeme/",
+  "provision": "Hochdruckrail für Common-Rail-Systeme",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-PUMPE": {
+  "title": "Hochdruckpumpe CPN6",
+  "url": "https://www.bosch-mobility.com/de/loesungen/pumpen/hochdruckpumpe-cpn6/",
+  "provision": "Hochdruckpumpe CPN6",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-FILTER": {
+  "title": "Neuer Kraftstofffilter schützt Dieselsysteme",
+  "url": "https://www.mann-filter.com/de-de/aktuelles/presse/2020/pm-15-07-2020.html",
+  "provision": "Neuer Kraftstofffilter schützt Dieselsysteme",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-KUEHL": {
+  "title": "Motorkühlung - Aufbau & Funktion | HELLA",
+  "url": "https://www.hella.com/techworld/de/technik/kuehlung/motorkuehlung/",
+  "provision": "Motorkühlung - Aufbau & Funktion | HELLA",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-OEL": {
+  "title": "Motorservice: BF Produkte im Fokus – Ölpumpen",
+  "url": "https://www.ms-motorservice.com/MediaAssets/671197_bf_50020042-01_web.pdf#page=14",
+  "provision": "Abschnitt Ölpumpen",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-TAUSCH": {
+  "title": "Ölkühler | HELLA",
+  "url": "https://www.hella.com/techworld/de/ti/pdf/oelkuehler/oelkuehler.pdf#page=8",
+  "provision": "Funktionsweise des Öl-Kühlmittel-Wärmetauschers",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-KUP": {
+  "title": "Kupplung - Funktion, Aufbau und Kupplungsarten für Autos | Mein Autolexikon",
+  "url": "https://www.mein-autolexikon.de/lexikon/antrieb/kupplung",
+  "provision": "Kupplung - Funktion, Aufbau und Kupplungsarten für Autos | Mein Autolexikon",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-ZAHN": {
+  "title": "Zahnradgetriebe | LEIFIphysik",
+  "url": "https://www.leifiphysik.de/mechanik/einfache-maschinen/aufgabe/zahnradgetriebe",
+  "provision": "Zahnradgetriebe | LEIFIphysik",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-DIFF": {
+  "title": "# 5 things you need to know before buying an aftermarket differential",
+  "url": "https://www.eaton.com/content/dam/eaton/products/differentials-traction-control/eaton-ebook-5-things-differentials-epdl200-0617.pdf#page=5",
+  "provision": "# 5 things you need to know before buying an aftermarket differential",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://media.defense.gov/2014/Jun/20/2002655918/-1/-1/1/140620-N-ZZ182-6559.pdf#page=101",
+   "https://www.eaton.com/content/dam/eaton-cummins/products/endurant/endurant-service-manual-TRSM0950-en-us.pdf#page=38"
+  ]
+ },
+ "AGS-AMT": {
+  "title": "Intelligente Pneumatische Getriebeautomatisierung - ZF",
+  "url": "https://www.zf.com/products/de/cv/products_74880.html",
+  "provision": "Intelligente Pneumatische Getriebeautomatisierung - ZF",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-BAT": {
+  "title": "Wiring Unlimited",
+  "url": "https://www.victronenergy.com/upload/documents/The_Wiring_Unlimited_book/43562-Wiring_Unlimited-pdf-de.pdf#page=19",
+  "provision": "Batteriebänke in Reihenschaltung",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-GEN": {
+  "title": "Servicearbeiten am Ladesystem | HELLA",
+  "url": "https://www.hella.com/techworld/de/technik/elektrik-und-elektronik/start-und-ladesystem/servicearbeiten-am-ladesystem/",
+  "provision": "Servicearbeiten am Ladesystem | HELLA",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-STROM": {
+  "title": "Parallelschaltung von Widerständen | LEIFIphysik",
+  "url": "https://www.leifiphysik.de/elektrizitaetslehre/komplexere-schaltkreise/grundwissen/parallelschaltung-von-widerstaenden",
+  "provision": "Parallelschaltung von Widerständen | LEIFIphysik",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-WASCH": {
+  "title": "HELLA: Kurz-Info Wascherpumpen",
+  "url": "https://www.hella.com/partnerworld/assets/documents/1763_KI_Wascherpumpen_HELLA_DE.pdf#page=2",
+  "provision": "HELLA: Kurz-Info Wascherpumpen",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-GLUEH": {
+  "title": "Bosch: Funktion der Glühstiftkerze",
+  "url": "https://www.boschaftermarket.com/xrm/media/images/country_specific/it/xx_pdfs_28/catalogs/candelette.pdf#page=5",
+  "provision": "Abschnitt Funktion der Glühstiftkerze",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-FUNK": {
+  "title": "Bosch Mobility – Zündkerze",
+  "url": "https://www.bosch-mobility.com/de/loesungen/zuendung/zuendkerze/",
+  "provision": "Fremdzündung des Kraftstoff-Luft-Gemischs",
+  "version": "Webfassung, Abruf 06.12.2026",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "original_url": "https://www.boschaftermarket.com/ch/de/news/aktionen-und-aktuelles/evo-zuendkerze/"
+ },
+ "AGS-SCHWUNG": {
+  "title": "Schwungscheibe - Schnittstelle von Motor zu Getriebe | Mein Autolexikon",
+  "url": "https://www.mein-autolexikon.de/lexikon/antrieb/schwungscheibe",
+  "provision": "Schwungscheibe - Schnittstelle von Motor zu Getriebe | Mein Autolexikon",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-VISKO": {
+  "title": "Motoröl ohne Öl? | LIQUI MOLY",
+  "url": "https://www.liqui-moly.com/de/ch/presse/pressemeldungen/motoroel-ohne-oel.html",
+  "provision": "Motoröl ohne Öl? | LIQUI MOLY",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-WANDLER": {
+  "title": "Kurz erklärt - SACHS Drehmomentwandler - ZF Aftermarket",
+  "url": "https://media-aftermarket.zf.com/de/aftermarket-portal/news/expert-blog/kurzerklaert-sachs-drehmomentwandler/",
+  "provision": "Kurz erklärt - SACHS Drehmomentwandler - ZF Aftermarket",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-SICH": {
+  "title": "Motor startet nicht | HELLA",
+  "url": "https://www.hella.com/techworld/de/lounge/motor-startet-nicht/",
+  "provision": "Motor startet nicht | HELLA",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-REGLER": {
+  "title": "Lichtmaschinenregler prüfen | HELLA",
+  "url": "https://www.hella.com/techworld/de/technik/elektrik-und-elektronik/start-und-ladesystem/multifunktionsregler-pruefen/",
+  "provision": "Lichtmaschinenregler prüfen | HELLA",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-MASSE": {
+  "title": "Masse (31) – Fehlersuche | HELLA",
+  "url": "https://www.hella.com/techworld/de/ti/masse-31-fehlersuche/",
+  "provision": "Masse (31) – Fehlersuche | HELLA",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-WELLE": {
+  "title": "VREI: Axle boot – Funktionsbeschreibung der Antriebswelle",
+  "url": "https://www.my-cardictionary.com/dictionary/drive-system/axle-boot.pdf#page=1",
+  "provision": "VREI: Axle boot – Funktionsbeschreibung der Antriebswelle",
+  "version": "Onlinefassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-VZV": {
+  "title": "Verkehrszulassungsverordnung, SR 741.51",
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+  "provision": "Anhang 11 II.2.11, S. 132",
+  "version": "20260101",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-ASA24": {
+  "title": "asa: Katalog der Handlungskompetenzen und Lernziele",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=19",
+  "provision": "2.4 Antrieb, S. 19",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-ASA25": {
+  "title": "asa: Katalog der Handlungskompetenzen und Lernziele",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=20",
+  "provision": "2.5 Elektrische Anlage, S. 20",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-ASA34": {
+  "title": "asa: Katalog der Handlungskompetenzen und Lernziele",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=28",
+  "provision": "3.4 Kinematische Kette, S. 28",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-INJEKT": {
+  "title": "Bosch: Magnetventil-Injektor CRIN",
+  "url": "https://www.bosch-mobility.com/de/loesungen/injektoren/magnetventil-injektor-crin/",
+  "provision": "Einspritzung beim Nutzfahrzeug",
+  "version": "Webfassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-START": {
+  "title": "HELLA: Starter und Generatoren",
+  "url": "https://www.hella.com/techworld/de/kfz-teile/fahrzeug-elektrik/anlasser-und-lichtmaschine/",
+  "provision": "Energieumwandlung, Starterritzel und Stromversorgung",
+  "version": "Webfassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "AGS-WISCH": {
+  "title": "Bosch Schweiz: Scheibenwischer",
+  "url": "https://www.boschaftermarket.com/ch/de/news/tipps-und-technik/checkliste-so-wischen-ihre-scheibenwischer-am-effizientesten/",
+  "provision": "Wischermotor, Gestänge und Blatt",
+  "version": "Webfassung am Prüftag",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "VZV-AN11-II-2.12": {
+  "title": "Verkehrszulassungsverordnung (SR 741.51)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de",
+  "provision": "Anhang 11 II.2.12, S. 132",
+  "version": "20260101",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "BRA-ASA-2.1": {
+  "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=16",
+  "provision": "2.1 Sicherheitsausstattung",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "BRA-ASA-2.2": {
+  "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=17",
+  "provision": "2.2 Kontrollen und Wartung",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "BRA-ASA-3.7": {
+  "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=31",
+  "provision": "3.7 Bremsen",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "BRA-SUP": {
+  "title": "Ontario Ministry of Transportation, The Official Air Brake Handbook",
+  "url": "https://www.ontario.ca/document/official-air-brake-handbook/air-supply-subsystem",
+  "provision": "Druckaufbau, Vorräte, Regelung und Warnung. Technische Referenz.",
+  "version": "Onlinefassung",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.ontario.ca/document/print/book/82162"
+  ]
+ },
+ "BRA-SERV": {
+  "title": "Ontario Ministry of Transportation, The Official Air Brake Handbook",
+  "url": "https://www.ontario.ca/document/official-air-brake-handbook/service-brake-subsystem",
+  "provision": "Dosierung und Betätigung der Betriebsbremse. Technische Referenz.",
+  "version": "Onlinefassung",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.ontario.ca/document/print/book/82162",
+   "https://www.bendix.com/media/home/bw1114-us-010.pdf#page=156"
+  ]
+ },
+ "BRA-SPR": {
+  "title": "Ontario Ministry of Transportation, The Official Air Brake Handbook",
+  "url": "https://www.ontario.ca/document/official-air-brake-handbook/spring-parking-and-emergency-brake-subsystem",
+  "provision": "Federspeicher und Bremsfunktionen. Technische Referenz.",
+  "version": "Onlinefassung",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.ontario.ca/document/print/book/82162"
+  ]
+ },
+ "BRA-RAD": {
+  "title": "Ontario Ministry of Transportation, The Official Air Brake Handbook",
+  "url": "https://www.ontario.ca/document/official-air-brake-handbook/foundation-brakes",
+  "provision": "Mechanik von Scheiben- und Trommelbremsen. Technische Referenz.",
+  "version": "Onlinefassung",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.ontario.ca/document/print/book/82162"
+  ]
+ },
+ "BRA-TRL": {
+  "title": "Ontario Ministry of Transportation, The Official Air Brake Handbook",
+  "url": "https://www.ontario.ca/document/official-air-brake-handbook/trailer-brake-subsystem",
+  "provision": "Versorgung und pneumatische Steuerung. Technische Referenz.",
+  "version": "Onlinefassung",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.ontario.ca/document/print/book/82162"
+  ]
+ },
+ "BRA-TEST": {
+  "title": "Ontario Ministry of Transportation, The Official Air Brake Handbook",
+  "url": "https://www.ontario.ca/document/official-air-brake-handbook/inspecting-air-brake-system-operation",
+  "provision": "Funktionskontrollen; Beispielwerte im Fragenbestand sind fahrzeugspezifisch. Technische Referenz.",
+  "version": "Onlinefassung",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.ontario.ca/document/print/book/82162"
+  ]
+ },
+ "BRA-ENER": {
+  "title": "Ontario Ministry of Transportation, The Official Air Brake Handbook",
+  "url": "https://www.ontario.ca/document/official-air-brake-handbook/demands-brakes-while-driving",
+  "provision": "Bremsenergie und Wärme; Rechenaufgaben mit idealisierten Ausgangsdaten. Technische Referenz.",
+  "version": "Onlinefassung",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://openstax.org/books/physics/pages/9-key-equations",
+   "https://openstax.org/books/physics/pages/2-key-equations",
+   "https://www.ontario.ca/document/official-air-brake-handbook/vehicle-braking-systems"
+  ]
+ },
+ "BRA-EBS": {
+  "title": "WABCO, technische Dokumentation 8150200153",
+  "url": "https://www.wabco-customercentre.com/catalog/docs/8150200153.pdf",
+  "provision": "EBS-Funktionsbeschreibung, elektrische Steuerung, ABS und pneumatische Redundanz",
+  "version": "8150200153",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "BRA-WAB": {
+  "title": "WABCO, technische Dokumentation 8150201943",
+  "url": "https://www.wabco-customercentre.com/catalog/docs/8150201943.pdf",
+  "provision": "Druckluftbremsanlage, Relaisventil und Anschlüsse",
+  "version": "8150201943",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "BRA-ALB": {
+  "title": "WABCO, technische Dokumentation 8150200823",
+  "url": "https://www.wabco-customercentre.com/catalog/docs/8150200823.pdf",
+  "provision": "Automatisch lastabhängige Bremskraftregler",
+  "version": "8150200823",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "BRA-ABS": {
+  "title": "The Highway Code",
+  "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158",
+  "provision": "Regel 120, ABS-Bedienung. Technische Referenz.",
+  "version": "Onlinefassung",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "BRA-DOWN": {
+  "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=31",
+  "provision": "3.7, S. 31–32. Einsatz von Betriebs- und Dauerbremse, Gangwahl und Zielbremsung.",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "BRA-HYD": {
+  "title": "Voith – Mehr Sicherheit, Wirtschaftlichkeit und Nachhaltigkeit: Voith Retarder",
+  "url": "https://d15nmabv5huvcn.cloudfront.net/asset/180128162393/document_oq0mkamm21019b4ec3fpbm4a26/vt0272-german.pdf#page=7",
+  "provision": "S. 7: Rotor, Stator, Arbeitsmedium und Wärmeabfuhr. Technischer Grundlagenbeleg.",
+  "version": "VT0272",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.auto-ecole.lu/docs/Theorie_Technique_D.pdf#page=39"
+  ],
+  "original_url": "https://voith.com/corp-en/VT_Commercial-Vehicles_Retarder_13_vvk_CR272_cs.pdf#page=7"
+ },
+ "BRA-TEL": {
+  "title": "Telma, Operating principle",
+  "url": "https://www.telma.com/produits/fonctionnement",
+  "provision": "Induktionsbremse, Rotor und Wärmeabgabe",
+  "version": "Onlinefassung",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "BRA-LIM": {
+  "title": "Verordnung über die technischen Anforderungen an Strassenfahrzeuge (SR 741.41)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1995/4425_4425_4425/de#art_99",
+  "provision": "Art. 99 Abs. 1, 3 und 4. Regelgeschwindigkeiten gemäss Richtlinie 92/6/EWG.",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "supplementary_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0085",
+  "supporting_urls": [
+   "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/r089a1e.pdf#page=3"
+  ]
+ },
+ "BRA-VRV5": {
+  "title": "Verkehrsregelnverordnung (SR 741.11)",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_5",
+  "provision": "Art. 4a Abs. 5 und Art. 5 Abs. 1 Bst. a Ziff. 1",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending"
+ },
+ "VS13-VZV": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de",
+  "provision": "Art. 21 und Anhang 11 II.2.13",
+  "version": "20260101",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verkehrszulassungsverordnung (VZV), SR 741.51"
+ },
+ "VS13-ASA": {
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf",
+  "provision": "asa 1.1–1.4, VZV, Signale und Markierungen, Geschwindigkeiten, Regeln und Infrastruktur",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Katalog der Handlungskompetenzen und Lernziele für Lenker/innen schwerer Motorfahrzeuge"
+ },
+ "VS13-ASTRA": {
+  "url": "https://www.astra.admin.ch/de/signale",
+  "provision": "Amtliche Bildvorlagen 2.01–2.20 und 2.30–2.59.6; SSV Anhang 2",
+  "version": "Signalpakete 01.07.2026",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "ASTRA – Signale"
+ },
+ "VS13-S16": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1979/1961_1961_1961/de#art_16",
+  "provision": "SSV Art. 16",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Signalisationsverordnung (SSV), SR 741.21"
+ },
+ "VS13-S17": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1979/1961_1961_1961/de#art_17",
+  "provision": "SSV Art. 17",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Signalisationsverordnung (SSV), SR 741.21"
+ },
+ "VS13-S19": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1979/1961_1961_1961/de#art_19",
+  "provision": "SSV Art. 19 einschliesslich Abs. 1 Bst. d",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Signalisationsverordnung (SSV), SR 741.21"
+ },
+ "VS13-S20": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1979/1961_1961_1961/de#art_20",
+  "provision": "SSV Art. 20",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Signalisationsverordnung (SSV), SR 741.21"
+ },
+ "VS13-S21": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1979/1961_1961_1961/de#art_21",
+  "provision": "SSV Art. 21",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Signalisationsverordnung (SSV), SR 741.21"
+ },
+ "VS13-S22": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1979/1961_1961_1961/de#art_22",
+  "provision": "SSV Art. 22",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Signalisationsverordnung (SSV), SR 741.21"
+ },
+ "VS13-S23": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1979/1961_1961_1961/de#art_23",
+  "provision": "SSV Art. 23",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Signalisationsverordnung (SSV), SR 741.21"
+ },
+ "VS13-S26": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1979/1961_1961_1961/de#art_26",
+  "provision": "SSV Art. 26",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Signalisationsverordnung (SSV), SR 741.21"
+ },
+ "VS13-S28": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1979/1961_1961_1961/de#art_28",
+  "provision": "SSV Art. 28",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Signalisationsverordnung (SSV), SR 741.21"
+ },
+ "VS13-S29": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1979/1961_1961_1961/de#art_29",
+  "provision": "SSV Art. 29",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Signalisationsverordnung (SSV), SR 741.21"
+ },
+ "VS13-S32": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1979/1961_1961_1961/de#art_32",
+  "provision": "SSV Art. 32",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Signalisationsverordnung (SSV), SR 741.21"
+ },
+ "VS13-S79": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1979/1961_1961_1961/de#art_79",
+  "provision": "SSV Art. 79",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Signalisationsverordnung (SSV), SR 741.21"
+ },
+ "VS13-V4": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_4",
+  "provision": "VRV Art. 4",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verkehrsregelnverordnung (VRV), SR 741.11"
+ },
+ "VS13-V5": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_5",
+  "provision": "VRV Art. 5",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verkehrsregelnverordnung (VRV), SR 741.11"
+ },
+ "VS13-V9": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_9",
+  "provision": "VRV Art. 9",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verkehrsregelnverordnung (VRV), SR 741.11"
+ },
+ "VS13-V10": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_10",
+  "provision": "VRV Art. 10",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verkehrsregelnverordnung (VRV), SR 741.11"
+ },
+ "VS13-V36": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_36",
+  "provision": "VRV Art. 36",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verkehrsregelnverordnung (VRV), SR 741.11"
+ },
+ "VS13-V38": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_38",
+  "provision": "VRV Art. 38",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "expert_review": "pending",
+  "title": "Verkehrsregelnverordnung (VRV), SR 741.11"
+ },
+ "LS14-VZV": {
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+  "title": "Verkehrszulassungsverordnung (VZV), SR 741.51",
+  "provision": "Art. 21 Abs. 1 und Anhang 11 Ziff. II.2.14",
+  "version": "20260101",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Amtlicher Erlass, Art. 5 Abs. 1 Bst. a URG.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending",
+  "scope_note": "Verbindlicher Prüfungsbezug: Grundlagen der Ladungssicherung. Lastverteilung wird nur für die Stabilität, Lage und Sicherung der Ladung behandelt."
+ },
+ "LS14-ASA-ABGRENZUNG": {
+  "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=38",
+  "title": "asa Katalog der Handlungskompetenzen und Lernziele",
+  "provision": "Übersicht Kapitel 4, insbesondere 4.2 und 4.4",
+  "version": "07.09.2023",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending",
+  "scope_note": "Die Übersicht ordnet 4.2 und 4.4 dem CZV zu. Dieser Eintrag dokumentiert die Abgrenzung. Prüfungsziel der Fragen ist VZV Anhang 11 II.2.14. Vertiefte CZV-Aufgaben, Sondertransporte und Berechnungen zulässiger Achslasten sind ausgeschlossen."
+ },
+ "LS14-SVG-30": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1959/679_705_685/de",
+  "title": "Strassenverkehrsgesetz (SVG), SR 741.01",
+  "provision": "Art. 30 Abs. 2",
+  "version": "20260701",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Amtlicher Erlass, Art. 5 Abs. 1 Bst. a URG.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "LS14-VRV-57": {
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de",
+  "title": "Verkehrsregelnverordnung (VRV), SR 741.11",
+  "provision": "Art. 57 Abs. 1–2",
+  "version": "20261001",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Amtlicher Erlass, Art. 5 Abs. 1 Bst. a URG.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "LS14-ASTAG-VERTEIL": {
+  "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=24",
+  "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+  "provision": "S. 22–25 und 30–31: Schwerpunkt und Lastverteilung",
+  "version": "2014, deutsche PDF-Ausgabe",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "LS14-ASTAG-STABIL": {
+  "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=24",
+  "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+  "provision": "S. 22–25: Ladungsschwerpunkt, Standsicherheit und Kipplinie",
+  "version": "2014, deutsche PDF-Ausgabe",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "LS14-ASTAG-DYNAMIK": {
+  "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=8",
+  "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+  "provision": "S. 6–11: Kräfte beim Anfahren, Bremsen und in Kurven",
+  "version": "2014, deutsche PDF-Ausgabe",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "LS14-ASTAG-KRAFT": {
+  "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=14",
+  "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+  "provision": "S. 12–13: Sicherungsanforderungen gegen Rutschen für Fahrzeuge über 3,5 t",
+  "version": "2014, deutsche PDF-Ausgabe",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending",
+  "scope_note": "Technischer Leitfaden. Rechenbeispiele nutzen explizit vereinfachte Annahmen und sind keine Freigabe einer konkreten Verzurrung."
+ },
+ "LS14-ASTAG-REIB": {
+  "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=10",
+  "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+  "provision": "S. 8–9 und 42–43: Reibkraft, Reibbeiwert, Zustand der Kontaktflächen",
+  "version": "2014, deutsche PDF-Ausgabe",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending",
+  "scope_note": "Technischer Leitfaden. Rechenbeispiele nutzen explizit vereinfachte Annahmen und sind keine Freigabe einer konkreten Verzurrung."
+ },
+ "LS14-ASTAG-FORM": {
+  "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=40",
+  "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+  "provision": "S. 20–21, 32–39 und 52–53: Aufbau, Formschluss und kombinierte Methoden",
+  "version": "2014, deutsche PDF-Ausgabe",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "LS14-ASTAG-METHOD": {
+  "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=42",
+  "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+  "provision": "S. 40–41, 46–49 und 52–53: Niederzurren, Direktzurren, Kombinationen",
+  "version": "2014, deutsche PDF-Ausgabe",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "LS14-ASTAG-ETIKETT": {
+  "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=46",
+  "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+  "provision": "S. 44–48: STF, SHF, LC und Belastbarkeit des Zurrpunkts",
+  "version": "2014, deutsche PDF-Ausgabe",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "LS14-ASTAG-WINKEL": {
+  "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=42",
+  "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+  "provision": "S. 40–41 und 44–45: Winkel zum Ladeboden, wirksame Kraft und Vorspannung",
+  "version": "2014, deutsche PDF-Ausgabe",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending",
+  "scope_note": "Technischer Leitfaden. Rechenbeispiele nutzen explizit vereinfachte Annahmen und sind keine Freigabe einer konkreten Verzurrung."
+ },
+ "LS14-ASTAG-MITTEL": {
+  "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=37",
+  "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+  "provision": "S. 35–37, 44–45 und 47–49: Zurr- und Hilfsmittel, Zustand, Kanten und Zurrpunkte",
+  "version": "2014, deutsche PDF-Ausgabe",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "LS14-ASTAG-UNTERWEGS": {
+  "url": "https://www.astag.ch/fileadmin/Files/Dokumente/01-Wissen/04-Gefahrgut___Sicherheit/RICHTIGLADENRICHTIGSICHERNd1.pdf#page=56",
+  "title": "Richtig laden – richtig sichern (ASTAG, Les Routiers Suisses, VBS, ACVS)",
+  "provision": "S. 36 und 54–55: Ladungssicherung bei Teilentladung und Kontrolle unterwegs",
+  "version": "2014, deutsche PDF-Ausgabe",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending"
+ },
+ "LS14-SPANSET-GURT": {
+  "url": "https://www.spanset.com/ch-de/section/ladungssicherung-landing/haeufige-fragen-zurrgurten",
+  "title": "SpanSet Schweiz: Häufige Fragen zu Zurrgurten",
+  "provision": "Kennzeichnung und Ablegereife von Zurrgurten",
+  "version": "Webfassung, Abruf 2026-12-05",
+  "verified_on": "2026-12-05",
+  "related_objective": "VZV-AN11-II-2.14",
+  "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+  "reviewer": "Codex (interner Quellenabgleich)",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.rudspanset.de/fileadmin/user_upload/06_Mediathek/01_Lash_Lift_Katalog/L_L_RUD_Katalog_Zurrketten_Zurrpunkte_2024.pdf#page=19",
+   "https://www.gov.uk/guidance/securing-loads-on-hgvs-and-goods-vehicles/4-ways-to-secure-a-load-in-an-hgv-or-goods-vehicle",
+   "https://www.rema.eu/pim/assortment/REMA/Catalogue%20pages%20pdf/Duitse%20versie/Kapitel/Kapitel%2011.pdf#page=5"
+  ]
+ },
+ "RES-PAPIER": {
+  "title": "Chauffeurverordnung, SR 822.221",
+  "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+  "provision": "Art. 14b Abs. 7, Druckerpapier",
+  "version": "20261001",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "RES-V93": {
+  "title": "Verkehrsregelnverordnung, SR 741.11",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_93",
+  "provision": "Art. 93 Abs. 1–2: Streckenbindung und Geltungsgebiet",
+  "version": "20261001",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "RES-V73": {
+  "title": "Verkehrsregelnverordnung, SR 741.11",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_73",
+  "provision": "Art. 73 Abs. 1–4, 7: Anordnung, Überhang, Ladefläche und abtropfende Ladung",
+  "version": "20261001",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "RES-SRC": {
+  "title": "SRC – Kursrichtlinien 2025",
+  "url": "https://www.resuscitation.ch/fileadmin/user_upload/Kursinformationen/SRC_Kursrichtlinien_2025_V.1.2.pdf#page=33",
+  "provision": "BLS-AED-SRC-Algorithmus, S. 33. Abnormale Atmung, AED einsetzen und Geräteansagen befolgen.",
+  "version": "2025, V1.2",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "original_url": "https://www.resuscitation.ch/fileadmin/user_upload/Kursinformationen/Kursinformationen_2025/SRC_Kursrichtlinien_V1.1_24.11.25.pdf#page=33",
+  "supporting_urls": [
+   "https://www.resuscitation.ch/fileadmin/user_upload/Kursinformationen/SRC_Kursrichtlinien_2025_V.1.2.pdf#page=31"
+  ]
+ },
+ "RES-BLUT": {
+  "title": "Samariter Schweiz, Wundversorgung",
+  "url": "https://www.samariter.ch/de/wundversorgung-0",
+  "provision": "Blutstillung, direkter Druck mit Kompresse",
+  "version": "Webfassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.samariter.ch/fr/hemorragies"
+  ]
+ },
+ "RES-TUN": {
+  "title": "Sicher durch den Tunnel – Brand des eigenen Fahrzeuges",
+  "url": "https://www.sicher-durch-den-tunnel.ch/verhalten-im-tunnel/bei-brand-des-eigenen-fahrzeuges/",
+  "provision": "Verhalten bei Brand im eigenen Fahrzeug, Schritte 1–4. Ausfahrt nur, wenn gefahrlos möglich.",
+  "version": "Webfassung, Abruf 06.12.2026",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "original_url": "https://www.astra.admin.ch/dam/astra/de/dokumente/abteilung_strasseninfrastrukturallgemein/broschuere_sicherheitimtunnel.pdf.download.pdf/broschuere_sicherheitimtunnel.pdf#page=5",
+  "supporting_urls": [
+   "https://blog.astra.admin.ch/panne-im-tunnel-was-tun/"
+  ]
+ },
+ "RES-V58": {
+  "title": "Verkehrsregelnverordnung, SR 741.11",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_58",
+  "provision": "Art. 58 Abs. 2bis, 3, 5, 6: Kennzeichnung, Hebegabeln, Rückspiegel und Aerodynamik",
+  "version": "20261001",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "RES-V22": {
+  "title": "Verkehrsregelnverordnung, SR 741.11",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_22",
+  "provision": "VRV Art. 22 Abs. 3: schwere Motorwagen auch bei leichtem Gefälle mit Unterlegkeil sichern.",
+  "version": "20261001",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "RES-PILOT": {
+  "title": "Heinz Öing – Entwicklung eines neuen dieselmotorischen Injektorkonzeptes für zukünftige Emissionsgrenzwerte",
+  "url": "https://d-nb.info/960295925/34#page=50",
+  "provision": "Universität Hannover, PDF-S. 50: Bedingungen für weicheren Druckaufbau und geringeres Verbrennungsgeräusch.",
+  "version": "2000",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "supporting_urls": [],
+  "original_url": "https://opus.htwg-konstanz.de/files/1044/partikelemissionen_dieselkraftfahrzeuge.pdf#page=12"
+ },
+ "RES-KOLBEN": {
+  "title": "Motorservice, Kolbenschäden erkennen und beheben",
+  "url": "https://www.ms-motorservice.com/Rheinmetall%20Insurance%20Services/MediaAssets/kolbenschaeden-erkennen-und-beheben_51711.pdf#page=23",
+  "provision": "Ölspritzdüsen und Kühlung der Kolbenunterseite",
+  "version": "PDF-Fassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending",
+  "supporting_urls": [
+   "https://www.ms-motorservice.com/MediaAssets/2572548_ks_50003973-01_web.pdf#page=17",
+   "https://api.pageplace.de/preview/DT0400.9783834362711_A40555615/preview-9783834362711_A40555615.pdf#page=44"
+  ]
+ },
+ "RES-BATT": {
+  "title": "Victron Energy, Wiring Unlimited",
+  "url": "https://www.victronenergy.com/upload/documents/The_Wiring_Unlimited_book/43562-Wiring_Unlimited-pdf-en.pdf#page=23",
+  "provision": "Battery bank midpoint: loads and DC-DC conversion",
+  "version": "PDF-Fassung am Prüftag",
+  "verified_on": "2026-12-06",
+  "expert_review": "pending"
+ },
+ "VTS-222R": {
+  "expert_review": "pending",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1995/4425_4425_4425/20261001/de#art_222_r",
+  "title": "VTS, SR 741.41",
+  "provision": "Art. 222r Abs. 1 und Art. 100 Abs. 2. Nachrüstung im grenzüberschreitenden ARV-1-Verkehr. Für Altgeräte früherer Stufen gilt bereits der 01.01.2025. Abs. 2 enthält für bestimmte Erstzulassungen im Binnenverkehr eine gesonderte Frist von 24 Monaten.",
+  "version": "01.10.2026",
+  "verified_on": "2026-12-06",
+  "supporting_urls": [
+   "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20261001-de-pdf-a.pdf#page=171"
+  ]
+ },
+ "ASTRA-GEN2": {
+  "expert_review": "pending",
+  "url": "https://www.astra.admin.ch/de/der-intelligente-fahrtschreiber",
+  "title": "ASTRA – Der intelligente Fahrtschreiber",
+  "provision": "Nachrüstpflicht: grenzüberschreitende ARV-1-Fahrten, seit 19.08.2025 GEN2 V2. Die Nachrüstung betrifft nicht den ausschliesslichen Binnenverkehr. ARV-2-Fahrten nach separaten Regeln beurteilen.",
+  "version": "Webfassung, Abruf 06.12.2026",
+  "verified_on": "2026-12-06"
+ },
+ "VRV-41C": {
+  "expert_review": "pending",
+  "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_41_c",
+  "title": "Verkehrsregelnverordnung, SR 741.11",
+  "provision": "Art. 41c Abs. 1 Bst. a: emissionsfrei, höchstens 4250 kg, Überschreitung von 3500 kg einzig wegen des Mehrgewichts der Antriebstechnik.",
+  "version": "01.10.2026",
+  "verified_on": "2026-12-06"
+ },
+ "STATIK": {
+  "expert_review": "pending",
+  "url": "https://openstax.org/books/college-physics/pages/9-glossary",
+  "title": "OpenStax – College Physics",
+  "provision": "Kap. 9: statisches Gleichgewicht. Summe der Kräfte und Summe der Momente gleich null.",
+  "version": "Webfassung, Abruf 06.12.2026",
+  "verified_on": "2026-12-06"
+ },
+ "GURT-PRAXIS": {
+  "expert_review": "pending",
+  "url": "https://www.babs.admin.ch/dam/de/sd-web/pdsfO96dEjYS/BABS-Handbuch-Pionier-2025_de.pdf#page=184",
+  "title": "BABS – Handbuch Pionier",
+  "provision": "Zurrgurte: Zweck, Kantenschutz und Verbot des Hebens. Zusatznachweise: Anschlusspunkte und freie Enden.",
+  "version": "2025",
+  "verified_on": "2026-12-06",
+  "supporting_urls": [
+   "https://www.gov.uk/guidance/securing-loads-on-hgvs-and-goods-vehicles/4-ways-to-secure-a-load-in-an-hgv-or-goods-vehicle",
+   "https://storage.e.jimdo.com/file/f2abd2a4-c673-4cb0-be4c-81cc00deab47/Motorradanh%C3%A4nger%20Humbaur%20HKT%20182817S.pdf#page=10"
+  ]
+ },
+ "HELLA-MASSE": {
+  "expert_review": "pending",
+  "url": "https://www.hella.com/techworld/de/ti/masse-31-fehlersuche/",
+  "title": "HELLA – Masse (31), Fehlersuche",
+  "provision": "Spannungsversorgung und Masseverbindung gemeinsam prüfen.",
+  "version": "Webfassung, Abruf 06.12.2026",
+  "verified_on": "2026-12-06"
+ }
+}

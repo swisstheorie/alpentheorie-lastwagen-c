@@ -1,0 +1,997 @@
+[
+ {
+  "id": "C-RF-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Nennbreite",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Sie bestellen einen Reifen mit der abgebildeten Dimension. Welche Nennbreite geben Sie an?",
+  "options": [
+   "70 mm",
+   "315 mm",
+   "225 mm"
+  ],
+  "correct_index": 1,
+  "explanation": "Die erste Zahl bezeichnet die Nennbreite des Reifenquerschnitts in Millimetern.",
+  "option_explanations": [
+   "Die zweite Zahl gibt das Verhältnis von Höhe zu Breite in Prozent an.",
+   "Die erste Zahl bezeichnet die Nennbreite des Reifenquerschnitts in Millimetern.",
+   "22.5 bezeichnet den Felgendurchmesser in Zoll."
+  ],
+  "image_id": "c-rf-mass",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Querschnittshöhe",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Welche nominelle Querschnittshöhe ergibt sich aus der Grössenangabe auf der Flanke?",
+  "options": [
+   "220,5 mm",
+   "157,5 mm",
+   "450 mm"
+  ],
+  "correct_index": 0,
+  "explanation": "70 % von 315 mm ergeben 0,70 × 315 mm = 220,5 mm.",
+  "option_explanations": [
+   "70 % von 315 mm ergeben 0,70 × 315 mm = 220,5 mm.",
+   "Das wäre die halbe Nennbreite und entspräche einem Querschnittsverhältnis von 50 %.",
+   "315 mm geteilt durch 0,70 ergibt 450 mm. Gesucht ist aber ein Anteil der Breite."
+  ],
+  "image_id": "c-rf-mass",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Felgensitzdurchmesser",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Sie vergleichen die Reifenaufschrift mit einem Felgendatenblatt. Welche Angabe muss beim Felgensitzdurchmesser übereinstimmen?",
+  "options": [
+   "22,5 Zoll",
+   "22,5 cm",
+   "31,5 cm"
+  ],
+  "correct_index": 0,
+  "explanation": "Die Zahl nach dem Bauartzeichen bezeichnet den Nenndurchmesser am Felgensitz.",
+  "option_explanations": [
+   "Die Zahl nach dem Bauartzeichen bezeichnet den Nenndurchmesser am Felgensitz.",
+   "Der Zahlenwert stimmt, die Einheit ist jedoch Zoll.",
+   "Das ist die umgerechnete Nennbreite des Reifenquerschnitts."
+  ],
+  "image_id": "c-rf-mass",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Herstellungszeitpunkt",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Für das Reifenprotokoll müssen Sie die Produktion der beiden Reifen zeitlich einordnen. Welcher wurde später hergestellt?",
+  "options": [
+   "Reifen A, in der 48. Woche 2024.",
+   "Reifen B, in der zweiten Woche 2025.",
+   "Reifen B, im Februar 2025."
+  ],
+  "correct_index": 1,
+  "explanation": "0225 steht für Woche 02 im Jahr 2025. Sie folgt auf Woche 48 im Jahr 2024.",
+  "option_explanations": [
+   "Die höhere Wochennummer gehört hier zum früheren Jahr.",
+   "0225 steht für Woche 02 im Jahr 2025. Sie folgt auf Woche 48 im Jahr 2024.",
+   "Die ersten beiden Ziffern bezeichnen die Kalenderwoche."
+  ],
+  "image_id": "c-rf-date",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Tragkraft bei Zwillingsbereifung",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Der abgebildete Reifen läuft als einer von zwei Zwillingsreifen auf derselben Radseite. Welche Nenntragkraft gilt laut Tabelle für diesen einen Reifen?",
+  "options": [
+   "3350 kg",
+   "3750 kg",
+   "6700 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "Bei Zwillingsbereifung gilt der zweite Index. 150 entspricht 3350 kg je Reifen.",
+  "option_explanations": [
+   "Bei Zwillingsbereifung gilt der zweite Index. 150 entspricht 3350 kg je Reifen.",
+   "Der erste Index 154 gilt hier für Einzelbereifung.",
+   "Das ist die Summe für zwei gleich belastete Reifen mit je 3350 kg."
+  ],
+  "image_id": "c-rf-load",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK",
+   "RF27-LI"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Tragfähigkeit einer Einzelbereifung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Eine einzelbereifte Achse trägt 7200 kg, gleichmässig auf beide Seiten verteilt. Druck und Geschwindigkeit entsprechen den Nennbedingungen. Welche Tragreserve bleibt je Reifen gemäss Abbildung?",
+  "options": [
+   "300 kg",
+   "Keine, die Radlast liegt 250 kg über der Tragfähigkeit.",
+   "150 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "7200 kg ÷ 2 = 3600 kg je Reifen. Beim Einzelindex 154 bleiben 3750 − 3600 = 150 kg.",
+  "option_explanations": [
+   "Das ist die gemeinsame Reserve beider Reifen auf der Achse.",
+   "Diese Rechnung verwendet die Tragfähigkeit für Zwillingsbereifung.",
+   "7200 kg ÷ 2 = 3600 kg je Reifen. Beim Einzelindex 154 bleiben 3750 − 3600 = 150 kg."
+  ],
+  "image_id": "c-rf-load",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK",
+   "RF27-LI"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Geschwindigkeitssymbol",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Welche Aussage lässt sich aus dem Symbol der gezeigten Betriebskennung ableiten?",
+  "options": [
+   "Der Lastwagen darf auf der Autobahn mit dieser Bereifung 120 km/h fahren.",
+   "Die Zahl 150 gibt eine technische Grenzgeschwindigkeit von 150 km/h an.",
+   "Der Reifen gehört zur Geschwindigkeitskategorie bis 120 km/h unter den zugehörigen Einsatzbedingungen."
+  ],
+  "correct_index": 2,
+  "explanation": "L steht für die technische Geschwindigkeitskategorie 120 km/h.",
+  "option_explanations": [
+   "Die Kennzeichnung bestimmt keine zulässige Fahrgeschwindigkeit auf der Strasse.",
+   "150 ist ein Tragfähigkeitsindex.",
+   "L steht für die technische Geschwindigkeitskategorie 120 km/h."
+  ],
+  "image_id": "c-rf-speed",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-R54"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Nachschneidbarkeit",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Die Werkstatt prüft, welcher Reifen vom Hersteller als nachschneidbar gekennzeichnet ist. Welche Aufschrift weist darauf hin?",
+  "options": [
+   "Aufschrift I",
+   "Aufschrift II",
+   "Aufschrift III"
+  ],
+  "correct_index": 1,
+  "explanation": "REGROOVABLE bezeichnet einen zum Nachschneiden vorgesehenen Reifen. Zustand und Herstellervorgaben sind zusätzlich zu prüfen.",
+  "option_explanations": [
+   "TUBELESS bezeichnet einen schlauchlosen Reifen.",
+   "REGROOVABLE bezeichnet einen zum Nachschneiden vorgesehenen Reifen. Zustand und Herstellervorgaben sind zusätzlich zu prüfen.",
+   "RADIAL bezeichnet die Bauart der Karkasse."
+  ],
+  "image_id": "c-rf-labels",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-GROOVE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Gürtelpaket",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Der Ausschnitt zeigt den Aufbau unter der Lauffläche eines Radialreifens. Welcher Bereich stabilisiert als mehrlagiger Stahlgürtel die Lauffläche?",
+  "options": [
+   "Bereich 2",
+   "Bereich 1",
+   "Bereich 3"
+  ],
+  "correct_index": 0,
+  "explanation": "Die Gürtellagen liegen unmittelbar unter dem Laufstreifen.",
+  "option_explanations": [
+   "Die Gürtellagen liegen unmittelbar unter dem Laufstreifen.",
+   "Das ist der profilierte Laufstreifen aus Gummi.",
+   "Hier ist die tiefer liegende Karkasslage dargestellt."
+  ],
+  "image_id": "c-rf-layers",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PART"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Verschleiss an der Innenseite",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Das Protokoll zeigt Profilrillen an drei Stellen derselben Lauffläche. Wie beurteilen Sie den Reifen vor der Abfahrt?",
+  "options": [
+   "Die mittlere Messstelle genügt für die Freigabe.",
+   "Der Durchschnitt der drei Messstellen genügt für die Freigabe.",
+   "Die innere Messstelle unterschreitet die gesetzliche Mindesttiefe."
+  ],
+  "correct_index": 2,
+  "explanation": "1,4 mm sind weniger als 1,6 mm. Die Vorschrift gilt auf der ganzen Lauffläche.",
+  "option_explanations": [
+   "Ein genügend tiefer Wert in der Mitte gleicht die Unterschreitung innen nicht aus.",
+   "Massgebend ist die Einhaltung auf der ganzen Lauffläche.",
+   "1,4 mm sind weniger als 1,6 mm. Die Vorschrift gilt auf der ganzen Lauffläche."
+  ],
+  "image_id": "c-rf-depth",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Gesetz und Betriebsgrenze",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Der kleinste Messwert des unbeschädigten Sommerreifens und die interne Einsatzgrenze sind angegeben. Welche Beurteilung trifft allein für die Profiltiefe zu?",
+  "options": [
+   "Schon die gesetzliche Mindesttiefe ist um 0,7 mm unterschritten.",
+   "Beide Mindestwerte sind eingehalten.",
+   "Die gesetzliche Mindesttiefe ist erfüllt, die betriebliche Einsatzgrenze unterschritten."
+  ],
+  "correct_index": 2,
+  "explanation": "2,3 mm liegen über 1,6 mm, aber unter dem betrieblichen Mindestwert von 3,0 mm.",
+  "option_explanations": [
+   "Die 3,0 mm stammen aus der internen Vorgabe.",
+   "Für die betriebliche Freigabe fehlen 3,0 − 2,3 = 0,7 mm.",
+   "2,3 mm liegen über 1,6 mm, aber unter dem betrieblichen Mindestwert von 3,0 mm."
+  ],
+  "image_id": "c-rf-policy",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Messpunkt in der Profilrille",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Der Profiltiefenmesser soll bis zum Grund der gereinigten Rille reichen. An welchem Punkt messen Sie im gezeigten Längsschnitt?",
+  "options": [
+   "Bei Q.",
+   "Bei P.",
+   "Auf der Höhe der Blockoberkante."
+  ],
+  "correct_index": 1,
+  "explanation": "Bei P erreicht der Messstift den Rillengrund neben dem Verschleissanzeiger.",
+  "option_explanations": [
+   "Hier würde der Messstift auf dem erhöhten Verschleissanzeiger stehen.",
+   "Bei P erreicht der Messstift den Rillengrund neben dem Verschleissanzeiger.",
+   "Diese Höhe dient als Bezugsebene für den Messfuss, nicht als Endpunkt des Messstifts."
+  ],
+  "image_id": "c-rf-steg",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Einseitiger Abrieb",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Beide Vorderreifen waren neu gleichmässig profiliert. Nur rechts zeigt sich jetzt der abgebildete Verlauf. Die Kaltdrücke stimmen. Welche Untersuchung ist naheliegend?",
+  "options": [
+   "Wegen des Abriebs zuerst den Solldruck beider Vorderreifen erhöhen.",
+   "Die Fertigungstermine vergleichen und den älteren Reifen als Ursache einstufen.",
+   "Die Achsgeometrie prüfen lassen."
+  ],
+  "correct_index": 2,
+  "explanation": "Deutlich einseitiger Abrieb kann mit der Radstellung zusammenhängen. Das Bild allein beweist die Ursache nicht.",
+  "option_explanations": [
+   "Die gemessenen Drücke entsprechen bereits der Vorgabe.",
+   "Das Herstellungsdatum erklärt das einseitige Muster nicht.",
+   "Deutlich einseitiger Abrieb kann mit der Radstellung zusammenhängen. Das Bild allein beweist die Ursache nicht."
+  ],
+  "image_id": "c-rf-wear",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-WEAR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Zeitpunkt der Druckmessung",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Welcher protokollierte Druck eignet sich für den direkten Vergleich mit dem Kalt-Sollwert?",
+  "options": [
+   "Der Messwert um 06.00 Uhr.",
+   "Der Messwert um 08.00 Uhr.",
+   "Der Mittelwert aus beiden Messungen."
+  ],
+  "correct_index": 0,
+  "explanation": "Nach der Standzeit über Nacht und vor der Fahrt ist der Reifen kalt.",
+  "option_explanations": [
+   "Nach der Standzeit über Nacht und vor der Fahrt ist der Reifen kalt.",
+   "Nach der Autobahnfahrt hat sich der Reifen erwärmt.",
+   "Der Mittelwert mischt zwei verschiedene Betriebszustände."
+  ],
+  "image_id": "c-rf-cold",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Achsspezifischer Sollwert",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Auf der gezeigten Kontrollkarte sind die Kalt-Sollwerte für den heutigen Beladungszustand eingetragen. Welchen Wert verwenden Sie an der Antriebsachse?",
+  "options": [
+   "8,0 bar",
+   "7,75 bar",
+   "7,5 bar"
+  ],
+  "correct_index": 2,
+  "explanation": "Die Zeile für die Antriebsachse gibt bei dieser Konfiguration 7,5 bar vor.",
+  "option_explanations": [
+   "Dieser Wert gehört hier zur Lenkachse.",
+   "Der Mittelwert beider Achsen ersetzt keinen der beiden Sollwerte.",
+   "Die Zeile für die Antriebsachse gibt bei dieser Konfiguration 7,5 bar vor."
+  ],
+  "image_id": "c-rf-plan",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Druckabweichung berechnen",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Sie vergleichen die kalten Vorderreifen mit dem angegebenen Sollwert. Um wie viel liegt der rechte Vorderreifen darunter?",
+  "options": [
+   "0,4 bar",
+   "0,6 bar",
+   "0,2 bar"
+  ],
+  "correct_index": 1,
+  "explanation": "8,0 − 7,4 = 0,6 bar.",
+  "option_explanations": [
+   "Das ist der Unterschied zwischen linkem und rechtem Messwert.",
+   "8,0 − 7,4 = 0,6 bar.",
+   "Das ist die Abweichung des linken Reifens vom Sollwert."
+  ],
+  "image_id": "c-rf-delta",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Wiederkehrender Druckverlust",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Temperatur, Beladung und Messgerät bleiben gleich. Was folgt aus der Messreihe am selben Reifen?",
+  "options": [
+   "Für diesen Reifen den Sollwert auf den letzten Messwert herabsetzen.",
+   "Den wiederkehrenden Verlust vor dem nächsten Einsatz fachlich abklären lassen.",
+   "Die Werte als übliche Erwärmung während der Fahrt verbuchen."
+  ],
+  "correct_index": 1,
+  "explanation": "Nach jeder Korrektur sinkt der Kaltdruck erneut. Die Ursache muss gesucht werden.",
+  "option_explanations": [
+   "Ein wiederholt tiefer Messwert begründet keinen neuen Sollwert.",
+   "Nach jeder Korrektur sinkt der Kaltdruck erneut. Die Ursache muss gesucht werden.",
+   "Alle Messungen erfolgten vor der Fahrt am kalten Reifen."
+  ],
+  "image_id": "c-rf-trend",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS",
+   "RF27-REPAIR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Kontrolle des inneren Zwillingsreifens",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Das Kontrollblatt betrifft eine Seite der zwillingsbereiften Hinterachse. Welche Messung fehlt für die Beurteilung dieser Radseite?",
+  "options": [
+   "Der Druck am inneren Reifen.",
+   "Der Druck am äusseren Reifen nach der Fahrt.",
+   "Ein zweiter Messwert am selben äusseren Ventil."
+  ],
+  "correct_index": 0,
+  "explanation": "Die beiden Reifen haben getrennte Luftkammern. Der äussere Messwert sagt nichts Sicheres über den inneren aus.",
+  "option_explanations": [
+   "Die beiden Reifen haben getrennte Luftkammern. Der äussere Messwert sagt nichts Sicheres über den inneren aus.",
+   "Eine Warmmessung aussen ergänzt den fehlenden inneren Kaltdruck nicht.",
+   "Damit würde dieselbe Luftkammer nochmals geprüft."
+  ],
+  "image_id": "c-rf-twin",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Freiliegendes Gewebe",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Der Befund auf der Kontrollkarte stammt von einem Reifen mit genügend Profil. Welche Entscheidung ist richtig?",
+  "options": [
+   "Den Lastwagen mit diesem Reifen nicht einsetzen.",
+   "Den Reifen für Leerfahrten weiterverwenden.",
+   "Den Einsatz bis zur nächsten Druckkontrolle zulassen."
+  ],
+  "correct_index": 0,
+  "explanation": "Freiliegendes Gewebe ist unzulässig, auch bei genügender Profiltiefe.",
+  "option_explanations": [
+   "Freiliegendes Gewebe ist unzulässig, auch bei genügender Profiltiefe.",
+   "Die Vorschrift zum Gewebe gilt auch bei Leerfahrt.",
+   "Ein stabiler Druck hebt den sichtbaren Strukturschaden nicht auf."
+  ],
+  "image_id": "c-rf-cut",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Durchstich beurteilen",
+  "type": "Bildinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Bei der Abfahrtskontrolle entdecken Sie die abgebildete Schraube. Der Druck entspricht noch dem Sollwert. Was lässt sich vor Ort zuverlässig sagen?",
+  "options": [
+   "Der Druckwert allein reicht für eine Freigabe nicht aus. Der Reifen muss fachlich beurteilt werden.",
+   "Der Stichkanal reicht nur bis in das Profil, weil der Druck stimmt.",
+   "Die Lage im Profil beweist, dass eine Reparatur von aussen genügt."
+  ],
+  "correct_index": 0,
+  "explanation": "Ein Fremdkörper kann einen Stichkanal vorübergehend abdichten. Das Ausmass ist von aussen nicht sicher erkennbar.",
+  "option_explanations": [
+   "Ein Fremdkörper kann einen Stichkanal vorübergehend abdichten. Das Ausmass ist von aussen nicht sicher erkennbar.",
+   "Ein momentaner Druckwert zeigt die Tiefe des Stichkanals nicht.",
+   "Über die Reparierbarkeit entscheidet der Fachbetrieb nach Untersuchung."
+  ],
+  "image_id": "c-rf-puncture",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-REPAIR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Freigegebene Dimension",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Die Fahrzeugunterlagen nennen für diese Achse ausschliesslich die Dimension in der Kopfzeile. Welcher Lagerreifen stimmt in allen drei Grössenangaben überein?",
+  "options": [
+   "Reifen A",
+   "Reifen B",
+   "Reifen C"
+  ],
+  "correct_index": 1,
+  "explanation": "Breite, Querschnittsverhältnis und Felgendurchmesser entsprechen der Vorgabe.",
+  "option_explanations": [
+   "Bei A weicht das Querschnittsverhältnis ab.",
+   "Breite, Querschnittsverhältnis und Felgendurchmesser entsprechen der Vorgabe.",
+   "Bei C weicht die Nennbreite ab."
+  ],
+  "image_id": "c-rf-fit",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Ungleiche Radlast",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Für beide Einzelreifen gelten unter den Einsatzbedingungen je 3750 kg Tragfähigkeit. Was zeigt die seitengenaue Wägung?",
+  "options": [
+   "Beide Reifen liegen innerhalb der Tragfähigkeit, weil die Achssumme stimmt.",
+   "Der linke Reifen ist um 100 kg überlastet.",
+   "Der rechte Reifen ist um 100 kg überlastet."
+  ],
+  "correct_index": 2,
+  "explanation": "3850 − 3750 = 100 kg. Jeder Reifen muss seine eigene Radlast tragen können.",
+  "option_explanations": [
+   "Die Summe der Tragfähigkeiten verdeckt die Überlastung auf der rechten Seite.",
+   "Links liegen 3450 kg an, also 300 kg unter dem Wert.",
+   "3850 − 3750 = 100 kg. Jeder Reifen muss seine eigene Radlast tragen können."
+  ],
+  "image_id": "c-rf-axle",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-LI",
+   "RF27-LAW"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Verschleissrate im Kontrollintervall",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Die Werkstatt vergleicht zwei Messungen an derselben Profilrille. Wie viel Profil hat der Reifen in diesem Intervall je 10 000 km durchschnittlich verloren?",
+  "options": [
+   "0,8 mm",
+   "1,6 mm",
+   "2,4 mm"
+  ],
+  "correct_index": 0,
+  "explanation": "In 20 000 km nahm die Tiefe um 6,4 − 4,8 = 1,6 mm ab. Auf 10 000 km entfallen im Mittel 0,8 mm.",
+  "option_explanations": [
+   "In 20 000 km nahm die Tiefe um 6,4 − 4,8 = 1,6 mm ab. Auf 10 000 km entfallen im Mittel 0,8 mm.",
+   "Das ist die Abnahme für die ganze Strecke von 20 000 km.",
+   "Die Hälfte der aktuellen Profiltiefe beschreibt den Verschleiss im Intervall nicht."
+  ],
+  "image_id": "c-rf-schedule",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Druckanzeige in anderer Einheit",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Das Messgerät ist auf kPa eingestellt. Welche Anzeige entspricht dem Kalt-Sollwert der Kontrollkarte?",
+  "options": [
+   "75 kPa",
+   "750 kPa",
+   "7500 kPa"
+  ],
+  "correct_index": 1,
+  "explanation": "1 bar entspricht 100 kPa. 7,5 × 100 = 750 kPa.",
+  "option_explanations": [
+   "Dieser Wert entspricht 0,75 bar.",
+   "1 bar entspricht 100 kPa. 7,5 × 100 = 750 kPa.",
+   "Dieser Wert entspricht 75 bar."
+  ],
+  "image_id": "c-rf-units",
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Schlauchlose Bauweise",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Welcher Bestandteil übernimmt beim schlauchlosen Lastwagenreifen die Abdichtung auf der Innenseite des Reifens?",
+  "options": [
+   "Das Stahlgürtelpaket.",
+   "Die Profilblöcke.",
+   "Die luftdichte Innenschicht."
+  ],
+  "correct_index": 2,
+  "explanation": "Sie begrenzt den Luftverlust durch den Reifenkörper.",
+  "option_explanations": [
+   "Der Gürtel stabilisiert den Bereich unter der Lauffläche.",
+   "Sie stellen den Kontakt zur Fahrbahn her.",
+   "Sie begrenzt den Luftverlust durch den Reifenkörper."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-MARK",
+   "RF27-PART"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Radiale Karkasse",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Was unterscheidet den Verlauf der tragenden Karkassfäden eines Radialreifens von jenem eines Diagonalreifens?",
+  "options": [
+   "Beim Radialreifen verlaufen sie parallel zur Laufrichtung rund um den Reifen.",
+   "Beim Radialreifen verlaufen sie von Wulst zu Wulst annähernd quer zur Laufrichtung.",
+   "Beim Radialreifen kreuzen sie sich in mehreren schrägen Karkasslagen."
+  ],
+  "correct_index": 1,
+  "explanation": "Die radiale Anordnung bezieht sich auf die Karkasse.",
+  "option_explanations": [
+   "Das beschreibt keine von Wulst zu Wulst verlaufende radiale Karkasslage.",
+   "Die radiale Anordnung bezieht sich auf die Karkasse.",
+   "Gekreuzte schräge Karkasslagen kennzeichnen die Diagonalbauart."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PART"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Wärmeentwicklung bei Unterdruck",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Ein beladener Lastwagen fährt längere Zeit mit deutlich zu tiefem Reifendruck. Warum kann der Reifen auch im Innern Schaden nehmen?",
+  "options": [
+   "Die Flanken verformen sich bei jeder Umdrehung stärker und erwärmen sich.",
+   "Die Karkasse wird durch den tieferen Druck steifer und kann sich kaum verformen.",
+   "Die Reifentemperatur sinkt mit dem Fülldruck und macht den Gürtel spröde."
+  ],
+  "correct_index": 0,
+  "explanation": "Die zusätzliche Walkarbeit belastet die Reifenstruktur thermisch.",
+  "option_explanations": [
+   "Die zusätzliche Walkarbeit belastet die Reifenstruktur thermisch.",
+   "Bei gleicher Last führt Unterdruck zu stärkerer Verformung.",
+   "Unterdruck kann die Betriebstemperatur durch Walkarbeit erhöhen."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Warmer Reifen über Kalt-Sollwert",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Vor der Fahrt stimmte der Kaltdruck. Nach längerer Autobahnfahrt ist der Druck an beiden Reifen derselben Achse gleichmässig gestiegen. Es gibt keine Störanzeichen. Wie gehen Sie mit dem höheren Wert um?",
+  "options": [
+   "Beide warmen Reifen sofort auf den Kalt-Sollwert ablassen.",
+   "Den warm gemessenen Wert künftig als Kalt-Sollwert verwenden.",
+   "Die Reifen abkühlen lassen und den Druck kalt mit der Vorgabe vergleichen."
+  ],
+  "correct_index": 2,
+  "explanation": "Die Erwärmung erklärt einen Druckanstieg. Massgebend für den Vergleich ist der kalte Zustand.",
+  "option_explanations": [
+   "Nach dem Abkühlen wäre der Druck zu tief.",
+   "Die Warmmessung ändert die Vorgabe für kalte Reifen nicht.",
+   "Die Erwärmung erklärt einen Druckanstieg. Massgebend für den Vergleich ist der kalte Zustand."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Einsatz nach Druckverlust",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Ein Reifen wurde längere Zeit mit starkem Unterdruck gefahren. Nach dem Auffüllen hält er den Druck. Was ist vor einem erneuten Einsatz entscheidend?",
+  "options": [
+   "Eine zweite Druckmessung unmittelbar nach dem Auffüllen.",
+   "Eine fachliche Untersuchung auf innere Folgeschäden.",
+   "Eine genügend tiefe Profilrille an der Reifenschulter."
+  ],
+  "correct_index": 1,
+  "explanation": "Übermässige Verformung kann unsichtbare Schäden hinterlassen, die Auffüllen nicht behebt.",
+  "option_explanations": [
+   "Sie bestätigt höchstens den momentanen Druck, nicht die intakte Struktur.",
+   "Übermässige Verformung kann unsichtbare Schäden hinterlassen, die Auffüllen nicht behebt.",
+   "Die dortige Profiltiefe gibt keinen Aufschluss über innere Folgeschäden."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-REPAIR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-RF-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.7",
+  "topic": "Auswahl des richtigen Druckwerts",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Zwei Lastwagen haben dieselbe Reifendimension, aber unterschiedliche Achslasten und Bereifungsanordnungen. Worauf stützen Sie die Druckvorgabe?",
+  "options": [
+   "Auf den höheren der beiden bisher gemessenen Drücke für alle Radpositionen.",
+   "Auf einen einheitlichen gesetzlichen Barwert für diese Nennbreite.",
+   "Auf die für Reifen, Achslast und Bereifungsanordnung geltenden Herstellerangaben."
+  ],
+  "correct_index": 2,
+  "explanation": "Der erforderliche Druck hängt vom konkreten Einsatz und der zu tragenden Last ab.",
+  "option_explanations": [
+   "Ein gemessener Wert ist keine Einsatzvorgabe.",
+   "Aus der Nennbreite allein ergibt sich kein allgemeiner Schweizer Kalt-Sollwert.",
+   "Der erforderliche Druck hängt vom konkreten Einsatz und der zu tragenden Last ab."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "RF27-VZV",
+   "RF27-ASA",
+   "RF27-PRESS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ }
+]

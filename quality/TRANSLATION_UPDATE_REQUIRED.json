@@ -1,0 +1,297 @@
+{
+ "existing_questions": 258,
+ "existing_translations": 1032,
+ "updates": [
+  {
+   "id": "C-ARZ-007",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "question"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-ARZ-007"
+  },
+  {
+   "id": "C-ARZ-011",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "image.description_de"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-ARZ-011"
+  },
+  {
+   "id": "C-ARZ-015",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "topic",
+    "type",
+    "question",
+    "options",
+    "explanation",
+    "option_explanations"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-ARZ-015"
+  },
+  {
+   "id": "C-TRV-022",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "question",
+    "options"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-TRV-022"
+  },
+  {
+   "id": "C-UV-022",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "image.description_de"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-UV-022"
+  },
+  {
+   "id": "C-UV-023",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "question",
+    "options",
+    "explanation",
+    "option_explanations",
+    "image.description_de"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-UV-023"
+  },
+  {
+   "id": "C-GAM-016",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "question"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-GAM-016"
+  },
+  {
+   "id": "C-GAM-017",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "question"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-GAM-017"
+  },
+  {
+   "id": "C-GAM-043",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "explanation",
+    "option_explanations"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-GAM-043"
+  },
+  {
+   "id": "C-SBH-007",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "image.description_de"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-SBH-007"
+  },
+  {
+   "id": "C-SBH-008",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "image.description_de"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-SBH-008"
+  },
+  {
+   "id": "C-SBH-019",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "image.description_de"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-SBH-019"
+  },
+  {
+   "id": "C-SBH-020",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "image.description_de"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-SBH-020"
+  },
+  {
+   "id": "C-SBH-023",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "image.description_de"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-SBH-023"
+  },
+  {
+   "id": "C-SBH-024",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "image.description_de"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-SBH-024"
+  },
+  {
+   "id": "C-AK-001",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "image.description_de"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-AK-001"
+  },
+  {
+   "id": "C-AK-002",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "image.description_de"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-AK-002"
+  },
+  {
+   "id": "C-AK-005",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "question",
+    "options",
+    "explanation",
+    "option_explanations"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-AK-005"
+  },
+  {
+   "id": "C-AK-011",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "options"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-AK-011"
+  },
+  {
+   "id": "C-AK-013",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "options",
+    "option_explanations"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-AK-013"
+  },
+  {
+   "id": "C-AK-017",
+   "locales": [
+    "fr-CH",
+    "it-CH",
+    "sq",
+    "tr"
+   ],
+   "fields": [
+    "question",
+    "options",
+    "option_explanations"
+   ],
+   "before_after": "GERMAN_CHANGELOG.json#C-AK-017"
+  }
+ ],
+ "future_translations_use_central_bank": true
+}

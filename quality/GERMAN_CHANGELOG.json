@@ -1,0 +1,2092 @@
+{
+ "changes": [
+  {
+   "id": "C-ARZ-007",
+   "fields": {
+    "question": {
+     "before": "Sie transportieren mit einem Diesel-Lastwagen Ihre eigenen Möbel für einen privaten Umzug in der Schweiz. Für den Transport erhält niemand eine Vergütung, und niemand erzielt damit Einkommen. Sie hat keinen beruflichen oder gewerblichen Zusammenhang. Welche Aussage trifft bei den gezeigten Fahrzeugdaten zu?",
+     "after": "Sie transportieren mit einem Diesel-Lastwagen Ihre eigenen Möbel für einen privaten Umzug in der Schweiz. Für den Transport erhält niemand eine Vergütung, und niemand erzielt damit Einkommen. Die Fahrt hat keinen beruflichen oder gewerblichen Zusammenhang. Welche Aussage trifft bei den gezeigten Fahrzeugdaten zu?"
+    },
+    "version": {
+     "before": 2,
+     "after": 3
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": true,
+   "image_update_required": false
+  },
+  {
+   "id": "C-ARZ-011",
+   "fields": {
+    "image.description_de": {
+     "before": "Einzeln dargestelltes, diagonal geteiltes Bereitschaftsquadrat in einer schematischen Anzeige.",
+     "after": "Quadrat mit Diagonale von links oben nach rechts unten. Die untere linke Hälfte ist dunkel."
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": true,
+   "image_update_required": true
+  },
+  {
+   "id": "C-ARZ-015",
+   "fields": {
+    "topic": {
+     "before": "Fahrerkarte und digitale Aufzeichnungen",
+     "after": "Fahrtschreiber im grenzüberschreitenden Verkehr"
+    },
+    "type": {
+     "before": "Gerätebedienung",
+     "after": "Situation"
+    },
+    "question": {
+     "before": "Sie fahren von der Schweiz nach Deutschland. Der digitale Fahrtschreiber erfasst Grenzübertritte nicht automatisch. Die Abbildung zeigt die nächsten Haltemöglichkeiten. Wann geben Sie das Einreiseland ein?",
+     "after": "Sie fahren die abgebildete Route mit einem in der Schweiz zugelassenen 18-t-Lastwagen. Der gewerbliche Gütertransport untersteht der ARV 1. Welcher Fahrtschreiber ist für diese Fahrt seit dem 19. August 2025 vorgeschrieben?"
+    },
+    "options": {
+     "before": [
+      "Beim letzten Halt in der Schweiz vor dem Grenzübertritt",
+      "Bei der Ankunft am späteren deutschen Zielort",
+      "Zu Beginn des Halts am ersten Rastplatz in Deutschland"
+     ],
+     "after": [
+      "Ein digitaler Fahrtschreiber der ersten Generation mit manueller Ländereingabe.",
+      "Ein intelligenter Fahrtschreiber GEN2 V1 mit manueller Ländereingabe.",
+      "Ein intelligenter Fahrtschreiber GEN2 V2 mit automatischer Grenzerfassung."
+     ]
+    },
+    "explanation": {
+     "before": "Nach dem Grenzübertritt geben Sie Deutschland zu Beginn des nächstmöglichen Halts ein. Das ist hier der erste deutsche Rastplatz.",
+     "after": "Bei diesem Einsatz in Deutschland ist GEN2 V2 vorgeschrieben. Das Gerät erfasst den Grenzübertritt automatisch."
+    },
+    "option_explanations": {
+     "before": [
+      "Ausgelöst wird der Eintrag durch den tatsächlichen Grenzübertritt.",
+      "Der erste Rastplatz in Deutschland bietet bereits eine geeignete Haltemöglichkeit.",
+      "Einzugeben ist das Einreiseland zu Beginn des nächstmöglichen Halts nach der Grenze."
+     ],
+     "after": [
+      "Für diese grenzüberschreitende Fahrt reichte ein Gerät der ersten Generation bereits ab Januar 2025 nicht mehr aus.",
+      "Die Übergangsfrist für GEN2 V1 ist abgelaufen. Ein manueller Eintrag ersetzt die vorgeschriebene Ausrüstung nicht.",
+      "Bei diesem Einsatz in Deutschland ist GEN2 V2 vorgeschrieben. Das Gerät erfasst den Grenzübertritt automatisch."
+     ]
+    },
+    "source_refs": {
+     "before": [
+      "ASA-6.2",
+      "ARV1-A14B"
+     ],
+     "after": [
+      "ASA-6.2",
+      "VTS-222R",
+      "ASTRA-GEN2"
+     ]
+    },
+    "version": {
+     "before": 2,
+     "after": 3
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": true,
+   "image_update_required": true
+  },
+  {
+   "id": "C-TRV-022",
+   "fields": {
+    "question": {
+     "before": "Welche Strecke ist bei der Beantragung der Nachtfahrbewilligung für den dargestellten Theatertransport massgebend? Beide Strecken sind für den Lastwagen geeignet.",
+     "after": "Sie beantragen eine Nachtfahrbewilligung für den gezeigten Theatertransport. Nach welchem Kriterium wählen Sie zwischen den beiden geeigneten Strecken?"
+    },
+    "options": {
+     "before": [
+      "Die Strecke mit der kürzeren Fahrzeit",
+      "Die 18 km lange Strecke",
+      "Die Strecke mit dem grösseren Autobahnanteil"
+     ],
+     "after": [
+      "Nach der kürzeren Fahrzeit.",
+      "Nach der kürzeren Fahrstrecke.",
+      "Nach dem höheren Autobahnanteil."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": true,
+   "image_update_required": false
+  },
+  {
+   "id": "C-UV-022",
+   "fields": {
+    "image.description_de": {
+     "before": "Einsatzort im Werkhof",
+     "after": "Werkhof mit zwei Toren. Eine Person ist verletzt. Der Zustand einer weiteren Person wird noch abgeklärt."
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": true,
+   "image_update_required": false
+  },
+  {
+   "id": "C-UV-023",
+   "fields": {
+    "question": {
+     "before": "Die Leitstelle fragt nach Verletzten. Die Lagekarte zeigt den Stand Ihrer Abklärung. Was melden Sie?",
+     "after": "Sie haben die abgebildete Lage der Leitstelle gemeldet. Nun klärt eine Helferin den Zustand der zweiten Person. Was vereinbaren Sie mit ihr?"
+    },
+    "options": {
+     "before": [
+      "Zwei Personen sind verletzt.",
+      "Eine Person ist verletzt. Der Zustand einer zweiten Person ist noch unklar.",
+      "Eine Person ist verletzt, die zweite ist unverletzt."
+     ],
+     "after": [
+      "Sie meldet nur eine bestätigte schwere Verletzung zurück.",
+      "Sie gibt ihren Befund umgehend an Sie für die Leitstelle weiter.",
+      "Sie wartet mit der Rückmeldung bis zum Eintreffen der Rettung."
+     ]
+    },
+    "explanation": {
+     "before": "Diese Angabe unterscheidet gesicherte Beobachtungen von der offenen Abklärung.",
+     "after": "Die Leitstelle braucht aktuelle, gesicherte Angaben. Die zweite Person war bei der ersten Meldung noch nicht beurteilt."
+    },
+    "option_explanations": {
+     "before": [
+      "Bei der zweiten Person ist noch keine Verletzung festgestellt.",
+      "Diese Angabe unterscheidet gesicherte Beobachtungen von der offenen Abklärung.",
+      "Für die zweite Person fehlt die Bestätigung."
+     ],
+     "after": [
+      "Auch andere Zustandsänderungen können den Rettungseinsatz beeinflussen.",
+      "Die Leitstelle braucht aktuelle, gesicherte Angaben. Die zweite Person war bei der ersten Meldung noch nicht beurteilt.",
+      "Warten würde die Weitergabe eines inzwischen bekannten Befunds verzögern."
+     ]
+    },
+    "image.description_de": {
+     "before": "Einsatzort im Werkhof",
+     "after": "Werkhof mit zwei Toren. Eine Person ist verletzt. Der Zustand einer weiteren Person wird noch abgeklärt."
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": true,
+   "image_update_required": true
+  },
+  {
+   "id": "C-GAM-016",
+   "fields": {
+    "question": {
+     "before": "Die Kiste wirkt vereinfacht als Punktlast auf ebenem Boden. Welcher Anteil ihrer Masse belastet die Hinterachse zusätzlich?",
+     "after": "Der Zweiachser steht auf ebenem Boden. Die Kiste wirkt vereinfacht als Punktlast. Welcher Anteil ihrer Masse belastet die Hinterachse zusätzlich?"
+    },
+    "source_refs": {
+     "before": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+     ],
+     "after": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8",
+      "STATIK"
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": true,
+   "image_update_required": false
+  },
+  {
+   "id": "C-GAM-017",
+   "fields": {
+    "question": {
+     "before": "Die Kiste wird bei unverändertem Radstand genau zwischen die Achsen verschoben. Wie ändert sich die zusätzliche Vorderachslast gegenüber der gezeigten Lage?",
+     "after": "Der Zweiachser steht auf ebenem Boden. Die Kiste wird bei unverändertem Radstand genau zwischen die Achsen verschoben. Wie ändert sich die zusätzliche Vorderachslast gegenüber der gezeigten Lage?"
+    },
+    "source_refs": {
+     "before": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8"
+     ],
+     "after": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "GAM-VTS-8",
+      "STATIK"
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": true,
+   "image_update_required": false
+  },
+  {
+   "id": "C-GAM-043",
+   "fields": {
+    "explanation": {
+     "before": "Seine Seitenwände erreichen 45 mm und seine Breite bleibt unter 2,60 m.",
+     "after": "Die 46 mm starken Seitenwände erfüllen die Mindestdicke von 45 mm. Der besonders ausgerüstete Kühlkoffer bleibt innerhalb von 2,60 m."
+    },
+    "option_explanations": {
+     "before": [
+      "Der Trockenfrachtkoffer überschreitet die normale Grenze von 2,55 m.",
+      "Auch die geringere der beiden Breiten ist für Trockenfracht zu gross.",
+      "Seine Seitenwände erreichen 45 mm und seine Breite bleibt unter 2,60 m."
+     ],
+     "after": [
+      "Der Trockenfrachtkoffer überschreitet die normale Grenze von 2,55 m.",
+      "Auch die geringere der beiden Breiten ist für Trockenfracht zu gross.",
+      "Die 46 mm starken Seitenwände erfüllen die Mindestdicke von 45 mm. Der besonders ausgerüstete Kühlkoffer bleibt innerhalb von 2,60 m."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": true,
+   "image_update_required": false
+  },
+  {
+   "id": "C-SBH-007",
+   "fields": {
+    "image.description_de": {
+     "before": "Gemessene Bodenfelder als sich überlappende Flächen: I nur im Hauptspiegelfeld, II in beiden, III nur im Weitwinkelfeld.",
+     "after": "Draufsicht rechts neben der Kabine. Auf der Höhe der drei Punkte folgen von links nach rechts: I, linke Grenze des ockerfarbenen Felds, II, rechte Grenze des blauen Felds, III."
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": true,
+   "image_update_required": true
+  },
+  {
+   "id": "C-SBH-008",
+   "fields": {
+    "image.description_de": {
+     "before": "Gemessene Bodenfelder als sich überlappende Flächen: I nur im Hauptspiegelfeld, II in beiden, III nur im Weitwinkelfeld.",
+     "after": "Draufsicht rechts neben der Kabine. Auf der Höhe der drei Punkte folgen von links nach rechts: I, linke Grenze des ockerfarbenen Felds, II, rechte Grenze des blauen Felds, III."
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": true,
+   "image_update_required": false
+  },
+  {
+   "id": "C-SBH-019",
+   "fields": {
+    "image.description_de": {
+     "before": "Schraffiertes Kamerafeld am Heck. I seitlich ausserhalb, II und III innerhalb.",
+     "after": "Draufsicht mit Fahrzeugfront oben. Die Kamerafläche weitet sich nach hinten. Auf Höhe von I liegt ihre linke Begrenzung rechts vom Punkt. II liegt nahe der Mittelachse, III weiter rechts im breiteren Abschnitt."
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": true,
+   "image_update_required": true
+  },
+  {
+   "id": "C-SBH-020",
+   "fields": {
+    "image.description_de": {
+     "before": "Schraffiertes Kamerafeld am Heck. I seitlich ausserhalb, II und III innerhalb.",
+     "after": "Draufsicht mit Fahrzeugfront oben. Die Kamerafläche weitet sich nach hinten. Auf Höhe von I liegt ihre linke Begrenzung rechts vom Punkt. II liegt nahe der Mittelachse, III weiter rechts im breiteren Abschnitt."
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": true,
+   "image_update_required": false
+  },
+  {
+   "id": "C-SBH-023",
+   "fields": {
+    "image.description_de": {
+     "before": "Zwei nebeneinander platzierte Prüfkörper stehen im Seitenriss auf derselben Messebene. Nur der obere Teil des hohen Körpers ragt über die Sichtlinie.",
+     "after": "Der hohe Prüfkörper schneidet in der Seitenansicht die Linie vom Auge zur Fahrbahn. Zwischen der Spitze des kurzen Prüfkörpers und dieser Linie bleibt Abstand."
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": true,
+   "image_update_required": true
+  },
+  {
+   "id": "C-SBH-024",
+   "fields": {
+    "image.description_de": {
+     "before": "Zwei nebeneinander platzierte Prüfkörper stehen im Seitenriss auf derselben Messebene. Nur der obere Teil des hohen Körpers ragt über die Sichtlinie.",
+     "after": "Der hohe Prüfkörper schneidet in der Seitenansicht die Linie vom Auge zur Fahrbahn. Zwischen der Spitze des kurzen Prüfkörpers und dieser Linie bleibt Abstand."
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": true,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AK-001",
+   "fields": {
+    "image.description_de": {
+     "before": "Gegenstücke auf der Anhängerseite. A Zugöse in Draufsicht, B Kugelpfanne im Schnitt, C Königszapfen in Seitenansicht.",
+     "after": "A: Ring mit seitlichem Ansatz. B: nach unten offene, gewölbte Schale. C: Platte mit nach unten ragendem Zapfen und Absatz."
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": true,
+   "image_update_required": true
+  },
+  {
+   "id": "C-AK-002",
+   "fields": {
+    "image.description_de": {
+     "before": "Gegenstücke auf der Anhängerseite. A Zugöse in Draufsicht, B Kugelpfanne im Schnitt, C Königszapfen in Seitenansicht.",
+     "after": "A: Ring mit seitlichem Ansatz. B: nach unten offene, gewölbte Schale. C: Platte mit nach unten ragendem Zapfen und Absatz."
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": true,
+   "image_update_required": true
+  },
+  {
+   "id": "C-AK-005",
+   "fields": {
+    "question": {
+     "before": "Die drei Linien zeigen mögliche Höhen der Zugösenmitte vor einer RO 400. Welche Linie entspricht der Kuppelhöhe?",
+     "after": "Die Skizze zeigt das Fangmaul einer RO 400. In welchem Bereich muss die Zugösenmitte vor dem Einkuppeln liegen?"
+    },
+    "options": {
+     "before": [
+      "Linie II",
+      "Linie I",
+      "Linie III"
+     ],
+     "after": [
+      "In der unteren Hälfte bis einschliesslich zur Mitte des Fangmauls.",
+      "In der oberen Hälfte zwischen Mitte und Oberkante des Fangmauls.",
+      "Auf beliebiger Höhe zwischen Unter- und Oberkante des Fangmauls."
+     ]
+    },
+    "explanation": {
+     "before": "Die Ösenmitte soll auf Höhe der Fangmaulmitte liegen.",
+     "after": "Die Anleitung lässt die untere Hälfte einschliesslich der Mittellinie zu."
+    },
+    "option_explanations": {
+     "before": [
+      "Die Ösenmitte soll auf Höhe der Fangmaulmitte liegen.",
+      "Die obere Kante ist nicht die Einlaufmitte.",
+      "Die Öse würde zu tief auf das Fangmaul treffen."
+     ],
+     "after": [
+      "Die Anleitung lässt die untere Hälfte einschliesslich der Mittellinie zu.",
+      "Oberhalb der Mittellinie liegt die Zugöse zu hoch.",
+      "Die Öffnung allein bestimmt den zulässigen Höhenbereich nicht. Die Mittellinie ist seine obere Grenze."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": true,
+   "image_update_required": true
+  },
+  {
+   "id": "C-AK-011",
+   "fields": {
+    "options": {
+     "before": [
+      "Nur den Bolzen schmieren und den Auflagering trocken lassen.",
+      "Nur den Auflagering schmieren und den Bolzen trocken lassen.",
+      "Bolzen und Auflagering."
+     ],
+     "after": [
+      "Nur den Bolzen schmieren und den Auflagering trocken lassen.",
+      "Nur den Auflagering schmieren und den Bolzen trocken lassen.",
+      "Bolzen und Auflagering nachfetten."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": true,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AK-013",
+   "fields": {
+    "options": {
+     "before": [
+      "Zwischen Handgriff und Sicherungsfalle.",
+      "Zwischen Aufliegerplatte und Sattelkupplungsplatte.",
+      "Zwischen der Stirnfläche des Königszapfens und dem Boden unter der Kupplung."
+     ],
+     "after": [
+      "Zwischen Handgriff und Sicherungsfalle.",
+      "Zwischen Aufliegerplatte und Sattelkupplungsplatte.",
+      "Zwischen Königszapfen und Verschlussbacke."
+     ]
+    },
+    "option_explanations": {
+     "before": [
+      "Diese Teile bedienen und sichern den Verschluss.",
+      "Die Aufliegerplatte stützt sich auf der Sattelkupplung ab.",
+      "Der Königszapfen ist keine senkrechte Abstützung auf dem Boden."
+     ],
+     "after": [
+      "Diese Teile bedienen und sichern den Verschluss.",
+      "Die Aufliegerplatte stützt sich auf der Sattelkupplung ab.",
+      "Der Verschluss umfasst den Zapfen und überträgt insbesondere horizontale Kräfte. Die vertikale Aufliegelast stützt sich auf der Platte ab."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": true,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AK-017",
+   "fields": {
+    "question": {
+     "before": "Bei einer AK 161 ist der Griff waagrecht. Im Kontrollbericht fehlt ein zweites Merkmal für das richtige Ankuppeln. Welches?",
+     "after": "Der Griff einer AK 161 steht nach dem Ankuppeln waagrecht. Welches zusätzliche Merkmal zeigt an, dass die Kugel in den Kupplungskopf eingetaucht ist?"
+    },
+    "options": {
+     "before": [
+      "Die durch die Kugel herausgedrückte grüne Sicherheitsanzeige.",
+      "Das eingesetzte Druckschloss.",
+      "Der angegebene Stützlastwert."
+     ],
+     "after": [
+      "Die durch die Kugel herausgedrückte grüne Sicherheitsanzeige.",
+      "Die grüne Markierung auf der Verschleissskala.",
+      "Das eingerastete Schloss neben dem Griff."
+     ]
+    },
+    "option_explanations": {
+     "before": [
+      "Die Anzeige bestätigt zusätzlich, dass die Kugel in den Kopf eingetaucht ist.",
+      "Das optionale Schloss schützt vor unbefugtem Zugriff.",
+      "Der Kennwert gibt keinen Aufschluss über den aktuellen Sitz der Kugel."
+     ],
+     "after": [
+      "Die Anzeige bestätigt zusätzlich, dass die Kugel in den Kopf eingetaucht ist.",
+      "Die Verschleissskala dient der Beurteilung des Verschleisses an Kugel und Kopf.",
+      "Das Schloss schützt vor unbefugtem Öffnen und bestätigt den Sitz der Kugel nicht."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": true,
+   "image_update_required": false
+  },
+  {
+   "id": "C-STO-002",
+   "fields": {
+    "options": {
+     "before": [
+      "Anhalten und den Motor im Leerlauf laufen lassen, bis die Anzeige erlischt.",
+      "Bis zur Werkstatt weiterfahren, wenn Feld II weiter einen normalen Stand zeigt.",
+      "Sobald es verkehrssicher möglich ist anhalten, den Motor abstellen und die Ursache abklären lassen."
+     ],
+     "after": [
+      "Anhalten und den Motor im Leerlauf laufen lassen, bis die Anzeige erlischt.",
+      "Bis zur Werkstatt weiterfahren, wenn Feld II weiter einen normalen Stand zeigt.",
+      "Sobald es verkehrssicher möglich ist, anhalten, den Motor abstellen und die Ursache abklären lassen."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-STO-005",
+   "fields": {
+    "question": {
+     "before": "Die vier Felder zeigen die Rückleuchten desselben Lastwagens nach getrenntem Einschalten der beiden Funktionen. Welche Störung grenzt die obere Zeile ein?",
+     "after": "In Zeile I ist nur das Schlusslicht eingeschaltet. In Zeile II wird das Bremslicht separat geprüft. Welchen Befund zeigt der Test?"
+    },
+    "options": {
+     "before": [
+      "Die linke Leuchte der in der oberen Zeile geprüften Funktion bleibt dunkel.",
+      "Die Versorgung beider Leuchten der oberen Zeile ist ausgefallen.",
+      "Beide Funktionen am linken Heck sind ausgefallen."
+     ],
+     "after": [
+      "Das linke Schlusslicht bleibt dunkel.",
+      "Beide Schlusslichter bleiben dunkel.",
+      "Beide Funktionen am linken Heck sind ausgefallen."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-STO-006",
+   "fields": {
+    "question": {
+     "before": "Welche Meldung über den Lampentest ist für die weitere Fehlersuche am nützlichsten?",
+     "after": "Beim gezeigten Test bleibt links das Schlusslicht dunkel. Nach dem Ersatz des passenden Leuchtmittels bleibt der Fehler bestehen. Welche Prüfung grenzt die Ursache weiter ein?"
+    },
+    "options": {
+     "before": [
+      "Beide Lampen der oberen Funktion leuchten ungleich hell.",
+      "Das ganze linke Rücklicht ist defekt; auf einen separaten Funktionstest kann verzichtet werden.",
+      "Nur eine Seite in der oberen Funktion fällt aus. Die zweite Funktion leuchtet auf beiden Seiten."
+     ],
+     "after": [
+      "Rechts ein neues Leuchtmittel einsetzen und nochmals vergleichen.",
+      "Die ganze linke Leuchteneinheit ohne weitere Prüfung ersetzen.",
+      "Versorgung und Masse am betroffenen Anschluss prüfen lassen."
+     ]
+    },
+    "explanation": {
+     "before": "Die Meldung trennt die geprüften Funktionen und Seiten ohne eine unbestätigte Bauteildiagnose.",
+     "after": "Die elektrische Prüfung unterscheidet einen Fehler im Strompfad von einem Fehler im Leuchtmittel oder seiner Aufnahme."
+    },
+    "option_explanations": {
+     "before": [
+      "Die linke Leuchte ist in der oberen Zeile aus, nicht nur dunkler.",
+      "Ein Totalausfall der linken Einheit widerspricht der unteren Zeile.",
+      "Die Meldung trennt die geprüften Funktionen und Seiten ohne eine unbestätigte Bauteildiagnose."
+     ],
+     "after": [
+      "Das rechte Schlusslicht funktioniert bereits.",
+      "Der Fehler kann auch in der Zuleitung oder am Anschluss liegen.",
+      "Die elektrische Prüfung unterscheidet einen Fehler im Strompfad von einem Fehler im Leuchtmittel oder seiner Aufnahme."
+     ]
+    },
+    "source_refs": {
+     "before": [
+      "STO-VZV",
+      "ASA22",
+      "SVG29"
+     ],
+     "after": [
+      "STO-VZV",
+      "ASA22",
+      "SVG29",
+      "HELLA-MASSE"
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-FZW-001",
+   "fields": {
+    "image.description_de": {
+     "before": "Drei Ölmessstäbe mit neutralen Querstrichen für Ober- und Untergrenze. Die Ölspur liegt bei A unter dem unteren Strich, bei B zwischen den Strichen, bei C über dem oberen Strich.",
+     "after": "Von der Spitze nach oben folgen bei A Ölrand und beide Striche, bei B ein Strich, Ölrand und zweiter Strich, bei C beide Striche und Ölrand."
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-FZW-002",
+   "fields": {
+    "image.description_de": {
+     "before": "Drei Ölmessstäbe mit neutralen Querstrichen für Ober- und Untergrenze. Die Ölspur liegt bei A unter dem unteren Strich, bei B zwischen den Strichen, bei C über dem oberen Strich.",
+     "after": "Von der Spitze nach oben folgen bei A Ölrand und beide Striche, bei B ein Strich, Ölrand und zweiter Strich, bei C beide Striche und Ölrand."
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-FZW-003",
+   "fields": {
+    "image.description_de": {
+     "before": "Ausgleichsbehälter in drei zeitlich aufeinanderfolgenden Kontrollen mit identischen Grenzen. Kontrolle 1 und 2 liegen zwischen den beiden Markierungen; der Flüssigkeitsstand sinkt. Kontrolle 3 liegt unter der unteren Markierung.",
+     "after": "Drei Füllbilder mit denselben zwei gestrichelten Linien. Vom Boden aufwärts: bei 1 und 2 untere Linie, Oberfläche, obere Linie. Bei 3 Oberfläche, untere Linie, obere Linie."
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-FZW-004",
+   "fields": {
+    "options": {
+     "before": [
+      "Dass der Stand unter vergleichbaren Bedingungen gesunken ist; den Verlauf festhalten und nach Vorgabe weiter kontrollieren.",
+      "Dass der Stand gleich geblieben ist, weil er bei beiden Kontrollen zwischen den Markierungen liegt.",
+      "Dass der Kühlkreislauf sicher undicht ist und die genaue Leckstelle schon feststeht."
+     ],
+     "after": [
+      "Der Stand ist gesunken. Den Verlauf dokumentieren und nach Vorgabe weiter kontrollieren.",
+      "Dass der Stand gleich geblieben ist, weil er bei beiden Kontrollen zwischen den Markierungen liegt.",
+      "Dass der Kühlkreislauf sicher undicht ist und die genaue Leckstelle schon feststeht."
+     ]
+    },
+    "image.description_de": {
+     "before": "Ausgleichsbehälter in drei zeitlich aufeinanderfolgenden Kontrollen mit identischen Grenzen. Kontrolle 1 und 2 liegen zwischen den beiden Markierungen; der Flüssigkeitsstand sinkt. Kontrolle 3 liegt unter der unteren Markierung.",
+     "after": "Drei Füllbilder mit denselben zwei gestrichelten Linien. Vom Boden aufwärts: bei 1 und 2 untere Linie, Oberfläche, obere Linie. Bei 3 Oberfläche, untere Linie, obere Linie."
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-FZW-015",
+   "fields": {
+    "question": {
+     "before": "Ihre Kontrollfolge führt über die Stationen 1 bis 4. Bei 1, 2 und 4 ist die Prüfung bereits abgeschlossen. Welchen Bereich müssen Sie noch aufsuchen?",
+     "after": "Beim Rundgang fällt Ihnen auf, dass die Beleuchtung des hinteren Kontrollschilds flackert. An welcher Station prüfen Sie Leuchte und Befestigung?"
+    },
+    "explanation": {
+     "before": "Im Bild liegt Station 3 hinter dem Lastwagen. Die übrigen genannten Bereiche wurden bereits kontrolliert.",
+     "after": "An Station 3 erreichen Sie das hintere Kontrollschild und seine Beleuchtung."
+    },
+    "option_explanations": {
+     "before": [
+      "Station 1 gehört zu den erledigten Kontrollen.",
+      "Station 3 ist die noch nicht kontrollierte Heckseite.",
+      "Station 2 gehört zu den erledigten Kontrollen."
+     ],
+     "after": [
+      "An der Front befinden sich die vorderen Leuchten.",
+      "An Station 3 erreichen Sie das hintere Kontrollschild und seine Beleuchtung.",
+      "Von der linken Fahrzeugseite aus lässt sich die Leuchte am Heck nicht vollständig kontrollieren."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AGS-010",
+   "fields": {
+    "question": {
+     "before": "Welcher Baustein erzeugt den hohen Treibstoffdruck vor dem Rail?",
+     "after": "Bauteil I fördert bei diesem Common-Rail-System keinen Treibstoff mehr. Was geschieht bei laufendem Einspritzvorgang mit dem Druck im Rail?"
+    },
+    "options": {
+     "before": [
+      "II",
+      "III",
+      "I"
+     ],
+     "after": [
+      "Er steigt, weil die Injektoren Treibstoff abgeben.",
+      "Er bleibt dank des Speichervolumens dauerhaft konstant.",
+      "Er sinkt, weil Treibstoff entnommen und nicht nachgefördert wird."
+     ]
+    },
+    "explanation": {
+     "before": "Die Hochdruckpumpe fördert Diesel unter hohem Druck in den Speicher.",
+     "after": "Ohne Nachförderung aus der Hochdruckpumpe sinkt der Druck bei weiterer Entnahme."
+    },
+    "option_explanations": {
+     "before": [
+      "Das Rail nimmt bereits unter Druck stehenden Treibstoff auf.",
+      "Die Injektoren nutzen den bereitgestellten Druck zur Einspritzung.",
+      "Die Hochdruckpumpe fördert Diesel unter hohem Druck in den Speicher."
+     ],
+     "after": [
+      "Die Entnahme erhöht den Druck im Speicher nicht.",
+      "Das Rail puffert Druckschwankungen, ersetzt die Förderung aber nicht.",
+      "Ohne Nachförderung aus der Hochdruckpumpe sinkt der Druck bei weiterer Entnahme."
+     ]
+    },
+    "image.description_de": {
+     "before": "Kennzeichen I an der Pumpe, II am Rail und III an drei Injektoren. Pfeile führen zu den Abgängen.",
+     "after": "Links I mit einer Leitung zu II. Von II gehen drei Leitungen zu den drei mit III markierten Bauteilen ab."
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-AGS-011",
+   "fields": {
+    "image.description_de": {
+     "before": "Kennzeichen I an der Pumpe, II am Rail und III an drei Injektoren. Pfeile führen zu den Abgängen.",
+     "after": "Links I mit einer Leitung zu II. Von II gehen drei Leitungen zu den drei mit III markierten Bauteilen ab."
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AGS-012",
+   "fields": {
+    "image.description_de": {
+     "before": "Kennzeichen I an der Pumpe, II am Rail und III an drei Injektoren. Pfeile führen zu den Abgängen.",
+     "after": "Links I mit einer Leitung zu II. Von II gehen drei Leitungen zu den drei mit III markierten Bauteilen ab."
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AGS-024",
+   "fields": {
+    "options": {
+     "before": [
+      "Die Lagerflächen fest miteinander verbinden.",
+      "Einen tragenden Schmierfilm aufbauen.",
+      "Die Gleitflächen möglichst trocken halten."
+     ],
+     "after": [
+      "Den Öldruck für alle Lager auf einen festen Wert begrenzen.",
+      "Einen tragenden Schmierfilm aufbauen.",
+      "Verschleisspartikel im Lagerspalt zurückhalten."
+     ]
+    },
+    "option_explanations": {
+     "before": [
+      "Ein Lager muss Relativbewegung zulassen.",
+      "Der Film vermindert direkten Kontakt und Verschleiss.",
+      "Eine trockene Gleitstelle erfüllt den Zweck der Druckölschmierung nicht."
+     ],
+     "after": [
+      "Die Druckbegrenzung erfolgt im Ölkreislauf, nicht im Schmierspalt als dessen Hauptaufgabe.",
+      "Der Film vermindert direkten Kontakt und Verschleiss.",
+      "Partikel sollen ausgetragen und vom Filter zurückgehalten werden."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AGS-028",
+   "fields": {
+    "image.description_de": {
+     "before": "Drehzahlen beidseits der Kupplung beim Anfahren. I getrennt, II gleitend, III geschlossen.",
+     "after": "Messwerte Motorseite/Getriebeseite in U/min: I 800/0, II 1100/600, III 1200/1200."
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AGS-029",
+   "fields": {
+    "option_explanations": {
+     "before": [
+      "Der gemessene Drehzahlunterschied besteht bereits über der Kupplung.",
+      "Ein Teil der Energie geht beim Gleiten in Wärme über.",
+      "Schlupf unter Last erzeugt Reibungswärme."
+     ],
+     "after": [
+      "Der gemessene Drehzahlunterschied besteht bereits über der Kupplung.",
+      "Das Schwungrad speichert Energie als Drehbewegung. Reibungswärme entsteht dort, wo die Kupplungsflächen unter Last gegeneinander gleiten.",
+      "Schlupf unter Last erzeugt Reibungswärme."
+     ]
+    },
+    "image.description_de": {
+     "before": "Drehzahlen beidseits der Kupplung beim Anfahren. I getrennt, II gleitend, III geschlossen.",
+     "after": "Messwerte Motorseite/Getriebeseite in U/min: I 800/0, II 1100/600, III 1200/1200."
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AGS-030",
+   "fields": {
+    "question": {
+     "before": "Welcher Zustand ermöglicht in Phase I, dass der Motor läuft, obwohl bei eingelegtem Gang das Fahrzeug steht?",
+     "after": "In Phase I ist die Kupplung ganz geöffnet. Ein Fahrgang ist eingelegt und der Motor läuft. Warum kann das Fahrzeug trotzdem stehen?"
+    },
+    "options": {
+     "before": [
+      "Die Kupplung ist ohne Schlupf geschlossen.",
+      "Die Achsübersetzung gleicht die Motordrehzahl im Stand aus.",
+      "Die Kupplung ist vollständig getrennt."
+     ],
+     "after": [
+      "Die Achsübersetzung setzt die Drehzahl am Rad auf null.",
+      "Die Kupplung bremst die Kurbelwelle auf null ab.",
+      "Zwischen Motor und Getriebeeingang wird kein Antriebsmoment übertragen."
+     ]
+    },
+    "explanation": {
+     "before": "Der Motor kann unabhängig von der stehenden Getriebeseite drehen.",
+     "after": "Die getrennten Reibflächen lassen den Motor unabhängig vom stehenden Antriebsstrang laufen."
+    },
+    "option_explanations": {
+     "before": [
+      "Dann müssten beide Seiten gleich schnell drehen.",
+      "Eine feste Übersetzung kann eine Drehung nicht in dauerhaften Stillstand umsetzen.",
+      "Der Motor kann unabhängig von der stehenden Getriebeseite drehen."
+     ],
+     "after": [
+      "Eine feste Achsübersetzung trennt den Antrieb nicht.",
+      "Der Motor läuft weiter. Die geöffnete Kupplung hält seine Kurbelwelle nicht an.",
+      "Die getrennten Reibflächen lassen den Motor unabhängig vom stehenden Antriebsstrang laufen."
+     ]
+    },
+    "image.description_de": {
+     "before": "Drehzahlen beidseits der Kupplung beim Anfahren. I getrennt, II gleitend, III geschlossen.",
+     "after": "Messwerte Motorseite/Getriebeseite in U/min: I 800/0, II 1100/600, III 1200/1200."
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-AGS-045",
+   "fields": {
+    "explanation": {
+     "before": "Ein Stellglied übernimmt die Betätigung.",
+     "after": "Beim Anfahren stellt die Kupplung die Verbindung dosiert her. Beim Gangwechsel kann das Stellglied den Kraftfluss unterbrechen und wieder schliessen."
+    },
+    "option_explanations": {
+     "before": [
+      "Die Übersetzung entsteht durch die Verzahnungen.",
+      "Die schaltbaren Stufen bleiben Bestandteil des Getriebes.",
+      "Ein Stellglied übernimmt die Betätigung."
+     ],
+     "after": [
+      "Die Übersetzung entsteht durch die Verzahnungen.",
+      "Die schaltbaren Stufen bleiben Bestandteil des Getriebes.",
+      "Beim Anfahren stellt die Kupplung die Verbindung dosiert her. Beim Gangwechsel kann das Stellglied den Kraftfluss unterbrechen und wieder schliessen."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AGS-049",
+   "fields": {
+    "question": {
+     "before": "Welcher Energieweg gilt beim Starten, bevor der Dieselmotor selbst läuft?",
+     "after": "Der Dieselmotor steht. Beim Startversuch dreht der Starter die Kurbelwelle. Welche Energieumwandlung findet dabei im Starter statt?"
+    },
+    "options": {
+     "before": [
+      "Kurbelwelle – Generator – Batterie.",
+      "Batterie – Generator – Starterritzel.",
+      "Batterie – Starter – Kurbelwelle."
+     ],
+     "after": [
+      "Mechanische Drehenergie wird in elektrische Energie umgewandelt.",
+      "Chemische Energie des Diesels wird in Drehenergie umgewandelt.",
+      "Elektrische Energie wird in mechanische Drehenergie umgewandelt."
+     ]
+    },
+    "explanation": {
+     "before": "Der Starter wandelt elektrische Energie in mechanische Drehung um.",
+     "after": "Der Elektromotor des Starters liefert aus der Batterie gespeistes Drehmoment."
+    },
+    "option_explanations": {
+     "before": [
+      "Das beschreibt die Ladefunktion bei laufendem Motor.",
+      "Beim dargestellten System greift das Ritzel des Starters ein.",
+      "Der Starter wandelt elektrische Energie in mechanische Drehung um."
+     ],
+     "after": [
+      "Diese Richtung ist für den Generatorbetrieb typisch.",
+      "Der Starter verbrennt keinen Treibstoff.",
+      "Der Elektromotor des Starters liefert aus der Batterie gespeistes Drehmoment."
+     ]
+    },
+    "image.description_de": {
+     "before": "Zwei Energiewege. Oben von der Batterie über den Starter zur Kurbelwelle; unten von der Kurbelwelle über den Generator zum Bordnetz.",
+     "after": "Zwei getrennte Reihen zeigen die Bauteile beim Starten und Laden. In der oberen Reihe ist der Starter mit der Kurbelwelle verbunden."
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-AGS-050",
+   "fields": {
+    "image.description_de": {
+     "before": "Zwei Energiewege. Oben von der Batterie über den Starter zur Kurbelwelle; unten von der Kurbelwelle über den Generator zum Bordnetz.",
+     "after": "Zwei getrennte Reihen zeigen die Bauteile beim Starten und Laden. In der oberen Reihe ist der Starter mit der Kurbelwelle verbunden."
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AGS-051",
+   "fields": {
+    "image.description_de": {
+     "before": "Zwei Energiewege. Oben von der Batterie über den Starter zur Kurbelwelle; unten von der Kurbelwelle über den Generator zum Bordnetz.",
+     "after": "Zwei getrennte Reihen zeigen die Bauteile beim Starten und Laden. In der oberen Reihe ist der Starter mit der Kurbelwelle verbunden."
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AGS-060",
+   "fields": {
+    "question": {
+     "before": "Wie viel mechanische Arbeit gibt der Motor bei einer Kurbelwellenumdrehung relativ ab, wenn sein Drehmoment von I auf II steigt und jeweils konstant bleibt?",
+     "after": "Bei welchem Betriebspunkt gibt der Motor pro Kurbelwellenumdrehung mehr mechanische Arbeit ab? Das jeweilige Drehmoment bleibt während der Umdrehung konstant."
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AGS-068",
+   "fields": {
+    "options": {
+     "before": [
+      "Frostschutz und Korrosionsschutz.",
+      "Verschleissschutz an Kurbelwellenlagern und Partikelfilterung.",
+      "Reinigung der Frontscheibe und Schmierung des Wischergestänges."
+     ],
+     "after": [
+      "Frostschutz und Korrosionsschutz.",
+      "Regelung der Pumpendrehzahl und des Systemdrucks.",
+      "Steuerung des Lüfters und des Thermostats."
+     ]
+    },
+    "option_explanations": {
+     "before": [
+      "Eine geeignete Mischung schützt vor Gefrieren und schützt Werkstoffe im Kühlkreislauf.",
+      "Die Lager benötigen Schmieröl. Partikel werden durch Filter zurückgehalten.",
+      "Kühlmittel ist für den geschlossenen Motorkreislauf bestimmt."
+     ],
+     "after": [
+      "Eine geeignete Mischung schützt vor Gefrieren und schützt Werkstoffe im Kühlkreislauf.",
+      "Pumpenantrieb und Druckregelung sind Aufgaben von Bauteilen.",
+      "Die Temperaturregelung erfolgt durch die dafür vorgesehenen Bauteile."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AGS-071",
+   "fields": {
+    "options": {
+     "before": [
+      "Das Differenzial trennt in Neutralstellung beide Achswellen.",
+      "Im Getriebe ist kein Fahrgang kraftschlüssig eingelegt.",
+      "Die Kurbelwelle bleibt bei laufendem Motor stehen."
+     ],
+     "after": [
+      "Das Differenzial trennt in Neutralstellung beide Achswellen.",
+      "Kein Fahrgang verbindet die Getriebeeingangswelle mit dem Abtrieb.",
+      "Die Kurbelwelle bleibt bei laufendem Motor stehen."
+     ]
+    },
+    "explanation": {
+     "before": "Die Eingangswelle kann sich drehen, ohne einen gewählten Gang zum Abtrieb zu treiben.",
+     "after": "Die Eingangswelle dreht sich mit dem Motor. In Neutralstellung überträgt kein Fahrgang ihr Drehmoment auf die Abtriebswelle."
+    },
+    "option_explanations": {
+     "before": [
+      "Die Unterbrechung entsteht bereits im Getriebe.",
+      "Die Eingangswelle kann sich drehen, ohne einen gewählten Gang zum Abtrieb zu treiben.",
+      "Ein laufender Hubkolbenmotor dreht seine Kurbelwelle."
+     ],
+     "after": [
+      "Die Unterbrechung entsteht bereits im Getriebe.",
+      "Die Eingangswelle dreht sich mit dem Motor. In Neutralstellung überträgt kein Fahrgang ihr Drehmoment auf die Abtriebswelle.",
+      "Ein laufender Hubkolbenmotor dreht seine Kurbelwelle."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-BRA-034",
+   "fields": {
+    "question": {
+     "before": "Welcher Weg im Schema dient der schnellen Übermittlung des Fahrerwunsches?",
+     "after": "Am Achsmodulator liegt der elektrische Bremsbefehl an. Die Druckluftzufuhr zum Modulator fehlt. Weshalb baut sich im gezeigten Bremszylinder kein Druck auf?"
+    },
+    "options": {
+     "before": [
+      "Vom Pedalgeber über die Elektronik zum Achsmodulator.",
+      "Vom Raddrehzahlsensor zur Elektronik.",
+      "Vom Vorrat über den Modulator zum Zylinder."
+     ],
+     "after": [
+      "Der Bremsbefehl steuert den Modulator. Die Arbeitsluft muss aus dem Vorrat kommen.",
+      "Der Pedalgeber speist den Bremszylinder direkt mit Arbeitsluft.",
+      "Der Raddrehzahlsensor erzeugt den fehlenden Vorratsdruck."
+     ]
+    },
+    "explanation": {
+     "before": "Hier wird der Bremswunsch elektrisch übertragen.",
+     "after": "Das elektrische Signal übermittelt die Anforderung. Die Energie für die pneumatische Betätigung liefert der Druckluftvorrat."
+    },
+    "option_explanations": {
+     "before": [
+      "Hier wird der Bremswunsch elektrisch übertragen.",
+      "Dieser Weg meldet die Radbewegung zurück.",
+      "Das ist der Weg der pneumatischen Arbeitsenergie."
+     ],
+     "after": [
+      "Das elektrische Signal übermittelt die Anforderung. Die Energie für die pneumatische Betätigung liefert der Druckluftvorrat.",
+      "Der Geber übermittelt den Fahrerwunsch. Er ist keine Druckluftquelle für den Zylinder.",
+      "Der Sensor erfasst die Radbewegung und verdichtet keine Luft."
+     ]
+    },
+    "image.description_de": {
+     "before": "EBS · Signal und Energie. Pedalgeber → Elektronik → Achsmodulator. Vorrat → Achsmodulator → Bremszylinder. Raddrehzahlsensor → Elektronik.",
+     "after": "Drei verbundene Blöcke für Geber, Steuergerät und Modulator. Darunter ein eigener Druckluftweg vom Vorrat zum Zylinder."
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-BRA-035",
+   "fields": {
+    "image.description_de": {
+     "before": "EBS · Signal und Energie. Pedalgeber → Elektronik → Achsmodulator. Vorrat → Achsmodulator → Bremszylinder. Raddrehzahlsensor → Elektronik.",
+     "after": "Drei verbundene Blöcke für Geber, Steuergerät und Modulator. Darunter ein eigener Druckluftweg vom Vorrat zum Zylinder."
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-BRA-036",
+   "fields": {
+    "image.description_de": {
+     "before": "EBS · Signal und Energie. Pedalgeber → Elektronik → Achsmodulator. Vorrat → Achsmodulator → Bremszylinder. Raddrehzahlsensor → Elektronik.",
+     "after": "Drei verbundene Blöcke für Geber, Steuergerät und Modulator. Darunter ein eigener Druckluftweg vom Vorrat zum Zylinder."
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-BRA-058",
+   "fields": {
+    "question": {
+     "before": "Welche Höchstgeschwindigkeit gilt hier für diesen Lastwagen bei günstigen Verhältnissen?",
+     "after": "Der abgebildete Begrenzer ist auf 90 km/h eingestellt. Welche Grösse beeinflusst ein Begrenzer, der die Geschwindigkeit über die Motorsteuerung regelt?"
+    },
+    "options": {
+     "before": [
+      "90 km/h",
+      "80 km/h",
+      "100 km/h"
+     ],
+     "after": [
+      "Den Reifendruck an der Antriebsachse.",
+      "Die vom Motor abgegebene Antriebsleistung.",
+      "Die Übersetzung des Achsdifferenzials."
+     ]
+    },
+    "explanation": {
+     "before": "Die tiefere fahrzeugartbedingte Grenze für schwere Lastwagen bleibt massgebend.",
+     "after": "Der Begrenzer begrenzt bei Bedarf die Antriebsleistung. Das entbindet den Fahrer nicht vom Einhalten tieferer Tempolimiten."
+    },
+    "option_explanations": {
+     "before": [
+      "Die eingestellte Regelgeschwindigkeit ist keine verkehrsrechtliche Freigabe.",
+      "Die tiefere fahrzeugartbedingte Grenze für schwere Lastwagen bleibt massgebend.",
+      "Die Signalisation hebt die tiefere Fahrzeuggrenze nicht auf."
+     ],
+     "after": [
+      "Der Reifendruck gehört nicht zur Geschwindigkeitsregelung über den Motor.",
+      "Der Begrenzer begrenzt bei Bedarf die Antriebsleistung. Das entbindet den Fahrer nicht vom Einhalten tieferer Tempolimiten.",
+      "Die feste Achsübersetzung bleibt beim Eingriff der Motorsteuerung unverändert."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-VS-002",
+   "fields": {
+    "question": {
+     "before": "Am ersten Abzweiger steht Signal A, am zweiten Signal B. Welches erfasst einen schweren Motorwagen, der ausschliesslich zum Sachentransport zugelassen ist?",
+     "after": "Am ersten Abzweiger steht Signal A, am zweiten Signal B. Welches erfasst einen 12-t-Motorwagen, der ausschliesslich zum Sachentransport zugelassen ist?"
+    },
+    "source_refs": {
+     "before": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S19",
+      "VS13-ASTRA"
+     ],
+     "after": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S19",
+      "VS13-ASTRA",
+      "VRV-41C"
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-VS-005",
+   "fields": {
+    "question": {
+     "before": "Der Lastwagen erreicht das Signal am Dienstag um 08.30 Uhr. Es ist ein gewöhnlicher Werktag. Was gilt an dieser Einfahrt?",
+     "after": "Ihr 18-t-Lastwagen erreicht das Signal am Dienstag um 08.30 Uhr. Es ist ein gewöhnlicher Werktag. Was gilt an dieser Einfahrt?"
+    },
+    "source_refs": {
+     "before": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S16",
+      "VS13-S17",
+      "VS13-ASTRA"
+     ],
+     "after": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S16",
+      "VS13-S17",
+      "VS13-ASTRA",
+      "VS13-S19",
+      "VRV-41C"
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-VS-019",
+   "fields": {
+    "question": {
+     "before": "Eine schwere selbstfahrende Arbeitsmaschine ist als schwerer Arbeitsmotorwagen zugelassen. Welches der gezeigten Überholverbote gilt für sie?",
+     "after": "Eine selbstfahrende Arbeitsmaschine mit 8 t Gesamtgewicht ist als schwerer Arbeitsmotorwagen zugelassen. Welches der gezeigten Überholverbote gilt für sie?"
+    },
+    "source_refs": {
+     "before": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S26",
+      "VS13-ASTRA"
+     ],
+     "after": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S26",
+      "VS13-ASTRA",
+      "VRV-41C"
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-VS-021",
+   "fields": {
+    "question": {
+     "before": "Im Tunnel fährt vor Ihnen ein anderer schwerer Lastwagen. Beide Ausweise nennen mehr als 3,5 t Gesamtgewicht. Ihr Abstand beträgt 40 m. Wie beurteilen Sie ihn?",
+     "after": "Im Tunnel fährt vor Ihnen ein anderer schwerer Lastwagen. Beide Ausweise nennen 18 t Gesamtgewicht. Ihr Abstand beträgt 40 m. Wie beurteilen Sie ihn?"
+    },
+    "source_refs": {
+     "before": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S28",
+      "VS13-ASTRA"
+     ],
+     "after": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S28",
+      "VS13-ASTRA",
+      "VRV-41C"
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-VS-035",
+   "fields": {
+    "question": {
+     "before": "Das Ziel liegt an der Hauptstrasse hinter dem Dorf. Die Nebenroute durch das Quartier ist wie gezeigt signalisiert. Wo fahren Sie mit dem Lastwagen durch?",
+     "after": "Das Ziel liegt an der Hauptstrasse hinter dem Dorf. Die Nebenroute durch das Quartier ist wie gezeigt signalisiert. Wo fahren Sie mit Ihrem 18-t-Lastwagen durch?"
+    },
+    "source_refs": {
+     "before": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S17",
+      "VS13-S19",
+      "VS13-ASTRA"
+     ],
+     "after": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S17",
+      "VS13-S19",
+      "VS13-ASTRA",
+      "VRV-41C"
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-VS-037",
+   "fields": {
+    "question": {
+     "before": "Auf der Autobahn ist für den allgemeinen Verkehr 120 km/h zulässig. Welche fahrzeugbezogene Höchstgeschwindigkeit gilt für Ihren gewöhnlichen schweren Lastwagen ohne Anhänger?",
+     "after": "Auf der Autobahn ist vor einer Baustelle 60 km/h signalisiert. Wie schnell dürfen Sie dort mit einem gewöhnlichen schweren Lastwagen bei guten Verhältnissen höchstens fahren?"
+    },
+    "options": {
+     "before": [
+      "100 km/h",
+      "120 km/h",
+      "80 km/h"
+     ],
+     "after": [
+      "80 km/h aufgrund der Fahrzeugart.",
+      "120 km/h aufgrund der Strassenart.",
+      "60 km/h aufgrund der Signalisation."
+     ]
+    },
+    "explanation": {
+     "before": "Für den schweren Motorwagen zum Sachentransport gilt 80 km/h.",
+     "after": "Hier ist die signalisierte Grenze tiefer als die Fahrzeuggrenze von 80 km/h."
+    },
+    "option_explanations": {
+     "before": [
+      "Die höhere Sondergrenze bestimmter anderer Fahrzeugarten gilt nicht für diesen Lastwagen.",
+      "Das allgemeine Autobahnlimit hebt die Fahrzeuggrenze nicht auf.",
+      "Für den schweren Motorwagen zum Sachentransport gilt 80 km/h."
+     ],
+     "after": [
+      "Die fahrzeugbezogene Höchstgeschwindigkeit erlaubt keine Überschreitung eines tieferen signalisierten Limits.",
+      "Das allgemeine Autobahnlimit tritt hinter die tiefere signalisierte Grenze zurück.",
+      "Hier ist die signalisierte Grenze tiefer als die Fahrzeuggrenze von 80 km/h."
+     ]
+    },
+    "source_refs": {
+     "before": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V5"
+     ],
+     "after": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V5",
+      "VS13-S22"
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-VS-045",
+   "fields": {
+    "explanation": {
+     "before": "B ist für die Abmessungen des Lastwagens ausgelegt. Er steht vollständig innerhalb des einzelnen Feldes.",
+     "after": "Der Lastwagen kann vollständig innerhalb des für seine Abmessungen geeigneten Feldes B parkiert werden."
+    },
+    "option_explanations": {
+     "before": [
+      "B ist für die Abmessungen des Lastwagens ausgelegt. Er steht vollständig innerhalb des einzelnen Feldes.",
+      "Zwei für Personenwagen dimensionierte Felder werden durch gemeinsame Nutzung nicht zum Lastwagenfeld.",
+      "Die ausdrückliche Reservierung schliesst den Lastwagen aus."
+     ],
+     "after": [
+      "Der Lastwagen kann vollständig innerhalb des für seine Abmessungen geeigneten Feldes B parkiert werden.",
+      "Zwei für Personenwagen dimensionierte Felder werden durch gemeinsame Nutzung nicht zum Lastwagenfeld.",
+      "Die ausdrückliche Reservierung schliesst den Lastwagen aus."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-LS14-005",
+   "fields": {
+    "image.description_de": {
+     "before": "Gleiche Standflächen mit markiertem tiefem Schwerpunkt A und hohem Schwerpunkt B.",
+     "after": "Zwei gleich hohe Kisten auf gleicher Grundlinie. Der Punkt liegt bei A etwa auf einem Drittel der Höhe, bei B etwa auf drei Vierteln."
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-LS14-006",
+   "fields": {
+    "image.description_de": {
+     "before": "Gleiche Standflächen mit markiertem tiefem Schwerpunkt A und hohem Schwerpunkt B.",
+     "after": "Zwei gleich hohe Kisten auf gleicher Grundlinie. Der Punkt liegt bei A etwa auf einem Drittel der Höhe, bei B etwa auf drei Vierteln."
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-LS14-007",
+   "fields": {
+    "image.description_de": {
+     "before": "Gleiche Standflächen mit markiertem tiefem Schwerpunkt A und hohem Schwerpunkt B.",
+     "after": "Zwei gleich hohe Kisten auf gleicher Grundlinie. Der Punkt liegt bei A etwa auf einem Drittel der Höhe, bei B etwa auf drei Vierteln."
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-LS14-008",
+   "fields": {
+    "image.description_de": {
+     "before": "Gleiche Standflächen mit markiertem tiefem Schwerpunkt A und hohem Schwerpunkt B.",
+     "after": "Zwei gleich hohe Kisten auf gleicher Grundlinie. Der Punkt liegt bei A etwa auf einem Drittel der Höhe, bei B etwa auf drei Vierteln."
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-LS14-013",
+   "fields": {
+    "image.description_de": {
+     "before": "Zwei schematische Lasten mit Gewichtskräften A 1200 daN und B 600 daN.",
+     "after": "Zwei senkrecht nach unten gerichtete Pfeile. Bei A steht 1200 daN, bei B 600 daN."
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-LS14-014",
+   "fields": {
+    "image.description_de": {
+     "before": "Zwei schematische Lasten mit Gewichtskräften A 1200 daN und B 600 daN.",
+     "after": "Zwei senkrecht nach unten gerichtete Pfeile. Bei A steht 1200 daN, bei B 600 daN."
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-LS14-015",
+   "fields": {
+    "image.description_de": {
+     "before": "Zwei schematische Lasten mit Gewichtskräften A 1200 daN und B 600 daN.",
+     "after": "Zwei senkrecht nach unten gerichtete Pfeile. Bei A steht 1200 daN, bei B 600 daN."
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-LS14-016",
+   "fields": {
+    "question": {
+     "before": "Welche physikalische Grösse geben die Werte in daN bei A und B an?",
+     "after": "B zeigt eine Gewichtskraft von 600 daN. Wie verhält sich die Gewichtskraft von A dazu?"
+    },
+    "options": {
+     "before": [
+      "Reibbeiwerte",
+      "Massen",
+      "Gewichtskräfte"
+     ],
+     "after": [
+      "Sie ist halb so gross.",
+      "Sie ist gleich gross.",
+      "Sie ist doppelt so gross."
+     ]
+    },
+    "explanation": {
+     "before": "Das Dekanewton ist eine Krafteinheit. Die Pfeile bezeichnen die Gewichtskräfte.",
+     "after": "1200 daN geteilt durch 600 daN ergibt 2."
+    },
+    "option_explanations": {
+     "before": [
+      "Reibbeiwerte sind dimensionslose Zahlen.",
+      "Eine Masse wird zum Beispiel in kg angegeben.",
+      "Das Dekanewton ist eine Krafteinheit. Die Pfeile bezeichnen die Gewichtskräfte."
+     ],
+     "after": [
+      "Die Halbierung beschreibt den Vergleich von B mit A.",
+      "Die beiden Pfeile tragen unterschiedliche Werte.",
+      "1200 daN geteilt durch 600 daN ergibt 2."
+     ]
+    },
+    "image.description_de": {
+     "before": "Zwei schematische Lasten mit Gewichtskräften A 1200 daN und B 600 daN.",
+     "after": "Zwei senkrecht nach unten gerichtete Pfeile. Bei A steht 1200 daN, bei B 600 daN."
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-LS14-021",
+   "fields": {
+    "image.description_de": {
+     "before": "Drei Draufsichten mit gleichem Aufbau. A liegt an der Stirnwand, B hat Abstand, C hat nur Kontakt zur linken Seitenwand.",
+     "after": "Draufsicht mit Kabine oben. Die obere Kistenkante deckt sich bei A mit der oberen Ladeflächenkante. Bei B und C ist dazwischen freie Ladefläche sichtbar."
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-LS14-022",
+   "fields": {
+    "image.description_de": {
+     "before": "Drei Draufsichten mit gleichem Aufbau. A liegt an der Stirnwand, B hat Abstand, C hat nur Kontakt zur linken Seitenwand.",
+     "after": "Draufsicht mit Kabine oben. Die obere Kistenkante deckt sich bei A mit der oberen Ladeflächenkante. Bei B und C ist dazwischen freie Ladefläche sichtbar."
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-LS14-023",
+   "fields": {
+    "image.description_de": {
+     "before": "Drei Draufsichten mit gleichem Aufbau. A liegt an der Stirnwand, B hat Abstand, C hat nur Kontakt zur linken Seitenwand.",
+     "after": "Draufsicht mit Kabine oben. Die obere Kistenkante deckt sich bei A mit der oberen Ladeflächenkante. Bei B und C ist dazwischen freie Ladefläche sichtbar."
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-LS14-024",
+   "fields": {
+    "image.description_de": {
+     "before": "Drei Draufsichten mit gleichem Aufbau. A liegt an der Stirnwand, B hat Abstand, C hat nur Kontakt zur linken Seitenwand.",
+     "after": "Draufsicht mit Kabine oben. Die obere Kistenkante deckt sich bei A mit der oberen Ladeflächenkante. Bei B und C ist dazwischen freie Ladefläche sichtbar."
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-LS14-029",
+   "fields": {
+    "topic": {
+     "before": "Kennwerte der Zurrmittel",
+     "after": "Zurrgurt und Anschlagmittel"
+    },
+    "type": {
+     "before": "Dokumentanwendung",
+     "after": "Situation"
+    },
+    "question": {
+     "before": "Welche Etikettangabe ist beim Direktzurren im geraden Zug für die zulässige Zugkraft des Gurts massgebend?",
+     "after": "Sie möchten mit dem abgebildeten Zurrgurt eine Kiste vom Boden auf die Ladebrücke heben. Welches Mittel wählen Sie?"
+    },
+    "options": {
+     "before": [
+      "STF 350 daN",
+      "LC 2500 daN",
+      "SHF 50 daN"
+     ],
+     "after": [
+      "Den Zurrgurt, wenn die Kiste leichter als die angegebene Zahl in kg ist.",
+      "Ein zum Heben dieser Last freigegebenes Anschlagmittel.",
+      "Den Zurrgurt, wenn Sie ihn doppelt um die Kiste legen."
+     ]
+    },
+    "explanation": {
+     "before": "LC bezeichnet die zulässige Zurrkraft. Die Sicherungswirkung hängt zusätzlich von Winkeln und Anschlüssen ab.",
+     "after": "Ein Zurrgurt ist für die Ladungssicherung bestimmt. Zum Heben braucht es ein geeignetes Anschlagmittel."
+    },
+    "option_explanations": {
+     "before": [
+      "STF bezeichnet die Standard-Vorspannkraft.",
+      "LC bezeichnet die zulässige Zurrkraft. Die Sicherungswirkung hängt zusätzlich von Winkeln und Anschlüssen ab.",
+      "SHF bezeichnet die Standard-Handkraft am Spannelement."
+     ],
+     "after": [
+      "Eine Zurrkraft ist keine Tragfähigkeitsangabe zum Heben.",
+      "Ein Zurrgurt ist für die Ladungssicherung bestimmt. Zum Heben braucht es ein geeignetes Anschlagmittel.",
+      "Auch doppelt gelegt erhält ein Zurrgurt keine Freigabe zum Heben."
+     ]
+    },
+    "source_refs": {
+     "before": [
+      "LS14-VZV",
+      "LS14-ASTAG-ETIKETT",
+      "LS14-SPANSET-GURT"
+     ],
+     "after": [
+      "LS14-VZV",
+      "GURT-PRAXIS"
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-LS14-030",
+   "fields": {
+    "topic": {
+     "before": "Kennwerte der Zurrmittel",
+     "after": "Kantenschutz"
+    },
+    "type": {
+     "before": "Dokumentanwendung",
+     "after": "Situation"
+    },
+    "question": {
+     "before": "Sie beurteilen den Gurt zum Niederzurren. Welche Etikettangabe dient als Grundlage für die Vorspannung?",
+     "after": "Der abgebildete Gurt soll eine Kiste mit scharfkantigem Metallrand sichern. Wo führen Sie das gespannte Gurtband?"
+    },
+    "options": {
+     "before": [
+      "SHF 50 daN",
+      "STF 350 daN",
+      "LC 2500 daN"
+     ],
+     "after": [
+      "Direkt über den Rand, wenn das Etikett gut lesbar ist.",
+      "Über einen für Gurt und Metallkante geeigneten Kantenschutz.",
+      "Direkt über den Rand, wenn die Ratsche auf der Gegenseite liegt."
+     ]
+    },
+    "explanation": {
+     "before": "STF ist die Standard-Vorspannkraft bei der angegebenen Standard-Handkraft.",
+     "after": "Ein geeigneter Kantenschutz verhindert den direkten Kontakt des gespannten Bands mit der scharfen Kante."
+    },
+    "option_explanations": {
+     "before": [
+      "Die Handkraft am Hebel und die erzeugte Vorspannkraft unterscheiden sich.",
+      "STF ist die Standard-Vorspannkraft bei der angegebenen Standard-Handkraft.",
+      "Die zulässige Zugkraft ist keine Angabe zur erzeugten Vorspannung."
+     ],
+     "after": [
+      "Das Etikett schützt das Gewebe nicht vor der Schneidwirkung.",
+      "Ein geeigneter Kantenschutz verhindert den direkten Kontakt des gespannten Bands mit der scharfen Kante.",
+      "Der Ort der Ratsche ändert die Belastung an der Kante nicht."
+     ]
+    },
+    "source_refs": {
+     "before": [
+      "LS14-VZV",
+      "LS14-ASTAG-ETIKETT",
+      "LS14-SPANSET-GURT"
+     ],
+     "after": [
+      "LS14-VZV",
+      "GURT-PRAXIS"
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-LS14-031",
+   "fields": {
+    "topic": {
+     "before": "Kennwerte der Zurrmittel",
+     "after": "Freies Gurtende"
+    },
+    "type": {
+     "before": "Dokumentanwendung",
+     "after": "Situation"
+    },
+    "question": {
+     "before": "Auf welche Kraft bezieht sich SHF 50 daN?",
+     "after": "Der abgebildete Gurt ist länger als nötig. Die Last ist korrekt gesichert. Was tun Sie vor der Abfahrt mit dem freien Gurtende?"
+    },
+    "options": {
+     "before": [
+      "Auf die Standard-Handkraft am Spannelement",
+      "Auf die Standard-Vorspannkraft im Gurt",
+      "Auf die zulässige Belastung des Fahrzeugzurrpunkts"
+     ],
+     "after": [
+      "Aufrollen und so befestigen, dass es sich unterwegs nicht lösen kann.",
+      "Lose über den seitlichen Rand der Ladebrücke hängen lassen.",
+      "Das freie Ende neben dem Hinterrad herunterführen."
+     ]
+    },
+    "explanation": {
+     "before": "SHF bezeichnet die Handkraft unter den vorgesehenen Bedingungen.",
+     "after": "Ein gesichertes Ende kann weder ausschlagen noch in bewegte Teile geraten."
+    },
+    "option_explanations": {
+     "before": [
+      "SHF bezeichnet die Handkraft unter den vorgesehenen Bedingungen.",
+      "Diese Kraft ist mit STF gekennzeichnet.",
+      "Die Belastbarkeit des Zurrpunkts ist eine getrennte Angabe."
+     ],
+     "after": [
+      "Ein gesichertes Ende kann weder ausschlagen noch in bewegte Teile geraten.",
+      "Fahrtwind kann das lose Ende gegen andere Verkehrsteilnehmer schleudern.",
+      "In Radnähe kann das Band erfasst und eingezogen werden."
+     ]
+    },
+    "source_refs": {
+     "before": [
+      "LS14-VZV",
+      "LS14-ASTAG-ETIKETT",
+      "LS14-SPANSET-GURT"
+     ],
+     "after": [
+      "LS14-VZV",
+      "GURT-PRAXIS"
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-LS14-035",
+   "fields": {
+    "topic": {
+     "before": "Zurrwinkel und Vorspannung",
+     "after": "Wahl eines geeigneten Zurrpunkts"
+    },
+    "type": {
+     "before": "Berechnung",
+     "after": "Situation"
+    },
+    "question": {
+     "before": "In A beträgt die Zugkraft im gezeigten Strang 400 daN. Bei 30° ist die Kraftkomponente nach unten halb so gross. Wie gross ist sie für diesen einen Strang?",
+     "after": "Für die gezeigte Gurtführung müssten Sie den Haken an einem unmarkierten Blechwinkel einhängen. Seine Eignung ist unbekannt. Wie gehen Sie vor?"
+    },
+    "options": {
+     "before": [
+      "400 daN",
+      "200 daN",
+      "800 daN"
+     ],
+     "after": [
+      "Den Blechwinkel verwenden, wenn der Gurt flach verläuft.",
+      "Einen geeigneten Zurrpunkt wählen und die Gurtführung neu beurteilen.",
+      "Den Blechwinkel verwenden, wenn der Gurt steil verläuft."
+     ]
+    },
+    "explanation": {
+     "before": "400 daN × 0,5 = 200 daN. Gefragt ist nur der gezeigte Strang.",
+     "after": "Die Sicherung braucht einen belastbaren Anschlusspunkt. Nach dem Umhängen ist die neue Zugrichtung zu prüfen."
+    },
+    "option_explanations": {
+     "before": [
+      "Das ist die ganze Kraft entlang des Strangs.",
+      "400 daN × 0,5 = 200 daN. Gefragt ist nur der gezeigte Strang.",
+      "Dieser Wert verdoppelt die Zugkraft statt den vertikalen Anteil zu bestimmen."
+     ],
+     "after": [
+      "Ein flacher Verlauf belegt keine Tragfähigkeit der Befestigung.",
+      "Die Sicherung braucht einen belastbaren Anschlusspunkt. Nach dem Umhängen ist die neue Zugrichtung zu prüfen.",
+      "Auch bei steilem Verlauf muss der Anschlusspunkt die auftretenden Kräfte aufnehmen."
+     ]
+    },
+    "source_refs": {
+     "before": [
+      "LS14-VZV",
+      "LS14-ASTAG-WINKEL"
+     ],
+     "after": [
+      "LS14-VZV",
+      "GURT-PRAXIS"
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-TRV-032",
+   "fields": {
+    "image.description_de": {
+     "before": "Zwei Touren von S nach Z. Tour I verlässt das umrandete Gebiet und kehrt zurück. Tour II bleibt innerhalb.",
+     "after": "Das Gebiet ist als Rechteck gezeichnet. Beide Routen beginnen und enden darin. Der obere waagrechte Abschnitt von I liegt oberhalb der oberen Rechteckkante. Der untere Abschnitt von II liegt oberhalb der unteren Rechteckkante."
+    }
+   },
+   "correct_answer_before": "A",
+   "correct_answer_after": "A",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-SBH-031",
+   "fields": {
+    "question": {
+     "before": "Eine sichthemmende Ladung erfordert die Kontrolle beider Aussenspiegel. Der seitliche Fahrbahnbereich ist bei beiden Einstellungen einsehbar. Welche Einstellung erreicht zusätzlich auf beiden Seiten die erforderliche Sichtweite nach hinten?",
+     "after": "Der geschlossene Aufbau verdeckt die direkte Sicht nach hinten. Die Ladung überragt den Aufbau seitlich. Sie prüfen die Rücksicht mit den Aussenspiegeln. Der seitliche Fahrbahnbereich ist bei beiden Einstellungen einsehbar. Welche Einstellung erreicht zusätzlich auf beiden Seiten die erforderliche Sichtweite nach hinten?"
+    },
+    "related_categories": {
+     "before": null,
+     "after": [
+      "2.2"
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-VS-046",
+   "fields": {
+    "question": {
+     "before": "Die ausgeklappten Heckelemente ragen 600 mm über die höchstzulässige Fahrzeuglänge hinaus. Auf den abgebildeten Abschnitt folgt eine mit 50 km/h signalisierte Strecke. Wo verlangt die besondere Vorschrift das Einziehen?",
+     "after": "Die ausgeklappten aerodynamischen Heckelemente ragen 600 mm über die höchstzulässige Fahrzeuglänge hinaus. Auf den abgebildeten Abschnitt folgt eine mit 50 km/h signalisierte Strecke. Wo verlangt die besondere Vorschrift das Einziehen?"
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": true
+  },
+  {
+   "id": "C-AGS-076",
+   "fields": {
+    "options": {
+     "before": [
+      "Bei I am Pumpeneintritt.",
+      "Bei II.",
+      "Bei III am Austritt in den Brennraum."
+     ],
+     "after": [
+      "An Messstelle I.",
+      "An Messstelle II.",
+      "An Messstelle III."
+     ]
+    },
+    "image.description_de": {
+     "before": "Kennzeichen I an der Pumpe, II am Rail und III an drei Injektoren. Pfeile führen zu den Abgängen.",
+     "after": "Links I mit einer Leitung zu II. Von II gehen drei Leitungen zu den drei mit III markierten Bauteilen ab."
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "B",
+   "correct_answer_after": "B",
+   "translation_update_required": false,
+   "image_update_required": false
+  },
+  {
+   "id": "C-AGS-078",
+   "fields": {
+    "question": {
+     "before": "Eine Ölspritzdüse ist bei diesem Diesel zur Kolbenkühlung ausgelegt. Welches markierte Bauteil soll der Strahl dazu von unten erreichen?",
+     "after": "Ein Ölstrahl trifft von unten auf das Bauteil I. Weshalb wird Öl an diese Stelle geführt?"
+    },
+    "options": {
+     "before": [
+      "Bauteil II.",
+      "Bauteil III.",
+      "Bauteil I."
+     ],
+     "after": [
+      "Es dichtet den Brennraum gegen den Ansaugkanal ab.",
+      "Es stellt den Einspritzdruck im Brennraum ein.",
+      "Es nimmt Wärme an der Kolbenunterseite auf."
+     ]
+    },
+    "explanation": {
+     "before": "I ist der Kolben. Das Öl nimmt Wärme an seiner Unterseite auf.",
+     "after": "Öl führt Wärme vom heissen Kolben ab und fliesst in den Schmierkreislauf zurück."
+    },
+    "option_explanations": {
+     "before": [
+      "II ist das Pleuel. Es überträgt Kolbenkräfte, ist aber nicht das hier vorgesehene Kühlziel.",
+      "III bezeichnet die Drehachse der Kurbelwelle.",
+      "I ist der Kolben. Das Öl nimmt Wärme an seiner Unterseite auf."
+     ],
+     "after": [
+      "Der Ölstrahl übernimmt keine Ventilabdichtung.",
+      "Den Einspritzdruck erzeugt das Kraftstoffsystem.",
+      "Öl führt Wärme vom heissen Kolben ab und fliesst in den Schmierkreislauf zurück."
+     ]
+    },
+    "version": {
+     "before": 1,
+     "after": 2
+    }
+   },
+   "correct_answer_before": "C",
+   "correct_answer_after": "C",
+   "translation_update_required": false,
+   "image_update_required": false
+  }
+ ],
+ "source_register": "sources/SOURCE_REGISTER.json. Aktualisierungen zu unveränderten Referenzcodes ändern den Fragetext nicht."
+}

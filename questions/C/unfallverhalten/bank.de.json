@@ -1,0 +1,989 @@
+[
+ {
+  "id": "C-UV-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Warnung während der Fahrt",
+  "type": "Szenario",
+  "difficulty": "Grundlagen",
+  "question": "Hinter der Kurve sehen Sie die Kisten auf Ihrer Fahrspur. Ein Lieferwagen folgt dicht. Wie warnen Sie ihn beim Abbremsen?",
+  "options": [
+   "Ich schalte den rechten Richtungsblinker ein.",
+   "Ich schalte die Warnblinklichter ein.",
+   "Ich wechsle kurz auf Fernlicht."
+  ],
+  "correct_index": 1,
+  "explanation": "Sie warnen den nachfolgenden Verkehr vor dem unerwarteten Hindernis.",
+  "option_explanations": [
+   "Das kündigt einen Richtungswechsel an und beschreibt die Gefahr missverständlich.",
+   "Sie warnen den nachfolgenden Verkehr vor dem unerwarteten Hindernis.",
+   "Das Licht ist nach vorne gerichtet und warnt den nachfolgenden Fahrer nicht zuverlässig."
+  ],
+  "image_id": "c-uv-kiste",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V23"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Gefahr auf der Gegenfahrbahn",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Die Ladung stammt von Ihrem Lastwagen. Zwei Kisten sind zu schwer, um sie sofort von der Fahrbahn zu entfernen. Wen verständigen Sie nach der ersten Absicherung unverzüglich?",
+  "options": [
+   "Die Polizei.",
+   "Den Empfänger der Ladung.",
+   "Die Transportversicherung."
+  ],
+  "correct_index": 0,
+  "explanation": "Die Gefahr für den Verkehr lässt sich nicht unverzüglich beseitigen.",
+  "option_explanations": [
+   "Die Gefahr für den Verkehr lässt sich nicht unverzüglich beseitigen.",
+   "Der Empfänger kann die weitere Verkehrsgefährdung vor Ort nicht regeln.",
+   "Die Schadenmeldung ersetzt die sofortige Meldung der Verkehrsgefahr nicht."
+  ],
+  "image_id": "c-uv-kiste",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V54"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Aufgabe des Mitfahrers",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Sie halten nach dem Ladungsverlust an. Ihr unverletzter Mitfahrer kann vom sicheren Strassenrand aus den Verkehr vor der Kurve warnen. Welche Aufgabe hat Vorrang?",
+  "options": [
+   "Die Anzahl der beschädigten Kisten aufnehmen.",
+   "Die sichtbaren Schäden am Aufbau fotografieren.",
+   "Den herannahenden Verkehr von dort aus warnen."
+  ],
+  "correct_index": 2,
+  "explanation": "Auch Mitfahrende müssen bei einer Verkehrsgefahr sofort zumutbare Sicherungsmassnahmen treffen.",
+  "option_explanations": [
+   "Die Bestandsaufnahme kann bis nach der Sicherung warten.",
+   "Die Fotos verhindern keinen Zusammenstoss mit der Ladung.",
+   "Auch Mitfahrende müssen bei einer Verkehrsgefahr sofort zumutbare Sicherungsmassnahmen treffen."
+  ],
+  "image_id": "c-uv-kiste",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V54"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Abstand des Pannensignals",
+  "type": "Szenario",
+  "difficulty": "Grundlagen",
+  "question": "Der verunfallte Lastwagen steht auf dem Pannenstreifen. Auf der Fahrbahn herrscht schneller Verkehr. Welcher Mindestabstand gilt für das Pannensignal hinter dem Fahrzeug?",
+  "options": [
+   "50 m",
+   "150 m",
+   "100 m"
+  ],
+  "correct_index": 2,
+  "explanation": "Bei schnellem Verkehr beträgt der Mindestabstand 100 m.",
+  "option_explanations": [
+   "50 m ist der allgemeine Mindestabstand. Bei schnellem Verkehr gilt der grössere Abstand.",
+   "Ein grösserer Abstand kann sinnvoll sein. Vorgeschrieben sind hier mindestens 100 m.",
+   "Bei schnellem Verkehr beträgt der Mindestabstand 100 m."
+  ],
+  "image_id": "c-uv-autobahn",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V23"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Position quer zur Fahrbahn",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Sie stellen das Pannensignal im erforderlichen Abstand hinter dem Lastwagen auf. Wo gehört es auf dem abgebildeten Strassenquerschnitt hin?",
+  "options": [
+   "Auf die Linie zwischen Normal- und Pannenstreifen.",
+   "An den rechten Rand des Pannenstreifens.",
+   "Auf den Mittelstreifen zwischen den Fahrtrichtungen."
+  ],
+  "correct_index": 1,
+  "explanation": "Dort ist das Signal auf einem Pannenstreifen aufzustellen.",
+  "option_explanations": [
+   "Die Linie liegt am linken Rand des Pannenstreifens.",
+   "Dort ist das Signal auf einem Pannenstreifen aufzustellen.",
+   "Der Mittelstreifen liegt auf der anderen Seite der Fahrbahn."
+  ],
+  "image_id": "c-uv-autobahn",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V23"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Notruf auf getrennter Fahrbahn",
+  "type": "Szenario",
+  "difficulty": "Prüfungstraining",
+  "question": "Die Einsatzzentrale kennt die Autobahnnummer und den Kilometer bereits. Welche Zusatzangabe aus der Skizze hilft bei der Wahl der Zufahrt?",
+  "options": [
+   "Der Unfall liegt auf der Fahrbahn Richtung Bern.",
+   "Der Unfall liegt zwischen Bern und Zürich.",
+   "Auf beiden Fahrbahnen fliesst Verkehr."
+  ],
+  "correct_index": 0,
+  "explanation": "Die Fahrtrichtung unterscheidet die beiden baulich getrennten Fahrbahnen.",
+  "option_explanations": [
+   "Die Fahrtrichtung unterscheidet die beiden baulich getrennten Fahrbahnen.",
+   "Die Angabe lässt offen, auf welcher Richtungsfahrbahn Hilfe gebraucht wird.",
+   "Die Verkehrslage bezeichnet die betroffene Fahrbahn nicht."
+  ],
+  "image_id": "c-uv-autobahn",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Gewässerschutz nach einer Kollision",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Nach einem Anprall läuft Diesel aus Ihrem Lastwagen. Die Spur nähert sich dem Bach. Wann müssen Sie die Polizei verständigen?",
+  "options": [
+   "Sobald ein Ölfilm auf dem Wasser sichtbar ist.",
+   "Sofort, weil der Diesel in das Gewässer gelangen könnte.",
+   "Sobald die ausgetretene Menge feststeht."
+  ],
+  "correct_index": 1,
+  "explanation": "Bereits die mögliche Verunreinigung löst die sofortige Meldepflicht aus.",
+  "option_explanations": [
+   "Die Meldung wäre zu spät, wenn die Flüssigkeit das Wasser bereits erreicht hat.",
+   "Bereits die mögliche Verunreinigung löst die sofortige Meldepflicht aus.",
+   "Eine Mengenbestimmung ist keine Voraussetzung für die Meldung."
+  ],
+  "image_id": "c-uv-bach",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V54"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Beobachtungen im Notruf",
+  "type": "Szenario",
+  "difficulty": "Prüfungstraining",
+  "question": "Die Einsatzzentrale fragt nach weiteren Gefahren. Welche Angabe gibt den erkennbaren Stand wieder?",
+  "options": [
+   "Der Bach ist bereits auf der ganzen sichtbaren Strecke verunreinigt.",
+   "Der Diesel bleibt vollständig auf dem Vorplatz.",
+   "Diesel läuft in Richtung Bach. Ob er das Wasser erreicht hat, ist unklar."
+  ],
+  "correct_index": 2,
+  "explanation": "Damit melden Sie den beobachteten Verlauf und lassen den noch ungeklärten Punkt offen.",
+  "option_explanations": [
+   "Die Skizze zeigt keinen Nachweis für eine Verunreinigung im Wasser.",
+   "Die sichtbare Spur reicht über den Vorplatz hinaus.",
+   "Damit melden Sie den beobachteten Verlauf und lassen den noch ungeklärten Punkt offen."
+  ],
+  "image_id": "c-uv-bach",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Meldung bei behindertem Bahnbetrieb",
+  "type": "Szenario",
+  "difficulty": "Prüfungstraining",
+  "question": "Nach der Kollision ragt die Ladebrücke ins Gleis. Die Polizei ist alarmiert. Welche Stelle muss wegen des Hindernisses sofort verständigt werden?",
+  "options": [
+   "Die Bahnverwaltung.",
+   "Die für die Kantonsstrasse zuständige Unterhaltsstelle.",
+   "Die für den Lastwagen zuständige Werkstatt."
+  ],
+  "correct_index": 0,
+  "explanation": "Eine Behinderung des Bahnbetriebs verlangt eine sofortige Verständigung der Bahnverwaltung.",
+  "option_explanations": [
+   "Eine Behinderung des Bahnbetriebs verlangt eine sofortige Verständigung der Bahnverwaltung.",
+   "Der Strassenunterhalt kann den Bahnbetrieb nicht sichern.",
+   "Die Werkstatt organisiert Reparaturen und sichert den Bahnverkehr nicht."
+  ],
+  "image_id": "c-uv-gleis",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V54"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Sicherer Standort zum Alarmieren",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Sie kommen zu Fuss zum Unfall. Von allen drei markierten Punkten haben Sie Mobilfunkempfang. Von wo aus können Sie alarmieren, ohne auf die Fahrbahn oder ins Gleis zu treten?",
+  "options": [
+   "Von Punkt 2.",
+   "Von Punkt 1.",
+   "Von Punkt 3."
+  ],
+  "correct_index": 0,
+  "explanation": "Punkt 2 liegt auf dem Vorplatz ausserhalb von Fahrbahn und Gleis.",
+  "option_explanations": [
+   "Punkt 2 liegt auf dem Vorplatz ausserhalb von Fahrbahn und Gleis.",
+   "Punkt 1 liegt im Gleisbereich.",
+   "Punkt 3 liegt auf der befahrenen Strasse."
+  ],
+  "image_id": "c-uv-gleis",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Hilfe durch Unbeteiligte",
+  "type": "Szenario",
+  "difficulty": "Grundlagen",
+  "question": "Sie treffen als unbeteiligter Lastwagenfahrer ein. Der verletzte Velofahrer wird betreut. Niemand hat alarmiert. Was ist Ihnen vom sicheren Standort aus zumutbar?",
+  "options": [
+   "Den Notruf dem beteiligten Fahrer überlassen und weiterfahren.",
+   "Auf die Ankunft einer medizinisch ausgebildeten Person warten.",
+   "Die Rettungsdienste alarmieren und die Unfallstelle angeben."
+  ],
+  "correct_index": 2,
+  "explanation": "Unbeteiligte müssen im zumutbaren Rahmen für Hilfe sorgen. Der noch fehlende Notruf hilft konkret.",
+  "option_explanations": [
+   "Der beteiligte Fahrer ist bereits mit der Betreuung beschäftigt. Die Alarmierung bleibt offen.",
+   "Für die Alarmierung ist keine medizinische Ausbildung erforderlich.",
+   "Unbeteiligte müssen im zumutbaren Rahmen für Hilfe sorgen. Der noch fehlende Notruf hilft konkret."
+  ],
+  "image_id": "c-uv-velo",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-SVG"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Verdacht auf innere Verletzungen",
+  "type": "Szenario",
+  "difficulty": "Prüfungstraining",
+  "question": "Der Velofahrer klagt nach dem Aufprall über starke Bauchschmerzen. Äussere Wunden sehen Sie keine. Was gilt für die Polizeimeldung neben dem medizinischen Notruf?",
+  "options": [
+   "Die Untersuchung im Spital abwarten.",
+   "Die Polizei sofort benachrichtigen.",
+   "Nur melden, falls der Velofahrer das ausdrücklich verlangt."
+  ],
+  "correct_index": 1,
+  "explanation": "Bei möglichen inneren Verletzungen ist die Polizei sofort zu benachrichtigen.",
+  "option_explanations": [
+   "Für die Meldung genügt, dass mit inneren Verletzungen zu rechnen ist.",
+   "Bei möglichen inneren Verletzungen ist die Polizei sofort zu benachrichtigen.",
+   "Bei Verdacht auf innere Verletzungen hängt die Meldung nicht von seinem Wunsch ab."
+  ],
+  "image_id": "c-uv-velo",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V55"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Veränderung der Unfallstelle",
+  "type": "Szenario",
+  "difficulty": "Prüfungstraining",
+  "question": "Die Polizei ist unterwegs. Das Velo versperrt den einzigen sicheren Zugang zum Verletzten. Unter welcher Voraussetzung dürfen Sie seine Lage verändern?",
+  "options": [
+   "Sobald Sie dem Fahrer den Austausch der Personalien erleichtern möchten.",
+   "Sobald beide Beteiligten sich über den Hergang einig sind.",
+   "Wenn dies für den Schutz des Verletzten nötig ist."
+  ],
+  "correct_index": 2,
+  "explanation": "Der Schutz von Verletzten rechtfertigt die Veränderung. Die Ausgangslage soll nach Möglichkeit vorher markiert werden.",
+  "option_explanations": [
+   "Ein bequemeres Gespräch rechtfertigt die Veränderung nicht.",
+   "Die Einigung allein erlaubt keine Veränderung vor dem Eintreffen der Polizei.",
+   "Der Schutz von Verletzten rechtfertigt die Veränderung. Die Ausgangslage soll nach Möglichkeit vorher markiert werden."
+  ],
+  "image_id": "c-uv-velo",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V56"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Standortbezogener Tunnelnotruf",
+  "type": "Szenario",
+  "difficulty": "Grundlagen",
+  "question": "Nach einem Unfall im Tunnel können Sie die eingezeichnete SOS-Nische sicher erreichen. Wie melden Sie den Unfall der Einsatzzentrale am zweckmässigsten?",
+  "options": [
+   "Über das SOS-Telefon in der Nische.",
+   "Per Mobiltelefon erst nach Erreichen des Portals.",
+   "Über die Freisprechanlage an die Disposition."
+  ],
+  "correct_index": 0,
+  "explanation": "Der Standort des Tunneltelefons ist der Einsatzzentrale bekannt.",
+  "option_explanations": [
+   "Der Standort des Tunneltelefons ist der Einsatzzentrale bekannt.",
+   "Der Weg zum Portal verzögert die Meldung unnötig.",
+   "Die Meldung über den Betrieb führt über einen zusätzlichen Ansprechpartner."
+  ],
+  "image_id": "c-uv-tunnel",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-TUN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Anhalten hinter einer Unfallstelle",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Vor Ihnen blockiert ein Unfallfahrzeug die rechte Spur im Tunnel. Wo halten Sie Ihren Lastwagen an, wenn Sie hinter der Unfallstelle bleiben müssen?",
+  "options": [
+   "Unmittelbar hinter dem Unfallfahrzeug in der Fahrbahnmitte.",
+   "Mit sicherem Abstand möglichst weit rechts.",
+   "Neben dem Unfallfahrzeug auf der linken Spur."
+  ],
+  "correct_index": 1,
+  "explanation": "So halten Sie Abstand zur Unfallstelle und lassen Platz für den Einsatz.",
+  "option_explanations": [
+   "Der fehlende Abstand erschwert den Zugang zur Unfallstelle.",
+   "So halten Sie Abstand zur Unfallstelle und lassen Platz für den Einsatz.",
+   "Der Lastwagen würde die verbleibende Durchfahrt blockieren."
+  ],
+  "image_id": "c-uv-tunnel",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-TUN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Flucht mit einem Mitfahrer",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Vor Ihrem Lastwagen brennt ein Fahrzeug. Sie und Ihr Mitfahrer können aussteigen. Welchen Weg nehmen Sie nach dem Abstellen des Motors?",
+  "options": [
+   "Den gekennzeichneten Fluchtweg weg vom Brand.",
+   "Den Fahrstreifen bis zum Fahrzeug vor der Rauchwolke.",
+   "Den Seitenstreifen bis zur SOS-Nische, um dort auf Hilfe zu warten."
+  ],
+  "correct_index": 0,
+  "explanation": "Die Fluchtwegkennzeichnung führt zu einem geschützten Ausgang.",
+  "option_explanations": [
+   "Die Fluchtwegkennzeichnung führt zu einem geschützten Ausgang.",
+   "Dieser Weg führt näher an die Brandstelle heran.",
+   "Eine SOS-Nische ist eine Meldestelle und kein geschützter Fluchtraum."
+  ],
+  "image_id": "c-uv-brand",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-BR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Zugang zum abgestellten Fahrzeug",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Ihr Lastwagen steht wegen des Brandes am Tunnelrand. Er hat ein herkömmliches Zündschloss. Was tun Sie mit dem Schlüssel, bevor Sie flüchten?",
+  "options": [
+   "Den Motor abstellen und den Schlüssel zur Meldestelle mitnehmen.",
+   "Den Motor abstellen und den Schlüssel im Zündschloss lassen.",
+   "Den Motor abstellen und den Schlüssel im Laderaum versorgen."
+  ],
+  "correct_index": 1,
+  "explanation": "So können Einsatzkräfte das Fahrzeug bei Bedarf bewegen.",
+  "option_explanations": [
+   "Dann fehlt der Schlüssel am Fahrzeug.",
+   "So können Einsatzkräfte das Fahrzeug bei Bedarf bewegen.",
+   "Im Laderaum ist der Schlüssel für Einsatzkräfte schwer auffindbar."
+  ],
+  "image_id": "c-uv-brand",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-BR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Abstand zur Brandstelle",
+  "type": "Szenario",
+  "difficulty": "Prüfungstraining",
+  "question": "Das brennende Fahrzeug steht vor Ihnen. Rechts ist Platz zum Anhalten. Wie wählen Sie den Halteort, bevor Sie mit Ihrem Mitfahrer flüchten?",
+  "options": [
+   "Am Fahrbahnrand möglichst nahe am brennenden Fahrzeug.",
+   "Quer über beide Spuren direkt vor der Rauchgrenze.",
+   "Am Fahrbahnrand mit möglichst grossem Abstand zum Brand."
+  ],
+  "correct_index": 2,
+  "explanation": "Der Abstand vermindert die unmittelbare Gefährdung durch Hitze und Rauch.",
+  "option_explanations": [
+   "Beim Aussteigen wären Sie der Brandstelle unnötig nahe.",
+   "Der Standort liegt nahe am Brand und versperrt Einsatzkräften den Weg.",
+   "Der Abstand vermindert die unmittelbare Gefährdung durch Hitze und Rauch."
+  ],
+  "image_id": "c-uv-brand",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-BR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Sachschaden bei Abwesenheit",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Beim Rückwärtsfahren beschädigen Sie das parkierte Auto. Niemand ist verletzt. Sie können die geschädigte Person nicht sofort erreichen. Was tun Sie?",
+  "options": [
+   "Einen Zettel mit Namen und Adresse unter den Scheibenwischer legen und abfahren.",
+   "Unverzüglich die Polizei verständigen.",
+   "Den Schaden der Versicherung melden und deren Rückruf abwarten."
+  ],
+  "correct_index": 1,
+  "explanation": "Ist die sofortige Benachrichtigung der geschädigten Person unmöglich, ist die Polizei zu verständigen.",
+  "option_explanations": [
+   "Ein Zettel ersetzt die vorgeschriebene Meldung nicht.",
+   "Ist die sofortige Benachrichtigung der geschädigten Person unmöglich, ist die Polizei zu verständigen.",
+   "Die Versicherung übernimmt die sofortige Benachrichtigung der Polizei nicht."
+  ],
+  "image_id": "c-uv-park",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-SVG"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Personalien bei reinem Sachschaden",
+  "type": "Szenario",
+  "difficulty": "Grundlagen",
+  "question": "Die Eigentümerin des beschädigten Autos ist anwesend. Es gibt nur Sachschaden. Welche Angaben müssen Sie ihr als Verursacher bei der sofortigen Benachrichtigung machen?",
+  "options": [
+   "Meinen Namen und meine Adresse.",
+   "Mein Kontrollschild und die Anschrift der Werkstatt.",
+   "Meine Versicherungsnummer und die Telefonnummer der Disposition."
+  ],
+  "correct_index": 0,
+  "explanation": "Diese Angaben muss der Schädiger der geschädigten Person machen.",
+  "option_explanations": [
+   "Diese Angaben muss der Schädiger der geschädigten Person machen.",
+   "Damit fehlen die vorgeschriebenen persönlichen Angaben.",
+   "Diese Angaben können für die Abwicklung nützlich sein, reichen für die gesetzliche Pflicht aber nicht aus."
+  ],
+  "image_id": "c-uv-park",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-SVG"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Polizeibeizug auf Verlangen",
+  "type": "Szenario",
+  "difficulty": "Prüfungstraining",
+  "question": "Es besteht nur Sachschaden. Die geschädigte Eigentümerin verlangt die Polizei. Ihre Personalien haben Sie bereits angegeben. Wie verhalten Sie sich?",
+  "options": [
+   "Ich fahre nach dem Austausch der Versicherungsdaten weiter.",
+   "Ich warte nur, bis die Eigentümerin den Telefonanruf beendet hat.",
+   "Ich wirke an der Feststellung des Sachverhalts mit, bis die Polizei mich entlässt."
+  ],
+  "correct_index": 2,
+  "explanation": "Das gilt auch dann, wenn zunächst keine Meldepflicht bestand.",
+  "option_explanations": [
+   "Der Datenaustausch beendet die Mitwirkungspflicht hier nicht.",
+   "Entscheidend ist die Entlassung durch die Polizei.",
+   "Das gilt auch dann, wenn zunächst keine Meldepflicht bestand."
+  ],
+  "image_id": "c-uv-park",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V56"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Rettungszufahrt bezeichnen",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Ein Lastwagen ist im Werkhof verunfallt. Das Telefon der Leitstelle zeigt nur die Postadresse an. Welche Zufahrt nennen Sie für die Ambulanz?",
+  "options": [
+   "Tor Ost an der Uferstrasse.",
+   "Die Fussgängerbrücke am Bach.",
+   "Tor West an der Werkstrasse."
+  ],
+  "correct_index": 2,
+  "explanation": "Dieses offene Tor führt vom öffentlichen Strassennetz direkt zum Unfallort.",
+  "option_explanations": [
+   "Dieses Tor ist verschlossen.",
+   "Der Fussweg ist für eine Ambulanz nicht befahrbar.",
+   "Dieses offene Tor führt vom öffentlichen Strassennetz direkt zum Unfallort."
+  ],
+  "image_id": "c-uv-zufahrt",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Zahl der betroffenen Personen",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Sie haben die abgebildete Lage der Leitstelle gemeldet. Nun klärt eine Helferin den Zustand der zweiten Person. Was vereinbaren Sie mit ihr?",
+  "options": [
+   "Sie meldet nur eine bestätigte schwere Verletzung zurück.",
+   "Sie gibt ihren Befund umgehend an Sie für die Leitstelle weiter.",
+   "Sie wartet mit der Rückmeldung bis zum Eintreffen der Rettung."
+  ],
+  "correct_index": 1,
+  "explanation": "Die Leitstelle braucht aktuelle, gesicherte Angaben. Die zweite Person war bei der ersten Meldung noch nicht beurteilt.",
+  "option_explanations": [
+   "Auch andere Zustandsänderungen können den Rettungseinsatz beeinflussen.",
+   "Die Leitstelle braucht aktuelle, gesicherte Angaben. Die zweite Person war bei der ersten Meldung noch nicht beurteilt.",
+   "Warten würde die Weitergabe eines inzwischen bekannten Befunds verzögern."
+  ],
+  "image_id": "c-uv-zufahrt",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-UV-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Kleine Schürfung und Personalien",
+  "type": "Szenario",
+  "difficulty": "Anwendung",
+  "question": "Nach einer anderen Kollision an dieser Stelle hat der Velofahrer lediglich eine kleine Schürfung. Weitere Verletzungen oder Gefahren liegen nicht vor. Niemand verlangt die Polizei. Was müssen Sie als Verursacher tun?",
+  "options": [
+   "Dem Velofahrer meinen Namen und meine Adresse angeben.",
+   "Nur das Kontrollschild des Lastwagens nennen.",
+   "Die Personalien erst angeben, wenn eine Arztrechnung eintrifft."
+  ],
+  "correct_index": 0,
+  "explanation": "Bei einer kleinen Schürfung ist unter diesen Umständen keine Polizeimeldung erforderlich. Die Angabepflicht bleibt bestehen.",
+  "option_explanations": [
+   "Bei einer kleinen Schürfung ist unter diesen Umständen keine Polizeimeldung erforderlich. Die Angabepflicht bleibt bestehen.",
+   "Das Kontrollschild ersetzt Namen und Adresse des Schädigers nicht.",
+   "Die Pflicht besteht schon bei der Unfallaufnahme."
+  ],
+  "image_id": "c-uv-velo",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V55"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-UV-025",
+  "category": "C",
+  "category_code": "2.3",
+  "category_path": "questions/C/unfallverhalten",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Erst nachträglich bemerkter Unfall",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Nach der Abfahrt meldet der Empfänger, Ihr Lastwagen könnte beim Wegfahren ein parkiertes Auto berührt haben. Sie haben nichts bemerkt. Was tun Sie?",
+  "options": [
+   "Bei der nächsten Ablieferung zuerst nach frischen Spuren am Lastwagen suchen.",
+   "Den Empfänger um Fotos bitten und die Tour bis zur sicheren Bestätigung fortsetzen.",
+   "Unverzüglich zurückkehren oder sich beim nächsten Polizeiposten melden."
+  ],
+  "correct_index": 2,
+  "explanation": "Schon die nachträgliche Kenntnis einer möglichen eigenen Unfallbeteiligung löst diese Pflicht aus.",
+  "option_explanations": [
+   "Eine spätere eigene Kontrolle ersetzt die unverzügliche Rückkehr oder Meldung nicht.",
+   "Eine zweifelsfreie Bestätigung durch Fotos muss nicht abgewartet werden.",
+   "Schon die nachträgliche Kenntnis einer möglichen eigenen Unfallbeteiligung löst diese Pflicht aus."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "UV23-V56"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Erst nachträglich bemerkter Unfall"
+  ]
+ },
+ {
+  "id": "C-UV-026",
+  "category": "C",
+  "category_code": "2.3",
+  "category_path": "questions/C/unfallverhalten",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Abnormale Atmung erkennen",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Zwei Erwachsene werden an der gesicherten Unfallstelle betreut. Die Sanitätsnotrufzentrale ist am Telefon. Bei wem beginnen Sie aufgrund des gezeigten Befunds unverzüglich mit der Wiederbelebung?",
+  "options": [
+   "Bei Person B.",
+   "Bei Person A.",
+   "Erst bei A, wenn auch die vereinzelten Atemzüge ganz aufhören."
+  ],
+  "correct_index": 1,
+  "explanation": "A reagiert nicht und zeigt nur Schnappatmung. Das ist keine normale Atmung.",
+  "option_explanations": [
+   "B ist ansprechbar. Ihre starke Blutung braucht Blutstillung.",
+   "A reagiert nicht und zeigt nur Schnappatmung. Das ist keine normale Atmung.",
+   "Das Abwarten würde bei A den Beginn der Herzdruckmassage verzögern."
+  ],
+  "image_id": "c-res-hilfe",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "RES-SRC"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abnormale Atmung erkennen"
+  ]
+ },
+ {
+  "id": "C-UV-027",
+  "category": "C",
+  "category_code": "2.3",
+  "category_path": "questions/C/unfallverhalten",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Äussere Blutung stillen",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Eine Helferin übernimmt A. Sie haben Handschuhe und Kompressen. Welche Hilfe hat bei B jetzt Vorrang, während die Ambulanz unterwegs ist?",
+  "options": [
+   "Mit einer Kompresse unmittelbar und anhaltend auf die blutende Stelle drücken.",
+   "Den Unterarm hochlagern und den Verlauf ohne Druck beobachten.",
+   "Die Wunde zuerst gründlich auswaschen und danach locker abdecken."
+  ],
+  "correct_index": 0,
+  "explanation": "B ist ansprechbar und blutet stark. Direkter Druck hilft, den Blutverlust sofort zu begrenzen.",
+  "option_explanations": [
+   "B ist ansprechbar und blutet stark. Direkter Druck hilft, den Blutverlust sofort zu begrenzen.",
+   "Hochlagern allein stillt eine starke äussere Blutung nicht zuverlässig.",
+   "Die Reinigung würde die vorrangige Blutstillung verzögern."
+  ],
+  "image_id": "c-res-hilfe",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "RES-BLUT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Äussere Blutung stillen"
+  ]
+ },
+ {
+  "id": "C-UV-028",
+  "category": "C",
+  "category_code": "2.3",
+  "category_path": "questions/C/unfallverhalten",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Wiederbelebung bei eintreffendem AED",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Bei A läuft die Herzdruckmassage. Ein zweiter Helfer bedient den AED. In welchem der drei gezeigten Schritte müssen alle die Person für die Rhythmusprüfung loslassen?",
+  "options": [
+   "Schon ab Schritt I bis zum Ende von III.",
+   "Vom Beginn von Schritt II bis zum Ende von III.",
+   "In Schritt III."
+  ],
+  "correct_index": 2,
+  "explanation": "Bei der Analyse braucht der AED ein ungestörtes Signal. Auch bei einer Schockabgabe darf niemand A berühren. Den Geräteansagen folgen.",
+  "option_explanations": [
+   "Während der zweite Helfer das Gerät öffnet, kann die Herzdruckmassage weiterlaufen.",
+   "Die Elektroden können durch den zweiten Helfer möglichst ohne Unterbrechung der Massage aufgeklebt werden.",
+   "Bei der Analyse braucht der AED ein ungestörtes Signal. Auch bei einer Schockabgabe darf niemand A berühren. Den Geräteansagen folgen."
+  ],
+  "image_id": "c-res-hilfe",
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "RES-SRC"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wiederbelebung bei eintreffendem AED"
+  ]
+ },
+ {
+  "id": "C-UV-029",
+  "category": "C",
+  "category_code": "2.3",
+  "category_path": "questions/C/unfallverhalten",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.3",
+  "topic": "Brand am eigenen Fahrzeug vor dem Portal",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "In Ihrem eigenen Lastwagen entsteht im Tunnel ein Brand. Das Ausfahrtsportal liegt unmittelbar vor Ihnen. Sie können den Tunnel vorwärts ohne zusätzliche Gefährdung verlassen. Wohin lenken Sie den Lastwagen zunächst?",
+  "options": [
+   "Bis zur nächsten SOS-Nische im Tunnel.",
+   "Durch das Portal ins Freie.",
+   "Zurück zum Einfahrtsportal."
+  ],
+  "correct_index": 1,
+  "explanation": "Wenn das gefahrlos möglich ist, soll das brennende Fahrzeug aus dem Tunnel gefahren werden.",
+  "option_explanations": [
+   "Ein Halt im Tunnel ist hier vermeidbar und würde Rauch im Verkehrsraum belassen.",
+   "Wenn das gefahrlos möglich ist, soll das brennende Fahrzeug aus dem Tunnel gefahren werden.",
+   "Wenden oder Rückwärtsfahren im Tunnel würde andere gefährden."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "UV23-VZV",
+   "UV23-ASA",
+   "RES-TUN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Brand am eigenen Fahrzeug vor dem Portal"
+  ]
+ }
+]

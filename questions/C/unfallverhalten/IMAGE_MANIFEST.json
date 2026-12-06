@@ -1,0 +1,122 @@
+{
+ "c-uv-kiste": {
+  "path": "images/c-uv-kiste.webp",
+  "format": "WebP",
+  "width": 800,
+  "height": 600,
+  "bytes": 5966,
+  "compression": "lossless",
+  "production_instruction": "Draufsicht zeichnen: Ladungsverlust nach der Kurve. Positionen und Beobachtungen neutral darstellen.",
+  "description_de": "Ladungsverlust nach der Kurve",
+  "rights": "Originale AlpenTheorie-Zeichnung, programmatisch erstellt.",
+  "technical_review_status": "internal_checked_expert_pending"
+ },
+ "c-uv-autobahn": {
+  "path": "images/c-uv-autobahn.webp",
+  "format": "WebP",
+  "width": 800,
+  "height": 600,
+  "bytes": 6108,
+  "compression": "lossless",
+  "production_instruction": "Draufsicht zeichnen: Getrennte Richtungsfahrbahnen. Positionen und Beobachtungen neutral darstellen.",
+  "description_de": "Getrennte Richtungsfahrbahnen",
+  "rights": "Originale AlpenTheorie-Zeichnung, programmatisch erstellt.",
+  "technical_review_status": "internal_checked_expert_pending"
+ },
+ "c-uv-bach": {
+  "path": "images/c-uv-bach.webp",
+  "format": "WebP",
+  "width": 800,
+  "height": 600,
+  "bytes": 7674,
+  "compression": "lossless",
+  "production_instruction": "Draufsicht zeichnen: Flüssigkeitsaustritt am Bach. Positionen und Beobachtungen neutral darstellen.",
+  "description_de": "Flüssigkeitsaustritt am Bach",
+  "rights": "Originale AlpenTheorie-Zeichnung, programmatisch erstellt.",
+  "technical_review_status": "internal_checked_expert_pending"
+ },
+ "c-uv-gleis": {
+  "path": "images/c-uv-gleis.webp",
+  "format": "WebP",
+  "width": 800,
+  "height": 600,
+  "bytes": 5538,
+  "compression": "lossless",
+  "production_instruction": "Draufsicht zeichnen: Unfall am Bahnübergang. Positionen und Beobachtungen neutral darstellen.",
+  "description_de": "Unfall am Bahnübergang",
+  "rights": "Originale AlpenTheorie-Zeichnung, programmatisch erstellt.",
+  "technical_review_status": "internal_checked_expert_pending"
+ },
+ "c-uv-velo": {
+  "path": "images/c-uv-velo.webp",
+  "format": "WebP",
+  "width": 800,
+  "height": 600,
+  "bytes": 7006,
+  "compression": "lossless",
+  "production_instruction": "Draufsicht zeichnen: Kollision am Veloweg. Positionen und Beobachtungen neutral darstellen.",
+  "description_de": "Kollision am Veloweg",
+  "rights": "Originale AlpenTheorie-Zeichnung, programmatisch erstellt.",
+  "technical_review_status": "internal_checked_expert_pending"
+ },
+ "c-uv-tunnel": {
+  "path": "images/c-uv-tunnel.webp",
+  "format": "WebP",
+  "width": 800,
+  "height": 600,
+  "bytes": 5524,
+  "compression": "lossless",
+  "production_instruction": "Draufsicht zeichnen: Unfall im Strassentunnel. Positionen und Beobachtungen neutral darstellen.",
+  "description_de": "Unfall im Strassentunnel",
+  "rights": "Originale AlpenTheorie-Zeichnung, programmatisch erstellt.",
+  "technical_review_status": "internal_checked_expert_pending"
+ },
+ "c-uv-brand": {
+  "path": "images/c-uv-brand.webp",
+  "format": "WebP",
+  "width": 800,
+  "height": 600,
+  "bytes": 6252,
+  "compression": "lossless",
+  "production_instruction": "Draufsicht zeichnen: Fahrzeugbrand im Tunnel. Positionen und Beobachtungen neutral darstellen.",
+  "description_de": "Fahrzeugbrand im Tunnel",
+  "rights": "Originale AlpenTheorie-Zeichnung, programmatisch erstellt.",
+  "technical_review_status": "internal_checked_expert_pending"
+ },
+ "c-uv-park": {
+  "path": "images/c-uv-park.webp",
+  "format": "WebP",
+  "width": 800,
+  "height": 600,
+  "bytes": 6772,
+  "compression": "lossless",
+  "production_instruction": "Draufsicht zeichnen: Anstoss beim Manövrieren. Positionen und Beobachtungen neutral darstellen.",
+  "description_de": "Anstoss beim Manövrieren",
+  "rights": "Originale AlpenTheorie-Zeichnung, programmatisch erstellt.",
+  "technical_review_status": "internal_checked_expert_pending"
+ },
+ "c-uv-zufahrt": {
+  "path": "images/c-uv-zufahrt.webp",
+  "format": "WebP",
+  "width": 800,
+  "height": 600,
+  "bytes": 10594,
+  "compression": "lossless",
+  "production_instruction": "Draufsicht zeichnen: Einsatzort im Werkhof. Positionen und Beobachtungen neutral darstellen.",
+  "description_de": "Werkhof mit zwei Toren. Eine Person ist verletzt. Der Zustand einer weiteren Person wird noch abgeklärt.",
+  "rights": "Originale AlpenTheorie-Zeichnung, programmatisch erstellt.",
+  "technical_review_status": "internal_checked_expert_pending"
+ },
+ "c-res-hilfe": {
+  "path": "images/c-res-hilfe.webp",
+  "format": "WebP",
+  "width": 800,
+  "height": 600,
+  "quality": 82,
+  "bytes": 29854,
+  "description_de": "A reagiert nicht und hat nur vereinzelte schnappende Atemzüge. B antwortet klar, atmet regelmässig und blutet stark am Unterarm. Beim AED: I Gerät öffnen, II Elektroden kleben, III Rhythmusanalyse.",
+  "production_instruction": "Eigenes schematisches Lehrbild, ohne Lösungsmarkierung. A reagiert nicht und hat nur vereinzelte schnappende Atemzüge. B antwortet klar, atmet regelmässig und blutet stark am Unterarm. Beim AED: I Gerät öffnen, II Elektroden kleben, III Rhythmusanalyse.",
+  "rights": "AlpenTheorie, eigene programmatische Grafik.",
+  "technical_review_status": "internal_checked_expert_pending"
+ }
+}

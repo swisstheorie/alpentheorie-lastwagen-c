@@ -1,0 +1,1221 @@
+[
+ {
+  "id": "C-SBH-001",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Welcher der drei Bodenpunkte ist durch die Frontscheibe direkt sichtbar?",
+  "options": [
+   "Punkt I",
+   "Punkt III",
+   "Punkt II"
+  ],
+  "correct_index": 1,
+  "explanation": "III liegt jenseits des Schnittpunkts der unteren Sichtlinie mit dem Boden.",
+  "option_explanations": [
+   "I liegt unmittelbar vor der Front unter der Sichtlinie.",
+   "III liegt jenseits des Schnittpunkts der unteren Sichtlinie mit dem Boden.",
+   "Auch II liegt noch unter der Sichtlinie."
+  ],
+  "image_id": "c-sbh-001",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-002",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Bei Punkt I steht nun ein Kind, dessen Kopf unterhalb der eingezeichneten Linie bleibt. Welche Sichtkontrolle passt vor dem Anfahren?",
+  "options": [
+   "Den Frontspiegel für den Bereich vor der Kabine nutzen.",
+   "Den linken Hauptspiegel auf den rückwärtigen Verkehr richten.",
+   "Über die Frontscheibe hinweg die Fahrbahn weiter vorne absuchen."
+  ],
+  "correct_index": 0,
+  "explanation": "Der Frontspiegel erschliesst den von der hohen Front verdeckten Nahbereich. Erst anfahren, wenn dieser frei ist.",
+  "option_explanations": [
+   "Der Frontspiegel erschliesst den von der hohen Front verdeckten Nahbereich. Erst anfahren, wenn dieser frei ist.",
+   "Der linke Hauptspiegel zeigt hauptsächlich den seitlich rückwärtigen Verkehr.",
+   "Der Blick in die Ferne klärt die Situation unmittelbar vor der Front nicht."
+  ],
+  "image_id": "c-sbh-001",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL",
+   "SBH-VRV17"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-003",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Welche Markierung verdeckt der eingezeichnete Kabinenpfosten vom gezeigten Augenpunkt aus vollständig?",
+  "options": [
+   "Markierung II",
+   "Markierung I",
+   "Markierung III"
+  ],
+  "correct_index": 0,
+  "explanation": "Die Verbindung vom Auge zu II verläuft durch den Pfosten.",
+  "option_explanations": [
+   "Die Verbindung vom Auge zu II verläuft durch den Pfosten.",
+   "Der Blick zu I führt links am Pfosten vorbei.",
+   "Der Blick zu III führt rechts am Pfosten vorbei."
+  ],
+  "image_id": "c-sbh-002",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-004",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Der Lastwagen steht. Wie können Sie den vom Pfosten verdeckten Bereich direkt prüfen?",
+  "options": [
+   "Den Kopf seitlich versetzen und am Pfosten vorbeischauen.",
+   "Die Augen auf denselben Punkt richten und länger hinschauen.",
+   "Den Blick vom selben Augenpunkt zwischen beiden Pfostenkanten wechseln lassen."
+  ],
+  "correct_index": 0,
+  "explanation": "Eine andere Augenposition verändert den Verlauf der Sichtlinie.",
+  "option_explanations": [
+   "Eine andere Augenposition verändert den Verlauf der Sichtlinie.",
+   "Längeres Hinschauen macht den Pfosten nicht durchsichtig.",
+   "Der Blickwechsel vom selben Ort erschliesst den verdeckten Bereich nicht."
+  ],
+  "image_id": "c-sbh-002",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-005",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Sie wollen den Bodenstreifen bei Markierung II kontrollieren. Welcher Spiegel ist für diesen Nahbereich besonders geeignet?",
+  "options": [
+   "Der rechte Anfahrspiegel",
+   "Der linke Hauptspiegel",
+   "Der Frontspiegel"
+  ],
+  "correct_index": 0,
+  "explanation": "II liegt unmittelbar neben der Beifahrertür im Bereich des Anfahrspiegels.",
+  "option_explanations": [
+   "II liegt unmittelbar neben der Beifahrertür im Bereich des Anfahrspiegels.",
+   "Der linke Hauptspiegel erfasst die andere Fahrzeugseite.",
+   "Der Frontspiegel dient vor allem dem Nahbereich vor der Kabine."
+  ],
+  "image_id": "c-sbh-003",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-006",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Von hinten nähert sich bei Markierung III ein Auto. Welchen Spiegel nutzen Sie für die Beobachtung entlang dieser Fahrzeugseite zuerst?",
+  "options": [
+   "Den rechten Weitwinkelspiegel",
+   "Den rechten Anfahrspiegel",
+   "Den linken Hauptspiegel"
+  ],
+  "correct_index": 2,
+  "explanation": "III liegt auf der Fahrerseite hinter der Kabine. Der linke Hauptspiegel zeigt den Verkehr entlang dieser Seite.",
+  "option_explanations": [
+   "Der rechte Weitwinkelspiegel zeigt den seitlich rückwärtigen Bereich auf der Gegenseite.",
+   "Der rechte Anfahrspiegel dient dem Nahbereich neben der Beifahrertür.",
+   "III liegt auf der Fahrerseite hinter der Kabine. Der linke Hauptspiegel zeigt den Verkehr entlang dieser Seite."
+  ],
+  "image_id": "c-sbh-003",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-007",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Welcher Prüfkörper erscheint bei dieser Messung in beiden rechten Spiegeln?",
+  "options": [
+   "Prüfkörper I",
+   "Prüfkörper II",
+   "Prüfkörper III"
+  ],
+  "correct_index": 1,
+  "explanation": "II liegt in der Überlappung der zwei gemessenen Sichtfelder.",
+  "option_explanations": [
+   "I liegt nur im Feld des Hauptspiegels.",
+   "II liegt in der Überlappung der zwei gemessenen Sichtfelder.",
+   "III liegt nur im Feld des Weitwinkelspiegels."
+  ],
+  "image_id": "c-sbh-004",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-008",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Ein Velo bewegt sich von II nach III. Welche Beobachtung ist aufgrund der gemessenen Felder zu erwarten?",
+  "options": [
+   "Es bleibt im Weitwinkelspiegel sichtbar, nachdem es das Bild des Hauptspiegels verlassen hat.",
+   "Es bleibt in beiden Spiegeln sichtbar, bis es am Lastwagen vorbei ist.",
+   "Es verschwindet gleichzeitig aus beiden Spiegeln."
+  ],
+  "correct_index": 0,
+  "explanation": "Der Weg endet im Bereich, den hier allein der Weitwinkelspiegel zeigt.",
+  "option_explanations": [
+   "Der Weg endet im Bereich, den hier allein der Weitwinkelspiegel zeigt.",
+   "Die Überlappung endet vor III.",
+   "Der Weitwinkelspiegel deckt den ganzen eingezeichneten Weg ab."
+  ],
+  "image_id": "c-sbh-004",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-009",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Welche der beiden Einstellungen des Hauptspiegels nutzt bei sichtbarer Fahrzeugkante mehr Bildfläche für den Verkehr?",
+  "options": [
+   "Einstellung II",
+   "Einstellung I",
+   "Beide nutzen gleich viel Bildfläche für den Verkehr."
+  ],
+  "correct_index": 0,
+  "explanation": "Bei II bleibt die eigene Flanke als schmaler Bezug sichtbar, während mehr Umgebung ins Bild kommt.",
+  "option_explanations": [
+   "Bei II bleibt die eigene Flanke als schmaler Bezug sichtbar, während mehr Umgebung ins Bild kommt.",
+   "Bei I nimmt die eigene Flanke einen grossen Teil des Bildes ein.",
+   "Der Anteil der sichtbaren Umgebung unterscheidet sich deutlich."
+  ],
+  "image_id": "c-sbh-005",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-010",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Nach dem Fahrerwechsel sieht die neue Fahrerin vom Sitz aus Bild I statt Bild II. In welcher Reihenfolge richtet sie ihren Arbeitsplatz ein?",
+  "options": [
+   "Zuerst die Spiegel vom Türtritt aus einstellen, dann den Sitz anpassen.",
+   "Den Sitz so lange verschieben, bis die fremde Spiegeleinstellung passt.",
+   "Zuerst die Fahrposition einnehmen, dann die Spiegel aus dieser Position einstellen."
+  ],
+  "correct_index": 2,
+  "explanation": "Die Augenposition in der geeigneten Fahrhaltung ist der Bezug für die Spiegelkontrolle.",
+  "option_explanations": [
+   "Vom Türtritt aus liegt der Augenpunkt an einer anderen Stelle.",
+   "Der Sitz muss eine geeignete Bedienposition ermöglichen. Die Spiegel werden daran angepasst.",
+   "Die Augenposition in der geeigneten Fahrhaltung ist der Bezug für die Spiegelkontrolle."
+  ],
+  "image_id": "c-sbh-005",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-011",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Weitwinkel und Bildmassstab",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Beide Bilder zeigen dasselbe stehende Auto zum selben Zeitpunkt. Warum erscheint es rechts kleiner?",
+  "options": [
+   "Die Entfernung zum Auto ist für die rechte Aufnahme grösser geworden.",
+   "Der rechte Bildausschnitt zeigt nur einen Teil der Fahrzeugbreite.",
+   "Rechts wird ein grösserer Ausschnitt auf derselben Bildbreite dargestellt."
+  ],
+  "correct_index": 2,
+  "explanation": "Das breitere Sichtfeld bildet das gleiche Auto kleiner ab.",
+  "option_explanations": [
+   "Aufnahmepunkt und Zeitpunkt sind hier gleich.",
+   "In beiden Bildern ist die ganze Breite des Autos zu sehen.",
+   "Das breitere Sichtfeld bildet das gleiche Auto kleiner ab."
+  ],
+  "image_id": "c-sbh-006",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-OPTIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Weitwinkel und Bildmassstab"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-012",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Weitwinkel und Bildmassstab",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Was lässt sich aus der kleineren Darstellung rechts über die Lücke für einen Spurwechsel ableiten?",
+  "options": [
+   "Die Bildgrösse allein reicht zur Beurteilung der Lücke nicht aus.",
+   "Die Lücke reicht, sobald das Auto schmaler als ein Drittel des Bildes erscheint.",
+   "Die Lücke ist rechts doppelt so gross wie im linken Bild."
+  ],
+  "correct_index": 0,
+  "explanation": "Der Abbildungsmassstab hängt vom Sichtfeld ab. Auch Verlauf und Annäherung des Verkehrs müssen beurteilt werden.",
+  "option_explanations": [
+   "Der Abbildungsmassstab hängt vom Sichtfeld ab. Auch Verlauf und Annäherung des Verkehrs müssen beurteilt werden.",
+   "Ein fester Anteil an der Bildbreite ergibt keinen verlässlichen Sicherheitsabstand.",
+   "Beide Bilder zeigen dieselbe Verkehrslage."
+  ],
+  "image_id": "c-sbh-006",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-OPTIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Weitwinkel und Bildmassstab"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-013",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Der Lastwagen wartet vor dem Rechtsabbiegen. Welche Veränderung zwischen den beiden Zeitpunkten verlangt eine erneute Kontrolle rechts?",
+  "options": [
+   "Das Velo ist hinter das Heck zurückgefallen.",
+   "Das Velo ist bis neben die Kabine vorgerückt.",
+   "Der Lastwagen hat das Velo überholt."
+  ],
+  "correct_index": 1,
+  "explanation": "Die Velofahrerin steht jetzt seitlich neben der Kabine und kann beim Abbiegen gefährdet sein.",
+  "option_explanations": [
+   "Die zweite Position liegt weiter vorne.",
+   "Die Velofahrerin steht jetzt seitlich neben der Kabine und kann beim Abbiegen gefährdet sein.",
+   "Der Lastwagen hat sich zwischen den Aufnahmen nicht bewegt."
+  ],
+  "image_id": "c-sbh-007",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN",
+   "SBH-BFU"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-014",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Kurz nach der zweiten Aufnahme finden Sie das Velo vor dem Rechtsabbiegen in keinem Spiegel mehr. Was tun Sie?",
+  "options": [
+   "Einlenken, sobald der rechte Hauptspiegel wieder frei erscheint.",
+   "Langsam losrollen, damit das Velo im nächsten Spiegel auftaucht.",
+   "Stehen bleiben, bis die Position des Velos geklärt und der Abbiegeweg frei ist."
+  ],
+  "correct_index": 2,
+  "explanation": "Das zuletzt neben der Kabine beobachtete Velo kann weiterhin im Gefahrenbereich sein.",
+  "option_explanations": [
+   "Ein leeres Spiegelbild bestätigt keine freie Fahrspur.",
+   "Schon das Anrollen kann die Velofahrerin gefährden.",
+   "Das zuletzt neben der Kabine beobachtete Velo kann weiterhin im Gefahrenbereich sein."
+  ],
+  "image_id": "c-sbh-007",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN",
+   "SBH-BFU"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-015",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Eingeschränkte Hecksicht",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Welcher Standort eignet sich zur Einweisung beim geraden Zurücksetzen? Die Person soll sichtbar und ausserhalb der Fahrspur stehen.",
+  "options": [
+   "Standort II",
+   "Standort I",
+   "Standort III"
+  ],
+  "correct_index": 1,
+  "explanation": "I liegt seitlich ausserhalb der Rückfahrspur und in Sichtverbindung zum linken Spiegel.",
+  "option_explanations": [
+   "II liegt direkt im Rückfahrweg.",
+   "I liegt seitlich ausserhalb der Rückfahrspur und in Sichtverbindung zum linken Spiegel.",
+   "III ist durch die Wand vom Fahrer abgeschirmt."
+  ],
+  "image_id": "c-sbh-008",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BG-RANG",
+   "SBH-VRV17",
+   "SBH-SUVA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Eingeschränkte Hecksicht"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-016",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Eingeschränkte Hecksicht",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Beim Zurücksetzen wechselt die Hilfsperson von I hinter die Wand zu III. Das letzte Zeichen lautete «weiter». Wie reagieren Sie?",
+  "options": [
+   "Bis zum nächsten Zeichen weiterfahren, weil «weiter» noch gilt.",
+   "Sofort anhalten und den Sichtkontakt vor dem Weiterfahren wiederherstellen.",
+   "Im Schritttempo weiterfahren, solange kein Ruf zu hören ist."
+  ],
+  "correct_index": 1,
+  "explanation": "Ohne Sichtkontakt kann der Fahrer neue Zeichen oder eine Gefahr nicht zuverlässig erkennen.",
+  "option_explanations": [
+   "Die Lage kann sich seit dem letzten Zeichen geändert haben.",
+   "Ohne Sichtkontakt kann der Fahrer neue Zeichen oder eine Gefahr nicht zuverlässig erkennen.",
+   "Stille bestätigt keinen freien Rückfahrweg."
+  ],
+  "image_id": "c-sbh-008",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BG-RANG",
+   "SBH-VRV17",
+   "SBH-SUVA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Eingeschränkte Hecksicht"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-017",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Beim Abbiegen nach rechts folgt das rechte Hinterrad der inneren Spur. Welche Markierung wird von dieser Radspur erfasst?",
+  "options": [
+   "Markierung II",
+   "Markierung I",
+   "Markierung III"
+  ],
+  "correct_index": 0,
+  "explanation": "II liegt auf der eingezeichneten Bahn des Hinterrads.",
+  "option_explanations": [
+   "II liegt auf der eingezeichneten Bahn des Hinterrads.",
+   "I liegt auf der äusseren Bahn des Vorderrads.",
+   "III liegt abseits beider eingezeichneten Radspuren."
+  ],
+  "image_id": "c-sbh-009",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-018",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Das rechte Vorderrad ist bereits an II vorbei. Weshalb beobachten Sie den Bereich rechts weiterhin?",
+  "options": [
+   "Das Hinterrad läuft nach dem Einlenken auf derselben Spur wie das Vorderrad.",
+   "Die Kontrolle kann enden, sobald der vordere Teil der Kabine frei ist.",
+   "Das rechte Hinterrad erreicht den weiter innen liegenden Bereich erst im Verlauf der Kurve."
+  ],
+  "correct_index": 2,
+  "explanation": "Die engere Hinterradspur kann eine Stelle erfassen, an der die Front bereits vorbeigefahren ist.",
+  "option_explanations": [
+   "Die Hinterradbahn fällt in der Kurve nicht mit der Vorderradbahn zusammen.",
+   "Die freie Front sagt nichts über die verbleibende Passage des Fahrzeughecks aus.",
+   "Die engere Hinterradspur kann eine Stelle erfassen, an der die Front bereits vorbeigefahren ist."
+  ],
+  "image_id": "c-sbh-009",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-019",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Kamerabild und Sichtgrenzen",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Die Heckkamera zeigt den schraffierten Ausschnitt. Welcher Prüfkörper hinter dem Fahrzeug bleibt seitlich ausserhalb des Kamerabilds?",
+  "options": [
+   "Prüfkörper II",
+   "Prüfkörper III",
+   "Prüfkörper I"
+  ],
+  "correct_index": 2,
+  "explanation": "I steht neben dem Rand des erfassten Bereichs.",
+  "option_explanations": [
+   "II liegt innerhalb des Kameraausschnitts.",
+   "Auch III liegt innerhalb des eingezeichneten Felds.",
+   "I steht neben dem Rand des erfassten Bereichs."
+  ],
+  "image_id": "c-sbh-010",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-BG-RANG",
+   "SBH-OPTIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Kamerabild und Sichtgrenzen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-020",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Eingeschränkte Hecksicht",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Der Aufbau verhindert die direkte Sicht nach hinten. Im Bereich von I können Personen in den Rückfahrweg treten. Was verlangt diese Situation?",
+  "options": [
+   "Allein zurücksetzen, sobald im Kamerabild hinter dem Heck niemand zu sehen ist.",
+   "Eine Hilfsperson beiziehen, weil sich eine Gefährdung nicht ausschliessen lässt.",
+   "Allein zurücksetzen, wenn vorher ein akustisches Warnzeichen gegeben wurde."
+  ],
+  "correct_index": 1,
+  "explanation": "Bei beschränkter Sicht nach hinten ist zum Rückwärtsfahren eine Hilfsperson nötig, wenn nicht jede Gefahr ausgeschlossen ist.",
+  "option_explanations": [
+   "Der Monitor zeigt die mögliche Annäherung von I aus nicht vollständig.",
+   "Bei beschränkter Sicht nach hinten ist zum Rückwärtsfahren eine Hilfsperson nötig, wenn nicht jede Gefahr ausgeschlossen ist.",
+   "Ein Warnzeichen stellt nicht fest, ob sich Personen im Gefahrenbereich befinden."
+  ],
+  "image_id": "c-sbh-010",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BG-RANG",
+   "SBH-VRV17"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Eingeschränkte Hecksicht"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-021",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Am Einstellplatz soll der Frontspiegel beide Zielmarken zeigen. Welches Bild erfüllt dieses Prüfkriterium?",
+  "options": [
+   "Bild I",
+   "Bild II",
+   "Bild III"
+  ],
+  "correct_index": 2,
+  "explanation": "In Bild III sind der Kreis und das Dreieck vollständig sichtbar.",
+  "option_explanations": [
+   "In Bild I fehlt das Dreieck.",
+   "In Bild II fehlt der Kreis.",
+   "In Bild III sind der Kreis und das Dreieck vollständig sichtbar."
+  ],
+  "image_id": "c-sbh-011",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-022",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Nach dem Anstossen des Spiegelarms sehen Sie vom unveränderten Sitz aus nur noch Bild II. Was prüfen Sie vor der Fahrt?",
+  "options": [
+   "Nur den Sitz höher stellen, bis die zweite Marke ins Bild rückt.",
+   "Den Spiegel so belassen, wenn die sichtbare Marke scharf abgebildet ist.",
+   "Den Spiegel auf festen Sitz prüfen, ausrichten und das Sichtfeld erneut kontrollieren."
+  ],
+  "correct_index": 2,
+  "explanation": "Nach dem Anstoss kann sich der Spiegel verstellt oder gelockert haben. Die Zielmarken prüfen das Sichtfeld.",
+  "option_explanations": [
+   "Eine andere Sitzhöhe behebt eine mögliche Lockerung nicht.",
+   "Ein scharfes Teilbild sagt nichts über die fehlende Abdeckung aus.",
+   "Nach dem Anstoss kann sich der Spiegel verstellt oder gelockert haben. Die Zielmarken prüfen das Sichtfeld."
+  ],
+  "image_id": "c-sbh-011",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-023",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Zwei unterschiedlich hohe Prüfkörper stehen gleich weit vor der Kabine. Welcher ist durch die Frontscheibe zumindest teilweise zu sehen?",
+  "options": [
+   "Nur der niedrige Prüfkörper",
+   "Beide Prüfkörper sind vollständig sichtbar.",
+   "Nur der hohe Prüfkörper"
+  ],
+  "correct_index": 2,
+  "explanation": "Nur die Spitze des hohen Prüfkörpers ragt über die untere Sichtlinie.",
+  "option_explanations": [
+   "Der niedrige Prüfkörper bleibt vollständig unter der Sichtlinie.",
+   "Auch vom hohen Prüfkörper ist der untere Teil verdeckt.",
+   "Nur die Spitze des hohen Prüfkörpers ragt über die untere Sichtlinie."
+  ],
+  "image_id": "c-sbh-012",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-024",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sie sehen den Kopf einer Person über der gezeigten Sichtgrenze. Was wissen Sie damit über den Boden direkt vor ihren Füssen?",
+  "options": [
+   "Der Boden kann aus derselben Sitzposition weiterhin verdeckt sein.",
+   "Der Boden muss sichtbar sein, weil Kopf und Füsse gleich weit entfernt sind.",
+   "Der Boden ist sichtbar, sobald die Person den Blick zur Kabine hebt."
+  ],
+  "correct_index": 0,
+  "explanation": "Sichtbarkeit hängt hier auch von der Höhe des betrachteten Punkts ab.",
+  "option_explanations": [
+   "Sichtbarkeit hängt hier auch von der Höhe des betrachteten Punkts ab.",
+   "Bei gleicher Entfernung können Kopf und Boden auf verschiedenen Seiten der Sichtlinie liegen.",
+   "Die Blickrichtung der Person verändert die Sichtlinie des Fahrers nicht."
+  ],
+  "image_id": "c-sbh-012",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-025",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sie wechseln auf einen Lastwagen mit geschlossenem Kofferaufbau. Die Sitzhöhe ist gleich wie beim bisherigen Fahrzeug mit offener Ladebrücke. Was bedeutet das für die Sicht nach hinten?",
+  "options": [
+   "Die direkte Sicht nach hinten bleibt bei gleicher Sitzhöhe gleich.",
+   "Die tatsächlich einsehbaren Bereiche müssen am neuen Fahrzeug geprüft werden.",
+   "Die seitlichen Spiegel erfassen den Bereich hinter der Koffermitte vollständig."
+  ],
+  "correct_index": 1,
+  "explanation": "Der geschlossene Aufbau kann Sichtlinien unterbrechen. Vor dem Manövrieren sind die tatsächlich einsehbaren Bereiche zu klären.",
+  "option_explanations": [
+   "Die Höhe des Auges allein bestimmt die Sicht nicht. Der Aufbau kann die Sicht nach hinten versperren.",
+   "Der geschlossene Aufbau kann Sichtlinien unterbrechen. Vor dem Manövrieren sind die tatsächlich einsehbaren Bereiche zu klären.",
+   "Seitenspiegel zeigen vor allem seitliche Bereiche. Eine vollständige Abdeckung hinter dem Heck lässt sich daraus nicht ableiten."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-026",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Vor der Abfahrt sind die Aussenspiegel sauber. Durch die beschlagene rechte Seitenscheibe erkennen Sie ihre Bilder vom Sitz aus kaum. Welche Massnahme stellt die Sicht wieder her?",
+  "options": [
+   "Die Spiegel weiter nach aussen drehen, bis das Bild heller erscheint.",
+   "Die rechte Seitenscheibe entfeuchten und die Sicht auf die Spiegel vom Sitz aus prüfen.",
+   "Nur die Aussenspiegel beheizen und die Seitenscheibe beschlagen lassen."
+  ],
+  "correct_index": 1,
+  "explanation": "Auch der Blickweg zwischen Auge und Spiegel muss frei sein.",
+  "option_explanations": [
+   "Die Ausrichtung löst das Problem der beschlagenen Seitenscheibe nicht.",
+   "Auch der Blickweg zwischen Auge und Spiegel muss frei sein.",
+   "Klare Spiegel nützen wenig, solange die Scheibe davor die Sicht nimmt."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-027",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Kamerabild und Sichtgrenzen",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Beim Funktionstest steht das Fahrzeug. Eine Hilfsperson bewegt eine Prüftafel im Kamerafeld, doch das Monitorbild bleibt unverändert. Wie beurteilen Sie das Bild?",
+  "options": [
+   "Es ist verwendbar, solange die letzte Aufnahme scharf ist.",
+   "Es ist als aktuelle Sichtkontrolle unzuverlässig.",
+   "Es ist verlässlich, wenn der Monitor keine Störmeldung zeigt."
+  ],
+  "correct_index": 1,
+  "explanation": "Der Vergleich mit der tatsächlichen Bewegung zeigt, dass das Bild nicht zuverlässig aktualisiert wird.",
+  "option_explanations": [
+   "Ein scharfes Standbild kann eine frühere Situation zeigen.",
+   "Der Vergleich mit der tatsächlichen Bewegung zeigt, dass das Bild nicht zuverlässig aktualisiert wird.",
+   "Die beobachtete Abweichung ist auch ohne Fehlermeldung relevant."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-BG-RANG",
+   "SBH-OPTIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Kamerabild und Sichtgrenzen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-028",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Beim Spurwechsel nach links ist der linke Hauptspiegel frei. Ein zuvor links versetzt fahrendes Motorrad ist darin nicht mehr sichtbar. Welche Kontrolle fehlt?",
+  "options": [
+   "Im rechten Hauptspiegel prüfen, ob das Motorrad dort bereits auftaucht.",
+   "Die Lage links neben der Kabine mit den verfügbaren Sichtfeldern klären, bevor ich die Spur wechsle.",
+   "Den linken Blinker länger eingeschaltet lassen und dann die Spur wechseln."
+  ],
+  "correct_index": 1,
+  "explanation": "Das Motorrad kann vom rückwärtigen Bereich neben die Kabine gelangt sein.",
+  "option_explanations": [
+   "Der rechte Hauptspiegel erschliesst die linke Nachbarspur nicht.",
+   "Das Motorrad kann vom rückwärtigen Bereich neben die Kabine gelangt sein.",
+   "Der Blinker kündigt das Manöver an, bestätigt aber keine freie Spur."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-029",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Eingeschränkte Hecksicht",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sie können eine Lieferstelle vorwärts über eine Schleife verlassen oder auf derselben Strecke mit eingeschränkter Hecksicht zurücksetzen. Beide Wege sind frei und zulässig. Welche Planung vermindert das Sichtrisiko?",
+  "options": [
+   "Rückwärts ausfahren und den Warnton eingeschaltet lassen.",
+   "Den kürzeren Rückweg wählen und beide Seitenspiegel abwechselnd beobachten.",
+   "Die Vorwärtsausfahrt über die Schleife wählen."
+  ],
+  "correct_index": 2,
+  "explanation": "Die Schleife vermeidet das Manöver mit dem schlecht einsehbaren Heckbereich.",
+  "option_explanations": [
+   "Ein Warnton macht den verdeckten Bereich nicht sichtbar.",
+   "Auch mit beiden Seitenspiegeln kann unmittelbar hinter dem Aufbau eine Lücke bleiben.",
+   "Die Schleife vermeidet das Manöver mit dem schlecht einsehbaren Heckbereich."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BG-RANG",
+   "SBH-VRV17"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Eingeschränkte Hecksicht"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-030",
+  "category": "C",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Die Abbiegeassistenz meldet nichts. Sie sehen aber unmittelbar rechts neben der Kabine ein Kind auf einem Trottinett. Worauf stützen Sie die Entscheidung zum Rechtsabbiegen?",
+  "options": [
+   "Auf die beobachtete Lage und einen nachweislich freien Fahrweg.",
+   "Auf die fehlende Warnung, sobald der Blinker eingeschaltet ist.",
+   "Auf das Ausbleiben eines Bremseingriffs beim Anrollen."
+  ],
+  "correct_index": 0,
+  "explanation": "Die eigene Beobachtung zeigt eine mögliche Gefährdung. Erst bei geklärter Lage und freiem Weg abbiegen.",
+  "option_explanations": [
+   "Die eigene Beobachtung zeigt eine mögliche Gefährdung. Erst bei geklärter Lage und freiem Weg abbiegen.",
+   "Das Ausbleiben einer Warnung garantiert keine freie Seite.",
+   "Ein möglicher Systemeingriff ersetzt die Entscheidung vor dem Anfahren nicht."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN",
+   "SBH-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-031",
+  "category": "C",
+  "category_code": "2.6",
+  "category_path": "questions/C/sichtbehinderungen",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Rücksicht neben sichthemmender Ladung",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Der geschlossene Aufbau verdeckt die direkte Sicht nach hinten. Die Ladung überragt den Aufbau seitlich. Sie prüfen die Rücksicht mit den Aussenspiegeln. Der seitliche Fahrbahnbereich ist bei beiden Einstellungen einsehbar. Welche Einstellung erreicht zusätzlich auf beiden Seiten die erforderliche Sichtweite nach hinten?",
+  "options": [
+   "Einstellung I.",
+   "Beide Einstellungen.",
+   "Einstellung II."
+  ],
+  "correct_index": 2,
+  "explanation": "Bei II sind links und rechts jeweils mindestens 100 m einsehbar.",
+  "option_explanations": [
+   "Bei I fehlen rechts 10 m bis zur geforderten Sichtweite.",
+   "Eine grössere Sichtweite links gleicht die Lücke rechts nicht aus.",
+   "Bei II sind links und rechts jeweils mindestens 100 m einsehbar."
+  ],
+  "image_id": "c-res-spiegel",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "RES-V58"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Rücksicht neben sichthemmender Ladung"
+  ],
+  "related_categories": [
+   "2.2"
+  ]
+ }
+]

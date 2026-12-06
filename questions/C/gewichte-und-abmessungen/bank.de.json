@@ -1,0 +1,2616 @@
+[
+ {
+  "id": "C-GAM-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Fahrzeugdaten",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Welche Nutzlast ergibt sich aus dem Fahrzeugausweis?",
+  "options": [
+   "2 000 kg",
+   "8 800 kg",
+   "6 800 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "16 000 − 9 200 = 6 800 kg.",
+  "option_explanations": [
+   "Das ist die Differenz zwischen Garantie- und Gesamtgewicht.",
+   "Hier wurde vom höheren Garantiegewicht ausgegangen.",
+   "16 000 − 9 200 = 6 800 kg."
+  ],
+  "image_id": "c-gam-001",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Fahrzeugdaten",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Der beladene Verteiler wiegt 16,4 t. Wie viel muss mindestens abgeladen werden, damit das eingetragene Gesamtgewicht eingehalten ist?",
+  "options": [
+   "400 kg",
+   "2 400 kg",
+   "0 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "16 400 − 16 000 = 400 kg.",
+  "option_explanations": [
+   "16 400 − 16 000 = 400 kg.",
+   "Nach dieser Entladung blieben nur 14 t. Erforderlich sind 400 kg.",
+   "Die technische Freigabe von 18 t hebt den tieferen Eintrag nicht auf."
+  ],
+  "image_id": "c-gam-001",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Fahrzeugdaten",
+  "type": "Beurteilung",
+  "difficulty": "Grundwissen",
+  "question": "Welchen Wert hat der Hersteller als technisch zulässiges Höchstgewicht festgelegt?",
+  "options": [
+   "18 t",
+   "16 t",
+   "9,2 t"
+  ],
+  "correct_index": 0,
+  "explanation": "Das Garantiegewicht ist der vom Hersteller festgelegte technische Höchstwert.",
+  "option_explanations": [
+   "Das Garantiegewicht ist der vom Hersteller festgelegte technische Höchstwert.",
+   "Das ist der für die Zulassung eingetragene Wert.",
+   "So viel beträgt das Leergewicht."
+  ],
+  "image_id": "c-gam-001",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Waagbeleg",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Wie schwer sind die zugeladenen Baustoffe, wenn sich sonst nichts verändert hat?",
+  "options": [
+   "350 kg",
+   "6 300 kg",
+   "6 650 kg"
+  ],
+  "correct_index": 1,
+  "explanation": "17 650 − 11 350 = 6 300 kg.",
+  "option_explanations": [
+   "Dieser Betrag bleibt nach dem Beladen frei.",
+   "17 650 − 11 350 = 6 300 kg.",
+   "Das wäre die gesamte Reserve vor dem Beladen."
+  ],
+  "image_id": "c-gam-002",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Waagbeleg",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Wie viele zusätzliche Gebinde zu je 120 kg passen nach der zweiten Wägung noch in die Gewichtsreserve? Die Achslasten lassen dies zu.",
+  "options": [
+   "3 Gebinde",
+   "2 Gebinde",
+   "1 Gebinde"
+  ],
+  "correct_index": 1,
+  "explanation": "350 kg Reserve reichen für 240 kg, aber nicht für 360 kg.",
+  "option_explanations": [
+   "Drei Gebinde wiegen 360 kg und überschreiten die Reserve um 10 kg.",
+   "350 kg Reserve reichen für 240 kg, aber nicht für 360 kg.",
+   "Auch zwei Gebinde bleiben unter 350 kg."
+  ],
+  "image_id": "c-gam-002",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Waagbeleg",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Die zweite Wägung erfolgte mit Fahrer. Danach steigt eine 85 kg schwere Begleitperson zu. Welches Betriebsgewicht ergibt sich?",
+  "options": [
+   "17 650 kg",
+   "17 735 kg",
+   "17 810 kg"
+  ],
+  "correct_index": 1,
+  "explanation": "17 650 + 85 = 17 735 kg.",
+  "option_explanations": [
+   "Auch die zusätzliche Person zählt zum tatsächlichen Gewicht.",
+   "17 650 + 85 = 17 735 kg.",
+   "Der Fahrer war bereits auf der Waage und darf nicht nochmals addiert werden."
+  ],
+  "image_id": "c-gam-002",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Liefertour",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Welches Betriebsgewicht hat der Lastwagen nach Ablad und Rücknahme, wenn alles Übrige gleich bleibt?",
+  "options": [
+   "12 920 kg",
+   "13 880 kg",
+   "13 400 kg"
+  ],
+  "correct_index": 1,
+  "explanation": "15 800 − 2 400 + 480 = 13 880 kg.",
+  "option_explanations": [
+   "Hier wurden die zurückgenommenen Gebinde abgezogen.",
+   "15 800 − 2 400 + 480 = 13 880 kg.",
+   "Das wäre der Stand vor der Rücknahme."
+  ],
+  "image_id": "c-gam-003",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Liefertour",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Um wie viel ist der Lastwagen nach diesem Halt leichter als bei der Abfahrt?",
+  "options": [
+   "2 400 kg",
+   "1 920 kg",
+   "2 880 kg"
+  ],
+  "correct_index": 1,
+  "explanation": "Der Nettoabgang beträgt 2 400 − 480 = 1 920 kg.",
+  "option_explanations": [
+   "Der Ablad allein berücksichtigt die Rücknahme nicht.",
+   "Der Nettoabgang beträgt 2 400 − 480 = 1 920 kg.",
+   "Das ist die Summe der bewegten Gewichte."
+  ],
+  "image_id": "c-gam-003",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Liefertour",
+  "type": "Beurteilung",
+  "difficulty": "Prüfungstraining",
+  "question": "Das eingetragene Gesamtgewicht beträgt 16 t. Welche Rücknahme wäre unmittelbar nach dem Ablad insgesamt höchstens möglich, wenn nur das Gesamtgewicht begrenzt?",
+  "options": [
+   "2 400 kg",
+   "200 kg",
+   "2 600 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "Nach dem Ablad wiegt der Lastwagen 13 400 kg. Bis 16 000 kg bleiben 2 600 kg.",
+  "option_explanations": [
+   "Die bereits bei Abfahrt freien 200 kg kommen zum Ablad hinzu.",
+   "Das war nur die Reserve vor dem Ablad.",
+   "Nach dem Ablad wiegt der Lastwagen 13 400 kg. Bis 16 000 kg bleiben 2 600 kg."
+  ],
+  "image_id": "c-gam-003",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Palettenauftrag",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Wie viele vollständige beladene Paletten können Sie gewichtsmässig höchstens übernehmen?",
+  "options": [
+   "6",
+   "7",
+   "5"
+  ],
+  "correct_index": 0,
+  "explanation": "Eine Einheit wiegt 500 kg. Sechs wiegen 3 000 kg, sieben 3 500 kg.",
+  "option_explanations": [
+   "Eine Einheit wiegt 500 kg. Sechs wiegen 3 000 kg, sieben 3 500 kg.",
+   "Sieben Einheiten überschreiten die Reserve um 400 kg.",
+   "Nach fünf Einheiten sind noch 600 kg frei."
+  ],
+  "image_id": "c-gam-004",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Palettenauftrag",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Welchen Teil der Reserve beansprucht allein die Verpackung von sechs solchen Paletten?",
+  "options": [
+   "150 kg",
+   "2 850 kg",
+   "25 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "6 × 25 = 150 kg Palettengewicht.",
+  "option_explanations": [
+   "6 × 25 = 150 kg Palettengewicht.",
+   "Das ist das reine Warengewicht von sechs Paletten.",
+   "Dies ist die Verpackung einer einzelnen Palette."
+  ],
+  "image_id": "c-gam-004",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Palettenauftrag",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Der Kunde möchte fünf volle Paletten und eine einzelne Maschine mitgeben. Wie schwer darf die Maschine samt Transportgestell höchstens sein, wenn nur die Gewichtsreserve begrenzt?",
+  "options": [
+   "600 kg",
+   "725 kg",
+   "500 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "3 100 − 5 × (475 + 25) = 600 kg.",
+  "option_explanations": [
+   "3 100 − 5 × (475 + 25) = 600 kg.",
+   "Hier fehlen die fünf leeren Paletten in der Rechnung.",
+   "Eine beladene Palette wiegt 500 kg. Die verbleibende Reserve ist grösser."
+  ],
+  "image_id": "c-gam-004",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Achswägung",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Was ergibt die Summe der beiden Messwerte für diesen einzeln stehenden Lastwagen?",
+  "options": [
+   "17,2 t Betriebsgewicht",
+   "4,4 t Betriebsgewicht",
+   "18,0 t Betriebsgewicht"
+  ],
+  "correct_index": 0,
+  "explanation": "6,4 + 10,8 = 17,2 t auf der Fahrbahn.",
+  "option_explanations": [
+   "6,4 + 10,8 = 17,2 t auf der Fahrbahn.",
+   "Die Differenz der Achslasten ergibt kein Fahrzeuggewicht.",
+   "18,0 t ist der eingetragene Höchstwert."
+  ],
+  "image_id": "c-gam-005",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Achswägung",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Der Betrieb plant bis zum eingetragenen Hinterachswert von 11,0 t. Wie viel zusätzliche Last auf dieser Achse lässt der Plan zu?",
+  "options": [
+   "0,8 t",
+   "0,2 t",
+   "0,7 t"
+  ],
+  "correct_index": 1,
+  "explanation": "11,0 − 10,8 = 0,2 t an der Hinterachse.",
+  "option_explanations": [
+   "Das ist die rechnerische Reserve beim Gesamtgewicht.",
+   "11,0 − 10,8 = 0,2 t an der Hinterachse.",
+   "Dieser Wert beruht auf 11,5 t statt auf dem Planungswert."
+  ],
+  "image_id": "c-gam-005",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Achswägung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Eine neue Kiste erhöht die Vorderachslast um 0,1 t und die Hinterachslast um 0,6 t. Was zeigt der Vergleich mit 18,0 t Gesamtgewicht und 11,0 t eingetragener Hinterachslast?",
+  "options": [
+   "Gesamtgewicht eingehalten, Hinterachse überlastet.",
+   "Gesamtgewicht überschritten, Hinterachse eingehalten.",
+   "Beide Werte eingehalten."
+  ],
+  "correct_index": 0,
+  "explanation": "17,2 + 0,7 = 17,9 t. Hinten liegen 11,4 t an, auch mehr als 11,0 t plus 2 %.",
+  "option_explanations": [
+   "17,2 + 0,7 = 17,9 t. Hinten liegen 11,4 t an, auch mehr als 11,0 t plus 2 %.",
+   "17,9 t liegen unter 18,0 t, 11,4 t aber über dem zulässigen Hinterachswert.",
+   "Die verbleibende Gesamtreserve gleicht die Überschreitung hinten nicht aus."
+  ],
+  "image_id": "c-gam-005",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Lastverteilung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Der Zweiachser steht auf ebenem Boden. Die Kiste wirkt vereinfacht als Punktlast. Welcher Anteil ihrer Masse belastet die Hinterachse zusätzlich?",
+  "options": [
+   "0,5 t",
+   "1,0 t",
+   "1,5 t"
+  ],
+  "correct_index": 2,
+  "explanation": "Das Moment um die Vorderachse ergibt 2,0 × 3,0 ÷ 4,0 = 1,5 t.",
+  "option_explanations": [
+   "Dieser Anteil entfällt auf die Vorderachse.",
+   "Eine Halbierung wäre nur bei mittiger Kiste richtig.",
+   "Das Moment um die Vorderachse ergibt 2,0 × 3,0 ÷ 4,0 = 1,5 t."
+  ],
+  "image_id": "c-gam-006",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "STATIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-GAM-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Lastverteilung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Der Zweiachser steht auf ebenem Boden. Die Kiste wird bei unverändertem Radstand genau zwischen die Achsen verschoben. Wie ändert sich die zusätzliche Vorderachslast gegenüber der gezeigten Lage?",
+  "options": [
+   "Sie sinkt um 0,5 t.",
+   "Sie steigt um 1,0 t.",
+   "Sie steigt um 0,5 t."
+  ],
+  "correct_index": 2,
+  "explanation": "Zuerst trägt die Vorderachse 2 × 1 ÷ 4 = 0,5 t, in der Mitte 1,0 t.",
+  "option_explanations": [
+   "Die Verschiebung nach vorne belastet die Vorderachse stärker.",
+   "1,0 t ist der neue Anteil, nicht die Änderung.",
+   "Zuerst trägt die Vorderachse 2 × 1 ÷ 4 = 0,5 t, in der Mitte 1,0 t."
+  ],
+  "image_id": "c-gam-006",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "STATIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-GAM-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Lastverteilung",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Bei der nächsten Lieferung steht die gleiche Kiste direkt über der Hinterachse. Was bleibt im vereinfachten Modell gegenüber der gezeigten Lage gleich?",
+  "options": [
+   "Die Last auf der Hinterachse.",
+   "Das Betriebsgewicht des Lastwagens.",
+   "Die Last auf der Vorderachse."
+  ],
+  "correct_index": 1,
+  "explanation": "Die gleiche Kiste bleibt auf demselben Fahrzeug.",
+  "option_explanations": [
+   "Direkt über der Hinterachse wirkt dort die gesamte Kistenlast.",
+   "Die gleiche Kiste bleibt auf demselben Fahrzeug.",
+   "Der bisherige Vorderachsanteil der Kiste fällt weg."
+  ],
+  "image_id": "c-gam-006",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Wiegeprotokoll",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Welche Last überträgt die hintere Achsgruppe zusammen auf die Fahrbahn?",
+  "options": [
+   "24,0 t",
+   "16,4 t",
+   "8,2 t"
+  ],
+  "correct_index": 1,
+  "explanation": "8,1 + 8,3 = 16,4 t.",
+  "option_explanations": [
+   "Das ist die Summe aller drei Achsen.",
+   "8,1 + 8,3 = 16,4 t.",
+   "Der Mittelwert ist nicht die Gruppenlast."
+  ],
+  "image_id": "c-gam-007",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Wiegeprotokoll",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Für diesen konventionellen Diesel-Dreiachser gelten im Normalfall 25 t. Welcher Anteil dieser Grenze ist gemäss Protokoll ausgeschöpft?",
+  "options": [
+   "100 %",
+   "92 %",
+   "96 %"
+  ],
+  "correct_index": 2,
+  "explanation": "24,0 ÷ 25,0 × 100 = 96 %.",
+  "option_explanations": [
+   "Dazu müsste die Summe der drei Achsen 25 t erreichen.",
+   "92 % entsprächen nur 23 t.",
+   "24,0 ÷ 25,0 × 100 = 96 %."
+  ],
+  "image_id": "c-gam-007",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Wiegeprotokoll",
+  "type": "Beurteilung",
+  "difficulty": "Grundwissen",
+  "question": "Nur die erste Hinterachse ist angetrieben. Welches Adhäsionsgewicht ergibt sich aus der Wägung?",
+  "options": [
+   "8,3 t",
+   "8,1 t",
+   "16,4 t"
+  ],
+  "correct_index": 1,
+  "explanation": "Massgebend ist die Last auf der angetriebenen Achse.",
+  "option_explanations": [
+   "Das ist der Wert der nicht angetriebenen zweiten Hinterachse.",
+   "Massgebend ist die Last auf der angetriebenen Achse.",
+   "Die zweite Hinterachse ist hier nicht angetrieben."
+  ],
+  "image_id": "c-gam-007",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Tandemvergleich",
+  "type": "Beurteilung",
+  "difficulty": "Grundwissen",
+  "question": "Die Masse sind Achsabstände gewöhnlicher, nicht angetriebener Anhänger-Doppelachsen. Welcher Tabellenhöchstwert nach Art. 67 Abs. 2 VRV gilt für Gruppe A?",
+  "options": [
+   "16 t",
+   "11 t",
+   "11,5 t"
+  ],
+  "correct_index": 1,
+  "explanation": "Für den Anhänger mit Abstand unter 1,00 m beträgt der Tabellenwert 11 t.",
+  "option_explanations": [
+   "Diese Stufe beginnt bei 1,00 m.",
+   "Für den Anhänger mit Abstand unter 1,00 m beträgt der Tabellenwert 11 t.",
+   "Das ist bei diesem Abstand der Wert für ein Motorfahrzeug."
+  ],
+  "image_id": "c-gam-008",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Tandemvergleich",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Bei welcher gezeigten Anhängergruppe beginnt genau die 16-t-Stufe nach Art. 67 Abs. 2 VRV?",
+  "options": [
+   "Bei C.",
+   "Bei A.",
+   "Bei B."
+  ],
+  "correct_index": 2,
+  "explanation": "1,00 m gehört bereits zum Bereich von 1,00 bis unter 1,30 m.",
+  "option_explanations": [
+   "Bei 1,30 m beginnt bereits die nächste Stufe.",
+   "0,95 m liegt unter der unteren Grenze.",
+   "1,00 m gehört bereits zum Bereich von 1,00 bis unter 1,30 m."
+  ],
+  "image_id": "c-gam-008",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Tandemvergleich",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Ein Disponent setzt für Gruppe C allein wegen der Doppelachse 20 t an. Welcher Tabellenwert gilt bei diesem Abstand für die nicht angetriebene Gruppe?",
+  "options": [
+   "16 t",
+   "20 t",
+   "18 t"
+  ],
+  "correct_index": 2,
+  "explanation": "1,30 m fällt in die Stufe von 1,30 bis unter 1,80 m.",
+  "option_explanations": [
+   "Diese Stufe endet vor 1,30 m.",
+   "Bei Anhänger-Doppelachsen gilt dieser Wert erst ab 1,80 m.",
+   "1,30 m fällt in die Stufe von 1,30 bis unter 1,80 m."
+  ],
+  "image_id": "c-gam-008",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Dreifachachse",
+  "type": "Beurteilung",
+  "difficulty": "Grundwissen",
+  "question": "Welche Dreifachachse fällt genau auf die obere Abstandsgrenze der 21-t-Stufe?",
+  "options": [
+   "R",
+   "P",
+   "Q"
+  ],
+  "correct_index": 1,
+  "explanation": "Die Stufe reicht bis und mit 1,30 m.",
+  "option_explanations": [
+   "1,45 m liegt oberhalb beider unteren Stufen.",
+   "Die Stufe reicht bis und mit 1,30 m.",
+   "1,40 m liegt in der 24-t-Stufe."
+  ],
+  "image_id": "c-gam-009",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Dreifachachse",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Für welche Ausführung beträgt der Tabellenwert der Dreifachachse 24 t?",
+  "options": [
+   "P",
+   "R",
+   "Q"
+  ],
+  "correct_index": 2,
+  "explanation": "Mehr als 1,30 m bis und mit 1,40 m ergibt 24 t.",
+  "option_explanations": [
+   "Bei genau 1,30 m beträgt der Wert 21 t.",
+   "Bei mehr als 1,40 m beträgt der Wert 27 t.",
+   "Mehr als 1,30 m bis und mit 1,40 m ergibt 24 t."
+  ],
+  "image_id": "c-gam-009",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Dreifachachse",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Um wie viel liegt der Tabellenwert der Gruppe R über demjenigen der Gruppe P?",
+  "options": [
+   "3 t",
+   "6 t",
+   "0 t"
+  ],
+  "correct_index": 1,
+  "explanation": "27 − 21 = 6 t.",
+  "option_explanations": [
+   "Das ist der Unterschied zwischen zwei benachbarten Stufen.",
+   "27 − 21 = 6 t.",
+   "Auch bei gleicher Achszahl unterscheiden sich die Werte nach dem Abstand."
+  ],
+  "image_id": "c-gam-009",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Antriebsachsen",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Welches Gewicht muss bei diesem Zug mindestens auf den Antriebsachsen liegen?",
+  "options": [
+   "10,0 t",
+   "9,0 t",
+   "7,92 t"
+  ],
+  "correct_index": 1,
+  "explanation": "25 % von 36 t sind 9,0 t.",
+  "option_explanations": [
+   "Ein Viertel von 40 t wäre nur bei 40 t tatsächlichem Betriebsgewicht massgebend.",
+   "25 % von 36 t sind 9,0 t.",
+   "22 % betreffen eine andere Geschwindigkeitsklasse."
+  ],
+  "image_id": "c-gam-010",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Antriebsachsen",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Bei unverändertem Zuggewicht soll nur die Lastverteilung korrigiert werden. Wie viel muss mindestens zusätzlich auf die einzige Antriebsachse gelangen?",
+  "options": [
+   "40 kg",
+   "1 400 kg",
+   "400 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "9,0 − 8,6 = 0,4 t oder 400 kg.",
+  "option_explanations": [
+   "0,4 t entsprechen 400 kg.",
+   "Dies ergäbe 10 t, mehr als die erforderlichen 9 t.",
+   "9,0 − 8,6 = 0,4 t oder 400 kg."
+  ],
+  "image_id": "c-gam-010",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Antriebsachsen",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Nach einem Umbau soll die Last auf der Antriebsachse bei 8,6 t bleiben. Welches Betriebsgewicht erlaubt allein die 25-Prozent-Regel dann höchstens?",
+  "options": [
+   "34,4 t",
+   "32,0 t",
+   "36,0 t"
+  ],
+  "correct_index": 0,
+  "explanation": "8,6 ÷ 0,25 = 34,4 t.",
+  "option_explanations": [
+   "8,6 ÷ 0,25 = 34,4 t.",
+   "Bei 32 t genügen 8 t. Die vorhandenen 8,6 t lassen mehr zu.",
+   "Dafür wären 9 t auf Antriebsachsen erforderlich."
+  ],
+  "image_id": "c-gam-010",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-031",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Wechselaufbau",
+  "type": "Beurteilung",
+  "difficulty": "Grundwissen",
+  "question": "Wie viel der eingetragenen Nutzlast beansprucht der leere Wechselaufbau?",
+  "options": [
+   "15 200 kg",
+   "0 kg",
+   "3 200 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "Der Wechselaufbau ist im ausgewiesenen Leergewicht nicht enthalten und wiegt selbst 3 200 kg.",
+  "option_explanations": [
+   "Das ist die gesamte rechnerische Nutzlast, nicht das Eigengewicht des Aufbaus.",
+   "Beim Wechselaufbau wird das Eigengewicht des Aufbaus nicht ins Leergewicht des Trägerfahrzeugs einbezogen.",
+   "Der Wechselaufbau ist im ausgewiesenen Leergewicht nicht enthalten und wiegt selbst 3 200 kg."
+  ],
+  "image_id": "c-gam-011",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-032",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Wechselaufbau",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Der Fahrer entspricht dem Normgewicht, weitere Zuladung fehlt. Wie viel Ware kann das Fahrzeug mit diesem Aufbau nach Gewicht höchstens aufnehmen?",
+  "options": [
+   "12 000 kg",
+   "15 200 kg",
+   "11 925 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "26 000 − 10 800 − 3 200 = 12 000 kg.",
+  "option_explanations": [
+   "26 000 − 10 800 − 3 200 = 12 000 kg.",
+   "Dieser Betrag schliesst den Wechselaufbau noch ein.",
+   "Die 75 kg des Fahrers sind bereits im Leergewicht enthalten."
+  ],
+  "image_id": "c-gam-011",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-033",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Wechselaufbau",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Ein Austauschaufbau soll 12 500 kg Ware aufnehmen. Wie schwer darf er bei sonst gleichen Bedingungen höchstens sein?",
+  "options": [
+   "3 700 kg",
+   "2 700 kg",
+   "3 200 kg"
+  ],
+  "correct_index": 1,
+  "explanation": "26 000 − 10 800 − 12 500 = 2 700 kg.",
+  "option_explanations": [
+   "Der schwerere Aufbau würde die Überschreitung vergrössern.",
+   "26 000 − 10 800 − 12 500 = 2 700 kg.",
+   "Mit diesem Aufbau läge das Fahrzeug 500 kg über dem Gesamtgewicht."
+  ],
+  "image_id": "c-gam-011",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-034",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Sattelzug",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Die Beladung des Schleppers bleibt gleich. Welche Sattellast überträgt der Auflieger?",
+  "options": [
+   "19,6 t",
+   "16,2 t",
+   "8,4 t"
+  ],
+  "correct_index": 2,
+  "explanation": "16,2 − 7,8 = 8,4 t werden über die Sattelkupplung übertragen.",
+  "option_explanations": [
+   "Diese Last tragen die Aufliegerachsen auf der Fahrbahn.",
+   "Dies ist das Gewicht des Schleppers einschliesslich Sattellast.",
+   "16,2 − 7,8 = 8,4 t werden über die Sattelkupplung übertragen."
+  ],
+  "image_id": "c-gam-012",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-035",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Sattelzug",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Welche Masse hat der beladene Auflieger allein, einschliesslich des vom Schlepper getragenen Anteils?",
+  "options": [
+   "35,8 t",
+   "28,0 t",
+   "19,6 t"
+  ],
+  "correct_index": 1,
+  "explanation": "19,6 t auf den Achsen plus 8,4 t Sattellast ergeben 28,0 t.",
+  "option_explanations": [
+   "Hier ist auch das Eigengewicht des Schleppers enthalten.",
+   "19,6 t auf den Achsen plus 8,4 t Sattellast ergeben 28,0 t.",
+   "Dieser Messwert enthält die abgestützte Sattellast nicht."
+  ],
+  "image_id": "c-gam-012",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-036",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Sattelzug",
+  "type": "Beurteilung",
+  "difficulty": "Prüfungstraining",
+  "question": "Wie ermitteln Sie aus den Messwerten das Betriebsgewicht der ganzen Kombination ohne Doppelzählung?",
+  "options": [
+   "7,8 t und 19,6 t addieren.",
+   "16,2 t und 19,6 t addieren.",
+   "16,2 t und 28,0 t addieren."
+  ],
+  "correct_index": 1,
+  "explanation": "Alle Achsen des gekuppelten Zugs ergeben 35,8 t.",
+  "option_explanations": [
+   "Dabei fehlen die 8,4 t Sattellast.",
+   "Alle Achsen des gekuppelten Zugs ergeben 35,8 t.",
+   "Die Sattellast wäre zweimal enthalten."
+  ],
+  "image_id": "c-gam-012",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-037",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Mehrgewicht des Antriebs",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Der Ausweis lässt den gesetzlichen Zuschlag vollständig zu. Welche obere Gewichtsgrenze ergibt sich für diesen Lastwagen?",
+  "options": [
+   "19,0 t",
+   "19,3 t",
+   "20,0 t"
+  ],
+  "correct_index": 1,
+  "explanation": "18,0 + 1,3 = 19,3 t. Das nachgewiesene Mehrgewicht liegt unter 2 t.",
+  "option_explanations": [
+   "Der Zuschlag für emissionsfreie Fahrzeuge ist nicht auf 1 t beschränkt.",
+   "18,0 + 1,3 = 19,3 t. Das nachgewiesene Mehrgewicht liegt unter 2 t.",
+   "Die volle Obergrenze von 2 t setzt entsprechendes Mehrgewicht voraus."
+  ],
+  "image_id": "c-gam-013",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-038",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Mehrgewicht des Antriebs",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Das eingetragene Gesamtgewicht dieses Zweiachsers beträgt tatsächlich nur 19,0 t. Er wiegt 18,8 t. Welche Gesamtgewichtsreserve ist nutzbar?",
+  "options": [
+   "500 kg",
+   "1 200 kg",
+   "200 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "19,0 − 18,8 = 0,2 t. Der tiefere Ausweiswert begrenzt die Fahrt.",
+  "option_explanations": [
+   "Dieser Wert setzt den höheren rechnerischen Wert von 19,3 t voraus.",
+   "20 t sind hier weder eingetragen noch durch das Mehrgewicht begründet.",
+   "19,0 − 18,8 = 0,2 t. Der tiefere Ausweiswert begrenzt die Fahrt."
+  ],
+  "image_id": "c-gam-013",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-039",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Mehrgewicht des Antriebs",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Ein zweiter Zweiachser hat dasselbe antriebsbedingte Mehrgewicht, aber einen anerkannten alternativen, nicht emissionsfreien Antrieb. Welcher Zuschlag kommt höchstens infrage?",
+  "options": [
+   "2,0 t",
+   "1,3 t",
+   "1,0 t"
+  ],
+  "correct_index": 2,
+  "explanation": "Für diesen Antrieb ist der Zuschlag trotz 1,3 t Mehrgewicht auf 1 t begrenzt.",
+  "option_explanations": [
+   "Dieser Höchstzuschlag ist dem emissionsfreien Antrieb vorbehalten.",
+   "Das ganze Mehrgewicht überschreitet hier die gesetzliche Obergrenze.",
+   "Für diesen Antrieb ist der Zuschlag trotz 1,3 t Mehrgewicht auf 1 t begrenzt."
+  ],
+  "image_id": "c-gam-013",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-040",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Transportbehälter",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Der Diesel-Sattelzug bringt den Container vom Bahnterminal zum Empfänger. Welche allgemeine Betriebsgewichtsgrenze gilt für diesen unbegleiteten kombinierten Verkehr, sofern Ausweis und Achsen sie zulassen?",
+  "options": [
+   "42 t",
+   "40 t",
+   "44 t"
+  ],
+  "correct_index": 2,
+  "explanation": "Die Anschlussfahrt mit unverändertem Ladebehälter erfüllt hier die Voraussetzungen für 44 t.",
+  "option_explanations": [
+   "Es handelt sich um einen Dieselzug. Die UKV-Grenze beträgt 44 t.",
+   "Dies ist die übliche Grenze ausserhalb dieser Sonderregel.",
+   "Die Anschlussfahrt mit unverändertem Ladebehälter erfüllt hier die Voraussetzungen für 44 t."
+  ],
+  "image_id": "c-gam-014",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-041",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Transportbehälter",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Welches Dokument ist auf der abgebildeten Anschlussfahrt als Nachweis für die höhere Gewichtsgrenze geeignet?",
+  "options": [
+   "Ein Bahnfrachtbrief mit Bezug zum beförderten Container.",
+   "Der Fahrzeugausweis des Sattelschleppers allein.",
+   "Ein Lieferschein nur über das Gewicht der Ware."
+  ],
+  "correct_index": 0,
+  "explanation": "Er belegt den Bahnabschnitt und die Zuordnung zur Anschlussfahrt.",
+  "option_explanations": [
+   "Er belegt den Bahnabschnitt und die Zuordnung zur Anschlussfahrt.",
+   "Er beschreibt das Fahrzeug und belegt keine konkrete Bahnfahrt.",
+   "Das Gewicht allein belegt den Verkehrsträgerwechsel nicht."
+  ],
+  "image_id": "c-gam-014",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-042",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Transportbehälter",
+  "type": "Beurteilung",
+  "difficulty": "Prüfungstraining",
+  "question": "Der Sattelzug ohne verlängerte Kabine befördert den dargestellten Behälter im unbegleiteten kombinierten Verkehr. Welche Höchstlänge ergibt sich aus der 45-Fuss-Regel?",
+  "options": [
+   "16,65 m",
+   "18,75 m",
+   "16,50 m"
+  ],
+  "correct_index": 0,
+  "explanation": "16,50 m plus höchstens 0,15 m ergeben 16,65 m.",
+  "option_explanations": [
+   "16,50 m plus höchstens 0,15 m ergeben 16,65 m.",
+   "Das ist die Grundlänge eines Anhängerzugs.",
+   "Dies ist die Grundlänge vor dem besonderen Zuschlag."
+  ],
+  "image_id": "c-gam-014",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-65"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-043",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Aufbauvergleich",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Beide Aufbauten sind für gewöhnliche Lastwagen vorgesehen. Welcher hält die Breitenvorschrift ein, wenn nur der Kühlkoffer für temperaturgeführte Güter besonders ausgerüstet ist?",
+  "options": [
+   "Beide Koffer.",
+   "Nur der Trockenfrachtkoffer.",
+   "Nur der Kühlkoffer."
+  ],
+  "correct_index": 2,
+  "explanation": "Die 46 mm starken Seitenwände erfüllen die Mindestdicke von 45 mm. Der besonders ausgerüstete Kühlkoffer bleibt innerhalb von 2,60 m.",
+  "option_explanations": [
+   "Der Trockenfrachtkoffer überschreitet die normale Grenze von 2,55 m.",
+   "Auch die geringere der beiden Breiten ist für Trockenfracht zu gross.",
+   "Die 46 mm starken Seitenwände erfüllen die Mindestdicke von 45 mm. Der besonders ausgerüstete Kühlkoffer bleibt innerhalb von 2,60 m."
+  ],
+  "image_id": "c-gam-015",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-64"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-GAM-044",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Aufbauvergleich",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Um welchen Betrag überschreitet der Trockenfrachtkoffer die allgemeine Höchstbreite?",
+  "options": [
+   "20 mm",
+   "2 mm",
+   "50 mm"
+  ],
+  "correct_index": 0,
+  "explanation": "2,57 − 2,55 = 0,02 m oder 20 mm.",
+  "option_explanations": [
+   "2,57 − 2,55 = 0,02 m oder 20 mm.",
+   "0,02 m sind zwei Zentimeter.",
+   "Das wäre die Differenz zwischen den beiden gesetzlichen Höchstbreiten."
+  ],
+  "image_id": "c-gam-015",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-64"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-045",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Aufbauvergleich",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Der Kühlkoffer wird neu mit 44 mm dicken Seitenwänden einschliesslich Dämmung gebaut. Welche Breite muss er ohne besondere Bewilligung höchstens einhalten?",
+  "options": [
+   "2,55 m",
+   "2,60 m",
+   "2,59 m"
+  ],
+  "correct_index": 0,
+  "explanation": "Unter 45 mm Wanddicke greift die besondere Breite von 2,60 m nicht.",
+  "option_explanations": [
+   "Unter 45 mm Wanddicke greift die besondere Breite von 2,60 m nicht.",
+   "Die Kühlung allein erfüllt die Voraussetzungen nicht.",
+   "Die bisherige Aussenbreite wird durch den Umbau nicht automatisch zulässig."
+  ],
+  "image_id": "c-gam-015",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-64"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-046",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Maschinenverlad",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Welche Höhe erreicht der beladene Lastwagen, wenn die Maschine auf der Unterlage der höchste Punkt ist?",
+  "options": [
+   "2,86 m",
+   "3,92 m",
+   "4,04 m"
+  ],
+  "correct_index": 2,
+  "explanation": "1,18 + 0,12 + 2,74 = 4,04 m.",
+  "option_explanations": [
+   "Hier fehlt die Höhe der Ladefläche über Boden.",
+   "Dieser Wert lässt die Unterlage weg.",
+   "1,18 + 0,12 + 2,74 = 4,04 m."
+  ],
+  "image_id": "c-gam-016",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-66"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-047",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Maschinenverlad",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Eine andere fachgerechte Unterlage ist möglich. Wie dick darf sie bei gleicher Ladeflächen- und Maschinenhöhe für die allgemeine Höchstgrenze höchstens sein?",
+  "options": [
+   "8 cm",
+   "4 cm",
+   "12 cm"
+  ],
+  "correct_index": 0,
+  "explanation": "4,00 − 1,18 − 2,74 = 0,08 m.",
+  "option_explanations": [
+   "4,00 − 1,18 − 2,74 = 0,08 m.",
+   "Das ist die nötige Verringerung gegenüber 12 cm, nicht die maximale Dicke.",
+   "Damit erreicht der Transport 4,04 m."
+  ],
+  "image_id": "c-gam-016",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-66"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-048",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Maschinenverlad",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Die Unterlage muss unverändert bleiben. Welche höchste Ladefläche kommt für dieselbe Maschine bei 4,00 m Gesamthöhe infrage?",
+  "options": [
+   "1,14 m",
+   "1,18 m",
+   "1,26 m"
+  ],
+  "correct_index": 0,
+  "explanation": "4,00 − 2,74 − 0,12 = 1,14 m.",
+  "option_explanations": [
+   "4,00 − 2,74 − 0,12 = 1,14 m.",
+   "Mit der ursprünglichen Ladefläche bleibt die Höhe bei 4,04 m.",
+   "Dieser Wert berücksichtigt die Unterlage nicht."
+  ],
+  "image_id": "c-gam-016",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-66"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-049",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Längenaufnahme",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Die drei vermessenen Abschnitte schliessen lückenlos aneinander an. Wie lang ist der unbeladene Anhängerzug von der Fahrzeugfront bis zum Heck?",
+  "options": [
+   "18,60 m",
+   "17,65 m",
+   "19,55 m"
+  ],
+  "correct_index": 0,
+  "explanation": "9,80 + 0,95 + 7,85 = 18,60 m.",
+  "option_explanations": [
+   "9,80 + 0,95 + 7,85 = 18,60 m.",
+   "Die Lücke zwischen den Fahrzeugaufbauten fehlt.",
+   "Hier wird der Zwischenraum doppelt gezählt."
+  ],
+  "image_id": "c-gam-017",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-65"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-050",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Längenaufnahme",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Der gewöhnliche Diesel-Anhängerzug hat keine Längenausnahme. Um wie viel dürfte allein sein hinteres Ende noch nach hinten rücken?",
+  "options": [
+   "95 cm",
+   "15 cm",
+   "25 cm"
+  ],
+  "correct_index": 1,
+  "explanation": "18,75 − 18,60 = 0,15 m.",
+  "option_explanations": [
+   "Der Zwischenraum gehört bereits zur gemessenen Länge.",
+   "18,75 − 18,60 = 0,15 m.",
+   "Ein Zuwachs um 25 cm ergäbe 18,85 m."
+  ],
+  "image_id": "c-gam-017",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-65"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-051",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Längenaufnahme",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Ein anderer Motorwagen ist 10,10 m lang. Wie gross darf der freie Zwischenraum bei gleicher hinterer Abschnittslänge höchstens sein, wenn nur die Gesamtlänge begrenzt?",
+  "options": [
+   "1,10 m",
+   "0,80 m",
+   "0,95 m"
+  ],
+  "correct_index": 1,
+  "explanation": "18,75 − 10,10 − 7,85 = 0,80 m.",
+  "option_explanations": [
+   "Damit wäre die Kombination 19,05 m lang.",
+   "18,75 − 10,10 − 7,85 = 0,80 m.",
+   "Mit dem längeren Motorwagen ergäben sich 18,90 m."
+  ],
+  "image_id": "c-gam-017",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-65"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-052",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Fahrzeugwahl",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Die Zahlen sind Betriebsgewichte gewöhnlicher Diesel-Lastwagen. Welches Fahrzeug liegt über seiner allgemeinen Höchstgrenze, selbst wenn beim Dreiachser die 26-t-Bedingungen erfüllt sind?",
+  "options": [
+   "U",
+   "T",
+   "S"
+  ],
+  "correct_index": 0,
+  "explanation": "32,4 t überschreiten die Vierachsergrenze von 32 t.",
+  "option_explanations": [
+   "32,4 t überschreiten die Vierachsergrenze von 32 t.",
+   "Unter der genannten Voraussetzung sind bis 26 t möglich.",
+   "17,9 t liegen unter 18 t."
+  ],
+  "image_id": "c-gam-018",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-053",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Fahrzeugwahl",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Fahrzeug T hat eine einzige Antriebsachse. Welche Ausstattung dieser Achse ermöglicht die höhere 26-t-Grenze bei ausreichendem Ausweiseintrag?",
+  "options": [
+   "Doppelbereifung und gewöhnliche, nicht gleichwertige Blattfederung.",
+   "Einzelbereifung und Luftfederung.",
+   "Doppelbereifung und Luftfederung."
+  ],
+  "correct_index": 2,
+  "explanation": "Diese Kombination erfüllt die Ausrüstungsbedingung. Eine als gleichwertig anerkannte Federung ist ebenfalls möglich.",
+  "option_explanations": [
+   "Die Bereifung allein genügt bei einer einzigen Antriebsachse nicht.",
+   "Bei dieser Variante fehlt die vorgeschriebene Doppelbereifung.",
+   "Diese Kombination erfüllt die Ausrüstungsbedingung. Eine als gleichwertig anerkannte Federung ist ebenfalls möglich."
+  ],
+  "image_id": "c-gam-018",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-054",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Fahrzeugwahl",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Fahrzeug U soll ausschliesslich durch Abladen die gesetzliche Gesamtgrenze erreichen. Welche Mindestmenge muss herunter?",
+  "options": [
+   "400 kg",
+   "0 kg",
+   "2 400 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "32,4 − 32,0 = 0,4 t.",
+  "option_explanations": [
+   "32,4 − 32,0 = 0,4 t.",
+   "Eine Achslastregel gewährt keinen Zuschlag auf das Fahrzeuggewicht.",
+   "Für einen vierachsigen Diesel-Lastwagen gilt hier eine Grenze von 32 t, nicht 30 t."
+  ],
+  "image_id": "c-gam-018",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-055",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Waagplatz",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Welche Vorderachslast ergibt sich aus den beiden Einzelradwaagen?",
+  "options": [
+   "7 300 kg",
+   "7 000 kg",
+   "3 500 kg"
+  ],
+  "correct_index": 1,
+  "explanation": "3 350 + 3 650 = 7 000 kg.",
+  "option_explanations": [
+   "Hier wurde die stärker belastete Seite verdoppelt.",
+   "3 350 + 3 650 = 7 000 kg.",
+   "Das ist der Mittelwert je Seite."
+  ],
+  "image_id": "c-gam-019",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-056",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Waagplatz",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Welche Rechnung ergibt das Betriebsgewicht des Zweiachsers aus diesen Anzeigen?",
+  "options": [
+   "7 000 + 10 250 kg",
+   "7 000 + 20 500 kg",
+   "3 500 + 10 250 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "Vorne ergeben beide Seiten 7 000 kg. Hinten steht bereits der Achswert. Zusammen sind es 17 250 kg.",
+  "option_explanations": [
+   "Vorne ergeben beide Seiten 7 000 kg. Hinten steht bereits der Achswert. Zusammen sind es 17 250 kg.",
+   "Hier wurde der hintere Achswert doppelt gerechnet.",
+   "Vorne wurde nur der mittlere Wert je Seite eingesetzt."
+  ],
+  "image_id": "c-gam-019",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-057",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Waagplatz",
+  "type": "Beurteilung",
+  "difficulty": "Prüfungstraining",
+  "question": "Wie viel Radlast muss im vereinfachten Modell von vorne rechts nach vorne links verlagert werden, damit beide Seiten gleich belastet sind?",
+  "options": [
+   "150 kg",
+   "300 kg",
+   "75 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "Der Unterschied beträgt 300 kg. Eine Verschiebung von 150 kg ergibt beidseits 3 500 kg.",
+  "option_explanations": [
+   "Der Unterschied beträgt 300 kg. Eine Verschiebung von 150 kg ergibt beidseits 3 500 kg.",
+   "Dann wären die beiden ursprünglichen Radlasten vertauscht.",
+   "Nach dieser Verlagerung blieben noch 150 kg Unterschied."
+  ],
+  "image_id": "c-gam-019",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-058",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Zwei Grenzen",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Wie viel Reserve lässt der Ausweiseintrag für den ganzen Zug?",
+  "options": [
+   "5,8 t",
+   "1,2 t",
+   "0,8 t"
+  ],
+  "correct_index": 2,
+  "explanation": "35,0 − 17,4 − 16,8 = 0,8 t.",
+  "option_explanations": [
+   "Dies wäre die Reserve bis 40 t und missachtet den tieferen Eintrag.",
+   "Das wäre die Reserve des Anhängers allein bis 18 t.",
+   "35,0 − 17,4 − 16,8 = 0,8 t."
+  ],
+  "image_id": "c-gam-020",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-059",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Zwei Grenzen",
+  "type": "Beurteilung",
+  "difficulty": "Prüfungstraining",
+  "question": "Der Motorwagen darf 18,0 t wiegen. Eine zusätzliche Palette wiegt 0,7 t. Wo kann sie hin, wenn der Anhänger und seine Achsen genügend Reserve haben und keine Stützlast übertragen wird?",
+  "options": [
+   "Auf den Motorwagen.",
+   "Auf keines der Fahrzeuge.",
+   "Auf den Anhänger."
+  ],
+  "correct_index": 2,
+  "explanation": "Der Zug erreicht 34,9 t. Der Motorwagen bleibt bei 17,4 t.",
+  "option_explanations": [
+   "17,4 + 0,7 = 18,1 t überschreiten dessen Grenze.",
+   "Das Gesamtzugsgewicht lässt die zusätzliche Palette zu.",
+   "Der Zug erreicht 34,9 t. Der Motorwagen bleibt bei 17,4 t."
+  ],
+  "image_id": "c-gam-020",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-060",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Zwei Grenzen",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Im Ausweis des Zugfahrzeugs sind 17,0 t Anhängelast eingetragen. Welcher Wert begrenzt bei unverändertem Motorwagen die weitere Beladung des Anhängers zuerst, wenn Achsen und Anhänger selbst mehr erlauben?",
+  "options": [
+   "Die Anhängelast nach 0,2 t Zuladung.",
+   "Das Gesamtzugsgewicht nach 0,8 t Zuladung.",
+   "Die allgemeine Zuggrenze nach 5,8 t Zuladung."
+  ],
+  "correct_index": 0,
+  "explanation": "17,0 − 16,8 = 0,2 t.",
+  "option_explanations": [
+   "17,0 − 16,8 = 0,2 t.",
+   "Die Anhängelast ist schon früher ausgeschöpft.",
+   "Sowohl der Eintrag für den Zug als auch die Anhängelast sind tiefer."
+  ],
+  "image_id": "c-gam-020",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-061",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Leergewicht und Fahrer",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Ein Fahrer wiegt 95 kg. Beim Vergleich mit dem Leergewicht seines Lastwagens stimmen Tankfüllung, Aufbau und Ausrüstung mit den Annahmen für das Leergewicht überein. Welchen Zuschlag erklärt allein sein tatsächliches Körpergewicht?",
+  "options": [
+   "95 kg",
+   "75 kg",
+   "20 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "Beim Leergewicht sind bereits 75 kg angesetzt. 95 − 75 = 20 kg.",
+  "option_explanations": [
+   "Damit würden die bereits berücksichtigten 75 kg doppelt zählen.",
+   "Das ist der Normwert und nicht die Differenz zum tatsächlichen Gewicht.",
+   "Beim Leergewicht sind bereits 75 kg angesetzt. 95 − 75 = 20 kg."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-062",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Treibstoff im Leergewicht",
+  "type": "Anwendung",
+  "difficulty": "Grundwissen",
+  "question": "Ein unbeladener Diesel-Lastwagen wird mit nur halb gefülltem Tank gewogen. Welche Aussage zur Bestimmung des Leergewichts trifft zu?",
+  "options": [
+   "Für die Bestimmung ist eine Treibstofffüllung von mindestens 90 % anzusetzen.",
+   "Der gesamte Treibstoff ist vom Messwert abzuziehen.",
+   "Der Messwert genügt, sobald der Fahrer an Bord ist."
+  ],
+  "correct_index": 0,
+  "explanation": "Der tatsächliche Messwert bei halbem Tank erfüllt diese Voraussetzung nicht.",
+  "option_explanations": [
+   "Der tatsächliche Messwert bei halbem Tank erfüllt diese Voraussetzung nicht.",
+   "Das Leergewicht schliesst Treibstoff ein.",
+   "Neben dem Fahrer ist auch die vorgeschriebene Treibstofffüllung zu berücksichtigen."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-063",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Stützlast",
+  "type": "Anwendung",
+  "difficulty": "Grundwissen",
+  "question": "Ein Zentralachsanhänger ist angekuppelt. Welcher Anteil seines Gewichts belastet das Zugfahrzeug über die Deichsel?",
+  "options": [
+   "Die Sattellast.",
+   "Die Achslast des Anhängers.",
+   "Die Stützlast."
+  ],
+  "correct_index": 2,
+  "explanation": "Sie wirkt über die Deichsel auf die Anhängerkupplung.",
+  "option_explanations": [
+   "Dieser Begriff betrifft einen Sattelanhänger auf einem Sattelschlepper.",
+   "Diese wird über seine Räder auf die Fahrbahn übertragen.",
+   "Sie wirkt über die Deichsel auf die Anhängerkupplung."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-064",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Einzelachslasten",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Ein gewöhnlicher Lastwagen hat eine einzelne angetriebene Hinterachse. Welches Wertepaar nennt die Tabellenhöchstwerte nach Art. 67 Abs. 2 VRV für eine nicht angetriebene Einzelachse und für diese Antriebsachse, in dieser Reihenfolge?",
+  "options": [
+   "10 t und 11,5 t",
+   "10 t und 10 t",
+   "11,5 t und 10 t"
+  ],
+  "correct_index": 0,
+  "explanation": "Die angetriebene Einzelachse des Lastwagens hat den höheren Tabellenwert.",
+  "option_explanations": [
+   "Die angetriebene Einzelachse des Lastwagens hat den höheren Tabellenwert.",
+   "Für die angetriebene Einzelachse gilt eine eigene Stufe.",
+   "Die Zuordnung ist vertauscht."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-065",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Bedingter Achslastzuschlag",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Die zulässige Achslast beträgt 10 t. Das Betriebsgewicht des Fahrzeugs und seiner Kombination liegt innerhalb aller massgebenden Grenzen. Was erlaubt Art. 67 Abs. 8 VRV hinsichtlich dieser Achslast höchstens?",
+  "options": [
+   "10,2 t",
+   "10,02 t",
+   "10,5 t"
+  ],
+  "correct_index": 0,
+  "explanation": "10 t × 1,02 = 10,2 t. Die Vorschrift betrifft unter den genannten Bedingungen die Achslast.",
+  "option_explanations": [
+   "10 t × 1,02 = 10,2 t. Die Vorschrift betrifft unter den genannten Bedingungen die Achslast.",
+   "Dies wäre ein Zuschlag von nur 0,2 %.",
+   "Ein Zuschlag von 5 % ist hier nicht vorgesehen."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-066",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Grenze des Betriebsgewichts",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Ein Zweiachser mit 18 t eingetragenem Gesamtgewicht wiegt 18,1 t. Die Achslasten liegen innerhalb ihrer Tabellenwerte. Darf die Fahrt allein gestützt auf die Zwei-Prozent-Regel erfolgen?",
+  "options": [
+   "Ja, wenn beide Achsen gleichmässig belastet sind.",
+   "Nein, das Gesamtgewicht muss eingehalten sein.",
+   "Ja, bis zu 18,36 t Gesamtgewicht."
+  ],
+  "correct_index": 1,
+  "explanation": "Die Regel betrifft Achslasten und setzt die Einhaltung der massgebenden Betriebsgewichtsgrenzen voraus.",
+  "option_explanations": [
+   "Die Verteilung beseitigt die Überschreitung des Gesamtgewichts nicht.",
+   "Die Regel betrifft Achslasten und setzt die Einhaltung der massgebenden Betriebsgewichtsgrenzen voraus.",
+   "Der rechnerische Zuschlag von 2 % lässt sich nicht auf das Gesamtgewicht anwenden."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-067",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Fünfachser",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Ein konventioneller Diesel-Lastwagen mit fünf Achsen fährt ausserhalb des unbegleiteten kombinierten Verkehrs. Welcher allgemeine Höchstwert gilt für sein Betriebsgewicht bei ausreichendem Ausweiseintrag?",
+  "options": [
+   "32 t",
+   "40 t",
+   "44 t"
+  ],
+  "correct_index": 1,
+  "explanation": "Ein Motorfahrzeug mit mehr als vier Achsen fällt hier in die 40-t-Klasse.",
+  "option_explanations": [
+   "Diese Stufe gilt für ein vierachsiges Motorfahrzeug.",
+   "Ein Motorfahrzeug mit mehr als vier Achsen fällt hier in die 40-t-Klasse.",
+   "Für den angegebenen Betrieb greift die UKV-Regel nicht."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-068",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Anhängergewicht",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Ein gewöhnlicher dreiachsiger Drehschemelanhänger läuft hinter einem Lastwagen. Was ist seine eigene gesetzliche Betriebsgewichtsgrenze, bevor tiefere Ausweis- oder Achswerte berücksichtigt werden?",
+  "options": [
+   "25 t",
+   "32 t",
+   "24 t"
+  ],
+  "correct_index": 2,
+  "explanation": "Für einen dreiachsigen Anhänger dieser Bauart sind 24 t vorgesehen.",
+  "option_explanations": [
+   "Das ist der Normalwert für ein dreiachsiges Motorfahrzeug.",
+   "Die Anhängerstufe von 32 t setzt mehr als drei Achsen voraus.",
+   "Für einen dreiachsigen Anhänger dieser Bauart sind 24 t vorgesehen."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-069",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Verkehrsträgerwechsel",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Ein Güterzug bringt lose Kiesladung zum Terminal. Dort wird der Kies in die Kippmulde eines gewöhnlichen Diesel-Lastwagens mit Anhänger umgeschüttet. Welche allgemeine Gewichtsgrenze ist für diesen Strassenzug massgebend?",
+  "options": [
+   "32 t",
+   "40 t",
+   "44 t"
+  ],
+  "correct_index": 1,
+  "explanation": "Der Kies wechselt das Transportgefäss. Damit fehlt hier eine Voraussetzung für die 44-t-Regel.",
+  "option_explanations": [
+   "Der Wert eines vierachsigen Motorwagens ist nicht die allgemeine Grenze für den Anhängerzug.",
+   "Der Kies wechselt das Transportgefäss. Damit fehlt hier eine Voraussetzung für die 44-t-Regel.",
+   "Die vorangegangene Bahnfahrt der Ware allein reicht nicht aus."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-070",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Signalisierte Breite",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Auf einer Strasse ist eine Höchstbreite von 2,30 m signalisiert. Welches der drei 2,50 m breiten Fahrzeuge darf die Strecke nach der fahrzeugbezogenen Ausnahme in Art. 64 Abs. 2 VRV befahren?",
+  "options": [
+   "Ein Tiertransportfahrzeug.",
+   "Ein gewöhnlicher Möbelwagen mit 80 km/h Höchstgeschwindigkeit.",
+   "Ein gewöhnlicher Paketlastwagen mit 80 km/h Höchstgeschwindigkeit."
+  ],
+  "correct_index": 0,
+  "explanation": "Für diese Fahrzeugart sind dort bis 2,55 m zugelassen.",
+  "option_explanations": [
+   "Für diese Fahrzeugart sind dort bis 2,55 m zugelassen.",
+   "Die Bauart als Möbelwagen fällt nicht unter diese Ausnahme.",
+   "Die Beförderung von Paketen begründet keine Ausnahme."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-64"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-071",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Grundlänge",
+  "type": "Anwendung",
+  "difficulty": "Grundwissen",
+  "question": "Ein gewöhnlicher Solo-Lastwagen ohne Längenausnahme wird unbeladen vermessen. Welche allgemeine Höchstlänge gilt für ihn?",
+  "options": [
+   "16,50 m",
+   "12,00 m",
+   "18,75 m"
+  ],
+  "correct_index": 1,
+  "explanation": "Für diesen einzelnen Motorwagen gilt die Grenze von 12,00 m.",
+  "option_explanations": [
+   "Dieser Wert betrifft Sattelmotorfahrzeuge.",
+   "Für diesen einzelnen Motorwagen gilt die Grenze von 12,00 m.",
+   "Dieser Wert gilt unter anderem für Anhängerzüge."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-65"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-072",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Verlängerte Führerkabine",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Ein Hersteller verlängert die aerodynamische Führerkabine eines schweren Lastwagens. Welche Kombination von Bedingungen verlangt die VRV für die damit verbundene Überschreitung der Grundlänge?",
+  "options": [
+   "Kleinerer Luftwiderstand und unveränderte Fahrzeugbreite.",
+   "Gleiches Gesamtgewicht und unveränderte Zahl der Achsen.",
+   "Kein grösseres Ladevermögen und Einhaltung der Kreisfahrbedingungen."
+  ],
+  "correct_index": 2,
+  "explanation": "Beide Voraussetzungen müssen erfüllt sein.",
+  "option_explanations": [
+   "Günstigere Aerodynamik allein erlaubt die zusätzliche Länge nicht.",
+   "Diese beiden Angaben ersetzen die verlangten Bedingungen nicht.",
+   "Beide Voraussetzungen müssen erfüllt sein."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-65"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-073",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Kreisring",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Der Prüfring für einen gewöhnlichen Lastwagen hat 25,00 m Aussendurchmesser und 10,60 m Innendurchmesser. Wie breit ist die befahrbare Ringfläche radial?",
+  "options": [
+   "14,40 m",
+   "5,30 m",
+   "7,20 m"
+  ],
+  "correct_index": 2,
+  "explanation": "Die Radien betragen 12,50 und 5,30 m. Ihre Differenz ist 7,20 m.",
+  "option_explanations": [
+   "Das ist die Differenz der Durchmesser und damit das Doppelte der Ringbreite.",
+   "Das ist der Innenradius.",
+   "Die Radien betragen 12,50 und 5,30 m. Ihre Differenz ist 7,20 m."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-65A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-074",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Dachausrüstung",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Ein Kofferlastwagen ist laut Fahrzeugdaten 3,72 m hoch. Ein fest montiertes Dachgerät bildet neu den höchsten Punkt, 32 cm über dem bisherigen Dach. Was ergibt die Höhenprüfung für den gewöhnlichen Betrieb?",
+  "options": [
+   "Es bleiben 28 cm Reserve.",
+   "Die Grenze wird genau erreicht.",
+   "Die Höhe überschreitet die Grenze um 4 cm."
+  ],
+  "correct_index": 2,
+  "explanation": "3,72 + 0,32 = 4,04 m und damit 0,04 m mehr als 4,00 m.",
+  "option_explanations": [
+   "Das wäre die Reserve ohne das Dachgerät.",
+   "Bis 4,00 m stehen nur 28 cm zur Verfügung.",
+   "3,72 + 0,32 = 4,04 m und damit 0,04 m mehr als 4,00 m."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-66"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-075",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Zwei Antriebsachsen",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Ein Diesel-Dreiachser hat zwei hintere Antriebsachsen mit Doppelbereifung, jedoch keine Luftfederung oder anerkannte gleichwertige Federung. Welche Lastverteilung erfüllt die besondere 9,50-t-Bedingung für die 26-t-Regel?",
+  "options": [
+   "Vorne 7,0 t, hinten 9,8 und 9,2 t.",
+   "Vorne 7,0 t, hinten 9,5 und 9,5 t.",
+   "Vorne 7,0 t, hinten 9,4 und 9,6 t."
+  ],
+  "correct_index": 1,
+  "explanation": "Beide hinteren Antriebsachsen bleiben bei höchstens 9,5 t. Die Summe beträgt 26 t.",
+  "option_explanations": [
+   "Die erste Antriebsachse liegt über 9,5 t. Der Mittelwert reicht nicht.",
+   "Beide hinteren Antriebsachsen bleiben bei höchstens 9,5 t. Die Summe beträgt 26 t.",
+   "Die zweite Antriebsachse liegt über 9,5 t, obwohl die Summe 26 t beträgt."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-GAM-076",
+  "category": "C",
+  "category_code": "2.5",
+  "category_path": "questions/C/gewichte-und-abmessungen",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Vorderer Ladungsüberhang",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Ein Balken ragt vorne über die Ladefläche. Welche zusätzliche Länge dürfte er im Plan nach vorne einnehmen, wenn nur die Vorschrift zum vorderen Ladungsüberhang begrenzt?",
+  "options": [
+   "0,80 m.",
+   "0,20 m.",
+   "1,20 m."
+  ],
+  "correct_index": 1,
+  "explanation": "Ab der Mitte der Lenkvorrichtung sind höchstens 3,00 m zulässig. 3,00 − 2,80 = 0,20 m.",
+  "option_explanations": [
+   "0,80 m ist ein Mass am Fahrzeugheck und keine vordere Reserve.",
+   "Ab der Mitte der Lenkvorrichtung sind höchstens 3,00 m zulässig. 3,00 − 2,80 = 0,20 m.",
+   "Eine Verlängerung um 1,20 m ergäbe vorne 4,00 m ab der Lenkvorrichtung."
+  ],
+  "image_id": "c-res-holz",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "RES-V73"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Vorderer Ladungsüberhang"
+  ]
+ },
+ {
+  "id": "C-GAM-077",
+  "category": "C",
+  "category_code": "2.5",
+  "category_path": "questions/C/gewichte-und-abmessungen",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Hinterer Überhang ab Achsmitte",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Beim gezeigten Zweiachser wird der Balken durch einen längeren ersetzt. Sein hinteres Ende reicht neu 1,50 m hinter das Fahrzeugheck. Um wie viel verfehlt diese Anordnung die hintere Überhanggrenze?",
+  "options": [
+   "Sie unterschreitet sie um 0,30 m.",
+   "Sie unterschreitet sie um 3,50 m.",
+   "Sie überschreitet sie um 0,30 m."
+  ],
+  "correct_index": 2,
+  "explanation": "Von der Hinterachsmitte bis zum neuen Ende sind es 3,80 + 1,50 = 5,30 m. Zulässig sind 5,00 m.",
+  "option_explanations": [
+   "Die Summe ist grösser als 5,00 m, nicht kleiner.",
+   "Die 5,00 m beginnen bei der Hinterachsmitte, nicht am Fahrzeugheck.",
+   "Von der Hinterachsmitte bis zum neuen Ende sind es 3,80 + 1,50 = 5,30 m. Zulässig sind 5,00 m."
+  ],
+  "image_id": "c-res-holz",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "RES-V73"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Hinterer Überhang ab Achsmitte"
+  ]
+ },
+ {
+  "id": "C-GAM-078",
+  "category": "C",
+  "category_code": "2.5",
+  "category_path": "questions/C/gewichte-und-abmessungen",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Mindestbelastung der Lenkachse",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Am gezeigten Zweiachser lenkt nur die Vorderachse. Welche Mindestmasse muss sie bei diesem gewogenen Betriebsgewicht nach der 20-Prozent-Regel tragen?",
+  "options": [
+   "3,44 t.",
+   "3,60 t.",
+   "4,30 t."
+  ],
+  "correct_index": 0,
+  "explanation": "Das Fahrzeug wiegt 6,4 + 10,8 = 17,2 t. Davon sind 0,20 × 17,2 = 3,44 t.",
+  "option_explanations": [
+   "Das Fahrzeug wiegt 6,4 + 10,8 = 17,2 t. Davon sind 0,20 × 17,2 = 3,44 t.",
+   "3,60 t sind 20 Prozent des zulässigen Gesamtgewichts von 18 t. Massgebend ist das Betriebsgewicht.",
+   "4,30 t ergeben sich aus 25 Prozent. Hier wird die Lenkachsregel geprüft."
+  ],
+  "image_id": "c-gam-005",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "RES-V73"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Mindestbelastung der Lenkachse"
+  ]
+ }
+]

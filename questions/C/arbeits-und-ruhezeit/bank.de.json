@@ -1,0 +1,946 @@
+[
+ {
+  "id": "C-ARZ-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Drei batterieelektrische Motorwagen ohne Anhänger befördern Güter auf Schweizer Inlandfahrten. Das tatsächliche Gewicht auf der Fahrt entspricht jeweils dem Gesamtgewicht im Fahrzeugausweis (links). Rechts steht das Mehrgewicht des Elektroantriebs. Für welches Fahrzeug gilt die Ausnahme nach Art. 4 Abs. 4 ARV 1?",
+  "options": [
+   "Beim Fahrzeug A",
+   "Beim Fahrzeug B",
+   "Beim Fahrzeug C"
+  ],
+  "correct_index": 1,
+  "explanation": "B ist ein Fahrzeug zum Sachentransport mit emissionsfreiem Antrieb im Binnenverkehr. Es wiegt mehr als 3,5 t und höchstens 4,25 t. Die gesamten 4,25 − 3,50 = 0,75 t über 3,5 t entstehen durch den Elektroantrieb.",
+  "option_explanations": [
+   "Von den 0,70 t über 3,5 t stammen nur 0,50 t vom emissionsfreien Antrieb.",
+   "Die Obergrenze von 4,25 t ist eingehalten und der Antrieb erklärt das gesamte Mehrgewicht über 3,5 t.",
+   "Das Fahrzeug überschreitet die Obergrenze von 4,25 t."
+  ],
+  "image_id": "c-arz-001",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A3",
+   "ARV1-A4",
+   "VTS-A9A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-ARZ-002",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrtschreiber und Symbole",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Sie beladen den stehenden Lastwagen. Welches Symbol wählen Sie am digitalen Fahrtschreiber?",
+  "options": [
+   "Symbol 1",
+   "Symbol 2",
+   "Symbol 3"
+  ],
+  "correct_index": 0,
+  "explanation": "Beladen zählt zur übrigen Arbeitszeit und wird mit den gekreuzten Werkzeugen erfasst.",
+  "option_explanations": [
+   "Die gekreuzten Werkzeuge kennzeichnen die übrige Arbeitszeit.",
+   "Das Bett kennzeichnet Pausen oder Ruhezeiten.",
+   "Das Lenkrad kennzeichnet die Lenkzeit."
+  ],
+  "image_id": "c-arz-002",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A2",
+   "ARV1-A14",
+   "VDO-DTCO41-P33",
+   "VDO-DTCO41-P34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-ARZ-003",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrerkarte und digitale Aufzeichnungen",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Sie arbeiten während der gezeigten Zeit durchgehend im Lager, fern vom Lastwagen. Was tragen Sie vor der Weiterfahrt am digitalen Fahrtschreiber nach?",
+  "options": [
+   "45 Minuten übrige Arbeitszeit",
+   "50 Minuten Bereitschaftszeit",
+   "50 Minuten übrige Arbeitszeit"
+  ],
+  "correct_index": 2,
+  "explanation": "Von 06:55 bis 07:00 vergehen 5 Minuten, danach weitere 45 Minuten. Diese 50 Minuten Lagerarbeit sind als übrige Arbeitszeit nachzutragen.",
+  "option_explanations": [
+   "Die Zeitspanne beträgt 50 Minuten.",
+   "Aktive Lagerarbeit zählt zur übrigen Arbeitszeit.",
+   "Erfasst werden 50 Minuten übrige Arbeitszeit."
+  ],
+  "image_id": "c-arz-003",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-ARZ-004",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Um 10:30 Uhr steigen Sie von Lastwagen A auf Lastwagen B um. Beide haben einen analogen Fahrtschreiber. Welche Kilometerstände tragen Sie für diesen Fahrzeugwechsel auf dem Einlageblatt ein?",
+  "options": [
+   "182 410 km und 396 202 km",
+   "182 495 km und 396 202 km",
+   "182 410 km und 182 495 km"
+  ],
+  "correct_index": 1,
+  "explanation": "Massgebend sind die Kilometerstände beider Lastwagen zum Zeitpunkt des Wechsels um 10:30 Uhr.",
+  "option_explanations": [
+   "182 410 km ist der frühere Stand von Lastwagen A um 07:00 Uhr.",
+   "Beide Stände wurden beim Wechsel abgelesen: 182 495 km bei A und 396 202 km bei B.",
+   "Das sind zwei Stände von Lastwagen A. Der Stand von Lastwagen B fehlt."
+  ],
+  "image_id": "c-arz-004",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-ARZ-005",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Strassenkontrolle und Nachweispflichten",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sie fahren bei einem gewerblichen Gütertransport in der Schweiz einen der ARV 1 unterstellten Lastwagen mit analogem Fahrtschreiber. Welche Einlageblätter müssen Sie bei einer Strassenkontrolle vorweisen können?",
+  "options": [
+   "Das Blatt des laufenden Tages und die in den vorangehenden 56 Tagen verwendeten Blätter",
+   "Das Blatt des laufenden Tages und die in den vorangehenden 28 Tagen verwendeten Blätter",
+   "Das Blatt des laufenden Tages und die in den vorangehenden 30 Tagen verwendeten Blätter"
+  ],
+  "correct_index": 0,
+  "explanation": "Die Behörde kann das heutige Einlageblatt und die in den 56 vorhergehenden Kalendertagen verwendeten Einlageblätter verlangen. Wer eine Fahrerkarte besitzt, muss sie zusätzlich vorweisen können.",
+  "option_explanations": [
+   "Die 56 vorangehenden Kalendertage zählen zusätzlich zum laufenden Tag.",
+   "Für diesen Lastwagen beträgt der Rückblick 56 Tage.",
+   "Auch ein Rückblick von 30 Tagen deckt die geforderten 56 Tage nicht ab."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-ARZ-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Dokumentanwendung",
+  "difficulty": "Grundlagen",
+  "question": "Sie liefern gewerblich Güter mit dem gezeigten Diesel-Lastwagen innerhalb der Schweiz. Eine Ausnahme liegt nicht vor. Welcher Wert entscheidet über die Unterstellung unter die ARV 1?",
+  "options": [
+   "Das tatsächliche Gewicht von 3,40 t auf der Waage",
+   "Das Leergewicht von 3,10 t laut Fahrzeugausweis",
+   "Das Gesamtgewicht von 7,20 t laut Fahrzeugausweis"
+  ],
+  "correct_index": 2,
+  "explanation": "Bei gewerblichem Sachentransport mit diesem Motorwagen zählt das Gesamtgewicht laut Fahrzeugausweis. Mit 7,20 t liegt es über 3,5 t.",
+  "option_explanations": [
+   "Eine geringe Beladung ändert die Einstufung nach Fahrzeugausweis nicht.",
+   "Massgebend ist das im Fahrzeugausweis eingetragene Gesamtgewicht.",
+   "Das eingetragene Gesamtgewicht überschreitet 3,5 t."
+  ],
+  "image_id": "c-arz-006",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-ARZ-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sie transportieren mit einem Diesel-Lastwagen Ihre eigenen Möbel für einen privaten Umzug in der Schweiz. Für den Transport erhält niemand eine Vergütung, und niemand erzielt damit Einkommen. Die Fahrt hat keinen beruflichen oder gewerblichen Zusammenhang. Welche Aussage trifft bei den gezeigten Fahrzeugdaten zu?",
+  "options": [
+   "Die Ausnahme für nicht gewerbliche Sachentransporte greift.",
+   "Die Ausnahme fällt wegen des eingetragenen Gesamtgewichts weg.",
+   "Die Ausnahme greift nur bei höchstens 3,5 t tatsächlichem Gewicht."
+  ],
+  "correct_index": 0,
+  "explanation": "Für einen nicht gewerblichen Sachentransport gilt die Ausnahme bei einem Gesamtgewicht bis 7,5 t. Die private Fahrt erfüllt die Bedingungen.",
+  "option_explanations": [
+   "Das Gesamtgewicht liegt mit 7,5 t genau an der eingeschlossenen Obergrenze.",
+   "Der Grenzwert von 7,5 t ist in der Ausnahme eingeschlossen.",
+   "Für diesen nicht gewerblichen Transport gilt die Grenze von 7,5 t Gesamtgewicht."
+  ],
+  "image_id": "c-arz-007",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A2",
+   "ARV1-A4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 3
+ },
+ {
+  "id": "C-ARZ-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Ein auf Pannenhilfe spezialisierter und entsprechend ausgerüsteter Abschleppwagen wird vom eingezeichneten Standort aus eingesetzt. Welche der Distanzen zum Einsatzort zählt für die Pannenhilfe-Ausnahme der ARV 1?",
+  "options": [
+   "Die 105 km auf der kürzesten befahrbaren Strasse",
+   "Die 95 km Luftlinie zwischen Standort und Einsatzort",
+   "Die 110 km auf der tatsächlich gefahrenen Strecke"
+  ],
+  "correct_index": 1,
+  "explanation": "Die Ausnahme gilt im Umkreis von 100 km um den Standort des speziell ausgerüsteten Pannenhilfefahrzeugs. Hier beträgt die direkte Entfernung 95 km.",
+  "option_explanations": [
+   "Die Länge der Strassenroute ist für den Umkreis unerheblich.",
+   "Der Umkreis misst die direkte Entfernung vom Standort.",
+   "Auch ein Umweg verändert die direkte Entfernung zum Standort nicht."
+  ],
+  "image_id": "c-arz-008",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-ARZ-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Eine Schreinerin fährt einen Lastwagen mit 7,5 t Gesamtgewicht. Sie liefert handwerklich hergestellte Möbel des Betriebs höchstens 80 km vom Unternehmensstandort entfernt aus. Der Transport erfolgt auf Rechnung ihres Betriebs. Greift die Handwerkerausnahme bei der gezeigten Wochenbilanz?",
+  "options": [
+   "Ja, weil das Gesamtgewicht und der Umkreis eingehalten sind.",
+   "Nein, das Gesamtgewicht von 7,5 t schliesst die Ausnahme aus.",
+   "Nein, das Fahren beansprucht mehr als die Hälfte der Arbeitszeit."
+  ],
+  "correct_index": 2,
+  "explanation": "Die Hälfte von 40 Stunden beträgt 20 Stunden. 21 Stunden Lenkzeit überschreiten diese Grenze. Die übrigen Angaben erfüllen die weiteren Bedingungen der Ausnahme.",
+  "option_explanations": [
+   "Zusätzlich muss der Fahranteil im Wochendurchschnitt höchstens die Hälfte betragen.",
+   "Die Gewichtsgrenze schliesst 7,5 t ein.",
+   "21 Stunden Lenkzeit liegen über der Hälfte von 40 Stunden."
+  ],
+  "image_id": "c-arz-009",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-ARZ-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Ein Güterfahrzeug mit 6 t Gesamtgewicht hat laut Fahrzeugausweis eine zulässige Höchstgeschwindigkeit von 40 km/h. Welche Aussage zur ARV 1 trifft zu?",
+  "options": [
+   "Die Geschwindigkeitsausnahme greift erst unter 40 km/h.",
+   "Die Geschwindigkeitsausnahme greift bei 40 km/h.",
+   "Die Gewichtsgrenze von 3,5 t schliesst die Ausnahme aus."
+  ],
+  "correct_index": 1,
+  "explanation": "Die ARV 1 nimmt Fahrzeuge mit einer zulässigen Höchstgeschwindigkeit von höchstens 40 km/h aus.",
+  "option_explanations": [
+   "Genau 40 km/h liegen innerhalb der Ausnahme.",
+   "Die zulässige Höchstgeschwindigkeit darf höchstens 40 km/h betragen.",
+   "Die Geschwindigkeitsausnahme enthält keine Gewichtsgrenze."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A3",
+   "ARV1-A4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-ARZ-011",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrtschreiber und Symbole",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Auf der Anzeige eines digitalen Fahrtschreibers erscheint das abgebildete Aktivitätssymbol. Welche Zeitart zeigt es an?",
+  "options": [
+   "Bereitschaftszeit",
+   "Übrige Arbeitszeit",
+   "Pausen- und Ruhezeit"
+  ],
+  "correct_index": 0,
+  "explanation": "Das diagonal geteilte Quadrat kennzeichnet die Bereitschaftszeit.",
+  "option_explanations": [
+   "Das diagonal geteilte Quadrat steht für Bereitschaft.",
+   "Übrige Arbeit wird mit gekreuzten Werkzeugen dargestellt.",
+   "Für Pausen und Ruhezeiten steht ein Bettsymbol."
+  ],
+  "image_id": "c-arz-011",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14",
+   "VDO-DTCO41-P33",
+   "VDO-DTCO41-P34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-ARZ-012",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrtschreiber und Symbole",
+  "type": "Gerätebedienung",
+  "difficulty": "Anwendung",
+  "question": "Der Lastwagen hat eine Zweierbesatzung. Vor der Abfahrt sitzt Nora am Steuer, Elias fährt mit. Wie stecken beide ihre persönlichen Fahrerkarten in die gezeigten Schächte?",
+  "options": [
+   "Elias in Schacht 1, Nora in Schacht 2.",
+   "Nora in Schacht 1, Elias behält seine Karte bei sich.",
+   "Nora in Schacht 1, Elias in Schacht 2."
+  ],
+  "correct_index": 2,
+  "explanation": "Mit Schacht 1 für Nora und Schacht 2 für Elias kann das Gerät die Tätigkeiten beiden Personen eindeutig zuordnen.",
+  "option_explanations": [
+   "Damit wären die Fahrerrollen vertauscht erfasst.",
+   "Auch die Karte der mitfahrenden Person bleibt bei der beruflichen Tätigkeit eingesteckt.",
+   "Schacht 1 gehört zur Person am Steuer, Schacht 2 zur mitfahrenden Person."
+  ],
+  "image_id": "c-arz-012",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14",
+   "ARV1-A14B",
+   "ASTRA-FT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-ARZ-013",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrtschreiber und Symbole",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Die Abbildung zeigt einen Auszug aus einem digitalen Fahrtschreiber. Welche Tätigkeit ist von 08:20 bis 09:05 Uhr aufgezeichnet?",
+  "options": [
+   "Übrige Arbeitszeit",
+   "Lenkzeit",
+   "Bereitschaftszeit"
+  ],
+  "correct_index": 1,
+  "explanation": "Das Lenkradsymbol steht für Lenkzeit. Der dargestellte Abschnitt dauert von 08:20 bis 09:05 Uhr.",
+  "option_explanations": [
+   "Übrige Arbeit wird mit gekreuzten Werkzeugen gekennzeichnet.",
+   "Das Lenkradsymbol kennzeichnet die Zeit am Steuer.",
+   "Bereitschaft wird mit einem diagonal geteilten Quadrat gekennzeichnet."
+  ],
+  "image_id": "c-arz-013",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14",
+   "VDO-DTCO41-P33",
+   "VDO-DTCO41-P34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-ARZ-014",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrerkarte und digitale Aufzeichnungen",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Eine Kollegin wartet auf ihre erste Fahrerkarte. Sie bittet Sie, ihr Ihre Karte für ihre Fahrt auszuleihen. Was gilt?",
+  "options": [
+   "Sie darf Ihre Fahrerkarte nicht verwenden.",
+   "Sie darf Ihre Fahrerkarte im selben Unternehmen verwenden.",
+   "Sie darf Ihre Fahrerkarte mit Ihrer Zustimmung verwenden."
+  ],
+  "correct_index": 0,
+  "explanation": "Die Fahrerkarte ist persönlich. Eine andere Person darf sie nicht für ihre Fahrt benutzen.",
+  "option_explanations": [
+   "Jede Fahrerkarte ist persönlich und nicht übertragbar.",
+   "Auch im selben Unternehmen bleibt jede Karte ihrer Inhaberin oder ihrem Inhaber zugeordnet.",
+   "Eine private Zustimmung macht eine Fahrerkarte nicht übertragbar."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A13B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-ARZ-015",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrtschreiber im grenzüberschreitenden Verkehr",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sie fahren die abgebildete Route mit einem in der Schweiz zugelassenen 18-t-Lastwagen. Der gewerbliche Gütertransport untersteht der ARV 1. Welcher Fahrtschreiber ist für diese Fahrt seit dem 19. August 2025 vorgeschrieben?",
+  "options": [
+   "Ein digitaler Fahrtschreiber der ersten Generation mit manueller Ländereingabe.",
+   "Ein intelligenter Fahrtschreiber GEN2 V1 mit manueller Ländereingabe.",
+   "Ein intelligenter Fahrtschreiber GEN2 V2 mit automatischer Grenzerfassung."
+  ],
+  "correct_index": 2,
+  "explanation": "Bei diesem Einsatz in Deutschland ist GEN2 V2 vorgeschrieben. Das Gerät erfasst den Grenzübertritt automatisch.",
+  "option_explanations": [
+   "Für diese grenzüberschreitende Fahrt reichte ein Gerät der ersten Generation bereits ab Januar 2025 nicht mehr aus.",
+   "Die Übergangsfrist für GEN2 V1 ist abgelaufen. Ein manueller Eintrag ersetzt die vorgeschriebene Ausrüstung nicht.",
+   "Bei diesem Einsatz in Deutschland ist GEN2 V2 vorgeschrieben. Das Gerät erfasst den Grenzübertritt automatisch."
+  ],
+  "image_id": "c-arz-015",
+  "source_refs": [
+   "ASA-6.2",
+   "VTS-222R",
+   "ASTRA-GEN2"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 3
+ },
+ {
+  "id": "C-ARZ-016",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrerkarte und digitale Aufzeichnungen",
+  "type": "Dokumentanwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Ihre Fahrerkarte ist beschädigt und wird vor Arbeitsbeginn vom funktionsfähigen Fahrtschreiber nicht gelesen. Sie fahren zulässigerweise im Ersatzverfahren weiter. Zu welchen zwei Zeitpunkten im Bild benötigen Sie Ausdrucke?",
+  "options": [
+   "Um 06:30 und um 16:00 Uhr",
+   "Um 06:30 und um 11:45 Uhr",
+   "Um 11:45 und um 16:00 Uhr"
+  ],
+  "correct_index": 0,
+  "explanation": "Ein Ausdruck ist zu Beginn und einer am Ende der beruflichen Tätigkeit nötig. Auf beide gehören Name, Vorname, Führerausweisnummer, Datum und Unterschrift. Auf dem Ausdruck am Ende sind auch die vom Gerät nicht erfassten Arbeits-, Bereitschafts-, Pausen- und Ruhezeiten zu vermerken.",
+  "option_explanations": [
+   "Zu Arbeitsbeginn werden die Fahrzeugangaben, am Arbeitsende die aufgezeichneten Daten ausgedruckt.",
+   "Der Ausdruck zur Pause ersetzt den Ausdruck am Arbeitsende nicht.",
+   "Der Ausdruck mit den Fahrzeugangaben muss schon zu Arbeitsbeginn erfolgen."
+  ],
+  "image_id": "c-arz-016",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-ARZ-017",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrerkarte und digitale Aufzeichnungen",
+  "type": "Dokumentanwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Der digitale Fahrtschreiber ist ausgefallen. Die im Bild genannten Zeiten lassen sich weder korrekt aufzeichnen noch ausdrucken oder herunterladen. Wie sichern Sie diese Angaben?",
+  "options": [
+   "Sie notieren bis zur Reparatur nur die gefahrenen Kilometer auf einem Zettel.",
+   "Sie vermerken die Zeiten samt Pflichtangaben auf einem besonderen Blatt.",
+   "Sie tragen nach der Reparatur nur die Arbeitsdauer als Gesamtsumme nach."
+  ],
+  "correct_index": 1,
+  "explanation": "Halten Sie die betroffenen Zeiten auf einem besonderen Blatt fest. Ergänzen Sie Name, Vorname, die Nummer der Fahrerkarte oder des Führerausweises, Kontrollschildnummer, die Orte des Beginns und des Endes der beruflichen Tätigkeit sowie Datum und Unterschrift.",
+  "option_explanations": [
+   "Die Distanz ersetzt die Angaben zu den verschiedenen Zeitarten nicht.",
+   "Das Blatt ersetzt die fehlende Aufzeichnung und wird unter anderem datiert und unterschrieben.",
+   "Die einzelnen betroffenen Zeitarten sind während des Ausfalls zu dokumentieren."
+  ],
+  "image_id": "c-arz-017",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-ARZ-018",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Das Einlageblatt im Bild ist noch nicht eingesetzt. Welchen der gezeigten Werte tragen Sie in das leere Feld ein?",
+  "options": [
+   "178 420",
+   "05.12.2026",
+   "ZH 246 810"
+  ],
+  "correct_index": 2,
+  "explanation": "Das Feld verlangt die Kontrollschildnummer des benutzten Lastwagens. Sie lautet ZH 246 810.",
+  "option_explanations": [
+   "Dieser Wert ist der Kilometerstand vor der Fahrt und gehört in das Kilometerfeld.",
+   "Das Datum gehört in das Datumsfeld, nicht ins Feld für das Kontrollschild.",
+   "Die Nummer des Kontrollschilds gehört vor dem Einlegen auf das Blatt."
+  ],
+  "image_id": "c-arz-018",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-ARZ-019",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Sie haben alle Fahrten des Tages mit demselben Lastwagen ausgeführt. Sie nehmen das Einlageblatt nach der letzten Fahrt heraus. Welches Total der gefahrenen Kilometer tragen Sie anhand der beiden Stände ein?",
+  "options": [
+   "88 km",
+   "108 km",
+   "118 km"
+  ],
+  "correct_index": 1,
+  "explanation": "Für das Tagestotal rechnen Sie 248 488 − 248 380 = 108 km. Auf das Blatt gehört zusätzlich der neue Kilometerstand.",
+  "option_explanations": [
+   "88 sind die letzten beiden Ziffern des Endstands. Für die gefahrene Strecke brauchen Sie die Differenz beider Stände.",
+   "Der Endstand 248 488 km abzüglich des Anfangsstands 248 380 km ergibt 108 km.",
+   "118 km setzen einen um 10 km tieferen Anfangsstand voraus."
+  ],
+  "image_id": "c-arz-019",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-ARZ-020",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Das gezeigte Einlageblatt wird beschädigt, nachdem es bereits Aufzeichnungen enthält. Sie setzen ein zugelassenes Ersatzblatt ein. Wie gehen Sie mit dem beschädigten Blatt um?",
+  "options": [
+   "Sie fügen es dem verwendeten Ersatzblatt bei.",
+   "Sie übertragen die sichtbaren Werte und entsorgen es.",
+   "Sie bewahren es getrennt vom Ersatzblatt auf."
+  ],
+  "correct_index": 0,
+  "explanation": "Ein beschädigtes Einlageblatt mit vorhandenen Aufzeichnungen wird dem ersatzweise verwendeten Blatt beigefügt.",
+  "option_explanations": [
+   "So bleiben die bereits erfassten Aufzeichnungen zusammen mit dem Ersatzblatt erhalten.",
+   "Eine Abschrift ersetzt das beschädigte Original nicht.",
+   "Das beschädigte Blatt ist dem Ersatzblatt beizufügen."
+  ],
+  "image_id": "c-arz-020",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-ARZ-021",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Für Ihren analogen Fahrtschreiber sind Einlageblätter mit der Kennzeichnung «125 km/h» zugelassen. Sie brauchen ein leeres Ersatzblatt. Welches gezeigte Blatt dürfen Sie verwenden?",
+  "options": [
+   "Blatt B",
+   "Blatt C",
+   "Blatt A"
+  ],
+  "correct_index": 2,
+  "explanation": "Es muss ein für den betreffenden Fahrtschreiber zugelassenes, sauberes und unbeschädigtes Blatt sein.",
+  "option_explanations": [
+   "Das Blatt ist mit «140 km/h» statt mit «125 km/h» gekennzeichnet.",
+   "Beschädigte Einlageblätter dürfen nicht verwendet werden.",
+   "Das Blatt ist für dieses Gerät zugelassen und unbeschädigt."
+  ],
+  "image_id": "c-arz-021",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-ARZ-022",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Strassenkontrolle und Nachweispflichten",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Sie fahren ausschliesslich einen Lastwagen mit digitalem Fahrtschreiber. Welches der gezeigten Dokumente müssen Sie bei einer Strassenkontrolle als persönlichen Nachweis zu den gespeicherten Tätigkeiten vorweisen können?",
+  "options": [
+   "Dokument A",
+   "Dokument B",
+   "Dokument C"
+  ],
+  "correct_index": 1,
+  "explanation": "Beim Lenken eines Fahrzeugs mit digitalem Fahrtschreiber müssen Sie der Vollzugsbehörde die Fahrerkarte vorweisen können.",
+  "option_explanations": [
+   "Der Führerausweis weist die Fahrberechtigung nach.",
+   "Die Fahrerkarte ist der persönliche Nachweis zum digitalen Fahrtschreiber.",
+   "Der Fahrzeugausweis weist die Zulassung des Lastwagens nach."
+  ],
+  "image_id": "c-arz-022",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-ARZ-023",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Strassenkontrolle und Nachweispflichten",
+  "type": "Bildinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Sie fahren abwechselnd Lastwagen mit analogem und digitalem Fahrtschreiber. Die gezeigten Ausdrucke wurden jeweils wegen einer defekten Fahrerkarte erstellt. Alle übrigen Nachweise sind vorhanden. Welche Unterlagen zu früheren Fahrten müssen zusätzlich für die Strassenkontrolle verfügbar sein?",
+  "options": [
+   "Unterlage A und Unterlage B",
+   "Unterlage A und Unterlage C",
+   "Unterlage B und Unterlage C"
+  ],
+  "correct_index": 0,
+  "explanation": "Bei wechselnder Nutzung sind die einschlägigen Unterlagen der vorangehenden 56 Kalendertage für die Tage vorzuweisen, an denen Sie gefahren sind. 12 und 43 Tage liegen innerhalb dieses Zeitraums, 61 Tage ausserhalb.",
+  "option_explanations": [
+   "Beide Nachweise liegen in den vorangehenden 56 Tagen und gehören zu Tagen mit Fahrtätigkeit.",
+   "Der Ausdruck von vor 61 Tagen liegt ausserhalb des Zeitraums. Der Ausdruck von vor 43 Tagen gehört dazu.",
+   "Das Einlageblatt von vor 12 Tagen gehört dazu. Der Ausdruck von vor 61 Tagen liegt ausserhalb des Zeitraums."
+  ],
+  "image_id": "c-arz-023",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14B",
+   "ARV1-A14C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 2
+ },
+ {
+  "id": "C-ARZ-024",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Strassenkontrolle und Nachweispflichten",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Bei einer Strassenkontrolle möchte die Vollzugsbehörde wissen, welchen Lastwagen Sie vor dem heutigen Fahrzeugwechsel gefahren haben. Die Auskunft ist für die Prüfung eines Eintrags erforderlich. Was tun Sie?",
+  "options": [
+   "Sie verweisen für diese Auskunft auf Ihre Disposition.",
+   "Sie warten mit der Auskunft bis zur nächsten Betriebskontrolle.",
+   "Sie geben der Vollzugsbehörde die verlangte Auskunft."
+  ],
+  "correct_index": 2,
+  "explanation": "Fahrerinnen und Fahrer müssen der zuständigen Behörde die benötigten Auskünfte für die ARV-1-Kontrolle erteilen.",
+  "option_explanations": [
+   "Die Auskunftspflicht trifft auch Sie als Fahrerin oder Fahrer.",
+   "Die Auskunft ist für die laufende Kontrolle erforderlich.",
+   "Für die Anwendung und Kontrolle der ARV 1 nötige Auskünfte sind zu erteilen."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A18"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1
+ },
+ {
+  "id": "C-ARZ-025",
+  "category": "C",
+  "category_code": "2.1",
+  "category_path": "questions/C/arbeits-und-ruhezeit",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "Frist bei Kartenverlust",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Ihre Fahrerkarte ist verloren. Alle Voraussetzungen für das Ersatzverfahren sind erfüllt. Der Kalender zeigt den ersten Tag ohne Karte. Bis wann reicht die ordentliche Höchstdauer, wenn keine längere Rückfahrt zum Fahrzeugstandort nötig ist?",
+  "options": [
+   "Bis und mit 16. März.",
+   "Bis und mit 19. März.",
+   "Bis und mit 15. März."
+  ],
+  "correct_index": 2,
+  "explanation": "Der 1. März zählt als erster der 15 Kalendertage. Der 15. März ist Tag 15.",
+  "option_explanations": [
+   "Der 16. März wäre bereits der sechzehnte Tag.",
+   "Auch die im Plan freien Tage zählen mit.",
+   "Der 1. März zählt als erster der 15 Kalendertage. Der 15. März ist Tag 15."
+  ],
+  "image_id": "c-res-tage",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ASA-6.2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Frist bei Kartenverlust"
+  ]
+ },
+ {
+  "id": "C-ARZ-026",
+  "category": "C",
+  "category_code": "2.1",
+  "category_path": "questions/C/arbeits-und-ruhezeit",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "Fahrzeugwechsel im Ersatzverfahren",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Beide abgebildeten Lastwagen haben digitale Fahrtschreiber. Sie fahren nach einem Kartenverlust zulässigerweise mit Ausdrucken. Von welchem Fahrzeug brauchen Sie Aufzeichnungen für die Dokumentation dieses Arbeitstags?",
+  "options": [
+   "Von A und B, jeweils für den eigenen Einsatzabschnitt.",
+   "Nur von A, weil die Arbeit auf A begonnen hat.",
+   "Nur von B, wenn dessen Ausdruck nach der letzten Fahrt erstellt wird."
+  ],
+  "correct_index": 0,
+  "explanation": "Der Wechsel um 10.30 Uhr teilt die Tätigkeit auf zwei Geräte auf. Beide Fahrzeuge brauchen die entsprechenden Ausdrucke.",
+  "option_explanations": [
+   "Der Wechsel um 10.30 Uhr teilt die Tätigkeit auf zwei Geräte auf. Beide Fahrzeuge brauchen die entsprechenden Ausdrucke.",
+   "Die anschliessende Tätigkeit auf B fehlt in den Aufzeichnungen von A.",
+   "Das Gerät in B hat die Fahrt mit A nicht aufgezeichnet."
+  ],
+  "image_id": "c-arz-004",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ASA-6.2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Fahrzeugwechsel im Ersatzverfahren"
+  ]
+ },
+ {
+  "id": "C-ARZ-027",
+  "category": "C",
+  "category_code": "2.1",
+  "category_path": "questions/C/arbeits-und-ruhezeit",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "Nutzungsdauer des Einlageblatts",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Das gezeigte analoge Einlageblatt ist für 24 Stunden bestimmt. Der nächste Einsatz beginnt am Dienstag um 05.40 Uhr und endet um 08.00 Uhr. Kann er vollständig auf diesem Blatt aufgezeichnet werden?",
+  "options": [
+   "Nein, die zulässige Blattdauer endet während des Einsatzes.",
+   "Ja, weil die Summe der Lenkstunden unter 24 bleibt.",
+   "Ja, weil der Einsatz am Dienstag vor 06.00 Uhr beginnt."
+  ],
+  "correct_index": 0,
+  "explanation": "Die 24 Stunden ab Montag 06.00 Uhr enden am Dienstag um 06.00 Uhr. Für die weitere Aufzeichnung ist rechtzeitig ein geeignetes neues Blatt nötig.",
+  "option_explanations": [
+   "Die 24 Stunden ab Montag 06.00 Uhr enden am Dienstag um 06.00 Uhr. Für die weitere Aufzeichnung ist rechtzeitig ein geeignetes neues Blatt nötig.",
+   "Stillstandszeiten verlängern die vorgesehene Laufzeit des Blatts nicht.",
+   "Auch das Ende der Aufzeichnung muss innerhalb der Blattdauer liegen."
+  ],
+  "image_id": "c-res-blatt",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Nutzungsdauer des Einlageblatts"
+  ]
+ },
+ {
+  "id": "C-ARZ-028",
+  "category": "C",
+  "category_code": "2.1",
+  "category_path": "questions/C/arbeits-und-ruhezeit",
+  "locale": "de-CH",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "Druckbereitschaft trotz Fahrerkarte",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Sie haben Ihre gültige Fahrerkarte gesteckt. Im digitalen Fahrtschreiber ist die Papierrolle fast leer. Im Depot liegt nur unbeschädigtes Kassenpapier derselben Breite. Was ist vor der Tour nötig?",
+  "options": [
+   "Die Kassenrolle einpacken, wenn sie in das Druckerfach passt.",
+   "Genügend für das Gerät zugelassenes Druckerpapier mitnehmen.",
+   "Mit der Restrolle abfahren, da die Karte die Daten speichert."
+  ],
+  "correct_index": 1,
+  "explanation": "Auch mit Fahrerkarte muss genügend geeignetes Papier für Ausdrucke an Bord sein.",
+  "option_explanations": [
+   "Die Breite belegt keine Zulassung für diesen Fahrtschreiber.",
+   "Auch mit Fahrerkarte muss genügend geeignetes Papier für Ausdrucke an Bord sein.",
+   "Aufzeichnungen auf der Karte ersetzen die vorgeschriebene Möglichkeit zum Ausdrucken nicht."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ASA-6.2",
+   "RES-PAPIER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckbereitschaft trotz Fahrerkarte"
+  ]
+ }
+]

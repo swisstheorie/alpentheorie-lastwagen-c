@@ -1,0 +1,1270 @@
+{
+ "baseline": "fff0716f07c0991af7dc9ea9139c7ef72d281fff",
+ "issues": [
+  {
+   "issue_id": "DE-001",
+   "id": "C-ARZ-015",
+   "severity": "KRITISCH",
+   "kind": "Recht",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "topic",
+    "type",
+    "question",
+    "options",
+    "explanation",
+    "option_explanations",
+    "source_refs",
+    "version"
+   ],
+   "result": "Bei diesem Einsatz in Deutschland ist GEN2 V2 vorgeschrieben. Das Gerät erfasst den Grenzübertritt automatisch.",
+   "sources": [
+    "ASA-6.2",
+    "VTS-222R",
+    "ASTRA-GEN2"
+   ]
+  },
+  {
+   "issue_id": "DE-002",
+   "id": "C-ARZ-007",
+   "severity": "MITTEL",
+   "kind": "Sprache",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "question",
+    "version"
+   ],
+   "result": "Sie transportieren mit einem Diesel-Lastwagen Ihre eigenen Möbel für einen privaten Umzug in der Schweiz. Für den Transport erhält niemand eine Vergütung, und niemand erzielt damit Einkommen. Die Fahrt hat keinen beruflichen oder gewerblichen Zusammenhang. Welche Aussage trifft bei den gezeigten Fahrzeugdaten zu?",
+   "sources": [
+    "VZV-AN11-II-2.1",
+    "ARV1-A2",
+    "ARV1-A4"
+   ]
+  },
+  {
+   "issue_id": "DE-003",
+   "id": "C-AK-005",
+   "severity": "HOCH",
+   "kind": "Technik",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "question",
+    "options",
+    "explanation",
+    "option_explanations",
+    "version"
+   ],
+   "result": "Die Anleitung lässt die untere Hälfte einschliesslich der Mittellinie zu.",
+   "sources": [
+    "AK28-VZV",
+    "AK28-ASA",
+    "AK28-RO"
+   ]
+  },
+  {
+   "issue_id": "DE-004",
+   "id": "C-AK-011",
+   "severity": "NIEDRIG",
+   "kind": "Sprache",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "options",
+    "version"
+   ],
+   "result": "Die RO 400 wurde gemäss Anleitung gereinigt. Was schreibt der Hersteller für die beiden markierten Kontaktstellen vor?",
+   "sources": [
+    "AK28-VZV",
+    "AK28-ASA",
+    "AK28-RO"
+   ]
+  },
+  {
+   "issue_id": "DE-005",
+   "id": "C-AK-017",
+   "severity": "MITTEL",
+   "kind": "Optionen",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "question",
+    "options",
+    "option_explanations",
+    "version"
+   ],
+   "result": "Die Anzeige bestätigt zusätzlich, dass die Kugel in den Kopf eingetaucht ist.",
+   "sources": [
+    "AK28-VZV",
+    "AK28-ASA",
+    "AK28-AK"
+   ]
+  },
+  {
+   "issue_id": "DE-006",
+   "id": "C-FZW-015",
+   "severity": "MITTEL",
+   "kind": "Lernziel",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "question",
+    "explanation",
+    "option_explanations",
+    "version"
+   ],
+   "result": "Beim Rundgang fällt Ihnen auf, dass die Beleuchtung des hinteren Kontrollschilds flackert. An welcher Station prüfen Sie Leuchte und Befestigung?",
+   "sources": [
+    "FZW-VZV-2.10",
+    "FZW-ASA-2.2",
+    "FZW-ASA-3.1",
+    "FZW-VRV-57"
+   ]
+  },
+  {
+   "issue_id": "DE-007",
+   "id": "C-STO-005",
+   "severity": "MITTEL",
+   "kind": "Sprache",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "question",
+    "options",
+    "version"
+   ],
+   "result": "In Zeile I ist nur das Schlusslicht eingeschaltet. In Zeile II wird das Bremslicht separat geprüft. Welchen Befund zeigt der Test?",
+   "sources": [
+    "STO-VZV",
+    "ASA22",
+    "SVG29"
+   ]
+  },
+  {
+   "issue_id": "DE-008",
+   "id": "C-STO-002",
+   "severity": "NIEDRIG",
+   "kind": "Sprache",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "options",
+    "version"
+   ],
+   "result": "Während der Fahrt erscheint Feld I. Was tun Sie zuerst?",
+   "sources": [
+    "STO-VZV",
+    "ASA22",
+    "VG-FL",
+    "SVG29"
+   ]
+  },
+  {
+   "issue_id": "DE-009",
+   "id": "C-AGS-071",
+   "severity": "MITTEL",
+   "kind": "Technik",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "options",
+    "explanation",
+    "option_explanations",
+    "version"
+   ],
+   "result": "Die Eingangswelle dreht sich mit dem Motor. In Neutralstellung überträgt kein Fahrgang ihr Drehmoment auf die Abtriebswelle.",
+   "sources": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-KUP",
+    "AGS-ZAHN"
+   ]
+  },
+  {
+   "issue_id": "DE-010",
+   "id": "C-AGS-045",
+   "severity": "MITTEL",
+   "kind": "Begründung",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "explanation",
+    "option_explanations",
+    "version"
+   ],
+   "result": "Beim Anfahren stellt die Kupplung die Verbindung dosiert her. Beim Gangwechsel kann das Stellglied den Kraftfluss unterbrechen und wieder schliessen.",
+   "sources": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-AMT",
+    "AGS-KUP"
+   ]
+  },
+  {
+   "issue_id": "DE-011",
+   "id": "C-AGS-060",
+   "severity": "NIEDRIG",
+   "kind": "Sprache",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "question",
+    "version"
+   ],
+   "result": "Bei welchem Betriebspunkt gibt der Motor pro Kurbelwellenumdrehung mehr mechanische Arbeit ab? Das jeweilige Drehmoment bleibt während der Umdrehung konstant.",
+   "sources": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-ASA34"
+   ]
+  },
+  {
+   "issue_id": "DE-012",
+   "id": "C-AGS-076",
+   "severity": "MITTEL",
+   "kind": "Optionen",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "options",
+    "image.description_de",
+    "version"
+   ],
+   "result": "II bezeichnet das Rail. Der dort erfasste Druck ist die Rückmeldung für die Regelung.",
+   "sources": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-RAIL"
+   ]
+  },
+  {
+   "issue_id": "DE-013",
+   "id": "C-AGS-078",
+   "severity": "MITTEL",
+   "kind": "Optionen",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "question",
+    "options",
+    "explanation",
+    "option_explanations",
+    "version"
+   ],
+   "result": "Öl führt Wärme vom heissen Kolben ab und fliesst in den Schmierkreislauf zurück.",
+   "sources": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "RES-KOLBEN"
+   ]
+  },
+  {
+   "issue_id": "DE-014",
+   "id": "C-AGS-029",
+   "severity": "NIEDRIG",
+   "kind": "Begründung",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "option_explanations",
+    "image.description_de",
+    "version"
+   ],
+   "result": "Schlupf unter Last erzeugt Reibungswärme.",
+   "sources": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-KUP"
+   ]
+  },
+  {
+   "issue_id": "DE-015",
+   "id": "C-VS-045",
+   "severity": "NIEDRIG",
+   "kind": "Begründung",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "explanation",
+    "option_explanations",
+    "version"
+   ],
+   "result": "Der Lastwagen kann vollständig innerhalb des für seine Abmessungen geeigneten Feldes B parkiert werden.",
+   "sources": [
+    "VS13-VZV",
+    "VS13-ASA",
+    "VS13-S79"
+   ]
+  },
+  {
+   "issue_id": "DE-016",
+   "id": "C-GAM-043",
+   "severity": "NIEDRIG",
+   "kind": "Begründung",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "explanation",
+    "option_explanations",
+    "version"
+   ],
+   "result": "Die 46 mm starken Seitenwände erfüllen die Mindestdicke von 45 mm. Der besonders ausgerüstete Kühlkoffer bleibt innerhalb von 2,60 m.",
+   "sources": [
+    "VZV-AN11-II-2.5",
+    "GAM-ASA-1.5",
+    "GAM-VRV-64"
+   ]
+  },
+  {
+   "issue_id": "DE-017",
+   "id": "C-FZW-004",
+   "severity": "NIEDRIG",
+   "kind": "Sprache",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "options",
+    "image.description_de",
+    "version"
+   ],
+   "result": "Der Stand zur Kontrolle 2 ist für sich genommen noch zulässig. Was sollten Sie aufgrund des Vergleichs mit Kontrolle 1 festhalten?",
+   "sources": [
+    "FZW-VZV-2.10",
+    "FZW-ASA-2.2",
+    "FZW-SCANIA-KUEHL",
+    "FZW-VOLVO-KONTROLLE"
+   ]
+  },
+  {
+   "issue_id": "DE-018",
+   "id": "C-TRV-022",
+   "severity": "MITTEL",
+   "kind": "Optionen",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "question",
+    "options",
+    "version"
+   ],
+   "result": "Die Bewilligung wird für den Transport auf der kürzesten Strecke erteilt.",
+   "sources": [
+    "TRV-VZV-22",
+    "TRV-ASA-15",
+    "TRV-VRV-92"
+   ]
+  },
+  {
+   "issue_id": "DE-019",
+   "id": "C-LS14-029",
+   "severity": "HOCH",
+   "kind": "Umfang",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "topic",
+    "type",
+    "question",
+    "options",
+    "explanation",
+    "option_explanations",
+    "source_refs",
+    "version"
+   ],
+   "result": "Sie möchten mit dem abgebildeten Zurrgurt eine Kiste vom Boden auf die Ladebrücke heben. Welches Mittel wählen Sie?",
+   "sources": [
+    "LS14-VZV",
+    "GURT-PRAXIS"
+   ]
+  },
+  {
+   "issue_id": "DE-020",
+   "id": "C-LS14-030",
+   "severity": "HOCH",
+   "kind": "Umfang",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "topic",
+    "type",
+    "question",
+    "options",
+    "explanation",
+    "option_explanations",
+    "source_refs",
+    "version"
+   ],
+   "result": "Der abgebildete Gurt soll eine Kiste mit scharfkantigem Metallrand sichern. Wo führen Sie das gespannte Gurtband?",
+   "sources": [
+    "LS14-VZV",
+    "GURT-PRAXIS"
+   ]
+  },
+  {
+   "issue_id": "DE-021",
+   "id": "C-LS14-031",
+   "severity": "HOCH",
+   "kind": "Umfang",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "topic",
+    "type",
+    "question",
+    "options",
+    "explanation",
+    "option_explanations",
+    "source_refs",
+    "version"
+   ],
+   "result": "Der abgebildete Gurt ist länger als nötig. Die Last ist korrekt gesichert. Was tun Sie vor der Abfahrt mit dem freien Gurtende?",
+   "sources": [
+    "LS14-VZV",
+    "GURT-PRAXIS"
+   ]
+  },
+  {
+   "issue_id": "DE-022",
+   "id": "C-LS14-035",
+   "severity": "HOCH",
+   "kind": "Umfang",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "topic",
+    "type",
+    "question",
+    "options",
+    "explanation",
+    "option_explanations",
+    "source_refs",
+    "version"
+   ],
+   "result": "Für die gezeigte Gurtführung müssten Sie den Haken an einem unmarkierten Blechwinkel einhängen. Seine Eignung ist unbekannt. Wie gehen Sie vor?",
+   "sources": [
+    "LS14-VZV",
+    "GURT-PRAXIS"
+   ]
+  },
+  {
+   "issue_id": "DE-023",
+   "id": "C-GAM-016",
+   "severity": "MITTEL",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "question",
+    "source_refs",
+    "version"
+   ],
+   "result": "Das Moment um die Vorderachse ergibt 2,0 × 3,0 ÷ 4,0 = 1,5 t.",
+   "sources": [
+    "VZV-AN11-II-2.5",
+    "GAM-ASA-1.5",
+    "GAM-VTS-8",
+    "STATIK"
+   ]
+  },
+  {
+   "issue_id": "DE-024",
+   "id": "C-GAM-017",
+   "severity": "MITTEL",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "question",
+    "source_refs",
+    "version"
+   ],
+   "result": "Zuerst trägt die Vorderachse 2 × 1 ÷ 4 = 0,5 t, in der Mitte 1,0 t.",
+   "sources": [
+    "VZV-AN11-II-2.5",
+    "GAM-ASA-1.5",
+    "GAM-VTS-8",
+    "STATIK"
+   ]
+  },
+  {
+   "issue_id": "DE-025",
+   "id": "C-AK-013",
+   "severity": "MITTEL",
+   "kind": "Optionen",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "options",
+    "option_explanations",
+    "version"
+   ],
+   "result": "Die Aufliegerplatte stützt sich auf der Sattelkupplung ab.",
+   "sources": [
+    "AK28-VZV",
+    "AK28-ASA",
+    "AK28-R55",
+    "AK28-JSK"
+   ]
+  },
+  {
+   "issue_id": "DE-026",
+   "id": "C-AGS-024",
+   "severity": "MITTEL",
+   "kind": "Optionen",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "options",
+    "option_explanations",
+    "version"
+   ],
+   "result": "Der Film vermindert direkten Kontakt und Verschleiss.",
+   "sources": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-OEL"
+   ]
+  },
+  {
+   "issue_id": "DE-027",
+   "id": "C-AGS-068",
+   "severity": "MITTEL",
+   "kind": "Optionen",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "options",
+    "option_explanations",
+    "version"
+   ],
+   "result": "Eine geeignete Mischung schützt vor Gefrieren und schützt Werkstoffe im Kühlkreislauf.",
+   "sources": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-KUEHL"
+   ]
+  },
+  {
+   "issue_id": "DE-028",
+   "id": "C-STO-006",
+   "severity": "MITTEL",
+   "kind": "Wiederholung",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "question",
+    "options",
+    "explanation",
+    "option_explanations",
+    "source_refs",
+    "version"
+   ],
+   "result": "Beim gezeigten Test bleibt links das Schlusslicht dunkel. Nach dem Ersatz des passenden Leuchtmittels bleibt der Fehler bestehen. Welche Prüfung grenzt die Ursache weiter ein?",
+   "sources": [
+    "STO-VZV",
+    "ASA22",
+    "SVG29",
+    "HELLA-MASSE"
+   ]
+  },
+  {
+   "issue_id": "DE-029",
+   "id": "C-VS-037",
+   "severity": "MITTEL",
+   "kind": "Wiederholung",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "question",
+    "options",
+    "explanation",
+    "option_explanations",
+    "source_refs",
+    "version"
+   ],
+   "result": "Auf der Autobahn ist vor einer Baustelle 60 km/h signalisiert. Wie schnell dürfen Sie dort mit einem gewöhnlichen schweren Lastwagen bei guten Verhältnissen höchstens fahren?",
+   "sources": [
+    "VS13-VZV",
+    "VS13-ASA",
+    "VS13-V5",
+    "VS13-S22"
+   ]
+  },
+  {
+   "issue_id": "DE-030",
+   "id": "C-LS14-016",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Beide Pfeile und Zahlenwerte 1200/600 daN erhalten. Keine Verhältnisangabe.",
+   "applied": {
+    "learner_description": "Zwei senkrecht nach unten gerichtete Pfeile. Bei A steht 1200 daN, bei B 600 daN.",
+    "stem": "B zeigt eine Gewichtskraft von 600 daN. Wie verhält sich die Gewichtskraft von A dazu?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-031",
+   "id": "C-AGS-030",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Messwerte I 800/0, II 1100/600, III 1200/1200 U/min beibehalten. Keine Zustandslegende. Die Aufgabe prüft jetzt die Folge des geöffneten Zustands.",
+   "applied": {
+    "learner_description": "Messwerte Motorseite/Getriebeseite in U/min: I 800/0, II 1100/600, III 1200/1200.",
+    "stem": "In Phase I ist die Kupplung ganz geöffnet. Ein Fahrgang ist eingelegt und der Motor läuft. Warum kann das Fahrzeug trotzdem stehen?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-032",
+   "id": "C-UV-023",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Verletzten und noch nicht untersuchte Person darstellen. Die weitere Meldung an die Leitstelle nicht vorgeben.",
+   "applied": {
+    "learner_description": "Werkhof mit zwei Toren. Eine Person ist verletzt. Der Zustand einer weiteren Person wird noch abgeklärt.",
+    "stem": "Sie haben die abgebildete Lage der Leitstelle gemeldet. Nun klärt eine Helferin den Zustand der zweiten Person. Was vereinbaren Sie mit ihr?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-033",
+   "id": "C-BRA-034",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Elektrischen Signalweg und unabhängigen pneumatischen Versorgungsweg erkennbar machen. Keine Antwortsätze.",
+   "applied": {
+    "learner_description": "Drei verbundene Blöcke für Geber, Steuergerät und Modulator. Darunter ein eigener Druckluftweg vom Vorrat zum Zylinder.",
+    "stem": "Am Achsmodulator liegt der elektrische Bremsbefehl an. Die Druckluftzufuhr zum Modulator fehlt. Weshalb baut sich im gezeigten Bremszylinder kein Druck auf?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-034",
+   "id": "C-AGS-049",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Batterie, Starter und Kurbelwelle unterscheidbar halten. Keine Energieumwandlung ausschreiben.",
+   "applied": {
+    "learner_description": "Zwei getrennte Reihen zeigen die Bauteile beim Starten und Laden. In der oberen Reihe ist der Starter mit der Kurbelwelle verbunden.",
+    "stem": "Der Dieselmotor steht. Beim Startversuch dreht der Starter die Kurbelwelle. Welche Energieumwandlung findet dabei im Starter statt?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-035",
+   "id": "C-AGS-010",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Zulauf I, Speicher II und Abgänge III erkennbar lassen. Keine Aussage zum Druckverlauf.",
+   "applied": {
+    "learner_description": "Links I mit einer Leitung zu II. Von II gehen drei Leitungen zu den drei mit III markierten Bauteilen ab.",
+    "stem": "Bauteil I fördert bei diesem Common-Rail-System keinen Treibstoff mehr. Was geschieht bei laufendem Einspritzvorgang mit dem Druck im Rail?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-036",
+   "id": "C-AK-001",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "In der Lernendenansicht Formen und Lage beschreiben. Die Teileliste intern als Produktionsvorgabe behalten.",
+   "applied": {
+    "learner_description": "A: Ring mit seitlichem Ansatz. B: nach unten offene, gewölbte Schale. C: Platte mit nach unten ragendem Zapfen und Absatz.",
+    "stem": "Das Zugfahrzeug hat eine Kupplungskugel. Welches der skizzierten Teile am Anhänger umschliesst diese Kugel?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-037",
+   "id": "C-AK-002",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "In der Lernendenansicht Formen und Lage beschreiben. Die Teileliste intern als Produktionsvorgabe behalten.",
+   "applied": {
+    "learner_description": "A: Ring mit seitlichem Ansatz. B: nach unten offene, gewölbte Schale. C: Platte mit nach unten ragendem Zapfen und Absatz.",
+    "stem": "Bei einer Schulung sehen Sie die drei Gegenstücke von der Anhängerseite. Welches wird unter der Aufliegerplatte befestigt und vom Sattelverschluss umfasst?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-038",
+   "id": "C-ARZ-011",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Nur Form und Diagonale beschreiben.",
+   "applied": {
+    "learner_description": "Quadrat mit Diagonale von links oben nach rechts unten. Die untere linke Hälfte ist dunkel.",
+    "stem": "Auf der Anzeige eines digitalen Fahrtschreibers erscheint das abgebildete Aktivitätssymbol. Welche Zeitart zeigt es an?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-039",
+   "id": "C-SBH-007",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "applied": {
+    "learner_description": "Draufsicht rechts neben der Kabine. Auf der Höhe der drei Punkte folgen von links nach rechts: I, linke Grenze des ockerfarbenen Felds, II, rechte Grenze des blauen Felds, III.",
+    "stem": "Welcher Prüfkörper erscheint bei dieser Messung in beiden rechten Spiegeln?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-040",
+   "id": "C-SBH-019",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "applied": {
+    "learner_description": "Draufsicht mit Fahrzeugfront oben. Die Kamerafläche weitet sich nach hinten. Auf Höhe von I liegt ihre linke Begrenzung rechts vom Punkt. II liegt nahe der Mittelachse, III weiter rechts im breiteren Abschnitt.",
+    "stem": "Die Heckkamera zeigt den schraffierten Ausschnitt. Welcher Prüfkörper hinter dem Fahrzeug bleibt seitlich ausserhalb des Kamerabilds?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-041",
+   "id": "C-SBH-023",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "applied": {
+    "learner_description": "Der hohe Prüfkörper schneidet in der Seitenansicht die Linie vom Auge zur Fahrbahn. Zwischen der Spitze des kurzen Prüfkörpers und dieser Linie bleibt Abstand.",
+    "stem": "Zwei unterschiedlich hohe Prüfkörper stehen gleich weit vor der Kabine. Welcher ist durch die Frontscheibe zumindest teilweise zu sehen?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-042",
+   "id": "C-FZW-001",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "applied": {
+    "learner_description": "Von der Spitze nach oben folgen bei A Ölrand und beide Striche, bei B ein Strich, Ölrand und zweiter Strich, bei C beide Striche und Ölrand.",
+    "stem": "Drei Ölstände wurden nach Betriebsanleitung gemessen. Zwischen den beiden Querstrichen liegt der zulässige Bereich. Welcher Peilstab zeigt einen Ölstand in diesem Bereich?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-043",
+   "id": "C-FZW-003",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "applied": {
+    "learner_description": "Drei Füllbilder mit denselben zwei gestrichelten Linien. Vom Boden aufwärts: bei 1 und 2 untere Linie, Oberfläche, obere Linie. Bei 3 Oberfläche, untere Linie, obere Linie.",
+    "stem": "Die drei Bilder zeigen denselben Ausgleichsbehälter an drei Morgen, jeweils bei kaltem Motor und auf ebenem Boden. Bei welcher Kontrolle liegt der Stand unter der unteren Markierung?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-044",
+   "id": "C-LS14-005",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "applied": {
+    "learner_description": "Zwei gleich hohe Kisten auf gleicher Grundlinie. Der Punkt liegt bei A etwa auf einem Drittel der Höhe, bei B etwa auf drei Vierteln.",
+    "stem": "Die Lasten haben dieselbe Masse und Standfläche. Welche hat den tieferen Schwerpunkt?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-045",
+   "id": "C-LS14-021",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "applied": {
+    "learner_description": "Draufsicht mit Kabine oben. Die obere Kistenkante deckt sich bei A mit der oberen Ladeflächenkante. Bei B und C ist dazwischen freie Ladefläche sichtbar.",
+    "stem": "Die Stirnwand ist für die auftretenden Kräfte ausgelegt. In welcher Skizze liegt die Kiste bereits an der Stirnwand an?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-046",
+   "id": "C-TRV-032",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "status": "redaktionell gelöst",
+   "action": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "applied": {
+    "learner_description": "Das Gebiet ist als Rechteck gezeichnet. Beide Routen beginnen und enden darin. Der obere waagrechte Abschnitt von I liegt oberhalb der oberen Rechteckkante. Der untere Abschnitt von II liegt oberhalb der unteren Rechteckkante.",
+    "stem": "Eine Dauerbewilligung erfasst das im Plan umrandete Gebiet, das Ladegut und das heutige Zeitfenster. Welche Tour ist vollständig gedeckt?"
+   },
+   "final_asset_review": "Task 019"
+  },
+  {
+   "issue_id": "DE-047",
+   "id": "C-UV-014",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "UV23-TUN",
+     "active_code": "UV23-TUN",
+     "evidence": [
+      "https://blog.astra.admin.ch/wie-erkenne-ich-gefahr-im-tunnel/",
+      "https://www.tcs.ch/mam/Verkehrssicherheit/PDF/Booklets/broschuere-autobahn.pdf#page=25"
+     ],
+     "scope": "SOS-Nische, Standortermittlung. Ergänzend ASTRA-Broschüre: Unfall im Tunnel, mit Abstand rechts anhalten."
+    }
+   ],
+   "conclusion": "Der Standort des Tunneltelefons ist der Einsatzzentrale bekannt."
+  },
+  {
+   "issue_id": "DE-048",
+   "id": "C-UV-015",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "UV23-TUN",
+     "active_code": "UV23-TUN",
+     "evidence": [
+      "https://www.tcs.ch/mam/Verkehrssicherheit/PDF/Booklets/broschuere-autobahn.pdf#page=25"
+     ],
+     "scope": "SOS-Nische, Standortermittlung. Ergänzend ASTRA-Broschüre: Unfall im Tunnel, mit Abstand rechts anhalten."
+    }
+   ],
+   "conclusion": "So halten Sie Abstand zur Unfallstelle und lassen Platz für den Einsatz."
+  },
+  {
+   "issue_id": "DE-049",
+   "id": "C-SBH-011",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "SBH-OPTIK",
+     "active_code": "SBH-OPTIK",
+     "evidence": [
+      "https://farside.ph.utexas.edu/teaching/316/316.pdf#page=222"
+     ],
+     "scope": "Kap. 13: Konvexspiegel, Bildgrösse und Sichtfeld. Kamera: siehe Zusatzbelege, Bildfeld und Fehlerbilder."
+    }
+   ],
+   "conclusion": "Das breitere Sichtfeld bildet das gleiche Auto kleiner ab."
+  },
+  {
+   "issue_id": "DE-050",
+   "id": "C-SBH-012",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "SBH-OPTIK",
+     "active_code": "SBH-OPTIK",
+     "evidence": [
+      "https://farside.ph.utexas.edu/teaching/316/316.pdf#page=222"
+     ],
+     "scope": "Kap. 13: Konvexspiegel, Bildgrösse und Sichtfeld. Kamera: siehe Zusatzbelege, Bildfeld und Fehlerbilder."
+    }
+   ],
+   "conclusion": "Der Abbildungsmassstab hängt vom Sichtfeld ab. Auch Verlauf und Annäherung des Verkehrs müssen beurteilt werden."
+  },
+  {
+   "issue_id": "DE-051",
+   "id": "C-SBH-019",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "SBH-OPTIK",
+     "active_code": "SBH-OPTIK",
+     "evidence": [
+      "https://www.volvotrucks.com/en-en/news-stories/insights/articles/2024/jan/driving-with-a-camera-monitor-system-or-mirrors.html",
+      "https://downloads.regulations.gov/NHTSA-2018-0067-12540/attachment_1.pdf#page=146"
+     ],
+     "scope": "Kap. 13: Konvexspiegel, Bildgrösse und Sichtfeld. Kamera: siehe Zusatzbelege, Bildfeld und Fehlerbilder."
+    }
+   ],
+   "conclusion": "I steht neben dem Rand des erfassten Bereichs."
+  },
+  {
+   "issue_id": "DE-052",
+   "id": "C-SBH-027",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "SBH-OPTIK",
+     "active_code": "SBH-OPTIK",
+     "evidence": [
+      "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/2016/R046r6e.pdf#page=90",
+      "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V017-5599.pdf#page=2"
+     ],
+     "scope": "Kap. 13: Konvexspiegel, Bildgrösse und Sichtfeld. Kamera: siehe Zusatzbelege, Bildfeld und Fehlerbilder."
+    }
+   ],
+   "conclusion": "Der Vergleich mit der tatsächlichen Bewegung zeigt, dass das Bild nicht zuverlässig aktualisiert wird."
+  },
+  {
+   "issue_id": "DE-053",
+   "id": "C-AK-017",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "AK28-AK",
+     "active_code": "AK28-AK",
+     "evidence": [
+      "https://ep.alko-tech.com/al-ko/de_at/produkte/kugelkupplung-ak-161-ak-270_pdt_641",
+      "https://bremsen-schoebel.de/wp-content/uploads/2025/08/Anhaenger_Katalog_BSN_08_2025.pdf#page=11"
+     ],
+     "scope": "Kap. 4, S. 8: Verschleissanzeige für Kugel und Kopf. Herstellerbeschreibung zur separaten Sicherheitsanzeige siehe Produktbeleg."
+    }
+   ],
+   "conclusion": "Die Anzeige bestätigt zusätzlich, dass die Kugel in den Kopf eingetaucht ist."
+  },
+  {
+   "issue_id": "DE-054",
+   "id": "C-AK-018",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "AK28-AK",
+     "active_code": "AK28-AK",
+     "evidence": [
+      "https://www.esselmann-shop.de/WebRoot/Store26/Shops/90343984/64B1/0110/A20C/9E66/5560/0A0C/6D12/568B/Montage_AK161-270.pdf#page=8",
+      "https://ep.alko-tech.com/al-ko/de_at/produkte/kugelkupplung-ak-161-ak-270_pdt_641"
+     ],
+     "scope": "Kap. 4, S. 8: Verschleissanzeige für Kugel und Kopf. Herstellerbeschreibung zur separaten Sicherheitsanzeige siehe Produktbeleg."
+    }
+   ],
+   "conclusion": "Die Markierung beurteilt das Zusammenspiel beider Teile im angekuppelten Zustand."
+  },
+  {
+   "issue_id": "DE-055",
+   "id": "C-AK-030",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "AK28-AK",
+     "active_code": "AK28-AK",
+     "evidence": [
+      "https://www.esselmann-shop.de/WebRoot/Store26/Shops/90343984/64B1/0110/A20C/9E66/5560/0A0C/6D12/568B/Montage_AK161-270.pdf#page=8",
+      "https://ep.alko-tech.com/al-ko/de_at/produkte/kugelkupplung-ak-161-ak-270_pdt_641"
+     ],
+     "scope": "Kap. 4, S. 8: Verschleissanzeige für Kugel und Kopf. Herstellerbeschreibung zur separaten Sicherheitsanzeige siehe Produktbeleg."
+    }
+   ],
+   "conclusion": "Die Anzeige bewertet die Verbindung. Zur Eingrenzung des Verschleisses müssen die beteiligten Teile geprüft werden."
+  },
+  {
+   "issue_id": "DE-056",
+   "id": "C-STO-013",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "VG-CAM",
+     "active_code": "VG-CAM",
+     "evidence": [
+      "https://www.volvotrucks.com/en-en/news-stories/insights/articles/2024/jan/driving-with-a-camera-monitor-system-or-mirrors.html",
+      "https://www.gov.uk/guidance/carry-out-daily-heavy-goods-vehicle-hgv-walkaround-checks",
+      "https://downloads.regulations.gov/NHTSA-2018-0067-12540/attachment_1.pdf#page=146"
+     ],
+     "scope": "Indirekte Sicht, Seitenkamera/Monitor und Reinigung der Kameralinse"
+    }
+   ],
+   "conclusion": "Der örtliche Belag passt zur Störung nur eines Kamerabilds."
+  },
+  {
+   "issue_id": "DE-057",
+   "id": "C-STO-014",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "VG-CAM",
+     "active_code": "VG-CAM",
+     "evidence": [
+      "https://www.volvotrucks.com/en-en/news-stories/insights/articles/2024/jan/driving-with-a-camera-monitor-system-or-mirrors.html",
+      "https://www.gov.uk/guidance/carry-out-daily-heavy-goods-vehicle-hgv-walkaround-checks",
+      "https://downloads.regulations.gov/NHTSA-2018-0067-12540/attachment_1.pdf#page=146"
+     ],
+     "scope": "Indirekte Sicht, Seitenkamera/Monitor und Reinigung der Kameralinse"
+    }
+   ],
+   "conclusion": "Die notwendige Sicht auf der betroffenen Seite fehlt trotz Reinigungsversuch; die Funktion muss abgeklärt werden."
+  },
+  {
+   "issue_id": "DE-058",
+   "id": "C-STO-028",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "VG-HV",
+     "active_code": "VG-HV",
+     "evidence": [
+      "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/global/classic/our-values/safety/emergency-information/FL-Electric-and-FE-Electric-English.pdf#page=4"
+     ],
+     "scope": "Berühren, Schneiden und Öffnen von orangefarbenen Hochvoltkabeln vermeiden"
+    }
+   ],
+   "conclusion": "Sichtbefund und Lage reichen für die erste Meldung. Bis zur fachgerechten Abklärung ist der Hochvoltbereich nicht zu berühren."
+  },
+  {
+   "issue_id": "DE-059",
+   "id": "C-AGS-001",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "conclusion": "Das Einlassventil ist offen und der abwärtslaufende Kolben vergrössert den Zylinderraum."
+  },
+  {
+   "issue_id": "DE-060",
+   "id": "C-AGS-002",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "conclusion": "Das Volumen nimmt bei geschlossenen Ventilen ab und die Temperatur steigt."
+  },
+  {
+   "issue_id": "DE-061",
+   "id": "C-AGS-003",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "conclusion": "Im Arbeitstakt gibt das Gas Energie an den Kurbeltrieb ab."
+  },
+  {
+   "issue_id": "DE-062",
+   "id": "C-AGS-004",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "conclusion": "Das Pleuel verbindet den Kolben mit dem versetzten Zapfen der Kurbelwelle."
+  },
+  {
+   "issue_id": "DE-063",
+   "id": "C-AGS-005",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "conclusion": "Der versetzte Zapfen gibt der Kraft ausserhalb der Totpunkte einen wirksamen Hebelarm."
+  },
+  {
+   "issue_id": "DE-064",
+   "id": "C-AGS-006",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "conclusion": "Pro Kurbelwellenumdrehung bewegt sich der Kolben einmal auf und einmal ab. 2 × 2 = 4 Hübe."
+  },
+  {
+   "issue_id": "DE-065",
+   "id": "C-AGS-061",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "conclusion": "Der fein eingespritzte Diesel entzündet sich nach kurzer Verzögerung in der heissen Luft."
+  },
+  {
+   "issue_id": "DE-066",
+   "id": "C-AGS-065",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "conclusion": "Die Lage der Nocken bestimmt die Ventilbetätigung im Arbeitsspiel."
+  },
+  {
+   "issue_id": "DE-067",
+   "id": "C-AGS-063",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "AGS-FUNK",
+     "active_code": "AGS-FUNK",
+     "evidence": [
+      "https://www.bosch-mobility.com/de/loesungen/zuendung/zuendkerze/"
+     ],
+     "scope": "Fremdzündung des Kraftstoff-Luft-Gemischs"
+    }
+   ],
+   "conclusion": "Er entzündet das zündfähige Gas-Luft-Gemisch."
+  },
+  {
+   "issue_id": "DE-068",
+   "id": "C-BRA-043",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "BRA-HYD",
+     "active_code": "BRA-HYD",
+     "evidence": [
+      "https://d15nmabv5huvcn.cloudfront.net/asset/180128162393/document_oq0mkamm21019b4ec3fpbm4a26/vt0272-german.pdf#page=7",
+      "https://www.auto-ecole.lu/docs/Theorie_Technique_D.pdf#page=39"
+     ],
+     "scope": "S. 7: Rotor, Stator, Arbeitsmedium und Wärmeabfuhr. Technischer Grundlagenbeleg."
+    }
+   ],
+   "conclusion": "Der Impulsaustausch der Flüssigkeit wirkt der Rotordrehung entgegen."
+  },
+  {
+   "issue_id": "DE-069",
+   "id": "C-BRA-044",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "BRA-HYD",
+     "active_code": "BRA-HYD",
+     "evidence": [
+      "https://d15nmabv5huvcn.cloudfront.net/asset/180128162393/document_oq0mkamm21019b4ec3fpbm4a26/vt0272-german.pdf#page=7",
+      "https://www.auto-ecole.lu/docs/Theorie_Technique_D.pdf#page=39"
+     ],
+     "scope": "S. 7: Rotor, Stator, Arbeitsmedium und Wärmeabfuhr. Technischer Grundlagenbeleg."
+    }
+   ],
+   "conclusion": "Die Wärmeabfuhr begrenzt die dauerhaft nutzbare Bremsleistung."
+  },
+  {
+   "issue_id": "DE-070",
+   "id": "C-BRA-045",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "BRA-HYD",
+     "active_code": "BRA-HYD",
+     "evidence": [
+      "https://d15nmabv5huvcn.cloudfront.net/asset/180128162393/document_oq0mkamm21019b4ec3fpbm4a26/vt0272-german.pdf#page=7",
+      "https://www.auto-ecole.lu/docs/Theorie_Technique_D.pdf#page=39"
+     ],
+     "scope": "S. 7: Rotor, Stator, Arbeitsmedium und Wärmeabfuhr. Technischer Grundlagenbeleg."
+    }
+   ],
+   "conclusion": "Ohne Relativbewegung entsteht kein entsprechender Arbeitsstrom der Flüssigkeit."
+  },
+  {
+   "issue_id": "DE-071",
+   "id": "C-UV-029",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "status": "redaktionell gelöst",
+   "applied": [
+    {
+     "audit_code": "RES-TUN",
+     "active_code": "RES-TUN",
+     "evidence": [
+      "https://www.sicher-durch-den-tunnel.ch/verhalten-im-tunnel/bei-brand-des-eigenen-fahrzeuges/",
+      "https://blog.astra.admin.ch/panne-im-tunnel-was-tun/"
+     ],
+     "scope": "Verhalten bei Brand im eigenen Fahrzeug, Schritte 1–4. Ausfahrt nur, wenn gefahrlos möglich."
+    }
+   ],
+   "conclusion": "Wenn das gefahrlos möglich ist, soll das brennende Fahrzeug aus dem Tunnel gefahren werden."
+  },
+  {
+   "issue_id": "DE-072",
+   "id": "C-SBH-031",
+   "severity": "MITTEL",
+   "kind": "Zuordnung",
+   "status": "redaktionell gelöst",
+   "changed_fields": [
+    "question",
+    "related_categories",
+    "version"
+   ],
+   "result": "Der geschlossene Aufbau verdeckt die direkte Sicht nach hinten. Die Ladung überragt den Aufbau seitlich. Sie prüfen die Rücksicht mit den Aussenspiegeln. Der seitliche Fahrbahnbereich ist bei beiden Einstellungen einsehbar. Welche Einstellung erreicht zusätzlich auf beiden Seiten die erforderliche Sichtweite nach hinten?",
+   "sources": [
+    "SBH-VZV26",
+    "SBH-ASA31",
+    "RES-V58"
+   ]
+  }
+ ]
+}

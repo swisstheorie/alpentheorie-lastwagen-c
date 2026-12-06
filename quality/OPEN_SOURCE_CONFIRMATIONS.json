@@ -1,0 +1,1981 @@
+{
+ "date": "2026-12-06",
+ "assessed": 121,
+ "confirmed": 121,
+ "open": [],
+ "method": "Einzelnachweis zum Sachverhalt; Aufgabenwerte und sichtbare Befunde werden an der jeweiligen Lehrskizze geprüft. Bei zugangsbeschränktem Original dient die angegebene Fachquelle als Ersatz. Ausländische Handbücher belegen Technik, keine Schweizer Rechtsgrenzen.",
+ "questions": [
+  {
+   "id": "C-UV-014",
+   "status": "fachlich belegt",
+   "claim": "Der Standort des Tunneltelefons ist der Einsatzzentrale bekannt.",
+   "verification": [
+    {
+     "audit_code": "UV23-TUN",
+     "active_code": "UV23-TUN",
+     "evidence": [
+      "https://blog.astra.admin.ch/wie-erkenne-ich-gefahr-im-tunnel/",
+      "https://www.tcs.ch/mam/Verkehrssicherheit/PDF/Booklets/broschuere-autobahn.pdf#page=25"
+     ],
+     "scope": "SOS-Nische, Standortermittlung. Ergänzend ASTRA-Broschüre: Unfall im Tunnel, mit Abstand rechts anhalten."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-UV-015",
+   "status": "fachlich belegt",
+   "claim": "So halten Sie Abstand zur Unfallstelle und lassen Platz für den Einsatz.",
+   "verification": [
+    {
+     "audit_code": "UV23-TUN",
+     "active_code": "UV23-TUN",
+     "evidence": [
+      "https://www.tcs.ch/mam/Verkehrssicherheit/PDF/Booklets/broschuere-autobahn.pdf#page=25"
+     ],
+     "scope": "SOS-Nische, Standortermittlung. Ergänzend ASTRA-Broschüre: Unfall im Tunnel, mit Abstand rechts anhalten."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-SBH-011",
+   "status": "fachlich belegt",
+   "claim": "Das breitere Sichtfeld bildet das gleiche Auto kleiner ab.",
+   "verification": [
+    {
+     "audit_code": "SBH-OPTIK",
+     "active_code": "SBH-OPTIK",
+     "evidence": [
+      "https://farside.ph.utexas.edu/teaching/316/316.pdf#page=222"
+     ],
+     "scope": "Kap. 13: Konvexspiegel, Bildgrösse und Sichtfeld. Kamera: siehe Zusatzbelege, Bildfeld und Fehlerbilder."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-SBH-012",
+   "status": "fachlich belegt",
+   "claim": "Der Abbildungsmassstab hängt vom Sichtfeld ab. Auch Verlauf und Annäherung des Verkehrs müssen beurteilt werden.",
+   "verification": [
+    {
+     "audit_code": "SBH-OPTIK",
+     "active_code": "SBH-OPTIK",
+     "evidence": [
+      "https://farside.ph.utexas.edu/teaching/316/316.pdf#page=222"
+     ],
+     "scope": "Kap. 13: Konvexspiegel, Bildgrösse und Sichtfeld. Kamera: siehe Zusatzbelege, Bildfeld und Fehlerbilder."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-SBH-019",
+   "status": "fachlich belegt",
+   "claim": "I steht neben dem Rand des erfassten Bereichs.",
+   "verification": [
+    {
+     "audit_code": "SBH-OPTIK",
+     "active_code": "SBH-OPTIK",
+     "evidence": [
+      "https://www.volvotrucks.com/en-en/news-stories/insights/articles/2024/jan/driving-with-a-camera-monitor-system-or-mirrors.html",
+      "https://downloads.regulations.gov/NHTSA-2018-0067-12540/attachment_1.pdf#page=146"
+     ],
+     "scope": "Kap. 13: Konvexspiegel, Bildgrösse und Sichtfeld. Kamera: siehe Zusatzbelege, Bildfeld und Fehlerbilder."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-SBH-027",
+   "status": "fachlich belegt",
+   "claim": "Der Vergleich mit der tatsächlichen Bewegung zeigt, dass das Bild nicht zuverlässig aktualisiert wird.",
+   "verification": [
+    {
+     "audit_code": "SBH-OPTIK",
+     "active_code": "SBH-OPTIK",
+     "evidence": [
+      "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/2016/R046r6e.pdf#page=90",
+      "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V017-5599.pdf#page=2"
+     ],
+     "scope": "Kap. 13: Konvexspiegel, Bildgrösse und Sichtfeld. Kamera: siehe Zusatzbelege, Bildfeld und Fehlerbilder."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-RF-005",
+   "status": "fachlich belegt",
+   "claim": "Bei Zwillingsbereifung gilt der zweite Index. 150 entspricht 3350 kg je Reifen.",
+   "verification": [
+    {
+     "audit_code": "RF27-LI",
+     "active_code": "RF27-LI",
+     "evidence": [
+      "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/2020/R054r3am5e.pdf#page=23"
+     ],
+     "scope": "Annex 4, LI 150 und 154"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-RF-006",
+   "status": "fachlich belegt",
+   "claim": "7200 kg ÷ 2 = 3600 kg je Reifen. Beim Einzelindex 154 bleiben 3750 − 3600 = 150 kg.",
+   "verification": [
+    {
+     "audit_code": "RF27-LI",
+     "active_code": "RF27-LI",
+     "evidence": [
+      "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/2020/R054r3am5e.pdf#page=23"
+     ],
+     "scope": "Annex 4, LI 150 und 154"
+    }
+   ],
+   "calculation_from_audit": "3750-7200/2 = 150 kg"
+  },
+  {
+   "id": "C-RF-007",
+   "status": "fachlich belegt",
+   "claim": "L steht für die technische Geschwindigkeitskategorie 120 km/h.",
+   "verification": [
+    {
+     "audit_code": "RF27-R54",
+     "active_code": "RF27-R54",
+     "evidence": [
+      "https://www.unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/2013/R054r3e.pdf#page=7"
+     ],
+     "scope": "§2.28, Geschwindigkeitskategorie L"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-RF-022",
+   "status": "fachlich belegt",
+   "claim": "3850 − 3750 = 100 kg. Jeder Reifen muss seine eigene Radlast tragen können.",
+   "verification": [
+    {
+     "audit_code": "RF27-LI",
+     "active_code": "RF27-LI",
+     "evidence": [
+      "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/2020/R054r3am5e.pdf#page=23"
+     ],
+     "scope": "Annex 4, LI 150 und 154"
+    }
+   ],
+   "calculation_from_audit": "3850-3750 = 100 kg"
+  },
+  {
+   "id": "C-AK-001",
+   "status": "fachlich belegt",
+   "claim": "Die hohle Kugelpfanne des Kupplungskopfs sitzt auf der Kugel und wird darunter verriegelt.",
+   "verification": [
+    {
+     "audit_code": "AK28-R55",
+     "active_code": "AK28-R55",
+     "evidence": [
+      "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ%3AL_202600275",
+      "https://unece.org/sites/default/files/2025-05/R055r3e.pdf",
+      "https://unece.org/sites/default/files/2025-02/R055r3am3E.pdf"
+     ],
+     "scope": "Abschnitte 2.6 und 2.11, Anhänge 4 und 5. Bauarten, S-Wert und Kennzeichnung."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AK-002",
+   "status": "fachlich belegt",
+   "claim": "Der Königszapfen ragt an der Unterseite der Aufliegerplatte nach unten.",
+   "verification": [
+    {
+     "audit_code": "AK28-R55",
+     "active_code": "AK28-R55",
+     "evidence": [
+      "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ%3AL_202600275",
+      "https://unece.org/sites/default/files/2025-05/R055r3e.pdf",
+      "https://unece.org/sites/default/files/2025-02/R055r3am3E.pdf"
+     ],
+     "scope": "Abschnitte 2.6 und 2.11, Anhänge 4 und 5. Bauarten, S-Wert und Kennzeichnung."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AK-004",
+   "status": "fachlich belegt",
+   "claim": "Er verbindet die Öse formschlüssig mit der Kupplung.",
+   "verification": [
+    {
+     "audit_code": "AK28-R55",
+     "active_code": "AK28-R55",
+     "evidence": [
+      "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ%3AL_202600275",
+      "https://unece.org/sites/default/files/2025-05/R055r3e.pdf",
+      "https://unece.org/sites/default/files/2025-02/R055r3am3E.pdf"
+     ],
+     "scope": "Abschnitte 2.6 und 2.11, Anhänge 4 und 5. Bauarten, S-Wert und Kennzeichnung."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AK-013",
+   "status": "fachlich belegt",
+   "claim": "Die Aufliegerplatte stützt sich auf der Sattelkupplung ab.",
+   "verification": [
+    {
+     "audit_code": "AK28-R55",
+     "active_code": "AK28-R55",
+     "evidence": [
+      "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ%3AL_202600275",
+      "https://unece.org/sites/default/files/2025-05/R055r3e.pdf",
+      "https://unece.org/sites/default/files/2025-02/R055r3am3E.pdf"
+     ],
+     "scope": "Abschnitte 2.6 und 2.11, Anhänge 4 und 5. Bauarten, S-Wert und Kennzeichnung."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AK-015",
+   "status": "fachlich belegt",
+   "claim": "S bezeichnet die statisch zulässige vertikale Belastung der Kupplung.",
+   "verification": [
+    {
+     "audit_code": "AK28-R55",
+     "active_code": "AK28-R55",
+     "evidence": [
+      "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ%3AL_202600275",
+      "https://unece.org/sites/default/files/2025-05/R055r3e.pdf",
+      "https://unece.org/sites/default/files/2025-02/R055r3am3E.pdf"
+     ],
+     "scope": "Abschnitte 2.6 und 2.11, Anhänge 4 und 5. Bauarten, S-Wert und Kennzeichnung."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AK-016",
+   "status": "fachlich belegt",
+   "claim": "Alle drei Höchstwerte müssen eingehalten sein. Der kleinste beträgt 75 kg.",
+   "verification": [
+    {
+     "audit_code": "AK28-R55",
+     "active_code": "AK28-R55",
+     "evidence": [
+      "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ%3AL_202600275",
+      "https://unece.org/sites/default/files/2025-05/R055r3e.pdf",
+      "https://unece.org/sites/default/files/2025-02/R055r3am3E.pdf"
+     ],
+     "scope": "Abschnitte 2.6 und 2.11, Anhänge 4 und 5. Bauarten, S-Wert und Kennzeichnung."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AK-017",
+   "status": "fachlich belegt",
+   "claim": "Die Anzeige bestätigt zusätzlich, dass die Kugel in den Kopf eingetaucht ist.",
+   "verification": [
+    {
+     "audit_code": "AK28-AK",
+     "active_code": "AK28-AK",
+     "evidence": [
+      "https://ep.alko-tech.com/al-ko/de_at/produkte/kugelkupplung-ak-161-ak-270_pdt_641",
+      "https://bremsen-schoebel.de/wp-content/uploads/2025/08/Anhaenger_Katalog_BSN_08_2025.pdf#page=11"
+     ],
+     "scope": "Kap. 4, S. 8: Verschleissanzeige für Kugel und Kopf. Herstellerbeschreibung zur separaten Sicherheitsanzeige siehe Produktbeleg."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AK-018",
+   "status": "fachlich belegt",
+   "claim": "Die Markierung beurteilt das Zusammenspiel beider Teile im angekuppelten Zustand.",
+   "verification": [
+    {
+     "audit_code": "AK28-AK",
+     "active_code": "AK28-AK",
+     "evidence": [
+      "https://www.esselmann-shop.de/WebRoot/Store26/Shops/90343984/64B1/0110/A20C/9E66/5560/0A0C/6D12/568B/Montage_AK161-270.pdf#page=8",
+      "https://ep.alko-tech.com/al-ko/de_at/produkte/kugelkupplung-ak-161-ak-270_pdt_641"
+     ],
+     "scope": "Kap. 4, S. 8: Verschleissanzeige für Kugel und Kopf. Herstellerbeschreibung zur separaten Sicherheitsanzeige siehe Produktbeleg."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AK-021",
+   "status": "fachlich belegt",
+   "claim": "Klasse A umfasst Kupplungskugeln, Klasse B die zugehörigen Kupplungsköpfe. Die konkrete Freigabe bleibt zu prüfen.",
+   "verification": [
+    {
+     "audit_code": "AK28-R55",
+     "active_code": "AK28-R55",
+     "evidence": [
+      "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ%3AL_202600275",
+      "https://unece.org/sites/default/files/2025-05/R055r3e.pdf",
+      "https://unece.org/sites/default/files/2025-02/R055r3am3E.pdf"
+     ],
+     "scope": "Abschnitte 2.6 und 2.11, Anhänge 4 und 5. Bauarten, S-Wert und Kennzeichnung."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AK-022",
+   "status": "fachlich belegt",
+   "claim": "Der Kupplungsträger leitet Kräfte von der Kupplung in die tragende Fahrzeugstruktur ein.",
+   "verification": [
+    {
+     "audit_code": "AK28-R55",
+     "active_code": "AK28-R55",
+     "evidence": [
+      "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ%3AL_202600275",
+      "https://unece.org/sites/default/files/2025-05/R055r3e.pdf",
+      "https://unece.org/sites/default/files/2025-02/R055r3am3E.pdf"
+     ],
+     "scope": "Abschnitte 2.6 und 2.11, Anhänge 4 und 5. Bauarten, S-Wert und Kennzeichnung."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AK-024",
+   "status": "fachlich belegt",
+   "claim": "Sie ist in der Vertikalebene fest mit dem Anhänger verbunden und kann Stützlast übertragen.",
+   "verification": [
+    {
+     "audit_code": "AK28-R55",
+     "active_code": "AK28-R55",
+     "evidence": [
+      "https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ%3AL_202600275",
+      "https://unece.org/sites/default/files/2025-05/R055r3e.pdf",
+      "https://unece.org/sites/default/files/2025-02/R055r3am3E.pdf"
+     ],
+     "scope": "Abschnitte 2.6 und 2.11, Anhänge 4 und 5. Bauarten, S-Wert und Kennzeichnung."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AK-030",
+   "status": "fachlich belegt",
+   "claim": "Die Anzeige bewertet die Verbindung. Zur Eingrenzung des Verschleisses müssen die beteiligten Teile geprüft werden.",
+   "verification": [
+    {
+     "audit_code": "AK28-AK",
+     "active_code": "AK28-AK",
+     "evidence": [
+      "https://www.esselmann-shop.de/WebRoot/Store26/Shops/90343984/64B1/0110/A20C/9E66/5560/0A0C/6D12/568B/Montage_AK161-270.pdf#page=8",
+      "https://ep.alko-tech.com/al-ko/de_at/produkte/kugelkupplung-ak-161-ak-270_pdt_641"
+     ],
+     "scope": "Kap. 4, S. 8: Verschleissanzeige für Kugel und Kopf. Herstellerbeschreibung zur separaten Sicherheitsanzeige siehe Produktbeleg."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-001",
+   "status": "fachlich belegt",
+   "claim": "Feld II zeigt den Füllstand. Auch bei ausreichender Ölmenge kann der Öldruck ungenügend sein.",
+   "verification": [
+    {
+     "audit_code": "VG-FL",
+     "active_code": "VG-FL",
+     "evidence": [
+      "https://driverguide.volvotrucks.com/lang/en/chassi/Z0000FL/topic/256503"
+     ],
+     "scope": "Öldruckwarnung und fahrzeugspezifische Filterbeladungsanzeigen; Lehrgrafik ist kein Abbild des Herstellerdisplays"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-002",
+   "status": "fachlich belegt",
+   "claim": "Die rote Druckwarnung bei laufendem Motor erfordert einen sicheren Halt und das Abstellen des Motors.",
+   "verification": [
+    {
+     "audit_code": "VG-FL",
+     "active_code": "VG-FL",
+     "evidence": [
+      "https://driverguide.volvotrucks.com/lang/en/chassi/Z0000FL/topic/256503"
+     ],
+     "scope": "Öldruckwarnung und fahrzeugspezifische Filterbeladungsanzeigen; Lehrgrafik ist kein Abbild des Herstellerdisplays"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-003",
+   "status": "fachlich belegt",
+   "claim": "Die Spur beginnt an II und verläuft von dort nach unten. Das grenzt den Bereich ein, beweist aber noch kein bestimmtes defektes Teil.",
+   "verification": [
+    {
+     "audit_code": "VG-COOL",
+     "active_code": "VG-COOL",
+     "evidence": [
+      "https://dtnacontent-dtna.prd.freightliner.com/content/dam/public/dtna-servicelit/dtna/pdfs/en_us/freightliner/drivers-manuals/EconicSD%20Operator%27s%20Manual.pdf#page=163"
+     ],
+     "scope": "Warnhinweis: Deckel bei heissem Motor/Kühler nicht entfernen; Lehrspur als vereinfachter Beobachtungsfall"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-004",
+   "status": "fachlich belegt",
+   "claim": "Im heissen Kühlsystem kann Überdruck bestehen. Beim Öffnen drohen Verbrühungen.",
+   "verification": [
+    {
+     "audit_code": "VG-COOL",
+     "active_code": "VG-COOL",
+     "evidence": [
+      "https://dtnacontent-dtna.prd.freightliner.com/content/dam/public/dtna-servicelit/dtna/pdfs/en_us/freightliner/drivers-manuals/EconicSD%20Operator%27s%20Manual.pdf#page=163"
+     ],
+     "scope": "Warnhinweis: Deckel bei heissem Motor/Kühler nicht entfernen; Lehrspur als vereinfachter Beobachtungsfall"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-011",
+   "status": "fachlich belegt",
+   "claim": "Ein schwächer werdendes Bordnetz zusammen mit fehlender Anlasserdrehung weist zuerst auf den elektrischen Startpfad. Batterie, Verbindungen und Anlasser bleiben mögliche Ursachen.",
+   "verification": [
+    {
+     "audit_code": "VG-BAT",
+     "active_code": "VG-BAT",
+     "evidence": [
+      "https://www.hella.com/partnerworld/assets/documents/1694_Broschuere_Starter_und_Generatoren_HELLA_DE.pdf#page=13"
+     ],
+     "scope": "Batterie- und Spannungsanzeige; gespeicherte Meldungen als Hilfsmittel bei der Fehlersuche, ohne modellübergreifende Schwellwerte"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-012",
+   "status": "fachlich belegt",
+   "claim": "Die vorhandene Anlasserdrehung unterscheidet diesen Fall von einem fehlenden Startvorgang. Weitere Ursachen brauchen andere Anhaltspunkte.",
+   "verification": [
+    {
+     "audit_code": "VG-BAT",
+     "active_code": "VG-BAT",
+     "evidence": [
+      "https://www.hella.com/partnerworld/assets/documents/1694_Broschuere_Starter_und_Generatoren_HELLA_DE.pdf#page=13"
+     ],
+     "scope": "Batterie- und Spannungsanzeige; gespeicherte Meldungen als Hilfsmittel bei der Fehlersuche, ohne modellübergreifende Schwellwerte"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-013",
+   "status": "fachlich belegt",
+   "claim": "Der örtliche Belag passt zur Störung nur eines Kamerabilds.",
+   "verification": [
+    {
+     "audit_code": "VG-CAM",
+     "active_code": "VG-CAM",
+     "evidence": [
+      "https://www.volvotrucks.com/en-en/news-stories/insights/articles/2024/jan/driving-with-a-camera-monitor-system-or-mirrors.html",
+      "https://www.gov.uk/guidance/carry-out-daily-heavy-goods-vehicle-hgv-walkaround-checks",
+      "https://downloads.regulations.gov/NHTSA-2018-0067-12540/attachment_1.pdf#page=146"
+     ],
+     "scope": "Indirekte Sicht, Seitenkamera/Monitor und Reinigung der Kameralinse"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-014",
+   "status": "fachlich belegt",
+   "claim": "Die notwendige Sicht auf der betroffenen Seite fehlt trotz Reinigungsversuch; die Funktion muss abgeklärt werden.",
+   "verification": [
+    {
+     "audit_code": "VG-CAM",
+     "active_code": "VG-CAM",
+     "evidence": [
+      "https://www.volvotrucks.com/en-en/news-stories/insights/articles/2024/jan/driving-with-a-camera-monitor-system-or-mirrors.html",
+      "https://www.gov.uk/guidance/carry-out-daily-heavy-goods-vehicle-hgv-walkaround-checks",
+      "https://downloads.regulations.gov/NHTSA-2018-0067-12540/attachment_1.pdf#page=146"
+     ],
+     "scope": "Indirekte Sicht, Seitenkamera/Monitor und Reinigung der Kameralinse"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-017",
+   "status": "fachlich belegt",
+   "claim": "Im Schema steht am Zweig II 15 A. Massgeblich bleibt die Herstellerangabe für den konkreten Stromkreis.",
+   "verification": [
+    {
+     "audit_code": "VG-FUSE",
+     "active_code": "VG-FUSE",
+     "evidence": [
+      "https://driverguide.volvotrucks.us/lang/en/chassi/NRVNL860/topic/297475/"
+     ],
+     "scope": "Schutz des Stromkreises, keine Sicherung mit höherem Nennstrom, Werkstattabklärung; 10/15/20 A im Bild sind fiktive Angaben"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-018",
+   "status": "fachlich belegt",
+   "claim": "Die wiederholte Auslösung weist auf einen fortbestehenden Fehler hin. Eine stärkere Sicherung oder Überbrückung schützt den Stromkreis nicht wie vorgesehen.",
+   "verification": [
+    {
+     "audit_code": "VG-FUSE",
+     "active_code": "VG-FUSE",
+     "evidence": [
+      "https://driverguide.volvotrucks.us/lang/en/chassi/NRVNL860/topic/297475/"
+     ],
+     "scope": "Schutz des Stromkreises, keine Sicherung mit höherem Nennstrom, Werkstattabklärung; 10/15/20 A im Bild sind fiktive Angaben"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-021",
+   "status": "fachlich belegt",
+   "claim": "Die Begleitkennzeichnung von II unterscheidet den konkreten Handlungsauftrag von I.",
+   "verification": [
+    {
+     "audit_code": "VG-FL",
+     "active_code": "VG-FL",
+     "evidence": [
+      "https://driverguide.volvotrucks.com/lang/en/chassi/Z0000FL/topic/256503"
+     ],
+     "scope": "Öldruckwarnung und fahrzeugspezifische Filterbeladungsanzeigen; Lehrgrafik ist kein Abbild des Herstellerdisplays"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-022",
+   "status": "fachlich belegt",
+   "claim": "Die Anzeige belegt den erkannten Zustand und den gezeigten Auftrag, nicht den Defekt eines konkreten Bauteils.",
+   "verification": [
+    {
+     "audit_code": "VG-FL",
+     "active_code": "VG-FL",
+     "evidence": [
+      "https://driverguide.volvotrucks.com/lang/en/chassi/Z0000FL/topic/256503"
+     ],
+     "scope": "Öldruckwarnung und fahrzeugspezifische Filterbeladungsanzeigen; Lehrgrafik ist kein Abbild des Herstellerdisplays"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-024",
+   "status": "fachlich belegt",
+   "claim": "Eintrittsbedingung, Meldung und weiteres Verhalten helfen, den Fehler einzugrenzen, ohne eine Diagnose vorwegzunehmen.",
+   "verification": [
+    {
+     "audit_code": "VG-BAT",
+     "active_code": "VG-BAT",
+     "evidence": [
+      "https://jatonkam35s.com/M915TMs/m915_TM%209-2320-302-20.pdf#page=133"
+     ],
+     "scope": "Batterie- und Spannungsanzeige; gespeicherte Meldungen als Hilfsmittel bei der Fehlersuche, ohne modellübergreifende Schwellwerte"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-026",
+   "status": "fachlich belegt",
+   "claim": "Die Anzeige weist auf eine nicht erfüllte Startbedingung hin. Ist sie nicht herstellbar, ist eine Abklärung nötig.",
+   "verification": [
+    {
+     "audit_code": "VG-START",
+     "active_code": "VG-START",
+     "evidence": [
+      "https://www.eaton.com/content/dam/eaton/products/transmissions/vehicle-transmissions/driver-instructions/eaton-autoshift-gen-3-transmission-driver-instructions-trdr0930-en-us.pdf#page=16"
+     ],
+     "scope": "Beispiel eines Startsystems, das Getriebeneutralstellung voraussetzt"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-028",
+   "status": "fachlich belegt",
+   "claim": "Sichtbefund und Lage reichen für die erste Meldung. Bis zur fachgerechten Abklärung ist der Hochvoltbereich nicht zu berühren.",
+   "verification": [
+    {
+     "audit_code": "VG-HV",
+     "active_code": "VG-HV",
+     "evidence": [
+      "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/global/classic/our-values/safety/emergency-information/FL-Electric-and-FE-Electric-English.pdf#page=4"
+     ],
+     "scope": "Berühren, Schneiden und Öffnen von orangefarbenen Hochvoltkabeln vermeiden"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-STO-030",
+   "status": "fachlich belegt",
+   "claim": "Abgesenkt bedeutet nicht sicher verriegelt. Die unbeantwortete Warnung muss vor dem Anfahren abgeklärt werden.",
+   "verification": [
+    {
+     "audit_code": "VG-CAB",
+     "active_code": "VG-CAB",
+     "evidence": [
+      "https://www.udtrucks.com/sites/default/files/2024-07/Quon%20Owners%20Manual%20-%20Nov%2023.pdf#page=318"
+     ],
+     "scope": "Prüfung auf Meldung einer nicht verriegelten Kippkabine nach dem Absenken"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-FZW-003",
+   "status": "fachlich belegt",
+   "claim": "Nur bei Kontrolle 3 liegt die Flüssigkeitsoberfläche unter der unteren Markierung.",
+   "verification": [
+    {
+     "audit_code": "FZW-VOLVO-KONTROLLE",
+     "active_code": "FZW-VOLVO-KONTROLLE",
+     "evidence": [
+      "https://dtnacontent-dtna.prd.freightliner.com/content/dam/public/dtna-servicelit/dtna/pdfs/en_us/freightliner/drivers-manuals/EconicSD%20Operator%27s%20Manual.pdf#page=163"
+     ],
+     "scope": "Exterior lights, oil/coolant/washer fluid and wipers; technische Referenz, keine Übernahme von Modellwerten"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-FZW-004",
+   "status": "fachlich belegt",
+   "claim": "Ein sinkender Stand kann schon innerhalb des zulässigen Bereichs sichtbar sein. Die Messreihe allein zeigt aber weder die Ursache noch die Stelle eines möglichen Verlusts.",
+   "verification": [
+    {
+     "audit_code": "FZW-VOLVO-KONTROLLE",
+     "active_code": "FZW-VOLVO-KONTROLLE",
+     "evidence": [
+      "https://dtnacontent-dtna.prd.freightliner.com/content/dam/public/dtna-servicelit/dtna/pdfs/en_us/freightliner/drivers-manuals/EconicSD%20Operator%27s%20Manual.pdf#page=163"
+     ],
+     "scope": "Exterior lights, oil/coolant/washer fluid and wipers; technische Referenz, keine Übernahme von Modellwerten"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-FZW-005",
+   "status": "fachlich belegt",
+   "claim": "Auf Leuchte A verdecken Schlammflecken einen Teil der Streuscheibe. Die Funktionsprobe allein macht die Reinigung nicht überflüssig.",
+   "verification": [
+    {
+     "audit_code": "FZW-VOLVO-KONTROLLE",
+     "active_code": "FZW-VOLVO-KONTROLLE",
+     "evidence": [
+      "https://www.gov.uk/guidance/carry-out-daily-heavy-goods-vehicle-hgv-walkaround-checks"
+     ],
+     "scope": "Exterior lights, oil/coolant/washer fluid and wipers; technische Referenz, keine Übernahme von Modellwerten"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-FZW-007",
+   "status": "fachlich belegt",
+   "claim": "In Bild B ist das markierte Wischfeld frei. In A und C verbleiben Wasserstreifen im Feld.",
+   "verification": [
+    {
+     "audit_code": "FZW-VOLVO-KONTROLLE",
+     "active_code": "FZW-VOLVO-KONTROLLE",
+     "evidence": [
+      "https://www.gov.uk/guidance/carry-out-daily-heavy-goods-vehicle-hgv-walkaround-checks"
+     ],
+     "scope": "Exterior lights, oil/coolant/washer fluid and wipers; technische Referenz, keine Übernahme von Modellwerten"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-FZW-008",
+   "status": "fachlich belegt",
+   "claim": "Eine eingerissene Wischerlippe erfüllt ihre Aufgabe nicht zuverlässig. Nach dem Ersatz zeigt eine erneute Probe, ob das Wischfeld wieder frei ist.",
+   "verification": [
+    {
+     "audit_code": "FZW-VOLVO-KONTROLLE",
+     "active_code": "FZW-VOLVO-KONTROLLE",
+     "evidence": [
+      "https://www.gov.uk/guidance/carry-out-daily-heavy-goods-vehicle-hgv-walkaround-checks"
+     ],
+     "scope": "Exterior lights, oil/coolant/washer fluid and wipers; technische Referenz, keine Übernahme von Modellwerten"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-FZW-021",
+   "status": "fachlich belegt",
+   "claim": "Die angegebenen Einsatzgrenzen −15 °C und −25 °C liegen unter der erwarteten Temperatur. Mischung A ist nur bis −5 °C ausgewiesen.",
+   "verification": [
+    {
+     "audit_code": "FZW-VOLVO-KONTROLLE",
+     "active_code": "FZW-VOLVO-KONTROLLE",
+     "evidence": [
+      "https://www.rubag.ch/sites/default/files/2025-04/ba_schaeffer_2430-2-typ-3024-de_compressed.pdf#page=144"
+     ],
+     "scope": "Exterior lights, oil/coolant/washer fluid and wipers; technische Referenz, keine Übernahme von Modellwerten"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-FZW-022",
+   "status": "fachlich belegt",
+   "claim": "Etikett B bezieht sich auf das Produkt. Ohne die bekannte Zusammensetzung des gemischten Behälterinhalts ist dessen Frostgrenze nicht aus dem Etikett ableitbar.",
+   "verification": [
+    {
+     "audit_code": "FZW-VOLVO-KONTROLLE",
+     "active_code": "FZW-VOLVO-KONTROLLE",
+     "evidence": [
+      "https://www.rubag.ch/sites/default/files/2025-04/ba_schaeffer_2430-2-typ-3024-de_compressed.pdf#page=144"
+     ],
+     "scope": "Exterior lights, oil/coolant/washer fluid and wipers; technische Referenz, keine Übernahme von Modellwerten"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-FZW-027",
+   "status": "fachlich belegt",
+   "claim": "Service und Abfahrtskontrolle haben unterschiedliche Aufgaben. Die Kontrolle beurteilt den aktuellen Zustand des Fahrzeugs unmittelbar vor dem Einsatz.",
+   "verification": [
+    {
+     "audit_code": "FZW-VOLVO-KONTROLLE",
+     "active_code": "FZW-VOLVO-KONTROLLE",
+     "evidence": [
+      "https://www.gov.uk/guidance/carry-out-daily-heavy-goods-vehicle-hgv-walkaround-checks"
+     ],
+     "scope": "Exterior lights, oil/coolant/washer fluid and wipers; technische Referenz, keine Übernahme von Modellwerten"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-001",
+   "status": "fachlich belegt",
+   "claim": "Das Einlassventil ist offen und der abwärtslaufende Kolben vergrössert den Zylinderraum.",
+   "verification": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-002",
+   "status": "fachlich belegt",
+   "claim": "Das Volumen nimmt bei geschlossenen Ventilen ab und die Temperatur steigt.",
+   "verification": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-003",
+   "status": "fachlich belegt",
+   "claim": "Im Arbeitstakt gibt das Gas Energie an den Kurbeltrieb ab.",
+   "verification": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-004",
+   "status": "fachlich belegt",
+   "claim": "Das Pleuel verbindet den Kolben mit dem versetzten Zapfen der Kurbelwelle.",
+   "verification": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-005",
+   "status": "fachlich belegt",
+   "claim": "Der versetzte Zapfen gibt der Kraft ausserhalb der Totpunkte einen wirksamen Hebelarm.",
+   "verification": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-006",
+   "status": "fachlich belegt",
+   "claim": "Pro Kurbelwellenumdrehung bewegt sich der Kolben einmal auf und einmal ab. 2 × 2 = 4 Hübe.",
+   "verification": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "calculation_from_audit": "2*2 = 4 Hübe"
+  },
+  {
+   "id": "C-AGS-031",
+   "status": "fachlich belegt",
+   "claim": "I steht zwischen Motor und Schaltgetriebe für die Kupplung.",
+   "verification": [
+    {
+     "audit_code": "AGS-DIFF",
+     "active_code": "AGS-DIFF",
+     "evidence": [
+      "https://www.eaton.com/content/dam/eaton-cummins/products/endurant/endurant-service-manual-TRSM0950-en-us.pdf#page=38"
+     ],
+     "scope": "# 5 things you need to know before buying an aftermarket differential"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-032",
+   "status": "fachlich belegt",
+   "claim": "Sie verbindet den Getriebeausgang mit dem räumlich entfernten Achsantrieb.",
+   "verification": [
+    {
+     "audit_code": "AGS-DIFF",
+     "active_code": "AGS-DIFF",
+     "evidence": [
+      "https://media.defense.gov/2014/Jun/20/2002655918/-1/-1/1/140620-N-ZZ182-6559.pdf#page=101"
+     ],
+     "scope": "# 5 things you need to know before buying an aftermarket differential"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-033",
+   "status": "fachlich belegt",
+   "claim": "Jedes angetriebene Rad ist über seine Achswelle mit dem Differenzial verbunden.",
+   "verification": [
+    {
+     "audit_code": "AGS-DIFF",
+     "active_code": "AGS-DIFF",
+     "evidence": [
+      "https://www.eaton.com/content/dam/eaton/products/differentials-traction-control/eaton-ebook-5-things-differentials-epdl200-0617.pdf#page=5"
+     ],
+     "scope": "# 5 things you need to know before buying an aftermarket differential"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-040",
+   "status": "fachlich belegt",
+   "claim": "Es läuft auf dem äusseren Kreisbogen mit grösserem Radius.",
+   "verification": [
+    {
+     "audit_code": "AGS-DIFF",
+     "active_code": "AGS-DIFF",
+     "evidence": [
+      "https://www.eaton.com/content/dam/eaton/products/differentials-traction-control/eaton-ebook-5-things-differentials-epdl200-0617.pdf#page=5"
+     ],
+     "scope": "# 5 things you need to know before buying an aftermarket differential"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-041",
+   "status": "fachlich belegt",
+   "claim": "Das äussere Rad kann in derselben Zeit mehr Umdrehungen ausführen.",
+   "verification": [
+    {
+     "audit_code": "AGS-DIFF",
+     "active_code": "AGS-DIFF",
+     "evidence": [
+      "https://www.eaton.com/content/dam/eaton/products/differentials-traction-control/eaton-ebook-5-things-differentials-epdl200-0617.pdf#page=5"
+     ],
+     "scope": "# 5 things you need to know before buying an aftermarket differential"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-042",
+   "status": "fachlich belegt",
+   "claim": "Die unterschiedlichen Wege müssten durch Reifenschlupf oder Verspannung im Antrieb ausgeglichen werden.",
+   "verification": [
+    {
+     "audit_code": "AGS-DIFF",
+     "active_code": "AGS-DIFF",
+     "evidence": [
+      "https://www.eaton.com/content/dam/eaton/products/differentials-traction-control/eaton-ebook-5-things-differentials-epdl200-0617.pdf#page=5"
+     ],
+     "scope": "# 5 things you need to know before buying an aftermarket differential"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-061",
+   "status": "fachlich belegt",
+   "claim": "Der fein eingespritzte Diesel entzündet sich nach kurzer Verzögerung in der heissen Luft.",
+   "verification": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-063",
+   "status": "fachlich belegt",
+   "claim": "Er entzündet das zündfähige Gas-Luft-Gemisch.",
+   "verification": [
+    {
+     "audit_code": "AGS-FUNK",
+     "active_code": "AGS-FUNK",
+     "evidence": [
+      "https://www.bosch-mobility.com/de/loesungen/zuendung/zuendkerze/"
+     ],
+     "scope": "Fremdzündung des Kraftstoff-Luft-Gemischs"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-065",
+   "status": "fachlich belegt",
+   "claim": "Die Lage der Nocken bestimmt die Ventilbetätigung im Arbeitsspiel.",
+   "verification": [
+    {
+     "audit_code": "AGS-MOTOR",
+     "active_code": "AGS-MOTOR",
+     "evidence": [
+      "https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL1.pdf#page=42"
+     ],
+     "scope": "Module 1: Diesel Engine Fundamentals, Aufbau von Kolben, Pleuel, Kurbel- und Nockenwelle sowie Fundamentals of the Diesel Cycle."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-001",
+   "status": "fachlich belegt",
+   "claim": "Der Kompressor verdichtet angesaugte Luft.",
+   "verification": [
+    {
+     "audit_code": "BRA-SUP",
+     "active_code": "BRA-SUP",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/air-supply-subsystem"
+     ],
+     "scope": "Druckaufbau, Vorräte, Regelung und Warnung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-002",
+   "status": "fachlich belegt",
+   "claim": "Weniger Feuchtigkeit bedeutet weniger Kondensat, das gefrieren kann.",
+   "verification": [
+    {
+     "audit_code": "BRA-SUP",
+     "active_code": "BRA-SUP",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/air-supply-subsystem"
+     ],
+     "scope": "Druckaufbau, Vorräte, Regelung und Warnung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-003",
+   "status": "fachlich belegt",
+   "claim": "Der Behälter puffert den momentanen Luftbedarf der Bremse.",
+   "verification": [
+    {
+     "audit_code": "BRA-SUP",
+     "active_code": "BRA-SUP",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/air-supply-subsystem"
+     ],
+     "scope": "Druckaufbau, Vorräte, Regelung und Warnung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-004",
+   "status": "fachlich belegt",
+   "claim": "Beim Absinken setzt sie erst an der unteren Schaltschwelle wieder ein.",
+   "verification": [
+    {
+     "audit_code": "BRA-SUP",
+     "active_code": "BRA-SUP",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/air-supply-subsystem"
+     ],
+     "scope": "Druckaufbau, Vorräte, Regelung und Warnung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-005",
+   "status": "fachlich belegt",
+   "claim": "10,0 − 8,0 = 2,0 bar.",
+   "verification": [
+    {
+     "audit_code": "BRA-SUP",
+     "active_code": "BRA-SUP",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/air-supply-subsystem"
+     ],
+     "scope": "Druckaufbau, Vorräte, Regelung und Warnung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": "10-8 = 2 bar"
+  },
+  {
+   "id": "C-BRA-006",
+   "status": "fachlich belegt",
+   "claim": "Während des Füllens ist der Abschaltwert massgebend.",
+   "verification": [
+    {
+     "audit_code": "BRA-SUP",
+     "active_code": "BRA-SUP",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/air-supply-subsystem"
+     ],
+     "scope": "Druckaufbau, Vorräte, Regelung und Warnung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-007",
+   "status": "fachlich belegt",
+   "claim": "Die Trennung erhält einen Luftvorrat für die verbleibende Bremsfunktion.",
+   "verification": [
+    {
+     "audit_code": "BRA-SUP",
+     "active_code": "BRA-SUP",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/air-supply-subsystem"
+     ],
+     "scope": "Druckaufbau, Vorräte, Regelung und Warnung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-008",
+   "status": "fachlich belegt",
+   "claim": "Der verbleibende Kreis wirkt nur über die ihm zugeordneten Bremsen.",
+   "verification": [
+    {
+     "audit_code": "BRA-SUP",
+     "active_code": "BRA-SUP",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/air-supply-subsystem"
+     ],
+     "scope": "Druckaufbau, Vorräte, Regelung und Warnung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-009",
+   "status": "fachlich belegt",
+   "claim": "Der intakte Kreis kann weiter normalen Druck anzeigen.",
+   "verification": [
+    {
+     "audit_code": "BRA-SUP",
+     "active_code": "BRA-SUP",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/air-supply-subsystem"
+     ],
+     "scope": "Druckaufbau, Vorräte, Regelung und Warnung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-010",
+   "status": "fachlich belegt",
+   "claim": "Die Vorgabe gilt für jeden Kreis einzeln.",
+   "verification": [
+    {
+     "audit_code": "BRA-SUP",
+     "active_code": "BRA-SUP",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/air-supply-subsystem"
+     ],
+     "scope": "Druckaufbau, Vorräte, Regelung und Warnung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-011",
+   "status": "fachlich belegt",
+   "claim": "7,0 − 6,4 = 0,6 bar.",
+   "verification": [
+    {
+     "audit_code": "BRA-SUP",
+     "active_code": "BRA-SUP",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/air-supply-subsystem"
+     ],
+     "scope": "Druckaufbau, Vorräte, Regelung und Warnung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": "7-6.4 = 0.6 bar"
+  },
+  {
+   "id": "C-BRA-012",
+   "status": "fachlich belegt",
+   "claim": "Ausreichender Vorratsdruck allein erklärt eine weiterhin aktive Bremswarnung nicht.",
+   "verification": [
+    {
+     "audit_code": "BRA-SUP",
+     "active_code": "BRA-SUP",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/air-supply-subsystem"
+     ],
+     "scope": "Druckaufbau, Vorräte, Regelung und Warnung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-013",
+   "status": "fachlich belegt",
+   "claim": "Das Ventil dosiert die Verbindung zwischen Vorrat und Arbeitsseite.",
+   "verification": [
+    {
+     "audit_code": "BRA-SERV",
+     "active_code": "BRA-SERV",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/service-brake-subsystem"
+     ],
+     "scope": "Dosierung und Betätigung der Betriebsbremse. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-014",
+   "status": "fachlich belegt",
+   "claim": "Der Druck wirkt auf die Membran und bewegt die Druckstange.",
+   "verification": [
+    {
+     "audit_code": "BRA-SERV",
+     "active_code": "BRA-SERV",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/service-brake-subsystem"
+     ],
+     "scope": "Dosierung und Betätigung der Betriebsbremse. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-015",
+   "status": "fachlich belegt",
+   "claim": "Der Druckabbau erlaubt die Rückstellung der Radbremse.",
+   "verification": [
+    {
+     "audit_code": "BRA-SERV",
+     "active_code": "BRA-SERV",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/service-brake-subsystem"
+     ],
+     "scope": "Dosierung und Betätigung der Betriebsbremse. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-016",
+   "status": "fachlich belegt",
+   "claim": "Der nahe Behälter liefert die Arbeitsluft.",
+   "verification": [
+    {
+     "audit_code": "BRA-SERV",
+     "active_code": "BRA-SERV",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/service-brake-subsystem",
+      "https://www.bendix.com/media/home/bw1114-us-010.pdf#page=156"
+     ],
+     "scope": "Dosierung und Betätigung der Betriebsbremse. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-017",
+   "status": "fachlich belegt",
+   "claim": "So kann sich der Bremszylinderdruck an der Hinterachse rascher aufbauen.",
+   "verification": [
+    {
+     "audit_code": "BRA-SERV",
+     "active_code": "BRA-SERV",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/service-brake-subsystem",
+      "https://www.bendix.com/media/home/bw1114-us-010.pdf#page=156"
+     ],
+     "scope": "Dosierung und Betätigung der Betriebsbremse. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-018",
+   "status": "fachlich belegt",
+   "claim": "Für die tatsächliche Wirkung müssen auch Versorgung, Ausgang und Radbremse funktionieren.",
+   "verification": [
+    {
+     "audit_code": "BRA-SERV",
+     "active_code": "BRA-SERV",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/service-brake-subsystem",
+      "https://www.bendix.com/media/home/bw1114-us-010.pdf#page=156"
+     ],
+     "scope": "Dosierung und Betätigung der Betriebsbremse. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-019",
+   "status": "fachlich belegt",
+   "claim": "Beim Entlüften kann die Speicherfeder die Radbremse betätigen.",
+   "verification": [
+    {
+     "audit_code": "BRA-SPR",
+     "active_code": "BRA-SPR",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/spring-parking-and-emergency-brake-subsystem"
+     ],
+     "scope": "Federspeicher und Bremsfunktionen. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-020",
+   "status": "fachlich belegt",
+   "claim": "Erst ausreichend hoher Lösedruck wirkt der Feder entgegen.",
+   "verification": [
+    {
+     "audit_code": "BRA-SPR",
+     "active_code": "BRA-SPR",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/spring-parking-and-emergency-brake-subsystem"
+     ],
+     "scope": "Federspeicher und Bremsfunktionen. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-021",
+   "status": "fachlich belegt",
+   "claim": "Mit dem Lösedruck entfällt die Haltekraft des Parkteils.",
+   "verification": [
+    {
+     "audit_code": "BRA-SPR",
+     "active_code": "BRA-SPR",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/spring-parking-and-emergency-brake-subsystem"
+     ],
+     "scope": "Federspeicher und Bremsfunktionen. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-022",
+   "status": "fachlich belegt",
+   "claim": "Die angepressten Beläge wirken auf beide Seiten der drehenden Scheibe.",
+   "verification": [
+    {
+     "audit_code": "BRA-RAD",
+     "active_code": "BRA-RAD",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/foundation-brakes"
+     ],
+     "scope": "Mechanik von Scheiben- und Trommelbremsen. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-023",
+   "status": "fachlich belegt",
+   "claim": "So entsteht ein der Raddrehung entgegenwirkendes Moment.",
+   "verification": [
+    {
+     "audit_code": "BRA-RAD",
+     "active_code": "BRA-RAD",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/foundation-brakes"
+     ],
+     "scope": "Mechanik von Scheiben- und Trommelbremsen. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-024",
+   "status": "fachlich belegt",
+   "claim": "Mehr Anpresskraft ergibt bei gleichem wirksamem Radius und Reibwert mehr Bremsmoment.",
+   "verification": [
+    {
+     "audit_code": "BRA-RAD",
+     "active_code": "BRA-RAD",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/foundation-brakes"
+     ],
+     "scope": "Mechanik von Scheiben- und Trommelbremsen. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-025",
+   "status": "fachlich belegt",
+   "claim": "Der Hebel dreht die mit dem Nocken verbundene Welle.",
+   "verification": [
+    {
+     "audit_code": "BRA-RAD",
+     "active_code": "BRA-RAD",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/foundation-brakes"
+     ],
+     "scope": "Mechanik von Scheiben- und Trommelbremsen. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-026",
+   "status": "fachlich belegt",
+   "claim": "Die Nockenform setzt die Drehung in eine Spreizbewegung um.",
+   "verification": [
+    {
+     "audit_code": "BRA-RAD",
+     "active_code": "BRA-RAD",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/foundation-brakes"
+     ],
+     "scope": "Mechanik von Scheiben- und Trommelbremsen. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-027",
+   "status": "fachlich belegt",
+   "claim": "Damit sinkt die verbleibende Hubreserve für die Bremsbetätigung.",
+   "verification": [
+    {
+     "audit_code": "BRA-RAD",
+     "active_code": "BRA-RAD",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/foundation-brakes"
+     ],
+     "scope": "Mechanik von Scheiben- und Trommelbremsen. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-037",
+   "status": "fachlich belegt",
+   "claim": "Die Vorratsleitung versorgt die Anlage mit Druckluft.",
+   "verification": [
+    {
+     "audit_code": "BRA-TRL",
+     "active_code": "BRA-TRL",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/trailer-brake-subsystem"
+     ],
+     "scope": "Versorgung und pneumatische Steuerung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-038",
+   "status": "fachlich belegt",
+   "claim": "Das Anhängerbremsventil nutzt dieses Signal zur Bremsdosierung.",
+   "verification": [
+    {
+     "audit_code": "BRA-TRL",
+     "active_code": "BRA-TRL",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/trailer-brake-subsystem"
+     ],
+     "scope": "Versorgung und pneumatische Steuerung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-039",
+   "status": "fachlich belegt",
+   "claim": "Der Bremsbefehl kann vor Ort eine grössere Luftmenge freigeben.",
+   "verification": [
+    {
+     "audit_code": "BRA-TRL",
+     "active_code": "BRA-TRL",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/trailer-brake-subsystem"
+     ],
+     "scope": "Versorgung und pneumatische Steuerung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-043",
+   "status": "fachlich belegt",
+   "claim": "Der Impulsaustausch der Flüssigkeit wirkt der Rotordrehung entgegen.",
+   "verification": [
+    {
+     "audit_code": "BRA-HYD",
+     "active_code": "BRA-HYD",
+     "evidence": [
+      "https://d15nmabv5huvcn.cloudfront.net/asset/180128162393/document_oq0mkamm21019b4ec3fpbm4a26/vt0272-german.pdf#page=7",
+      "https://www.auto-ecole.lu/docs/Theorie_Technique_D.pdf#page=39"
+     ],
+     "scope": "S. 7: Rotor, Stator, Arbeitsmedium und Wärmeabfuhr. Technischer Grundlagenbeleg."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-044",
+   "status": "fachlich belegt",
+   "claim": "Die Wärmeabfuhr begrenzt die dauerhaft nutzbare Bremsleistung.",
+   "verification": [
+    {
+     "audit_code": "BRA-HYD",
+     "active_code": "BRA-HYD",
+     "evidence": [
+      "https://d15nmabv5huvcn.cloudfront.net/asset/180128162393/document_oq0mkamm21019b4ec3fpbm4a26/vt0272-german.pdf#page=7",
+      "https://www.auto-ecole.lu/docs/Theorie_Technique_D.pdf#page=39"
+     ],
+     "scope": "S. 7: Rotor, Stator, Arbeitsmedium und Wärmeabfuhr. Technischer Grundlagenbeleg."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-045",
+   "status": "fachlich belegt",
+   "claim": "Ohne Relativbewegung entsteht kein entsprechender Arbeitsstrom der Flüssigkeit.",
+   "verification": [
+    {
+     "audit_code": "BRA-HYD",
+     "active_code": "BRA-HYD",
+     "evidence": [
+      "https://d15nmabv5huvcn.cloudfront.net/asset/180128162393/document_oq0mkamm21019b4ec3fpbm4a26/vt0272-german.pdf#page=7",
+      "https://www.auto-ecole.lu/docs/Theorie_Technique_D.pdf#page=39"
+     ],
+     "scope": "S. 7: Rotor, Stator, Arbeitsmedium und Wärmeabfuhr. Technischer Grundlagenbeleg."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-049",
+   "status": "fachlich belegt",
+   "claim": "Bei gleicher Geschwindigkeit verdoppelt die doppelte Masse die Energie.",
+   "verification": [
+    {
+     "audit_code": "BRA-ENER",
+     "active_code": "BRA-ENER",
+     "evidence": [
+      "https://openstax.org/books/physics/pages/9-key-equations"
+     ],
+     "scope": "Bremsenergie und Wärme; Rechenaufgaben mit idealisierten Ausgangsdaten. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": "(24*40**2)/(12*40**2) = 2 Verhältnis B/A"
+  },
+  {
+   "id": "C-BRA-050",
+   "status": "fachlich belegt",
+   "claim": "Gegenüber A hat C die vierfache Energie, B die doppelte.",
+   "verification": [
+    {
+     "audit_code": "BRA-ENER",
+     "active_code": "BRA-ENER",
+     "evidence": [
+      "https://openstax.org/books/physics/pages/9-key-equations"
+     ],
+     "scope": "Bremsenergie und Wärme; Rechenaufgaben mit idealisierten Ausgangsdaten. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": "(12*80**2)/(12*40**2) = 4 Verhältnis C/A, gegenüber B/A = 2"
+  },
+  {
+   "id": "C-BRA-051",
+   "status": "fachlich belegt",
+   "claim": "Bei halber Geschwindigkeit verbleibt ein Viertel. Drei Viertel wurden abgebaut.",
+   "verification": [
+    {
+     "audit_code": "BRA-ENER",
+     "active_code": "BRA-ENER",
+     "evidence": [
+      "https://openstax.org/books/physics/pages/9-key-equations"
+     ],
+     "scope": "Bremsenergie und Wärme; Rechenaufgaben mit idealisierten Ausgangsdaten. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": "(1-(40/80)**2)*100 = 75 %"
+  },
+  {
+   "id": "C-BRA-052",
+   "status": "fachlich belegt",
+   "claim": "20 m/s geteilt durch 4 m/s² ergibt 5 s.",
+   "verification": [
+    {
+     "audit_code": "BRA-ENER",
+     "active_code": "BRA-ENER",
+     "evidence": [
+      "https://openstax.org/books/physics/pages/2-key-equations"
+     ],
+     "scope": "Bremsenergie und Wärme; Rechenaufgaben mit idealisierten Ausgangsdaten. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": "20/4 = 5 s"
+  },
+  {
+   "id": "C-BRA-053",
+   "status": "fachlich belegt",
+   "claim": "Die mittlere Geschwindigkeit ist 10 m/s. In 5 s ergeben sich 50 m.",
+   "verification": [
+    {
+     "audit_code": "BRA-ENER",
+     "active_code": "BRA-ENER",
+     "evidence": [
+      "https://openstax.org/books/physics/pages/2-key-equations"
+     ],
+     "scope": "Bremsenergie und Wärme; Rechenaufgaben mit idealisierten Ausgangsdaten. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": "20**2/(2*4) = 50 m"
+  },
+  {
+   "id": "C-BRA-054",
+   "status": "fachlich belegt",
+   "claim": "Die zusätzlichen 0,5 s bei 20 m/s ergeben 10 m.",
+   "verification": [
+    {
+     "audit_code": "BRA-ENER",
+     "active_code": "BRA-ENER",
+     "evidence": [
+      "https://openstax.org/books/physics/pages/2-key-equations"
+     ],
+     "scope": "Bremsenergie und Wärme; Rechenaufgaben mit idealisierten Ausgangsdaten. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": "(1.5-1)*20 = 10 m"
+  },
+  {
+   "id": "C-BRA-055",
+   "status": "fachlich belegt",
+   "claim": "8,2 − 7,7 = 0,5 bar.",
+   "verification": [
+    {
+     "audit_code": "BRA-TEST",
+     "active_code": "BRA-TEST",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/inspecting-air-brake-system-operation"
+     ],
+     "scope": "Funktionskontrollen; Beispielwerte im Fragenbestand sind fahrzeugspezifisch. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": "8.2-7.7 = 0.5 bar"
+  },
+  {
+   "id": "C-BRA-056",
+   "status": "fachlich belegt",
+   "claim": "Der Verlust von 0,5 bar überschreitet den vorgegebenen Wert für das Beispiel.",
+   "verification": [
+    {
+     "audit_code": "BRA-TEST",
+     "active_code": "BRA-TEST",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/inspecting-air-brake-system-operation"
+     ],
+     "scope": "Funktionskontrollen; Beispielwerte im Fragenbestand sind fahrzeugspezifisch. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-057",
+   "status": "fachlich belegt",
+   "claim": "Der Vergleich erfordert gleichbleibende Betätigung und einen definierten Anfangszustand.",
+   "verification": [
+    {
+     "audit_code": "BRA-TEST",
+     "active_code": "BRA-TEST",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/inspecting-air-brake-system-operation"
+     ],
+     "scope": "Funktionskontrollen; Beispielwerte im Fragenbestand sind fahrzeugspezifisch. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-061",
+   "status": "fachlich belegt",
+   "claim": "Die Hilfsbremsfunktion dient der Verzögerung bei Ausfall der normalen Betriebsbremsfunktion.",
+   "verification": [
+    {
+     "audit_code": "BRA-SPR",
+     "active_code": "BRA-SPR",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/spring-parking-and-emergency-brake-subsystem"
+     ],
+     "scope": "Federspeicher und Bremsfunktionen. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-065",
+   "status": "fachlich belegt",
+   "claim": "Die Reibungsbremse kann bei hoher Temperatur trotz Betätigung weniger Bremsmoment liefern.",
+   "verification": [
+    {
+     "audit_code": "BRA-ENER",
+     "active_code": "BRA-ENER",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/vehicle-braking-systems"
+     ],
+     "scope": "Bremsenergie und Wärme; Rechenaufgaben mit idealisierten Ausgangsdaten. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-066",
+   "status": "fachlich belegt",
+   "claim": "Ein deutliches Ziehen bei der Probe ist sicherheitsrelevant.",
+   "verification": [
+    {
+     "audit_code": "BRA-TEST",
+     "active_code": "BRA-TEST",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/inspecting-air-brake-system-operation"
+     ],
+     "scope": "Funktionskontrollen; Beispielwerte im Fragenbestand sind fahrzeugspezifisch. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-067",
+   "status": "fachlich belegt",
+   "claim": "Weiterer Druckverlust kann die verfügbare Bremswirkung beeinträchtigen.",
+   "verification": [
+    {
+     "audit_code": "BRA-SUP",
+     "active_code": "BRA-SUP",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/air-supply-subsystem"
+     ],
+     "scope": "Druckaufbau, Vorräte, Regelung und Warnung. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-068",
+   "status": "fachlich belegt",
+   "claim": "Betriebsbremsdruck und Speicherfeder wirken über unterschiedliche Betätigungsteile.",
+   "verification": [
+    {
+     "audit_code": "BRA-SPR",
+     "active_code": "BRA-SPR",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/spring-parking-and-emergency-brake-subsystem"
+     ],
+     "scope": "Federspeicher und Bremsfunktionen. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-072",
+   "status": "fachlich belegt",
+   "claim": "Erst die Bremsanforderung steuert Arbeitsdruck in den Zylinder.",
+   "verification": [
+    {
+     "audit_code": "BRA-SERV",
+     "active_code": "BRA-SERV",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/service-brake-subsystem"
+     ],
+     "scope": "Dosierung und Betätigung der Betriebsbremse. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-BRA-073",
+   "status": "fachlich belegt",
+   "claim": "Die normale Entlüftung der Arbeitskammer ist ein zeitlich begrenzter Vorgang.",
+   "verification": [
+    {
+     "audit_code": "BRA-TEST",
+     "active_code": "BRA-TEST",
+     "evidence": [
+      "https://www.ontario.ca/document/official-air-brake-handbook/inspecting-air-brake-system-operation"
+     ],
+     "scope": "Funktionskontrollen; Beispielwerte im Fragenbestand sind fahrzeugspezifisch. Technische Referenz."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-LS14-029",
+   "status": "fachlich belegt",
+   "claim": "Ein Zurrgurt ist für die Ladungssicherung bestimmt. Zum Heben braucht es ein geeignetes Anschlagmittel.",
+   "verification": [
+    {
+     "audit_code": "LS14-SPANSET-GURT",
+     "active_code": "GURT-PRAXIS",
+     "evidence": [
+      "https://www.babs.admin.ch/dam/de/sd-web/pdsfO96dEjYS/BABS-Handbuch-Pionier-2025_de.pdf#page=184"
+     ],
+     "scope": "Zurrgurte: Zweck, Kantenschutz und Verbot des Hebens. Zusatznachweise: Anschlusspunkte und freie Enden."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-LS14-030",
+   "status": "fachlich belegt",
+   "claim": "Ein geeigneter Kantenschutz verhindert den direkten Kontakt des gespannten Bands mit der scharfen Kante.",
+   "verification": [
+    {
+     "audit_code": "LS14-SPANSET-GURT",
+     "active_code": "GURT-PRAXIS",
+     "evidence": [
+      "https://www.gov.uk/guidance/securing-loads-on-hgvs-and-goods-vehicles/4-ways-to-secure-a-load-in-an-hgv-or-goods-vehicle"
+     ],
+     "scope": "Zurrgurte: Zweck, Kantenschutz und Verbot des Hebens. Zusatznachweise: Anschlusspunkte und freie Enden."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-LS14-031",
+   "status": "fachlich belegt",
+   "claim": "Ein gesichertes Ende kann weder ausschlagen noch in bewegte Teile geraten.",
+   "verification": [
+    {
+     "audit_code": "LS14-SPANSET-GURT",
+     "active_code": "GURT-PRAXIS",
+     "evidence": [
+      "https://storage.e.jimdo.com/file/f2abd2a4-c673-4cb0-be4c-81cc00deab47/Motorradanh%C3%A4nger%20Humbaur%20HKT%20182817S.pdf#page=10"
+     ],
+     "scope": "Zurrgurte: Zweck, Kantenschutz und Verbot des Hebens. Zusatznachweise: Anschlusspunkte und freie Enden."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-LS14-037",
+   "status": "fachlich belegt",
+   "claim": "Ein deutlicher Einschnitt beeinträchtigt die Belastbarkeit des Gurtbands.",
+   "verification": [
+    {
+     "audit_code": "LS14-SPANSET-GURT",
+     "active_code": "LS14-SPANSET-GURT",
+     "evidence": [
+      "https://www.spanset.com/ch-de/section/ladungssicherung-landing/haeufige-fragen-zurrgurten"
+     ],
+     "scope": "Kennzeichnung und Ablegereife von Zurrgurten"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-LS14-038",
+   "status": "fachlich belegt",
+   "claim": "Die zulässige Verwendung muss anhand der Kennzeichnung nachvollziehbar sein.",
+   "verification": [
+    {
+     "audit_code": "LS14-SPANSET-GURT",
+     "active_code": "LS14-SPANSET-GURT",
+     "evidence": [
+      "https://www.spanset.com/ch-de/section/ladungssicherung-landing/haeufige-fragen-zurrgurten"
+     ],
+     "scope": "Kennzeichnung und Ablegereife von Zurrgurten"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-LS14-039",
+   "status": "fachlich belegt",
+   "claim": "Ein flach geführtes Band liegt gleichmässig auf und lässt sich bestimmungsgemäss spannen.",
+   "verification": [
+    {
+     "audit_code": "LS14-SPANSET-GURT",
+     "active_code": "LS14-SPANSET-GURT",
+     "evidence": [
+      "https://www.rema.eu/pim/assortment/REMA/Catalogue%20pages%20pdf/Duitse%20versie/Kapitel/Kapitel%2011.pdf#page=5"
+     ],
+     "scope": "Kennzeichnung und Ablegereife von Zurrgurten"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-LS14-040",
+   "status": "fachlich belegt",
+   "claim": "Auch Spann- und Verbindungsteile müssen unbeschädigt und funktionsfähig sein.",
+   "verification": [
+    {
+     "audit_code": "LS14-SPANSET-GURT",
+     "active_code": "LS14-SPANSET-GURT",
+     "evidence": [
+      "https://www.spanset.com/ch-de/section/ladungssicherung-landing/haeufige-fragen-zurrgurten"
+     ],
+     "scope": "Kennzeichnung und Ablegereife von Zurrgurten"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-LS14-058",
+   "status": "fachlich belegt",
+   "claim": "Die Spitzenbelastung entspricht in diesem Fall nicht der vorgesehenen Kraftaufnahme.",
+   "verification": [
+    {
+     "audit_code": "LS14-SPANSET-GURT",
+     "active_code": "LS14-SPANSET-GURT",
+     "evidence": [
+      "https://www.rudspanset.de/fileadmin/user_upload/06_Mediathek/01_Lash_Lift_Katalog/L_L_RUD_Katalog_Zurrketten_Zurrpunkte_2024.pdf#page=19"
+     ],
+     "scope": "Kennzeichnung und Ablegereife von Zurrgurten"
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-UV-029",
+   "status": "fachlich belegt",
+   "claim": "Wenn das gefahrlos möglich ist, soll das brennende Fahrzeug aus dem Tunnel gefahren werden.",
+   "verification": [
+    {
+     "audit_code": "RES-TUN",
+     "active_code": "RES-TUN",
+     "evidence": [
+      "https://www.sicher-durch-den-tunnel.ch/verhalten-im-tunnel/bei-brand-des-eigenen-fahrzeuges/",
+      "https://blog.astra.admin.ch/panne-im-tunnel-was-tun/"
+     ],
+     "scope": "Verhalten bei Brand im eigenen Fahrzeug, Schritte 1–4. Ausfahrt nur, wenn gefahrlos möglich."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-077",
+   "status": "fachlich belegt",
+   "claim": "Eine kleine Voreinspritzung kann den Druckanstieg bei der Hauptverbrennung und das Verbrennungsgeräusch mindern.",
+   "verification": [
+    {
+     "audit_code": "RES-PILOT",
+     "active_code": "RES-PILOT",
+     "evidence": [
+      "https://d-nb.info/960295925/34#page=50"
+     ],
+     "scope": "Universität Hannover, PDF-S. 50: Bedingungen für weicheren Druckaufbau und geringeres Verbrennungsgeräusch."
+    }
+   ],
+   "calculation_from_audit": null
+  },
+  {
+   "id": "C-AGS-078",
+   "status": "fachlich belegt",
+   "claim": "Öl führt Wärme vom heissen Kolben ab und fliesst in den Schmierkreislauf zurück.",
+   "verification": [
+    {
+     "audit_code": "RES-KOLBEN",
+     "active_code": "RES-KOLBEN",
+     "evidence": [
+      "https://www.ms-motorservice.com/MediaAssets/2572548_ks_50003973-01_web.pdf#page=17",
+      "https://api.pageplace.de/preview/DT0400.9783834362711_A40555615/preview-9783834362711_A40555615.pdf#page=44"
+     ],
+     "scope": "Ölspritzdüsen und Kühlung der Kolbenunterseite"
+    }
+   ],
+   "calculation_from_audit": null
+  }
+ ]
+}

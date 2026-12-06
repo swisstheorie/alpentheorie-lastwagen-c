@@ -1,0 +1,347 @@
+{
+ "baseline": "quality/IMAGE_REQUIREMENTS.json",
+ "assets_edited": 0,
+ "final_technical_review": "Task 019",
+ "questions": [
+  {
+   "id": "C-LS14-016",
+   "image_id": "ls14-04",
+   "shared_with": [
+    "C-LS14-013",
+    "C-LS14-014",
+    "C-LS14-015"
+   ],
+   "requirement": "Beide Pfeile und Zahlenwerte 1200/600 daN erhalten. Keine Verhältnisangabe.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-030"
+   ]
+  },
+  {
+   "id": "C-AGS-030",
+   "image_id": "c-ags-010",
+   "shared_with": [
+    "C-AGS-028",
+    "C-AGS-029"
+   ],
+   "requirement": "Messwerte I 800/0, II 1100/600, III 1200/1200 U/min beibehalten. Keine Zustandslegende. Die Aufgabe prüft jetzt die Folge des geöffneten Zustands.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-031"
+   ]
+  },
+  {
+   "id": "C-UV-023",
+   "image_id": "c-uv-zufahrt",
+   "shared_with": [
+    "C-UV-022"
+   ],
+   "requirement": "Verletzten und noch nicht untersuchte Person darstellen. Die weitere Meldung an die Leitstelle nicht vorgeben.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-032"
+   ]
+  },
+  {
+   "id": "C-BRA-034",
+   "image_id": "c-bra-s12",
+   "shared_with": [
+    "C-BRA-035",
+    "C-BRA-036"
+   ],
+   "requirement": "Elektrischen Signalweg und unabhängigen pneumatischen Versorgungsweg erkennbar machen. Keine Antwortsätze.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-033"
+   ]
+  },
+  {
+   "id": "C-AGS-049",
+   "image_id": "c-ags-017",
+   "shared_with": [
+    "C-AGS-050",
+    "C-AGS-051"
+   ],
+   "requirement": "Batterie, Starter und Kurbelwelle unterscheidbar halten. Keine Energieumwandlung ausschreiben.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-034"
+   ]
+  },
+  {
+   "id": "C-AGS-010",
+   "image_id": "c-ags-004",
+   "shared_with": [
+    "C-AGS-011",
+    "C-AGS-012",
+    "C-AGS-076"
+   ],
+   "requirement": "Zulauf I, Speicher II und Abgänge III erkennbar lassen. Keine Aussage zum Druckverlauf.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-035"
+   ]
+  },
+  {
+   "id": "C-AK-001",
+   "image_id": "c-ak-pairs",
+   "shared_with": [
+    "C-AK-002"
+   ],
+   "requirement": "In der Lernendenansicht Formen und Lage beschreiben. Die Teileliste intern als Produktionsvorgabe behalten.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-036"
+   ]
+  },
+  {
+   "id": "C-AK-002",
+   "image_id": "c-ak-pairs",
+   "shared_with": [
+    "C-AK-001"
+   ],
+   "requirement": "In der Lernendenansicht Formen und Lage beschreiben. Die Teileliste intern als Produktionsvorgabe behalten.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-037"
+   ]
+  },
+  {
+   "id": "C-ARZ-011",
+   "image_id": "c-arz-011",
+   "shared_with": [],
+   "requirement": "Nur Form und Diagonale beschreiben.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-038"
+   ]
+  },
+  {
+   "id": "C-SBH-007",
+   "image_id": "c-sbh-004",
+   "shared_with": [
+    "C-SBH-008"
+   ],
+   "requirement": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-039"
+   ]
+  },
+  {
+   "id": "C-SBH-019",
+   "image_id": "c-sbh-010",
+   "shared_with": [
+    "C-SBH-020"
+   ],
+   "requirement": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-040"
+   ]
+  },
+  {
+   "id": "C-SBH-023",
+   "image_id": "c-sbh-012",
+   "shared_with": [
+    "C-SBH-024"
+   ],
+   "requirement": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-041"
+   ]
+  },
+  {
+   "id": "C-FZW-001",
+   "image_id": "c-fzw-oil",
+   "shared_with": [
+    "C-FZW-002"
+   ],
+   "requirement": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-042"
+   ]
+  },
+  {
+   "id": "C-FZW-003",
+   "image_id": "c-fzw-cool",
+   "shared_with": [
+    "C-FZW-004"
+   ],
+   "requirement": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-043"
+   ]
+  },
+  {
+   "id": "C-LS14-005",
+   "image_id": "ls14-02",
+   "shared_with": [
+    "C-LS14-006",
+    "C-LS14-007",
+    "C-LS14-008"
+   ],
+   "requirement": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-044"
+   ]
+  },
+  {
+   "id": "C-LS14-021",
+   "image_id": "ls14-06",
+   "shared_with": [
+    "C-LS14-022",
+    "C-LS14-023",
+    "C-LS14-024"
+   ],
+   "requirement": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-045"
+   ]
+  },
+  {
+   "id": "C-TRV-032",
+   "image_id": "c-res-gebiet",
+   "shared_with": [],
+   "requirement": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": [
+    "DE-046"
+   ]
+  },
+  {
+   "id": "C-ARZ-015",
+   "image_id": "c-arz-015",
+   "shared_with": [],
+   "requirement": "CH–DE-Route und Grenzlinie ohne Geräte- oder Lösungshinweis zeigen. Rastplätze sind für die Ausrüstungsfrage entbehrlich.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": []
+  },
+  {
+   "id": "C-AK-005",
+   "image_id": "c-ak-height",
+   "shared_with": [],
+   "requirement": "Skalenlose Frontansicht des Fangmauls mit neutraler Mitte und beiden Hälften. Keinen zulässigen Bereich hervorheben.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": []
+  },
+  {
+   "id": "C-STO-005",
+   "image_id": "c-sto-003",
+   "shared_with": [
+    "C-STO-006"
+   ],
+   "requirement": "Separate Testreihen für Schlusslicht und Bremslicht mit neutralen Symbolen. Links/rechts aus Fahrzeugsicht.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": []
+  },
+  {
+   "id": "C-STO-006",
+   "image_id": "c-sto-003",
+   "shared_with": [
+    "C-STO-005"
+   ],
+   "requirement": "Dasselbe Heck mit intaktem rechten Schlusslicht, beide Bremslichter funktionsfähig. Messpunkt am linken Anschluss sichtbar, ohne Diagnose.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": []
+  },
+  {
+   "id": "C-LS14-029",
+   "image_id": "ls14-08",
+   "shared_with": [
+    "C-LS14-030",
+    "C-LS14-031",
+    "C-LS14-032"
+   ],
+   "requirement": "Zurrgurt mit lesbarer Produktkennzeichnung neben der zu hebenden Kiste. Keine Hebefreigabe suggerieren.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": []
+  },
+  {
+   "id": "C-LS14-030",
+   "image_id": "ls14-08",
+   "shared_with": [
+    "C-LS14-029",
+    "C-LS14-031",
+    "C-LS14-032"
+   ],
+   "requirement": "Metallkante und Gurtverlauf sichtbar machen. Gelösten Zustand vor Anlegen eines Kantenschutzes zeigen.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": []
+  },
+  {
+   "id": "C-LS14-031",
+   "image_id": "ls14-08",
+   "shared_with": [
+    "C-LS14-029",
+    "C-LS14-030",
+    "C-LS14-032"
+   ],
+   "requirement": "Freies Ende eines bereits gespannten Gurts vollständig sichtbar zeigen.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": []
+  },
+  {
+   "id": "C-LS14-035",
+   "image_id": "ls14-09",
+   "shared_with": [
+    "C-LS14-033",
+    "C-LS14-034",
+    "C-LS14-036"
+   ],
+   "requirement": "Unmarkierten Blechwinkel und nutzbaren Zurrpunkt im Kontext der Gurtführung darstellen.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": []
+  },
+  {
+   "id": "C-VS-046",
+   "image_id": "c-vs-tempo",
+   "shared_with": [
+    "C-VS-026"
+   ],
+   "requirement": "Ausklappbare aerodynamische Heckelemente mit 600 mm Überstand und Reihenfolge 60/50 darstellen.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": []
+  },
+  {
+   "id": "C-SBH-031",
+   "image_id": "c-res-spiegel",
+   "shared_with": [],
+   "requirement": "Geschlossener Aufbau und seitlich sichthemmende Ladung. Beide Messungen 120/90 m und 100/100 m erhalten.",
+   "shared_asset_handling": "Bei abweichenden Szenen getrennte Fragevarianten in Task 018 planen. Gemeinsame Daten und Nachbarfragen erhalten.",
+   "status": "Task 018: Produktionsvorgabe, Task 019: Prüfung des fertigen Bilds",
+   "source_issue_ids": []
+  }
+ ]
+}

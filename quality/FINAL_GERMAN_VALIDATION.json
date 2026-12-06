@@ -1,0 +1,165 @@
+{
+ "questions": 600,
+ "categories": {
+  "questions/C/aggregate-und-systeme": 79,
+  "questions/C/anhaengerkupplungen": 30,
+  "questions/C/arbeits-und-ruhezeit": 28,
+  "questions/C/bremsanlagen": 75,
+  "questions/C/fahrzeugwartung": 30,
+  "questions/C/gewichte-und-abmessungen": 78,
+  "questions/C/ladungssicherung": 61,
+  "questions/C/radwechsel": 15,
+  "questions/C/reifen": 30,
+  "questions/C/sichtbehinderungen": 31,
+  "questions/C/stoerungssuche": 30,
+  "questions/C/transportvorschriften": 37,
+  "questions/C/unfallverhalten": 29,
+  "questions/C/verkehrsregeln-und-signale": 47
+ },
+ "bank_records_modified": 43,
+ "questions_with_bank_or_description_change": 75,
+ "direct_source_confirmations": 121,
+ "remaining_source_confirmations": 0,
+ "changes_to_existing_translations_required": 21,
+ "translation_records_affected": 84,
+ "image_update_questions": 27,
+ "options": 1800,
+ "option_explanations": 1800,
+ "correct_positions": {
+  "A": 200,
+  "B": 200,
+  "C": 200
+ },
+ "illustrated_questions": 487,
+ "image_percentage": 81.17,
+ "resolved_by_severity": {
+  "KRITISCH": 1,
+  "MITTEL": 34,
+  "HOCH": 30,
+  "NIEDRIG": 7
+ },
+ "open_by_severity": {
+  "KRITISCH": 0,
+  "MITTEL": 0,
+  "HOCH": 0,
+  "NIEDRIG": 0
+ },
+ "original_images_preserved": true,
+ "missing_core_fields": 0,
+ "unresolved_internal_source_or_image_references": 0,
+ "question_ids_and_keys_unchanged": true,
+ "expert_approval": "pending",
+ "scope": "Redaktioneller Abgleich. Externe Fachbelege sind je Frage dokumentiert. Die Prüfung der fertigen neuen Bilder erfolgt in Task 019.",
+ "inputs": {
+  "german_audit": "fff0716f07c0991af7dc9ea9139c7ef72d281fff",
+  "dot_integrity": "e2473f26046bcfc1664d2cdee0f698dfe1ffe2d5",
+  "dot_source_quality": "87e58b31fffc68d47d2caddc09eb703c80075239",
+  "production": [
+   {
+    "delivery": 1,
+    "branch": "work-task-001-bank",
+    "commit": "664dbbbdff6057a3355a3120437893fc143f14ac",
+    "bank": "questions/C/arbeits-und-ruhezeit/bank.de.json",
+    "questions": 24
+   },
+   {
+    "delivery": 2,
+    "branch": "work-task-002-transportvorschriften",
+    "commit": "4bd2a596406010d528606e506c15d881e34f8cc6",
+    "bank": "questions/C/transportvorschriften/bank.de.json",
+    "questions": 30
+   },
+   {
+    "delivery": 3,
+    "branch": "work-task-003-unfallverhalten",
+    "commit": "01f8b4d40d8d5157ab3a133c61dcfeb17a9581b5",
+    "bank": "questions/C/unfallverhalten/bank.de.json",
+    "questions": 24
+   },
+   {
+    "delivery": 4,
+    "branch": "work-task-004-radwechsel",
+    "commit": "e1093127146ba5497003429d7fd3d6fe4fef3fc3",
+    "bank": "questions/C/radwechsel/bank.de.json",
+    "questions": 15
+   },
+   {
+    "delivery": 5,
+    "branch": "work-task-005-gewichte-und-abmessungen",
+    "commit": "a98e84da8750cd5946f40416d710e5a2e5b6e8a7",
+    "bank": "questions/C/gewichte-und-abmessungen/bank.de.json",
+    "questions": 75
+   },
+   {
+    "delivery": 6,
+    "branch": "work-task-006-sichtbehinderungen",
+    "commit": "8ce38a2f2aaa56d03ca431796026897e953996fc",
+    "bank": "questions/C/sichtbehinderungen/bank.de.json",
+    "questions": 30
+   },
+   {
+    "delivery": 7,
+    "branch": "work-task-007-reifen",
+    "commit": "3be7680d0dacdb6196c03dc0540c35730f09d124",
+    "bank": "questions/C/reifen/bank.de.json",
+    "questions": 30
+   },
+   {
+    "delivery": 8,
+    "branch": "work-task-008-anhaengerkupplungen",
+    "commit": "4f05c141873bd813fd791098f3ef1e036cbdbfad",
+    "bank": "questions/C/anhaengerkupplungen/bank.de.json",
+    "questions": 30
+   },
+   {
+    "delivery": 9,
+    "branch": "work-task-009-stoerungssuche",
+    "commit": "16666773781696fc82cfc9f7bd2961aa171b5f57",
+    "bank": "questions/C/stoerungssuche/bank.de.json",
+    "questions": 30
+   },
+   {
+    "delivery": 10,
+    "branch": "work-task-010-fahrzeugwartung",
+    "commit": "3d04b24f07eeac42c2849bf2e8d0b6a0b3c31316",
+    "bank": "questions/C/fahrzeugwartung/bank.de.json",
+    "questions": 30
+   },
+   {
+    "delivery": 11,
+    "branch": "work-task-011-aggregate-und-systeme",
+    "commit": "3d3bfb5784691a290384a966b6e632113889fa83",
+    "bank": "questions/C/aggregate-und-systeme/bank.de.json",
+    "questions": 75
+   },
+   {
+    "delivery": 12,
+    "branch": "work-task-012-bremsanlagen",
+    "commit": "dc4fbc4dc28f870d92d4692909bcd95e33502ae1",
+    "bank": "questions/C/bremsanlagen/bank.de.json",
+    "questions": 75
+   },
+   {
+    "delivery": 13,
+    "branch": "work-task-013-verkehrsregeln-und-signale",
+    "commit": "fc4d708e134b8de41aa47d62ddf97193bd20f6bf",
+    "bank": "questions/C/verkehrsregeln-und-signale/bank.de.json",
+    "questions": 45
+   },
+   {
+    "delivery": 14,
+    "branch": "work-task-014-ladungssicherung",
+    "commit": "7ca70f9b3df7e6ad7049f2c0c5b4cf129c50a43a",
+    "bank": "questions/C/ladungssicherung/bank.de.json",
+    "questions": 60
+   },
+   {
+    "delivery": 15,
+    "branch": "work-task-015-reserve",
+    "commit": "36601846787c8df00682e3f69818b46a1674004d",
+    "bank": "questions/C/reserve/bank.de.json",
+    "questions": 27
+   }
+  ]
+ }
+}
