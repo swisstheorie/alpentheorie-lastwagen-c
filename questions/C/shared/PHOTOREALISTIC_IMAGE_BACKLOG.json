@@ -1,0 +1,1976 @@
+{
+  "status": "incomplete_draft_expert_pending",
+  "source_question_total": 600,
+  "legacy_illustrated": 487,
+  "photorealistic_target_minimum": 480,
+  "photorealistic_mapped": 84,
+  "missing_to_target": 396,
+  "by_category": [
+    {
+      "category": "arbeits-und-ruhezeit",
+      "german_questions": 28,
+      "legacy_illustrated": 23,
+      "photo_mapped": 7
+    },
+    {
+      "category": "transportvorschriften",
+      "german_questions": 37,
+      "legacy_illustrated": 29,
+      "photo_mapped": 4
+    },
+    {
+      "category": "unfallverhalten",
+      "german_questions": 29,
+      "legacy_illustrated": 27,
+      "photo_mapped": 5
+    },
+    {
+      "category": "radwechsel",
+      "german_questions": 15,
+      "legacy_illustrated": 12,
+      "photo_mapped": 3
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "german_questions": 78,
+      "legacy_illustrated": 63,
+      "photo_mapped": 16
+    },
+    {
+      "category": "sichtbehinderungen",
+      "german_questions": 31,
+      "legacy_illustrated": 25,
+      "photo_mapped": 2
+    },
+    {
+      "category": "reifen",
+      "german_questions": 30,
+      "legacy_illustrated": 24,
+      "photo_mapped": 5
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "german_questions": 30,
+      "legacy_illustrated": 24,
+      "photo_mapped": 4
+    },
+    {
+      "category": "stoerungssuche",
+      "german_questions": 30,
+      "legacy_illustrated": 24,
+      "photo_mapped": 2
+    },
+    {
+      "category": "fahrzeugwartung",
+      "german_questions": 30,
+      "legacy_illustrated": 24,
+      "photo_mapped": 8
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "german_questions": 79,
+      "legacy_illustrated": 64,
+      "photo_mapped": 3
+    },
+    {
+      "category": "bremsanlagen",
+      "german_questions": 75,
+      "legacy_illustrated": 60,
+      "photo_mapped": 9
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "german_questions": 47,
+      "legacy_illustrated": 39,
+      "photo_mapped": 8
+    },
+    {
+      "category": "ladungssicherung",
+      "german_questions": 61,
+      "legacy_illustrated": 49,
+      "photo_mapped": 8
+    }
+  ],
+  "pending_groups": [
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 1,
+      "original_image_id": "c-arz-001",
+      "question_ids": [
+        "C-ARZ-001"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 1,
+      "original_image_id": "c-arz-002",
+      "question_ids": [
+        "C-ARZ-002"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 1,
+      "original_image_id": "c-arz-004",
+      "question_ids": [
+        "C-ARZ-004"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 1,
+      "original_image_id": "c-arz-008",
+      "question_ids": [
+        "C-ARZ-008"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 1,
+      "original_image_id": "c-arz-011",
+      "question_ids": [
+        "C-ARZ-011"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 1,
+      "original_image_id": "c-arz-013",
+      "question_ids": [
+        "C-ARZ-013"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 1,
+      "original_image_id": "c-arz-015",
+      "question_ids": [
+        "C-ARZ-015"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 1,
+      "original_image_id": "c-arz-017",
+      "question_ids": [
+        "C-ARZ-017"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 1,
+      "original_image_id": "c-arz-018",
+      "question_ids": [
+        "C-ARZ-018"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 1,
+      "original_image_id": "c-arz-020",
+      "question_ids": [
+        "C-ARZ-020"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 1,
+      "original_image_id": "c-arz-021",
+      "question_ids": [
+        "C-ARZ-021"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 1,
+      "original_image_id": "c-arz-022",
+      "question_ids": [
+        "C-ARZ-022"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 1,
+      "original_image_id": "c-arz-023",
+      "question_ids": [
+        "C-ARZ-023"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 2,
+      "original_image_id": "c-trv-001",
+      "question_ids": [
+        "C-TRV-001",
+        "C-TRV-002"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 2,
+      "original_image_id": "c-trv-002",
+      "question_ids": [
+        "C-TRV-003",
+        "C-TRV-004"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 2,
+      "original_image_id": "c-trv-003",
+      "question_ids": [
+        "C-TRV-005",
+        "C-TRV-006"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 2,
+      "original_image_id": "c-trv-004",
+      "question_ids": [
+        "C-TRV-007",
+        "C-TRV-008"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 2,
+      "original_image_id": "c-trv-005",
+      "question_ids": [
+        "C-TRV-009",
+        "C-TRV-010"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 2,
+      "original_image_id": "c-trv-006",
+      "question_ids": [
+        "C-TRV-011"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 2,
+      "original_image_id": "c-trv-007",
+      "question_ids": [
+        "C-TRV-012"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 2,
+      "original_image_id": "c-trv-010",
+      "question_ids": [
+        "C-TRV-017"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 2,
+      "original_image_id": "c-trv-011",
+      "question_ids": [
+        "C-TRV-018"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 2,
+      "original_image_id": "c-trv-012",
+      "question_ids": [
+        "C-TRV-019",
+        "C-TRV-020"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 2,
+      "original_image_id": "c-trv-013",
+      "question_ids": [
+        "C-TRV-021"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 2,
+      "original_image_id": "c-trv-014",
+      "question_ids": [
+        "C-TRV-022",
+        "C-TRV-023"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 2,
+      "original_image_id": "c-trv-015",
+      "question_ids": [
+        "C-TRV-024"
+      ]
+    },
+    {
+      "category": "unfallverhalten",
+      "source_task": 3,
+      "original_image_id": "c-uv-kiste",
+      "question_ids": [
+        "C-UV-001",
+        "C-UV-002",
+        "C-UV-003"
+      ]
+    },
+    {
+      "category": "unfallverhalten",
+      "source_task": 3,
+      "original_image_id": "c-uv-autobahn",
+      "question_ids": [
+        "C-UV-004",
+        "C-UV-005",
+        "C-UV-006"
+      ]
+    },
+    {
+      "category": "unfallverhalten",
+      "source_task": 3,
+      "original_image_id": "c-uv-gleis",
+      "question_ids": [
+        "C-UV-009",
+        "C-UV-010"
+      ]
+    },
+    {
+      "category": "unfallverhalten",
+      "source_task": 3,
+      "original_image_id": "c-uv-velo",
+      "question_ids": [
+        "C-UV-011",
+        "C-UV-012",
+        "C-UV-013",
+        "C-UV-024"
+      ]
+    },
+    {
+      "category": "unfallverhalten",
+      "source_task": 3,
+      "original_image_id": "c-uv-tunnel",
+      "question_ids": [
+        "C-UV-014",
+        "C-UV-015"
+      ]
+    },
+    {
+      "category": "unfallverhalten",
+      "source_task": 3,
+      "original_image_id": "c-uv-brand",
+      "question_ids": [
+        "C-UV-016",
+        "C-UV-017",
+        "C-UV-018"
+      ]
+    },
+    {
+      "category": "unfallverhalten",
+      "source_task": 3,
+      "original_image_id": "c-uv-zufahrt",
+      "question_ids": [
+        "C-UV-022",
+        "C-UV-023"
+      ]
+    },
+    {
+      "category": "radwechsel",
+      "source_task": 4,
+      "original_image_id": "c-rad-001",
+      "question_ids": [
+        "C-RAD-001"
+      ]
+    },
+    {
+      "category": "radwechsel",
+      "source_task": 4,
+      "original_image_id": "c-rad-003",
+      "question_ids": [
+        "C-RAD-003"
+      ]
+    },
+    {
+      "category": "radwechsel",
+      "source_task": 4,
+      "original_image_id": "c-rad-004",
+      "question_ids": [
+        "C-RAD-004"
+      ]
+    },
+    {
+      "category": "radwechsel",
+      "source_task": 4,
+      "original_image_id": "c-rad-005",
+      "question_ids": [
+        "C-RAD-005"
+      ]
+    },
+    {
+      "category": "radwechsel",
+      "source_task": 4,
+      "original_image_id": "c-rad-006",
+      "question_ids": [
+        "C-RAD-006"
+      ]
+    },
+    {
+      "category": "radwechsel",
+      "source_task": 4,
+      "original_image_id": "c-rad-007",
+      "question_ids": [
+        "C-RAD-007"
+      ]
+    },
+    {
+      "category": "radwechsel",
+      "source_task": 4,
+      "original_image_id": "c-rad-008",
+      "question_ids": [
+        "C-RAD-008"
+      ]
+    },
+    {
+      "category": "radwechsel",
+      "source_task": 4,
+      "original_image_id": "c-rad-009",
+      "question_ids": [
+        "C-RAD-009"
+      ]
+    },
+    {
+      "category": "radwechsel",
+      "source_task": 4,
+      "original_image_id": "c-rad-010",
+      "question_ids": [
+        "C-RAD-010"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-006",
+      "question_ids": [
+        "C-GAM-016",
+        "C-GAM-017",
+        "C-GAM-018"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-007",
+      "question_ids": [
+        "C-GAM-019",
+        "C-GAM-020",
+        "C-GAM-021"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-008",
+      "question_ids": [
+        "C-GAM-022",
+        "C-GAM-023",
+        "C-GAM-024"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-009",
+      "question_ids": [
+        "C-GAM-025",
+        "C-GAM-026",
+        "C-GAM-027"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-010",
+      "question_ids": [
+        "C-GAM-028",
+        "C-GAM-029",
+        "C-GAM-030"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-011",
+      "question_ids": [
+        "C-GAM-031",
+        "C-GAM-032",
+        "C-GAM-033"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-012",
+      "question_ids": [
+        "C-GAM-034",
+        "C-GAM-035",
+        "C-GAM-036"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-013",
+      "question_ids": [
+        "C-GAM-037",
+        "C-GAM-038",
+        "C-GAM-039"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-014",
+      "question_ids": [
+        "C-GAM-040",
+        "C-GAM-041",
+        "C-GAM-042"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-015",
+      "question_ids": [
+        "C-GAM-043",
+        "C-GAM-044",
+        "C-GAM-045"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-016",
+      "question_ids": [
+        "C-GAM-046",
+        "C-GAM-047",
+        "C-GAM-048"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-017",
+      "question_ids": [
+        "C-GAM-049",
+        "C-GAM-050",
+        "C-GAM-051"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-018",
+      "question_ids": [
+        "C-GAM-052",
+        "C-GAM-053",
+        "C-GAM-054"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-019",
+      "question_ids": [
+        "C-GAM-055",
+        "C-GAM-056",
+        "C-GAM-057"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 5,
+      "original_image_id": "c-gam-020",
+      "question_ids": [
+        "C-GAM-058",
+        "C-GAM-059",
+        "C-GAM-060"
+      ]
+    },
+    {
+      "category": "sichtbehinderungen",
+      "source_task": 6,
+      "original_image_id": "c-sbh-001",
+      "question_ids": [
+        "C-SBH-001",
+        "C-SBH-002"
+      ]
+    },
+    {
+      "category": "sichtbehinderungen",
+      "source_task": 6,
+      "original_image_id": "c-sbh-002",
+      "question_ids": [
+        "C-SBH-003",
+        "C-SBH-004"
+      ]
+    },
+    {
+      "category": "sichtbehinderungen",
+      "source_task": 6,
+      "original_image_id": "c-sbh-003",
+      "question_ids": [
+        "C-SBH-005",
+        "C-SBH-006"
+      ]
+    },
+    {
+      "category": "sichtbehinderungen",
+      "source_task": 6,
+      "original_image_id": "c-sbh-004",
+      "question_ids": [
+        "C-SBH-007",
+        "C-SBH-008"
+      ]
+    },
+    {
+      "category": "sichtbehinderungen",
+      "source_task": 6,
+      "original_image_id": "c-sbh-006",
+      "question_ids": [
+        "C-SBH-011",
+        "C-SBH-012"
+      ]
+    },
+    {
+      "category": "sichtbehinderungen",
+      "source_task": 6,
+      "original_image_id": "c-sbh-007",
+      "question_ids": [
+        "C-SBH-013",
+        "C-SBH-014"
+      ]
+    },
+    {
+      "category": "sichtbehinderungen",
+      "source_task": 6,
+      "original_image_id": "c-sbh-008",
+      "question_ids": [
+        "C-SBH-015",
+        "C-SBH-016"
+      ]
+    },
+    {
+      "category": "sichtbehinderungen",
+      "source_task": 6,
+      "original_image_id": "c-sbh-009",
+      "question_ids": [
+        "C-SBH-017",
+        "C-SBH-018"
+      ]
+    },
+    {
+      "category": "sichtbehinderungen",
+      "source_task": 6,
+      "original_image_id": "c-sbh-010",
+      "question_ids": [
+        "C-SBH-019",
+        "C-SBH-020"
+      ]
+    },
+    {
+      "category": "sichtbehinderungen",
+      "source_task": 6,
+      "original_image_id": "c-sbh-011",
+      "question_ids": [
+        "C-SBH-021",
+        "C-SBH-022"
+      ]
+    },
+    {
+      "category": "sichtbehinderungen",
+      "source_task": 6,
+      "original_image_id": "c-sbh-012",
+      "question_ids": [
+        "C-SBH-023",
+        "C-SBH-024"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-date",
+      "question_ids": [
+        "C-RF-004"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-speed",
+      "question_ids": [
+        "C-RF-007"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-labels",
+      "question_ids": [
+        "C-RF-008"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-layers",
+      "question_ids": [
+        "C-RF-009"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-depth",
+      "question_ids": [
+        "C-RF-010"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-policy",
+      "question_ids": [
+        "C-RF-011"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-steg",
+      "question_ids": [
+        "C-RF-012"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-wear",
+      "question_ids": [
+        "C-RF-013"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-cold",
+      "question_ids": [
+        "C-RF-014"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-plan",
+      "question_ids": [
+        "C-RF-015"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-delta",
+      "question_ids": [
+        "C-RF-016"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-trend",
+      "question_ids": [
+        "C-RF-017"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-twin",
+      "question_ids": [
+        "C-RF-018"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-cut",
+      "question_ids": [
+        "C-RF-019"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-puncture",
+      "question_ids": [
+        "C-RF-020"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-fit",
+      "question_ids": [
+        "C-RF-021"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-axle",
+      "question_ids": [
+        "C-RF-022"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-schedule",
+      "question_ids": [
+        "C-RF-023"
+      ]
+    },
+    {
+      "category": "reifen",
+      "source_task": 7,
+      "original_image_id": "c-rf-units",
+      "question_ids": [
+        "C-RF-024"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-pairs",
+      "question_ids": [
+        "C-AK-001",
+        "C-AK-002"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-maul",
+      "question_ids": [
+        "C-AK-003",
+        "C-AK-004"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-height",
+      "question_ids": [
+        "C-AK-005"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-pin",
+      "question_ids": [
+        "C-AK-007"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-wash",
+      "question_ids": [
+        "C-AK-011"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-plate",
+      "question_ids": [
+        "C-AK-012",
+        "C-AK-013"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-lock",
+      "question_ids": [
+        "C-AK-014"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-load",
+      "question_ids": [
+        "C-AK-015"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-limits",
+      "question_ids": [
+        "C-AK-016"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-ball",
+      "question_ids": [
+        "C-AK-017",
+        "C-AK-018"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-friction",
+      "question_ids": [
+        "C-AK-019",
+        "C-AK-020"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-class",
+      "question_ids": [
+        "C-AK-021"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-transfer",
+      "question_ids": [
+        "C-AK-022"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-log",
+      "question_ids": [
+        "C-AK-023"
+      ]
+    },
+    {
+      "category": "anhaengerkupplungen",
+      "source_task": 8,
+      "original_image_id": "c-ak-axis",
+      "question_ids": [
+        "C-AK-024"
+      ]
+    },
+    {
+      "category": "stoerungssuche",
+      "source_task": 9,
+      "original_image_id": "c-sto-001",
+      "question_ids": [
+        "C-STO-001",
+        "C-STO-002"
+      ]
+    },
+    {
+      "category": "stoerungssuche",
+      "source_task": 9,
+      "original_image_id": "c-sto-002",
+      "question_ids": [
+        "C-STO-003",
+        "C-STO-004"
+      ]
+    },
+    {
+      "category": "stoerungssuche",
+      "source_task": 9,
+      "original_image_id": "c-sto-003",
+      "question_ids": [
+        "C-STO-005",
+        "C-STO-006"
+      ]
+    },
+    {
+      "category": "stoerungssuche",
+      "source_task": 9,
+      "original_image_id": "c-sto-004",
+      "question_ids": [
+        "C-STO-007",
+        "C-STO-008"
+      ]
+    },
+    {
+      "category": "stoerungssuche",
+      "source_task": 9,
+      "original_image_id": "c-sto-005",
+      "question_ids": [
+        "C-STO-009",
+        "C-STO-010"
+      ]
+    },
+    {
+      "category": "stoerungssuche",
+      "source_task": 9,
+      "original_image_id": "c-sto-006",
+      "question_ids": [
+        "C-STO-011",
+        "C-STO-012"
+      ]
+    },
+    {
+      "category": "stoerungssuche",
+      "source_task": 9,
+      "original_image_id": "c-sto-007",
+      "question_ids": [
+        "C-STO-013",
+        "C-STO-014"
+      ]
+    },
+    {
+      "category": "stoerungssuche",
+      "source_task": 9,
+      "original_image_id": "c-sto-008",
+      "question_ids": [
+        "C-STO-015",
+        "C-STO-016"
+      ]
+    },
+    {
+      "category": "stoerungssuche",
+      "source_task": 9,
+      "original_image_id": "c-sto-010",
+      "question_ids": [
+        "C-STO-019",
+        "C-STO-020"
+      ]
+    },
+    {
+      "category": "stoerungssuche",
+      "source_task": 9,
+      "original_image_id": "c-sto-011",
+      "question_ids": [
+        "C-STO-021",
+        "C-STO-022"
+      ]
+    },
+    {
+      "category": "stoerungssuche",
+      "source_task": 9,
+      "original_image_id": "c-sto-012",
+      "question_ids": [
+        "C-STO-023",
+        "C-STO-024"
+      ]
+    },
+    {
+      "category": "fahrzeugwartung",
+      "source_task": 10,
+      "original_image_id": "c-fzw-oil",
+      "question_ids": [
+        "C-FZW-001",
+        "C-FZW-002"
+      ]
+    },
+    {
+      "category": "fahrzeugwartung",
+      "source_task": 10,
+      "original_image_id": "c-fzw-cool",
+      "question_ids": [
+        "C-FZW-003",
+        "C-FZW-004"
+      ]
+    },
+    {
+      "category": "fahrzeugwartung",
+      "source_task": 10,
+      "original_image_id": "c-fzw-wiper",
+      "question_ids": [
+        "C-FZW-007",
+        "C-FZW-008"
+      ]
+    },
+    {
+      "category": "fahrzeugwartung",
+      "source_task": 10,
+      "original_image_id": "c-fzw-log",
+      "question_ids": [
+        "C-FZW-011",
+        "C-FZW-012"
+      ]
+    },
+    {
+      "category": "fahrzeugwartung",
+      "source_task": 10,
+      "original_image_id": "c-fzw-site",
+      "question_ids": [
+        "C-FZW-013",
+        "C-FZW-014"
+      ]
+    },
+    {
+      "category": "fahrzeugwartung",
+      "source_task": 10,
+      "original_image_id": "c-fzw-round",
+      "question_ids": [
+        "C-FZW-015",
+        "C-FZW-016"
+      ]
+    },
+    {
+      "category": "fahrzeugwartung",
+      "source_task": 10,
+      "original_image_id": "c-fzw-battery",
+      "question_ids": [
+        "C-FZW-017",
+        "C-FZW-018"
+      ]
+    },
+    {
+      "category": "fahrzeugwartung",
+      "source_task": 10,
+      "original_image_id": "c-fzw-latch",
+      "question_ids": [
+        "C-FZW-023",
+        "C-FZW-024"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-001",
+      "question_ids": [
+        "C-AGS-001",
+        "C-AGS-002",
+        "C-AGS-003"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-002",
+      "question_ids": [
+        "C-AGS-004",
+        "C-AGS-005",
+        "C-AGS-006"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-003",
+      "question_ids": [
+        "C-AGS-007",
+        "C-AGS-008",
+        "C-AGS-009"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-004",
+      "question_ids": [
+        "C-AGS-010",
+        "C-AGS-011",
+        "C-AGS-012"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-005",
+      "question_ids": [
+        "C-AGS-013",
+        "C-AGS-014",
+        "C-AGS-015"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-006",
+      "question_ids": [
+        "C-AGS-016",
+        "C-AGS-017",
+        "C-AGS-018"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-007",
+      "question_ids": [
+        "C-AGS-019",
+        "C-AGS-020",
+        "C-AGS-021"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-008",
+      "question_ids": [
+        "C-AGS-022",
+        "C-AGS-023",
+        "C-AGS-024"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-009",
+      "question_ids": [
+        "C-AGS-025",
+        "C-AGS-026",
+        "C-AGS-027"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-010",
+      "question_ids": [
+        "C-AGS-028",
+        "C-AGS-029",
+        "C-AGS-030"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-011",
+      "question_ids": [
+        "C-AGS-031",
+        "C-AGS-032",
+        "C-AGS-033"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-012",
+      "question_ids": [
+        "C-AGS-034",
+        "C-AGS-035",
+        "C-AGS-036"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-013",
+      "question_ids": [
+        "C-AGS-037",
+        "C-AGS-038",
+        "C-AGS-039"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-014",
+      "question_ids": [
+        "C-AGS-040",
+        "C-AGS-041",
+        "C-AGS-042"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-015",
+      "question_ids": [
+        "C-AGS-043",
+        "C-AGS-044",
+        "C-AGS-045"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-016",
+      "question_ids": [
+        "C-AGS-046",
+        "C-AGS-047",
+        "C-AGS-048"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-017",
+      "question_ids": [
+        "C-AGS-049",
+        "C-AGS-050",
+        "C-AGS-051"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-018",
+      "question_ids": [
+        "C-AGS-052",
+        "C-AGS-053",
+        "C-AGS-054"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 11,
+      "original_image_id": "c-ags-019",
+      "question_ids": [
+        "C-AGS-055",
+        "C-AGS-056",
+        "C-AGS-057"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s01",
+      "question_ids": [
+        "C-BRA-001",
+        "C-BRA-002",
+        "C-BRA-003"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s02",
+      "question_ids": [
+        "C-BRA-004",
+        "C-BRA-005",
+        "C-BRA-006"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s03",
+      "question_ids": [
+        "C-BRA-007",
+        "C-BRA-008",
+        "C-BRA-009"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s04",
+      "question_ids": [
+        "C-BRA-010",
+        "C-BRA-011",
+        "C-BRA-012"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s05",
+      "question_ids": [
+        "C-BRA-013",
+        "C-BRA-014",
+        "C-BRA-015"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s06",
+      "question_ids": [
+        "C-BRA-016",
+        "C-BRA-017",
+        "C-BRA-018"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s07",
+      "question_ids": [
+        "C-BRA-019",
+        "C-BRA-020",
+        "C-BRA-021"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s08",
+      "question_ids": [
+        "C-BRA-022",
+        "C-BRA-023",
+        "C-BRA-024"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s09",
+      "question_ids": [
+        "C-BRA-025",
+        "C-BRA-026",
+        "C-BRA-027"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s10",
+      "question_ids": [
+        "C-BRA-028",
+        "C-BRA-029",
+        "C-BRA-030"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s11",
+      "question_ids": [
+        "C-BRA-031",
+        "C-BRA-032",
+        "C-BRA-033"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s12",
+      "question_ids": [
+        "C-BRA-034",
+        "C-BRA-035",
+        "C-BRA-036"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s13",
+      "question_ids": [
+        "C-BRA-037",
+        "C-BRA-038",
+        "C-BRA-039"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s14",
+      "question_ids": [
+        "C-BRA-040",
+        "C-BRA-041",
+        "C-BRA-042"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s15",
+      "question_ids": [
+        "C-BRA-043",
+        "C-BRA-044",
+        "C-BRA-045"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s16",
+      "question_ids": [
+        "C-BRA-046",
+        "C-BRA-047",
+        "C-BRA-048"
+      ]
+    },
+    {
+      "category": "bremsanlagen",
+      "source_task": 12,
+      "original_image_id": "c-bra-s18",
+      "question_ids": [
+        "C-BRA-052",
+        "C-BRA-053",
+        "C-BRA-054"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-typen",
+      "question_ids": [
+        "C-VS-002"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-dienst",
+      "question_ids": [
+        "C-VS-003",
+        "C-VS-004"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-zeit",
+      "question_ids": [
+        "C-VS-005"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-grenze",
+      "question_ids": [
+        "C-VS-007"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-arten",
+      "question_ids": [
+        "C-VS-008"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-gefahr",
+      "question_ids": [
+        "C-VS-009",
+        "C-VS-010"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-achse",
+      "question_ids": [
+        "C-VS-012"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-hoehe",
+      "question_ids": [
+        "C-VS-013"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-laenge",
+      "question_ids": [
+        "C-VS-014"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-vergleich",
+      "question_ids": [
+        "C-VS-019"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-ende",
+      "question_ids": [
+        "C-VS-020"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-abstand",
+      "question_ids": [
+        "C-VS-021",
+        "C-VS-022"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-ketten",
+      "question_ids": [
+        "C-VS-023",
+        "C-VS-024"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-kettenende",
+      "question_ids": [
+        "C-VS-025"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-tempo",
+      "question_ids": [
+        "C-VS-026"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-minimum",
+      "question_ids": [
+        "C-VS-027"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-streifen",
+      "question_ids": [
+        "C-VS-028"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-gasse",
+      "question_ids": [
+        "C-VS-029"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-eng",
+      "question_ids": [
+        "C-VS-030"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-bucht",
+      "question_ids": [
+        "C-VS-031"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-berg",
+      "question_ids": [
+        "C-VS-032"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-berg2",
+      "question_ids": [
+        "C-VS-033"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-sicht",
+      "question_ids": [
+        "C-VS-034"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-lieferweg",
+      "question_ids": [
+        "C-VS-035"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-paar",
+      "question_ids": [
+        "C-VS-036"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 13,
+      "original_image_id": "c-vs-park",
+      "question_ids": [
+        "C-VS-045"
+      ]
+    },
+    {
+      "category": "ladungssicherung",
+      "source_task": 14,
+      "original_image_id": "ls14-01",
+      "question_ids": [
+        "C-LS14-001",
+        "C-LS14-002",
+        "C-LS14-003",
+        "C-LS14-004"
+      ]
+    },
+    {
+      "category": "ladungssicherung",
+      "source_task": 14,
+      "original_image_id": "ls14-02",
+      "question_ids": [
+        "C-LS14-005",
+        "C-LS14-006",
+        "C-LS14-007",
+        "C-LS14-008"
+      ]
+    },
+    {
+      "category": "ladungssicherung",
+      "source_task": 14,
+      "original_image_id": "ls14-03",
+      "question_ids": [
+        "C-LS14-009",
+        "C-LS14-010",
+        "C-LS14-011",
+        "C-LS14-012"
+      ]
+    },
+    {
+      "category": "ladungssicherung",
+      "source_task": 14,
+      "original_image_id": "ls14-05",
+      "question_ids": [
+        "C-LS14-017",
+        "C-LS14-018",
+        "C-LS14-019",
+        "C-LS14-020"
+      ]
+    },
+    {
+      "category": "ladungssicherung",
+      "source_task": 14,
+      "original_image_id": "ls14-06",
+      "question_ids": [
+        "C-LS14-021",
+        "C-LS14-022",
+        "C-LS14-023",
+        "C-LS14-024"
+      ]
+    },
+    {
+      "category": "ladungssicherung",
+      "source_task": 14,
+      "original_image_id": "ls14-07",
+      "question_ids": [
+        "C-LS14-025",
+        "C-LS14-026",
+        "C-LS14-027",
+        "C-LS14-028"
+      ]
+    },
+    {
+      "category": "ladungssicherung",
+      "source_task": 14,
+      "original_image_id": "ls14-09",
+      "question_ids": [
+        "C-LS14-033",
+        "C-LS14-034",
+        "C-LS14-035",
+        "C-LS14-036"
+      ]
+    },
+    {
+      "category": "ladungssicherung",
+      "source_task": 14,
+      "original_image_id": "ls14-10",
+      "question_ids": [
+        "C-LS14-037",
+        "C-LS14-038",
+        "C-LS14-039",
+        "C-LS14-040"
+      ]
+    },
+    {
+      "category": "ladungssicherung",
+      "source_task": 14,
+      "original_image_id": "ls14-11",
+      "question_ids": [
+        "C-LS14-041",
+        "C-LS14-042",
+        "C-LS14-043",
+        "C-LS14-044"
+      ]
+    },
+    {
+      "category": "ladungssicherung",
+      "source_task": 14,
+      "original_image_id": "ls14-12",
+      "question_ids": [
+        "C-LS14-045",
+        "C-LS14-046",
+        "C-LS14-047",
+        "C-LS14-048"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 15,
+      "original_image_id": "c-res-tage",
+      "question_ids": [
+        "C-ARZ-025"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 15,
+      "original_image_id": "c-arz-004",
+      "question_ids": [
+        "C-ARZ-026"
+      ]
+    },
+    {
+      "category": "arbeits-und-ruhezeit",
+      "source_task": 15,
+      "original_image_id": "c-res-blatt",
+      "question_ids": [
+        "C-ARZ-027"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 15,
+      "original_image_id": "c-trv-014",
+      "question_ids": [
+        "C-TRV-031"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 15,
+      "original_image_id": "c-res-gebiet",
+      "question_ids": [
+        "C-TRV-032"
+      ]
+    },
+    {
+      "category": "unfallverhalten",
+      "source_task": 15,
+      "original_image_id": "c-res-hilfe",
+      "question_ids": [
+        "C-UV-026",
+        "C-UV-027",
+        "C-UV-028"
+      ]
+    },
+    {
+      "category": "gewichte-und-abmessungen",
+      "source_task": 15,
+      "original_image_id": "c-res-holz",
+      "question_ids": [
+        "C-GAM-076",
+        "C-GAM-077"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 15,
+      "original_image_id": "c-res-holz",
+      "question_ids": [
+        "C-TRV-035"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 15,
+      "original_image_id": "c-res-breite",
+      "question_ids": [
+        "C-TRV-036"
+      ]
+    },
+    {
+      "category": "ladungssicherung",
+      "source_task": 15,
+      "original_image_id": "c-res-achse",
+      "question_ids": [
+        "C-LS14-061"
+      ]
+    },
+    {
+      "category": "transportvorschriften",
+      "source_task": 15,
+      "original_image_id": "c-res-gabel",
+      "question_ids": [
+        "C-TRV-037"
+      ]
+    },
+    {
+      "category": "sichtbehinderungen",
+      "source_task": 15,
+      "original_image_id": "c-res-spiegel",
+      "question_ids": [
+        "C-SBH-031"
+      ]
+    },
+    {
+      "category": "verkehrsregeln-und-signale",
+      "source_task": 15,
+      "original_image_id": "c-vs-tempo",
+      "question_ids": [
+        "C-VS-046"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 15,
+      "original_image_id": "c-ags-004",
+      "question_ids": [
+        "C-AGS-076"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 15,
+      "original_image_id": "c-res-impuls",
+      "question_ids": [
+        "C-AGS-077"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 15,
+      "original_image_id": "c-ags-002",
+      "question_ids": [
+        "C-AGS-078"
+      ]
+    },
+    {
+      "category": "aggregate-und-systeme",
+      "source_task": 15,
+      "original_image_id": "c-ags-016",
+      "question_ids": [
+        "C-AGS-079"
+      ]
+    }
+  ],
+  "compatibility_review": [
+    {
+      "question_id": "C-ARZ-026",
+      "reason_de": "Reserveaufgabe verwendet dieselbe frühere Bild-ID wie C-ARZ-004, nennt jedoch digitale statt analoge Geräte. Zwei Fahrzeuge mit neutraler Identifikation und übereinstimmendem Szenario prüfen, bevor ein Ersatzbild gemeinsam verwendet wird."
+    }
+  ],
+  "integration_de": "Nur zugeordnete Originalbilder durch die angegebene Foto-ID ersetzen. Die Quellbanken bleiben auf ihren unveränderten Referenzständen. Für die übrigen IDs gelten weiterhin die bisherigen Entwurfsbilder. Die Warteschlange ist keine Freigabe."
+}

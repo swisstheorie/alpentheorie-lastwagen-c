@@ -1,0 +1,1584 @@
+{
+  "at18-a01-c-arz-003": {
+    "path": "questions/C/shared/images/at18-a01-c-arz-003.webp",
+    "image_id": "at18-a01-c-arz-003",
+    "question_ids": [
+      "C-ARZ-003"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 37130,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Stehender europäischer Lastwagen an einer Lagerhalle in der Schweiz. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Prüf- und Betriebssituationen / quadrant 3",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Beginn",
+        "value": "06:55"
+      },
+      {
+        "label": "Ende",
+        "value": "07:45"
+      }
+    ],
+    "sha256": "cac9e6452bece5385d2443e49ed71bbc1ae258c887083ae3dd89fe578a275c0f"
+  },
+  "at18-a01-c-arz-006": {
+    "path": "questions/C/shared/images/at18-a01-c-arz-006.webp",
+    "image_id": "at18-a01-c-arz-006",
+    "question_ids": [
+      "C-ARZ-006"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 48292,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Europäischer Zweiachs-Verteiler auf ebener Fahrzeugwaage, Schweizer Betriebshof. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Prüf- und Betriebssituationen / quadrant 1",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Gesamtgewicht",
+        "value": "7,20 t"
+      },
+      {
+        "label": "Leergewicht",
+        "value": "3,10 t"
+      },
+      {
+        "label": "Waage",
+        "value": "3,40 t"
+      }
+    ],
+    "sha256": "5a582a2b3272ad5a5cb462486ed3f50cb57f8cd977d75623b010fbb893e83acf"
+  },
+  "at18-a01-c-arz-007": {
+    "path": "questions/C/shared/images/at18-a01-c-arz-007.webp",
+    "image_id": "at18-a01-c-arz-007",
+    "question_ids": [
+      "C-ARZ-007"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 47812,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Europäischer Zweiachs-Verteiler auf ebener Fahrzeugwaage, Schweizer Betriebshof. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Prüf- und Betriebssituationen / quadrant 1",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Gesamtgewicht",
+        "value": "7,5 t"
+      },
+      {
+        "label": "Waage",
+        "value": "6,2 t"
+      }
+    ],
+    "sha256": "1506cadcea8ba986e24a28066466b943cc6f815663a9aac29b2d5ad78c09766e"
+  },
+  "at18-a01-c-arz-009": {
+    "path": "questions/C/shared/images/at18-a01-c-arz-009.webp",
+    "image_id": "at18-a01-c-arz-009",
+    "question_ids": [
+      "C-ARZ-009"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 39020,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Stehender europäischer Lastwagen an einer Lagerhalle in der Schweiz. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Prüf- und Betriebssituationen / quadrant 3",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Arbeit insgesamt",
+        "value": "40 h"
+      },
+      {
+        "label": "Davon am Steuer",
+        "value": "21 h"
+      }
+    ],
+    "sha256": "9355fa5b01099a9ef076e2cd68d30ed70e670d633c7d9f7dd3ffab126522b067"
+  },
+  "at18-a01-c-arz-016": {
+    "path": "questions/C/shared/images/at18-a01-c-arz-016.webp",
+    "image_id": "at18-a01-c-arz-016",
+    "question_ids": [
+      "C-ARZ-016"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 26944,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Zweiachsiger europäischer Motorwagen, gerade Seitenansicht. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Bauteile und Seitenansicht / quadrant 4",
+      "original_sha256": "88fb8f4bfac6bf33d24e61a4b3177012b1f45325d1fe79ae7726962615d49294"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Arbeitsbeginn",
+        "value": "06:30"
+      },
+      {
+        "label": "Pause",
+        "value": "11:45"
+      },
+      {
+        "label": "Arbeitsende",
+        "value": "16:00"
+      }
+    ],
+    "sha256": "c9d6c69c55c44697f31c8bb7782d35cffc2e6a3cccd25e4d9fdb62937f20cb5d"
+  },
+  "at18-a01-c-arz-019": {
+    "path": "questions/C/shared/images/at18-a01-c-arz-019.webp",
+    "image_id": "at18-a01-c-arz-019",
+    "question_ids": [
+      "C-ARZ-019"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 31804,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Zweiachsiger europäischer Motorwagen, gerade Seitenansicht. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Bauteile und Seitenansicht / quadrant 4",
+      "original_sha256": "88fb8f4bfac6bf33d24e61a4b3177012b1f45325d1fe79ae7726962615d49294"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Vor der ersten Fahrt",
+        "value": "248 380 km"
+      },
+      {
+        "label": "Nach der letzten Fahrt",
+        "value": "248 488 km"
+      }
+    ],
+    "sha256": "62b6ac53b4cc43e97c369b0fdb4bdfe4d42fcba4a1dc062e649025162a04f36d"
+  },
+  "at18-a02-c-trv-008": {
+    "path": "questions/C/shared/images/at18-a02-c-trv-008.webp",
+    "image_id": "at18-a02-c-trv-008",
+    "question_ids": [
+      "C-TRV-013",
+      "C-TRV-014"
+    ],
+    "categories": [
+      "transportvorschriften"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 40334,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Stehender europäischer Lastwagen an einer Lagerhalle in der Schweiz. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Prüf- und Betriebssituationen / quadrant 3",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Diesellastwagen",
+        "value": "18 t"
+      },
+      {
+        "label": "I",
+        "value": "21.20–22.10 Uhr"
+      },
+      {
+        "label": "II",
+        "value": "21.05–21.55 Uhr"
+      },
+      {
+        "label": "III",
+        "value": "22.00–22.50 Uhr"
+      }
+    ],
+    "sha256": "c3548eded385793719c4714766745e566df7878b89c7d1d14fef70d2ea958ecc"
+  },
+  "at18-a02-c-trv-009": {
+    "path": "questions/C/shared/images/at18-a02-c-trv-009.webp",
+    "image_id": "at18-a02-c-trv-009",
+    "question_ids": [
+      "C-TRV-015",
+      "C-TRV-016"
+    ],
+    "categories": [
+      "transportvorschriften"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 38638,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Zweiachsiger europäischer Motorwagen, gerade Seitenansicht. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Bauteile und Seitenansicht / quadrant 4",
+      "original_sha256": "88fb8f4bfac6bf33d24e61a4b3177012b1f45325d1fe79ae7726962615d49294"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Diesellastwagen",
+        "value": "12 t"
+      },
+      {
+        "label": "Sonntag, 12.00 Uhr",
+        "value": "leer im Depot"
+      },
+      {
+        "label": "Montag",
+        "value": "Werktag, kein Feiertag"
+      },
+      {
+        "label": "Nächster Auftrag",
+        "value": "Gewöhnliche Möbellieferung"
+      }
+    ],
+    "sha256": "5b073c1c1ac575a8a6817a92e90a575c5f61e1d280ed3601f62c73887fa2e82d"
+  },
+  "at18-a05-c-gam-001": {
+    "path": "questions/C/shared/images/at18-a05-c-gam-001.webp",
+    "image_id": "at18-a05-c-gam-001",
+    "question_ids": [
+      "C-GAM-001",
+      "C-GAM-002",
+      "C-GAM-003"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 54104,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Europäischer Zweiachs-Verteiler auf ebener Fahrzeugwaage, Schweizer Betriebshof. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Prüf- und Betriebssituationen / quadrant 1",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Gesamtgewicht",
+        "value": "16 000 kg"
+      },
+      {
+        "label": "Leergewicht",
+        "value": "9 200 kg"
+      },
+      {
+        "label": "Garantiegewicht",
+        "value": "18 000 kg"
+      }
+    ],
+    "sha256": "910bca7d2c66b0927e69228053d783aac19d84b95443731c4764dde714c3154e"
+  },
+  "at18-a05-c-gam-002": {
+    "path": "questions/C/shared/images/at18-a05-c-gam-002.webp",
+    "image_id": "at18-a05-c-gam-002",
+    "question_ids": [
+      "C-GAM-004",
+      "C-GAM-005",
+      "C-GAM-006"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 54176,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Europäischer Zweiachs-Verteiler auf ebener Fahrzeugwaage, Schweizer Betriebshof. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Prüf- und Betriebssituationen / quadrant 1",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Vor dem Beladen",
+        "value": "11 350 kg"
+      },
+      {
+        "label": "Nach dem Beladen",
+        "value": "17 650 kg"
+      },
+      {
+        "label": "Gesamtgewicht",
+        "value": "18 000 kg"
+      }
+    ],
+    "sha256": "875cee2061522d5a0576f71e3305ab4c1911c7332e918659dd9ad726d6f82c34"
+  },
+  "at18-a05-c-gam-003": {
+    "path": "questions/C/shared/images/at18-a05-c-gam-003.webp",
+    "image_id": "at18-a05-c-gam-003",
+    "question_ids": [
+      "C-GAM-007",
+      "C-GAM-008",
+      "C-GAM-009"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 42600,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Stehender europäischer Lastwagen an einer Lagerhalle in der Schweiz. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Prüf- und Betriebssituationen / quadrant 3",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Abfahrt gewogen",
+        "value": "15 800 kg"
+      },
+      {
+        "label": "Ablad beim Kunden",
+        "value": "2 400 kg"
+      },
+      {
+        "label": "Rücknahme Leergebinde",
+        "value": "480 kg"
+      }
+    ],
+    "sha256": "549c19225bc97c0b87c97451cc9edb96cad8866596d2e63bb68a16f8a0c7154f"
+  },
+  "at18-a05-c-gam-004": {
+    "path": "questions/C/shared/images/at18-a05-c-gam-004.webp",
+    "image_id": "at18-a05-c-gam-004",
+    "question_ids": [
+      "C-GAM-010",
+      "C-GAM-011",
+      "C-GAM-012"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 40854,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Geparkter Lastwagen und Lagergebäude. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Betrieb und Fahrzeugdetails / quadrant 1",
+      "original_sha256": "31cc708aed51d125b2d72f2c0d588ab536f6db446c5dcd0c7023cab714e6b561"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Gewichtsreserve",
+        "value": "3 100 kg"
+      },
+      {
+        "label": "Ware je Palette",
+        "value": "475 kg"
+      },
+      {
+        "label": "Palette leer",
+        "value": "25 kg"
+      }
+    ],
+    "sha256": "8925de3c8ba8dbacd7acdc829f8bde017912e65cc0ecce79ca90fb026ac3c56d"
+  },
+  "at18-a05-c-gam-005": {
+    "path": "questions/C/shared/images/at18-a05-c-gam-005.webp",
+    "image_id": "at18-a05-c-gam-005",
+    "question_ids": [
+      "C-GAM-013",
+      "C-GAM-014",
+      "C-GAM-015",
+      "C-GAM-078"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 51496,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Europäischer Zweiachs-Verteiler auf ebener Fahrzeugwaage, Schweizer Betriebshof. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Prüf- und Betriebssituationen / quadrant 1",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Vorderachse",
+        "value": "6,4 t"
+      },
+      {
+        "label": "Hinterachse",
+        "value": "10,8 t"
+      },
+      {
+        "label": "Gesamtgewicht",
+        "value": "18,0 t"
+      }
+    ],
+    "sha256": "0dabbf136b96415c73b0286cfee01b02b46c1f9f23313af2903ed686fae633ea"
+  },
+  "at18-a07-c-rf-mass": {
+    "path": "questions/C/shared/images/at18-a07-c-rf-mass.webp",
+    "image_id": "at18-a07-c-rf-mass",
+    "question_ids": [
+      "C-RF-001",
+      "C-RF-002",
+      "C-RF-003"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 38396,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Nahaufnahme von Lastwagen-Zwillingsreifen auf festem Werkstattboden. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Betrieb und Fahrzeugdetails / quadrant 3",
+      "original_sha256": "31cc708aed51d125b2d72f2c0d588ab536f6db446c5dcd0c7023cab714e6b561"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Dimension",
+        "value": "315/70 R 22.5"
+      }
+    ],
+    "sha256": "a636596fc4b32092c4c279f5bbae0a353a5507e381df65b0851ea943e85696d4"
+  },
+  "at18-a07-c-rf-load": {
+    "path": "questions/C/shared/images/at18-a07-c-rf-load.webp",
+    "image_id": "at18-a07-c-rf-load",
+    "question_ids": [
+      "C-RF-005",
+      "C-RF-006"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 40194,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Nahaufnahme von Lastwagen-Zwillingsreifen auf festem Werkstattboden. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Betrieb und Fahrzeugdetails / quadrant 3",
+      "original_sha256": "31cc708aed51d125b2d72f2c0d588ab536f6db446c5dcd0c7023cab714e6b561"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Index 150",
+        "value": "3 350 kg je Reifen"
+      },
+      {
+        "label": "Index 154",
+        "value": "3 750 kg je Reifen"
+      }
+    ],
+    "sha256": "ed2f6cb373191d69118485e6eef02f3d202da523b96c589e4430181e4f467a97"
+  },
+  "at18-a09-c-sto-009": {
+    "path": "questions/C/shared/images/at18-a09-c-sto-009.webp",
+    "image_id": "at18-a09-c-sto-009",
+    "question_ids": [
+      "C-STO-017",
+      "C-STO-018"
+    ],
+    "categories": [
+      "stoerungssuche"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 39068,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Europäischer Lastwagen mit Frontservicefach in einer Werkstatt. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Prüf- und Betriebssituationen / quadrant 4",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Zweig I",
+        "value": "10 A"
+      },
+      {
+        "label": "Zweig II",
+        "value": "15 A"
+      },
+      {
+        "label": "Zweig III",
+        "value": "20 A"
+      }
+    ],
+    "sha256": "dea1f317144cff6f295a1c9a9aeaaffd48cac3226dc1e4ef039f81a4e116eb3d"
+  },
+  "at18-a10-c-fzw-service": {
+    "path": "questions/C/shared/images/at18-a10-c-fzw-service.webp",
+    "image_id": "at18-a10-c-fzw-service",
+    "question_ids": [
+      "C-FZW-009",
+      "C-FZW-010"
+    ],
+    "categories": [
+      "fahrzeugwartung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 58388,
+    "quality": 80,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Fotorealistisches Projektmuster mit Ölmessstab in einer Werkstatt. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "Wiederverwendetes Projektmuster / Motorölkontrolle",
+      "original_sha256": "db1c117f512d07af628e65de79eb4c7fe75606e5d3f31da612de2d4fac799fbb"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "1 · 14.10.",
+        "value": "286 600 km"
+      },
+      {
+        "label": "2 · Service",
+        "value": "287 000 km oder 16.10."
+      },
+      {
+        "label": "3 · 14.10.",
+        "value": "450 km"
+      }
+    ],
+    "sha256": "4b1580ee38beb90ce1b1ca344bdb2bab1c239ce5e4721b959ef107296a390943"
+  },
+  "at18-a10-c-fzw-dust": {
+    "path": "questions/C/shared/images/at18-a10-c-fzw-dust.webp",
+    "image_id": "at18-a10-c-fzw-dust",
+    "question_ids": [
+      "C-FZW-019",
+      "C-FZW-020"
+    ],
+    "categories": [
+      "fahrzeugwartung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 48878,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Europäischer Lastwagen mit Frontservicefach in einer Werkstatt. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Prüf- und Betriebssituationen / quadrant 4",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "31 · 102 000 km",
+        "value": "Kontrolle bei 104 000 km"
+      },
+      {
+        "label": "32 · 102 000 km",
+        "value": "Kontrolle bei 112 000 km"
+      }
+    ],
+    "sha256": "3731eb5274de7902bb7eebbacf1a1dfa11321944b0cfd7e28026077a115f00c9"
+  },
+  "at18-a11-c-ags-020": {
+    "path": "questions/C/shared/images/at18-a11-c-ags-020.webp",
+    "image_id": "at18-a11-c-ags-020",
+    "question_ids": [
+      "C-AGS-058",
+      "C-AGS-059",
+      "C-AGS-060"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 40726,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Europäischer Lastwagen mit Frontservicefach in einer Werkstatt. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Prüf- und Betriebssituationen / quadrant 4",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "I · 900 U/min",
+        "value": "1400 Nm"
+      },
+      {
+        "label": "II · 1200 U/min",
+        "value": "1800 Nm"
+      },
+      {
+        "label": "III · 1800 U/min",
+        "value": "1500 Nm"
+      }
+    ],
+    "sha256": "869a2d6825cf5e3ce55378744a21838216b03be85b32cf6ce6a89267e1c3dad1"
+  },
+  "at18-a12-c-bra-s17": {
+    "path": "questions/C/shared/images/at18-a12-c-bra-s17.webp",
+    "image_id": "at18-a12-c-bra-s17",
+    "question_ids": [
+      "C-BRA-049",
+      "C-BRA-050",
+      "C-BRA-051"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 27866,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Zweiachsiger europäischer Motorwagen, gerade Seitenansicht. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Bauteile und Seitenansicht / quadrant 4",
+      "original_sha256": "88fb8f4bfac6bf33d24e61a4b3177012b1f45325d1fe79ae7726962615d49294"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "A · 12 t",
+        "value": "40 km/h"
+      },
+      {
+        "label": "B · 24 t",
+        "value": "40 km/h"
+      },
+      {
+        "label": "C · 12 t",
+        "value": "80 km/h"
+      }
+    ],
+    "sha256": "bc25827137c37a9b5c9a0821bcc5e3ffd9718aa5fcc7ecdf08d7018bd072f4fd"
+  },
+  "at18-a12-c-bra-s19": {
+    "path": "questions/C/shared/images/at18-a12-c-bra-s19.webp",
+    "image_id": "at18-a12-c-bra-s19",
+    "question_ids": [
+      "C-BRA-055",
+      "C-BRA-056",
+      "C-BRA-057"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 31120,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Instrumentenfeld im stehenden europäischen Lastwagen. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Prüf- und Betriebssituationen / quadrant 2",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Gesichertes Fahrzeug",
+        "value": "60 s Prüfdauer"
+      },
+      {
+        "label": "Zulässiger Druckabfall",
+        "value": "0,3 bar"
+      },
+      {
+        "label": "Messung nach Stabilisierung",
+        "value": "8,2 → 7,7 bar"
+      }
+    ],
+    "sha256": "b59beabc667225dea54572f9ee10b6735fc591c580f15513739b611bf9272f75"
+  },
+  "at18-a12-c-bra-s20": {
+    "path": "questions/C/shared/images/at18-a12-c-bra-s20.webp",
+    "image_id": "at18-a12-c-bra-s20",
+    "question_ids": [
+      "C-BRA-058",
+      "C-BRA-059",
+      "C-BRA-060"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 37482,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Zweiachsiger europäischer Motorwagen, gerade Seitenansicht. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Bauteile und Seitenansicht / quadrant 4",
+      "original_sha256": "88fb8f4bfac6bf33d24e61a4b3177012b1f45325d1fe79ae7726962615d49294"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Diesel-Lastwagen",
+        "value": "neu zugelassen"
+      },
+      {
+        "label": "Schild am Begrenzer",
+        "value": "90 km/h"
+      },
+      {
+        "label": "Schweizer Autobahn",
+        "value": "signalisiert: 100 km/h"
+      }
+    ],
+    "sha256": "91726e43bc0d4b6c7c2d34e3e4d92f4cedaca5f2e180b689dda1eaed06f2c85d"
+  },
+  "at18-a14-ls14-04": {
+    "path": "questions/C/shared/images/at18-a14-ls14-04.webp",
+    "image_id": "at18-a14-ls14-04",
+    "question_ids": [
+      "C-LS14-013",
+      "C-LS14-014",
+      "C-LS14-015",
+      "C-LS14-016"
+    ],
+    "categories": [
+      "ladungssicherung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 40270,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Geparkter Lastwagen und Lagergebäude. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Betrieb und Fahrzeugdetails / quadrant 1",
+      "original_sha256": "31cc708aed51d125b2d72f2c0d588ab536f6db446c5dcd0c7023cab714e6b561"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Ladung A",
+        "value": "1200 daN"
+      },
+      {
+        "label": "Ladung B",
+        "value": "600 daN"
+      }
+    ],
+    "sha256": "1c2a40bb5e17e0e30fe339e9a47f34dff4759c87b4bb26106105e01744dcc61a"
+  },
+  "at18-a14-ls14-08": {
+    "path": "questions/C/shared/images/at18-a14-ls14-08.webp",
+    "image_id": "at18-a14-ls14-08",
+    "question_ids": [
+      "C-LS14-029",
+      "C-LS14-030",
+      "C-LS14-031",
+      "C-LS14-032"
+    ],
+    "categories": [
+      "ladungssicherung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 55656,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Oranges Gurtband mit Ratsche und neutralem Etikett auf Ladebrücke. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Bauteile und Seitenansicht / quadrant 3",
+      "original_sha256": "88fb8f4bfac6bf33d24e61a4b3177012b1f45325d1fe79ae7726962615d49294"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "LC",
+        "value": "2500 daN"
+      },
+      {
+        "label": "STF",
+        "value": "350 daN"
+      },
+      {
+        "label": "SHF",
+        "value": "50 daN"
+      }
+    ],
+    "sha256": "39c7e6c3d4a9806143300f841510632b070a5a2b798b7b3b9fdf4ea16bbc99c3"
+  },
+  "at18-a01-c-arz-012": {
+    "path": "questions/C/shared/images/at18-a01-c-arz-012.webp",
+    "image_id": "at18-a01-c-arz-012",
+    "question_ids": [
+      "C-ARZ-012"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 35692,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Schwarzer digitaler Fahrtschreiber mit zwei horizontalen Kartenschächten. Frontansicht beider physischen Kartenschächte mit neutraler Nummerierung.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Bauteile und Seitenansicht / quadrant 2",
+      "original_sha256": "88fb8f4bfac6bf33d24e61a4b3177012b1f45325d1fe79ae7726962615d49294"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "links",
+        "value": "1"
+      },
+      {
+        "label": "rechts",
+        "value": "2"
+      }
+    ],
+    "sha256": "a973494c4fecba44750d96a09300a339177b5928862006852b8f36e7b7dcdc78"
+  },
+  "at18-a04-c-rad-012": {
+    "path": "questions/C/shared/images/at18-a04-c-rad-012.webp",
+    "image_id": "at18-a04-c-rad-012",
+    "question_ids": [
+      "C-RAD-012"
+    ],
+    "categories": [
+      "radwechsel"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 35894,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Nahaufnahme von Lastwagen-Zwillingsreifen auf festem Werkstattboden. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Betrieb und Fahrzeugdetails / quadrant 3",
+      "original_sha256": "31cc708aed51d125b2d72f2c0d588ab536f6db446c5dcd0c7023cab714e6b561"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Radwechsel",
+        "value": "42 360 km"
+      },
+      {
+        "label": "Aktuell",
+        "value": "42 480 km"
+      }
+    ],
+    "sha256": "4b03c07d4f3a8650b21f429541847c88b0354102ec0d1c22bb2ef5eb8f8fe8f3"
+  },
+  "at18-a08-c-ak-fit": {
+    "path": "questions/C/shared/images/at18-a08-c-ak-fit.webp",
+    "image_id": "at18-a08-c-ak-fit",
+    "question_ids": [
+      "C-AK-006"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 50366,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Werkstattfoto einer Bolzenkupplung an der hinteren Traverse eines stehenden Lastwagens. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Werkstatt und Sicht / quadrant 1",
+      "original_sha256": "75f7e5ee3e7e5d026836cf63f1061f4f40693d52c3da1adb0e85be9766359dda"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "A · 50 mm",
+        "value": "DIN 74053"
+      },
+      {
+        "label": "B · 40 mm",
+        "value": "DIN 74054"
+      },
+      {
+        "label": "C · 40 mm",
+        "value": "DIN 11026"
+      }
+    ],
+    "sha256": "ad00fb36c93fa9c463a03061483c605a6d9814f93fa06b795bdf1a70c2a4c064"
+  },
+  "at18-a08-c-ak-meter": {
+    "path": "questions/C/shared/images/at18-a08-c-ak-meter.webp",
+    "image_id": "at18-a08-c-ak-meter",
+    "question_ids": [
+      "C-AK-008"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 46182,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Werkstattfoto einer Bolzenkupplung an der hinteren Traverse eines stehenden Lastwagens. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Werkstatt und Sicht / quadrant 1",
+      "original_sha256": "75f7e5ee3e7e5d026836cf63f1061f4f40693d52c3da1adb0e85be9766359dda"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Mindestmass",
+        "value": "36,5 mm"
+      },
+      {
+        "label": "P",
+        "value": "36,3 mm"
+      },
+      {
+        "label": "Q",
+        "value": "36,6 mm"
+      },
+      {
+        "label": "R",
+        "value": "37,1 mm"
+      }
+    ],
+    "sha256": "8297c009c6834cd230ae626066e14b8d4c92d7a22139a212e39c4ea625f8b925"
+  },
+  "at18-a08-c-ak-bush": {
+    "path": "questions/C/shared/images/at18-a08-c-ak-bush.webp",
+    "image_id": "at18-a08-c-ak-bush",
+    "question_ids": [
+      "C-AK-009"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 52280,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Werkstattfoto einer Bolzenkupplung an der hinteren Traverse eines stehenden Lastwagens. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Werkstatt und Sicht / quadrant 1",
+      "original_sha256": "75f7e5ee3e7e5d026836cf63f1061f4f40693d52c3da1adb0e85be9766359dda"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Buchse innen · max. 31,5 mm",
+        "value": "31,8 mm"
+      },
+      {
+        "label": "Bolzen, ballig · min. 36,5 mm",
+        "value": "36,9 mm"
+      }
+    ],
+    "sha256": "024e7bb8f8329d32de0239dc3f306aa624cbf1c73b83fef12aad57deb4ec8b82"
+  },
+  "at18-a08-c-ak-play": {
+    "path": "questions/C/shared/images/at18-a08-c-ak-play.webp",
+    "image_id": "at18-a08-c-ak-play",
+    "question_ids": [
+      "C-AK-010"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 50924,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Werkstattfoto einer Bolzenkupplung an der hinteren Traverse eines stehenden Lastwagens. Fotokontext mit exakt transkribiertem Mess- oder Dokumentenausschnitt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Werkstatt und Sicht / quadrant 1",
+      "original_sha256": "75f7e5ee3e7e5d026836cf63f1061f4f40693d52c3da1adb0e85be9766359dda"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "Kopf, Bolzenachse · max. 3,0 mm",
+        "value": "2,6 mm"
+      },
+      {
+        "label": "Bolzen, geschlossen · max. 2,0 mm",
+        "value": "2,4 mm"
+      }
+    ],
+    "sha256": "5fee4bb6f48cd25fbbd71aeb393978174d6f8225a93e45e7ce31774f412232c5"
+  },
+  "at18-a03-c-uv-bach": {
+    "path": "questions/C/shared/images/at18-a03-c-uv-bach.webp",
+    "image_id": "at18-a03-c-uv-bach",
+    "question_ids": [
+      "C-UV-007",
+      "C-UV-008"
+    ],
+    "categories": [
+      "unfallverhalten"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 73254,
+    "quality": 75,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt",
+    "production_instruction": "Am rechten Fahrbahnrand nähert sich eine erkennbare Flüssigkeitsspur einem Bach; ihr Ende ist nicht bis ins Gewässer nachvollziehbar. Erkennbaren Verlauf der Spur bis zum verdeckten Uferbereich zeigen. Der Zustand des Wassers bleibt offen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Sicherheit und Strasse / quadrant 3",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [],
+    "sha256": "5ed9ccaeaa753c300a8dc4e5636ff0f2065bc456ab73c40bea5e6f05074fb10c",
+    "size_exception_reason": "Detailaufnahme. Innerhalb der Obergrenze von 100 KB."
+  },
+  "at18-a03-c-uv-park": {
+    "path": "questions/C/shared/images/at18-a03-c-uv-park.webp",
+    "image_id": "at18-a03-c-uv-park",
+    "question_ids": [
+      "C-UV-019",
+      "C-UV-020",
+      "C-UV-021"
+    ],
+    "categories": [
+      "unfallverhalten"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 57600,
+    "quality": 80,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt",
+    "production_instruction": "Heck eines abgestellten Lastwagens berührt leicht beschädigten Personenwagen auf einem Parkplatz. Kontakt des Lastwagenhecks mit einem parkierten Personenwagen sichtbar machen. Keine Person im Bild.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Sicherheit und Strasse / quadrant 2",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [],
+    "sha256": "6f35e0a3338044e5e5d5b0f32d2ac8cd3841565d16084f353ae888daea8cd20a"
+  },
+  "at18-a04-c-rad-002": {
+    "path": "questions/C/shared/images/at18-a04-c-rad-002.webp",
+    "image_id": "at18-a04-c-rad-002",
+    "question_ids": [
+      "C-RAD-002",
+      "C-VS-047"
+    ],
+    "categories": [
+      "radwechsel",
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 51462,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt",
+    "production_instruction": "Gelber Unterlegkeil liegt am Reifen eines stehenden schweren Motorwagens an. Keil und Auflage des Bodenrads unverdeckt zeigen. Die Lage am Rad ist eine statische Detailaufnahme.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Sicherheit und Strasse / quadrant 1",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [],
+    "sha256": "8b009ebef5b5dc64894a52c7f3c9a6f3bf200d08a38c8a2991c113080fa8df2b"
+  },
+  "at18-a06-c-sbh-005": {
+    "path": "questions/C/shared/images/at18-a06-c-sbh-005.webp",
+    "image_id": "at18-a06-c-sbh-005",
+    "question_ids": [
+      "C-SBH-009",
+      "C-SBH-010"
+    ],
+    "categories": [
+      "sichtbehinderungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 42794,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Hauptspiegel mit einem grossen Anteil der eigenen Fahrzeugflanke im Sichtfeld. Gegenüberstellung zweier Einstellungen. Gleicher Hauptspiegel, Fahrzeugkante in beiden Ansichten sichtbar.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Vergleichsfotos / quadrant 1",
+      "original_sha256": "110e7aeabc52c7ff2e7a6cb223fa990e41caabe42cc1361d192450acb830683e",
+      "panels": [
+        "quadrant 1",
+        "quadrant 2"
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "links",
+        "value": "I"
+      },
+      {
+        "label": "rechts",
+        "value": "II"
+      }
+    ],
+    "sha256": "a159f93104bc48a07dd3e53217488e9db34061ecf70207779465b4e5c1f067d4"
+  },
+  "at18-a04-c-rad-011": {
+    "path": "questions/C/shared/images/at18-a04-c-rad-011.webp",
+    "image_id": "at18-a04-c-rad-011",
+    "question_ids": [
+      "C-RAD-011"
+    ],
+    "categories": [
+      "radwechsel"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 44062,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Drei geprüfte Drehmomentschlüssel auf einer Werkbank. Neutrale Kennzeichnungen aus dem verifizierten Aufgabenbild.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Werkstatt und Sicht / quadrant 3",
+      "original_sha256": "75f7e5ee3e7e5d026836cf63f1061f4f40693d52c3da1adb0e85be9766359dda"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "1",
+        "value": "L · 80–400 Nm"
+      },
+      {
+        "label": "2",
+        "value": "M · 150–750 Nm"
+      },
+      {
+        "label": "3",
+        "value": "N · 600–1000 Nm"
+      }
+    ],
+    "sha256": "f0a9642a50c6192b3a9cf7a2b1b030c1594a8d4c81ee817bf941056976fb5a9f"
+  },
+  "at18-a10-c-fzw-light": {
+    "path": "questions/C/shared/images/at18-a10-c-fzw-light.webp",
+    "image_id": "at18-a10-c-fzw-light",
+    "question_ids": [
+      "C-FZW-005",
+      "C-FZW-006"
+    ],
+    "categories": [
+      "fahrzeugwartung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 38954,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Drei rote Streuscheiben, links verschmutzt, in der Mitte sauber mit Riss, rechts sauber und intakt. Neutrale Kennzeichnungen aus dem verifizierten Aufgabenbild.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Vergleichsfotos / quadrant 3",
+      "original_sha256": "110e7aeabc52c7ff2e7a6cb223fa990e41caabe42cc1361d192450acb830683e"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "1",
+        "value": "A"
+      },
+      {
+        "label": "2",
+        "value": "B"
+      },
+      {
+        "label": "3",
+        "value": "C"
+      }
+    ],
+    "sha256": "72979dd65d8bad7c75ed7764f6a568cb1f7c7f63b2f1872c14b7f0e856346a2a"
+  },
+  "at18-a10-c-fzw-washer": {
+    "path": "questions/C/shared/images/at18-a10-c-fzw-washer.webp",
+    "image_id": "at18-a10-c-fzw-washer",
+    "question_ids": [
+      "C-FZW-021",
+      "C-FZW-022"
+    ],
+    "categories": [
+      "fahrzeugwartung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 25264,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Drei geschlossene gleichartige Gebinde mit neutralen Etiketten auf der Werkbank. Neutrale Kennzeichnungen aus dem verifizierten Aufgabenbild.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Vergleichsfotos / quadrant 4",
+      "original_sha256": "110e7aeabc52c7ff2e7a6cb223fa990e41caabe42cc1361d192450acb830683e"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Nur gekennzeichnete Daten und sichtbare Bildmerkmale gehören zur Aufgabe. Das Fahrzeugmodell im Fotokontext ist illustrativ.",
+    "technical_annotations": [
+      {
+        "label": "1",
+        "value": "A · −5 °C"
+      },
+      {
+        "label": "2",
+        "value": "B · −15 °C"
+      },
+      {
+        "label": "3",
+        "value": "C · −25 °C"
+      }
+    ],
+    "sha256": "78803e3ef14abf962f342a3a1a48189f13030e2c3a80067866bfb2508356809c"
+  },
+  "at18-a13-c-vs-verbot": {
+    "path": "questions/C/shared/images/at18-a13-c-vs-verbot.webp",
+    "image_id": "at18-a13-c-vs-verbot",
+    "question_ids": [
+      "C-VS-001"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 72674,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext für AlpenTheorie. Amtliches Signal aus SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Fotografische Trägertafel mit amtlichem Signalbild. Amtliches Signal unverändert übernommen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Sicherheit und Strasse / quadrant 4",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "SSV Anhang 2 Signal 2.07. Der Strassenraum ist fotografischer Kontext.",
+    "technical_annotations": [
+      {
+        "label": "SSV",
+        "value": "2.07"
+      }
+    ],
+    "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=104",
+    "sha256": "80260986d6fea46b199246a1b46fad8b61d4eef3bc0881c0332d056e8d4b6f13",
+    "size_exception_reason": "Detailaufnahme. Innerhalb der Obergrenze von 100 KB."
+  },
+  "at18-a13-c-vs-anhaenger": {
+    "path": "questions/C/shared/images/at18-a13-c-vs-anhaenger.webp",
+    "image_id": "at18-a13-c-vs-anhaenger",
+    "question_ids": [
+      "C-VS-006"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 72396,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext für AlpenTheorie. Amtliches Signal aus SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Fotografische Trägertafel mit amtlichem Signalbild. Amtliches Signal unverändert übernommen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Sicherheit und Strasse / quadrant 4",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "SSV Anhang 2 Signal 2.09. Der Strassenraum ist fotografischer Kontext.",
+    "technical_annotations": [
+      {
+        "label": "SSV",
+        "value": "2.09"
+      }
+    ],
+    "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=104",
+    "sha256": "ae8278f7b195a4f72b85d5495e178b54ae8aa0620da3d66575a0ffcdf391a32e",
+    "size_exception_reason": "Detailaufnahme. Innerhalb der Obergrenze von 100 KB."
+  },
+  "at18-a13-c-vs-gewicht": {
+    "path": "questions/C/shared/images/at18-a13-c-vs-gewicht.webp",
+    "image_id": "at18-a13-c-vs-gewicht",
+    "question_ids": [
+      "C-VS-011"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 72660,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext für AlpenTheorie. Amtliches Signal aus SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Fotografische Trägertafel mit amtlichem Signalbild. Amtliches Signal unverändert übernommen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Sicherheit und Strasse / quadrant 4",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "SSV Anhang 2 Signal 2.16. Der Strassenraum ist fotografischer Kontext.",
+    "technical_annotations": [
+      {
+        "label": "SSV",
+        "value": "2.16"
+      }
+    ],
+    "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=105",
+    "sha256": "5431a2e51196899e1039b8b57f2ca6fbd5ad39eb95412f5364254cb4d25a72fd",
+    "size_exception_reason": "Detailaufnahme. Innerhalb der Obergrenze von 100 KB."
+  },
+  "at18-a13-c-vs-ueber": {
+    "path": "questions/C/shared/images/at18-a13-c-vs-ueber.webp",
+    "image_id": "at18-a13-c-vs-ueber",
+    "question_ids": [
+      "C-VS-015",
+      "C-VS-016",
+      "C-VS-017",
+      "C-VS-018"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 72586,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext für AlpenTheorie. Amtliches Signal aus SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt mit präzisen Beschriftungen",
+    "production_instruction": "Fotografische Trägertafel mit amtlichem Signalbild. Amtliches Signal unverändert übernommen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "batch": "AT018 Sicherheit und Strasse / quadrant 4",
+      "original_sha256": "ef412397933540dde695e2046c7f6790908bb9f0b624ce393269da62401b270d"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "SSV Anhang 2 Signal 2.45. Der Strassenraum ist fotografischer Kontext.",
+    "technical_annotations": [
+      {
+        "label": "SSV",
+        "value": "2.45"
+      }
+    ],
+    "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=107",
+    "sha256": "c6559e70dadfc1d39a159646d4f9da71559cfa37c1d1711e9ad1b3e7a7336b04",
+    "size_exception_reason": "Detailaufnahme. Innerhalb der Obergrenze von 100 KB."
+  }
+}
