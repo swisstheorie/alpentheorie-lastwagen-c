@@ -1,0 +1,21 @@
+{
+ "c-trv-001": "Fletë pajisjesh e kabinës. Vende të miratuara uljeje: 3, përfshirë drejtuesin. Pas sediljeve ka 1 shtrat që përdoret vetëm kur mjeti qëndron në vend.",
+ "c-trv-002": "Të dhëna për mjetin e grumbullimit. Vende uljeje: 2, përfshirë drejtuesin. Vende të miratuara në këmbë: 1. Platforma e ngjitjes nuk përbën vend tjetër të miratuar.",
+ "c-trv-003": "Plani i shoqatës për paradën festive. Mjeti: kamion me platformë të hapur ngarkese. Në platformë janë 12 pjesëmarrës. Itinerari: paradë festive në rrugë publike.",
+ "c-trv-004": "Pozicionet pranë trotuarit. Kalimi më i ngushtë i lirë gjatë shkarkimit: I 1,40 m, II 1,55 m, III 1,20 m pranë paletës. Nuk ka sinjalistikë parkimi.",
+ "c-trv-005": "Hyrjet për dërgesa në të njëjtin biznes. Rampa në oborr ka hyrje të lirë, 25 m deri në magazinë. Nga hyrja në rrugë ka 8 m deri në magazinë. Kur ndalon në skaj të pjesës ku qarkullojnë mjetet, kamioni zë një korsi.",
+ "c-trv-006": "Vendi i ngarkimit në një rrugë malore me kthesa. Shkëmbi pengon pamjen e kamionit pas kthesës.",
+ "c-trv-007": "Mjeti i ndalur te rampa, pamje nga lart; drejtimi i lëvizjes djathtas. Një çikliste i afrohet derës së pasagjerit nga prapa djathtas.",
+ "c-trv-008": "Udhëtime në mbrëmje. Kamion me naftë 18 t; e martë, jo ditë feste. I 21:20–22:10; II 21:05–21:55; III 22:00–22:50.",
+ "c-trv-009": "Ndërrim magazine. Kamion me naftë 12 t, pa leje. Të dielën në 12:00 bosh në magazinë; e hëna është ditë pune, jo festë. Porosia e radhës: dërgesë e zakonshme mobiliesh.",
+ "c-trv-010": "Dërgesa qumështi: trajtimi dhe afati i konsumit; pa mallra të ngrira. I i pasterizuar, 10 ditë; II i trajtuar në temperaturë shumë të lartë, 25 ditë; III i pasterizuar, 35 ditë.",
+ "c-trv-011": "Tri dërgesa të veçanta materialesh të shtypura të dielën. I fletëreklamë e përditshme; II gazetë ditore me lajme; III revistë mujore me reportazhe.",
+ "c-trv-012": "Shpërndarje gazetash ditore me përmbajtje editoriale. Vëllimi i ngarkesës së mjetit 32 m³, gazetat 24 m³. Udhëtimi bosh të dielën 04:10–04:45.",
+ "c-trv-013": "Porositë e së dielës. Kamion me naftë me peshë totale të lejuar 16 t. I arka bosh për transport kafshësh; II thasë me ushqim për kafshët; III dele të gjalla.",
+ "c-trv-014": "Transport i pajisjeve të teatrit. Dy itinerare të kalueshme për të njëjtin destinacion: rruga kantonale 18 km dhe 30 minuta; autostrada 24 km dhe 25 minuta. Ngarkesa: dekore skene.",
+ "c-trv-015": "Fragment skematik nga leja e qarkullimit. Lloji i mjetit: kamion; pesha totale e lejuar 12 000 kg; shënimi: mjet historik.",
+ "c-res-gebiet": "Zona paraqitet si drejtkëndësh. Të dy itineraret nisin dhe përfundojnë brenda saj. Segmenti i sipërm horizontal i I është sipër skajit të sipërm. Segmenti i poshtëm i II është sipër skajit të poshtëm.",
+ "c-res-holz": "Nga qendra e mekanizmit të drejtimit deri në skajin e përparmë të trarit 2,80 m. Nga qendra e aksit të pasmë deri në fundin e mjetit 3,80 m. Nga fundi i mjetit deri në skajin e pasmë të trarit 0,80 m.",
+ "c-res-breite": "Te A pllaka 2,16 m e gjerë është zhvendosur anash dhe del 8 cm përtej skajit të djathtë. Te B pllaka me të njëjtën gjerësi është në qendër.",
+ "c-res-gabel": "A tregon dhëmbë të palosur poshtë e të pambuluar; B dhëmbë të palosur lart; C dhëmbë të palosur poshtë brenda një mbrojtëseje të dukshme."
+}

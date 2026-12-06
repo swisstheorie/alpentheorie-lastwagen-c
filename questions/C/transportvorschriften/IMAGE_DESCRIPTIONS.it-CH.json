@@ -1,0 +1,21 @@
+{
+ "c-trv-001": "Cabina; scheda di equipaggiamento. Posti a sedere ammessi: 3, incluso quello del conducente. Dietro i sedili: 1 cuccetta. Uso della cuccetta: solo a veicolo fermo.",
+ "c-trv-002": "Veicolo per la raccolta; dati del veicolo. Posti a sedere: 2, incluso quello del conducente. Posto in piedi ammesso: 1. Predellino: nessun altro posto ammesso.",
+ "c-trv-003": "Corteo festivo; piano dell’associazione. Veicolo: autocarro con pianale di carico aperto. Partecipanti: 12 persone sul pianale. Percorso: corteo su strada pubblica.",
+ "c-trv-004": "Posizioni sul marciapiede; passaggio libero minimo durante lo scarico. I: 1,40 m; II: 1,55 m; III: 1,20 m accanto al pallet. Nessuna segnaletica di parcheggio.",
+ "c-trv-005": "Consegna; accessi allo stesso negozio. Rampa nel cortile: accesso libero, 25 m al magazzino. Ingresso lato strada: 8 m al magazzino. Sosta al margine della carreggiata: l’autocarro occupa una corsia.",
+ "c-trv-006": "Punto di carico su strada di montagna tortuosa. Una parete rocciosa nasconde alla vista l’autocarro dietro la curva.",
+ "c-trv-007": "Veicolo fermo alla rampa; vista dall’alto, direzione di marcia verso destra. Una ciclista si avvicina alla portiera del passeggero da dietro a destra.",
+ "c-trv-008": "Giri serali; autocarro diesel da 18 t; martedì non festivo. I: 21.20–22.10; II: 21.05–21.55; III: 22.00–22.50.",
+ "c-trv-009": "Cambio di deposito; autocarro diesel da 12 t senza autorizzazione. Domenica alle 12.00: veicolo vuoto in deposito. Lunedì: giorno feriale non festivo. Prossimo incarico: normale consegna di mobili.",
+ "c-trv-010": "Consegne di latte; trattamento e termine di consumo, senza prodotti surgelati. I: pastorizzato, 10 giorni; II: trattato ad altissima temperatura, 25 giorni; III: pastorizzato, 35 giorni.",
+ "c-trv-011": "Stampati; tre consegne domenicali distinte. I: prospetto pubblicitario quotidiano; II: quotidiano di notizie; III: rivista mensile di reportage.",
+ "c-trv-012": "Giro di consegna di quotidiani con contenuti redazionali. Volume di carico del veicolo: 32 m³; giornali: 24 m³. Tragitto di avvicinamento a vuoto domenica: 04.10–04.45.",
+ "c-trv-013": "Incarichi domenicali; autocarro diesel, peso totale 16 t. I: casse vuote per il trasporto di animali; II: sacchi di mangime; III: pecore vive.",
+ "c-trv-014": "Trasporto teatrale; due percorsi praticabili verso la stessa destinazione. Strada cantonale: 18 km, 30 minuti. Autostrada: 24 km, 25 minuti. Merce: scenografia.",
+ "c-trv-015": "Licenza di circolazione; estratto schematico. Genere: autocarro; peso totale: 12 000 kg; annotazione: veicolo d’epoca.",
+ "c-res-gebiet": "La zona è rappresentata da un rettangolo. Entrambi i percorsi iniziano e terminano al suo interno. Il tratto orizzontale superiore di I è sopra il bordo superiore; il tratto inferiore di II è sopra il bordo inferiore.",
+ "c-res-holz": "Dal centro del dispositivo di sterzo all’estremità anteriore della trave: 2,80 m. Dal centro dell’asse posteriore alla coda del veicolo: 3,80 m. Dalla coda all’estremità posteriore della trave: 0,80 m.",
+ "c-res-breite": "In A la lastra larga 2,16 m è spostata lateralmente e sporge di 8 cm dal bordo destro. In B la lastra della stessa larghezza è centrata.",
+ "c-res-gabel": "A: rebbi abbassati e scoperti; B: rebbi sollevati; C: rebbi abbassati in una custodia di protezione ben visibile."
+}

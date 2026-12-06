@@ -1,0 +1,1252 @@
+[
+ {
+  "id": "C-SBH-001",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Cila nga tri pikat në tokë shihet drejtpërdrejt përmes xhamit të përparmë?",
+  "options": [
+   "Pika I",
+   "Pika III",
+   "Pika II"
+  ],
+  "correct_index": 1,
+  "explanation": "Pika III ndodhet përtej vendit ku vija e poshtme e shikimit takohet me tokën.",
+  "option_explanations": [
+   "Pika I ndodhet menjëherë para kamionit, nën vijën e shikimit.",
+   "Pika III ndodhet përtej vendit ku vija e poshtme e shikimit takohet me tokën.",
+   "Edhe pika II është ende nën vijën e shikimit."
+  ],
+  "image_id": "c-sbh-001",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-002",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Në pikën I ndodhet tani një fëmijë, koka e të cilit mbetet nën vijën e shënuar. Çfarë kontrolli pamor duhet të bëni para nisjes?",
+  "options": [
+   "Të përdor pasqyrën e përparme për të kontrolluar zonën para kabinës.",
+   "Ta drejtoj pasqyrën kryesore të majtë nga trafiku që vjen pas.",
+   "Të vëzhgoj përmes xhamit të përparmë pjesën më të largët të rrugës."
+  ],
+  "correct_index": 0,
+  "explanation": "Pasqyra e përparme tregon zonën e afërt që fshihet nga pjesa e lartë e përparme e kamionit. Nisuni vetëm kur kjo zonë të jetë e lirë.",
+  "option_explanations": [
+   "Pasqyra e përparme tregon zonën e afërt që fshihet nga pjesa e lartë e përparme e kamionit. Nisuni vetëm kur kjo zonë të jetë e lirë.",
+   "Pasqyra kryesore e majtë tregon kryesisht trafikun anash dhe prapa.",
+   "Vështrimi në largësi nuk tregon çfarë ka menjëherë para kamionit."
+  ],
+  "image_id": "c-sbh-001",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL",
+   "SBH-VRV17"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-003",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Cilën shenjë e fsheh plotësisht shtylla e kabinës, kur e shihni nga pozicioni i treguar i syrit?",
+  "options": [
+   "Shenjën II",
+   "Shenjën I",
+   "Shenjën III"
+  ],
+  "correct_index": 0,
+  "explanation": "Vija e shikimit nga syri te shenja II kalon nëpër shtyllë.",
+  "option_explanations": [
+   "Vija e shikimit nga syri te shenja II kalon nëpër shtyllë.",
+   "Vija e shikimit drejt shenjës I kalon në të majtë të shtyllës.",
+   "Vija e shikimit drejt shenjës III kalon në të djathtë të shtyllës."
+  ],
+  "image_id": "c-sbh-002",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-004",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Kamioni është i ndaluar. Si mund ta kontrolloni drejtpërdrejt zonën që fshihet nga shtylla?",
+  "options": [
+   "Ta zhvendos kokën anash dhe të shoh përtej shtyllës.",
+   "Ta mbaj vështrimin te e njëjta pikë për më gjatë.",
+   "Pa e ndryshuar pozicionin e syve, ta kaloj vështrimin nga njëri skaj i shtyllës te tjetri."
+  ],
+  "correct_index": 0,
+  "explanation": "Kur ndryshon pozicioni i syve, ndryshon edhe vija e shikimit.",
+  "option_explanations": [
+   "Kur ndryshon pozicioni i syve, ndryshon edhe vija e shikimit.",
+   "Të shohësh më gjatë nuk e bën shtyllën të tejdukshme.",
+   "Ndryshimi i drejtimit të vështrimit nga i njëjti pozicion nuk e bën të dukshme zonën e fshehur."
+  ],
+  "image_id": "c-sbh-002",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-005",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Dëshironi të kontrolloni brezin në tokë te shenja II. Cila pasqyrë është veçanërisht e përshtatshme për këtë zonë të afërt?",
+  "options": [
+   "Pasqyra e afërsisë në të djathtë",
+   "Pasqyra kryesore e majtë",
+   "Pasqyra e përparme"
+  ],
+  "correct_index": 0,
+  "explanation": "Shenja II ndodhet menjëherë pranë derës së pasagjerit, në fushën e shikimit të pasqyrës së afërsisë.",
+  "option_explanations": [
+   "Shenja II ndodhet menjëherë pranë derës së pasagjerit, në fushën e shikimit të pasqyrës së afërsisë.",
+   "Pasqyra kryesore e majtë mbulon anën tjetër të mjetit.",
+   "Pasqyra e përparme shërben kryesisht për zonën e afërt para kabinës."
+  ],
+  "image_id": "c-sbh-003",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-006",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Një veturë afrohet nga prapa te shenja III. Cilën pasqyrë përdorni fillimisht për ta vëzhguar përgjatë kësaj ane të mjetit?",
+  "options": [
+   "Pasqyrën me kënd të gjerë në të djathtë",
+   "Pasqyrën e afërsisë në të djathtë",
+   "Pasqyrën kryesore të majtë"
+  ],
+  "correct_index": 2,
+  "explanation": "Shenja III ndodhet pas kabinës, në anën e drejtuesit. Pasqyra kryesore e majtë tregon trafikun përgjatë kësaj ane.",
+  "option_explanations": [
+   "Pasqyra me kënd të gjerë në të djathtë tregon zonën anash dhe prapa në anën e kundërt.",
+   "Pasqyra e afërsisë në të djathtë shërben për zonën pranë derës së pasagjerit.",
+   "Shenja III ndodhet pas kabinës, në anën e drejtuesit. Pasqyra kryesore e majtë tregon trafikun përgjatë kësaj ane."
+  ],
+  "image_id": "c-sbh-003",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-007",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Cili objekt prove duket në të dyja pasqyrat e djathta gjatë kësaj matjeje?",
+  "options": [
+   "Objekti i provës I",
+   "Objekti i provës II",
+   "Objekti i provës III"
+  ],
+  "correct_index": 1,
+  "explanation": "Objekti II ndodhet në zonën ku mbivendosen dy fushat e matura të shikimit.",
+  "option_explanations": [
+   "Objekti I ndodhet vetëm në fushën e shikimit të pasqyrës kryesore.",
+   "Objekti II ndodhet në zonën ku mbivendosen dy fushat e matura të shikimit.",
+   "Objekti III ndodhet vetëm në fushën e shikimit të pasqyrës me kënd të gjerë."
+  ],
+  "image_id": "c-sbh-004",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-008",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Një biçikletë lëviz nga II në III. Çfarë pritet të vëreni duke u bazuar në fushat e matura të shikimit?",
+  "options": [
+   "Biçikleta mbetet e dukshme në pasqyrën me kënd të gjerë pasi del nga pamja e pasqyrës kryesore.",
+   "Biçikleta mbetet e dukshme në të dyja pasqyrat derisa të kalojë kamionin.",
+   "Biçikleta zhduket njëkohësisht nga të dyja pasqyrat."
+  ],
+  "correct_index": 0,
+  "explanation": "Trajektorja përfundon në zonën që këtu tregohet vetëm nga pasqyra me kënd të gjerë.",
+  "option_explanations": [
+   "Trajektorja përfundon në zonën që këtu tregohet vetëm nga pasqyra me kënd të gjerë.",
+   "Zona e mbivendosjes përfundon para pikës III.",
+   "Pasqyra me kënd të gjerë mbulon të gjithë trajektoren e shënuar."
+  ],
+  "image_id": "c-sbh-004",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-009",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Në të dyja rastet skaji i mjetit mbetet i dukshëm. Cili rregullim i pasqyrës kryesore i lë më shumë hapësirë trafikut në pamje?",
+  "options": [
+   "Rregullimi II",
+   "Rregullimi I",
+   "Të dyja rregullimet i lënë po aq hapësirë trafikut në pamje."
+  ],
+  "correct_index": 0,
+  "explanation": "Me rregullimin II mbetet e dukshme si pikë orientimi vetëm një pjesë e ngushtë e anës së mjetit, ndërsa pamja përfshin më shumë nga mjedisi përreth.",
+  "option_explanations": [
+   "Me rregullimin II mbetet e dukshme si pikë orientimi vetëm një pjesë e ngushtë e anës së mjetit, ndërsa pamja përfshin më shumë nga mjedisi përreth.",
+   "Me rregullimin I, ana e mjetit zë një pjesë të madhe të pamjes.",
+   "Pjesa e dukshme e mjedisit përreth ndryshon dukshëm."
+  ],
+  "image_id": "c-sbh-005",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-010",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Pas ndërrimit të drejtuesit, drejtuesja e re sheh nga sedilja pamjen I në vend të pamjes II. Në çfarë rendi duhet ta rregullojë vendin e drejtimit?",
+  "options": [
+   "T’i rregullojë fillimisht pasqyrat duke qëndruar te shkalla e derës, pastaj të rregullojë sediljen.",
+   "Ta zhvendosë sediljen derisa t’i përshtatet rregullimi i mëparshëm i pasqyrave.",
+   "Të marrë fillimisht pozicionin e drejtimit, pastaj t’i rregullojë pasqyrat nga ai pozicion."
+  ],
+  "correct_index": 2,
+  "explanation": "Pozicioni i syve në qëndrimin e përshtatshëm për drejtim është pika e referimit për kontrollin e pasqyrave.",
+  "option_explanations": [
+   "Kur drejtuesja qëndron te shkalla e derës, sytë janë në një pozicion tjetër.",
+   "Sedilja duhet të mundësojë përdorimin e duhur të komandave. Pasqyrat rregullohen sipas atij pozicioni.",
+   "Pozicioni i syve në qëndrimin e përshtatshëm për drejtim është pika e referimit për kontrollin e pasqyrave."
+  ],
+  "image_id": "c-sbh-005",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-011",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Weitwinkel und Bildmassstab",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Të dyja pamjet tregojnë të njëjtën veturë të ndaluar në të njëjtën kohë. Pse duket më e vogël në pamjen e djathtë?",
+  "options": [
+   "Largësia deri te vetura është rritur për pamjen e djathtë.",
+   "Pamja e djathtë tregon vetëm një pjesë të gjerësisë së veturës.",
+   "Në të djathtë paraqitet një fushë më e gjerë në të njëjtën gjerësi të pamjes."
+  ],
+  "correct_index": 2,
+  "explanation": "Fusha më e gjerë e shikimit e paraqet të njëjtën veturë më të vogël.",
+  "option_explanations": [
+   "Pika dhe koha e marrjes së pamjes janë të njëjta.",
+   "Në të dyja pamjet duket gjerësia e plotë e veturës.",
+   "Fusha më e gjerë e shikimit e paraqet të njëjtën veturë më të vogël."
+  ],
+  "image_id": "c-sbh-006",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-OPTIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Weitwinkel und Bildmassstab"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-012",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Weitwinkel und Bildmassstab",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë mund të nxirrni nga paraqitja më e vogël në të djathtë për hapësirën e nevojshme për ndërrimin e korsisë?",
+  "options": [
+   "Madhësia e veturës në pamje nuk mjafton për të vlerësuar hapësirën e lirë.",
+   "Hapësira mjafton sapo vetura të zërë më pak se një të tretën e gjerësisë së pamjes.",
+   "Në pamjen e djathtë hapësira është dy herë më e madhe se në të majtën."
+  ],
+  "correct_index": 0,
+  "explanation": "Shkalla e paraqitjes varet nga fusha e shikimit. Duhet vlerësuar edhe si lëvizin dhe si afrohen mjetet e tjera.",
+  "option_explanations": [
+   "Shkalla e paraqitjes varet nga fusha e shikimit. Duhet vlerësuar edhe si lëvizin dhe si afrohen mjetet e tjera.",
+   "Një pjesë fikse e gjerësisë së pamjes nuk jep një largësi sigurie të besueshme.",
+   "Të dyja pamjet tregojnë të njëjtën gjendje të trafikut."
+  ],
+  "image_id": "c-sbh-006",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-OPTIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Weitwinkel und Bildmassstab"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-013",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Kamioni pret para se të kthehet djathtas. Cili ndryshim midis dy çasteve kërkon një kontroll të ri në të djathtë?",
+  "options": [
+   "Biçikleta ka mbetur pas pjesës së pasme të kamionit.",
+   "Biçikleta ka përparuar deri pranë kabinës.",
+   "Kamioni e ka parakaluar biçikletën."
+  ],
+  "correct_index": 1,
+  "explanation": "Çiklistja ndodhet tani anash kabinës dhe mund të rrezikohet kur kamioni të kthehet.",
+  "option_explanations": [
+   "Pozicioni i dytë është më përpara.",
+   "Çiklistja ndodhet tani anash kabinës dhe mund të rrezikohet kur kamioni të kthehet.",
+   "Kamioni nuk ka lëvizur ndërmjet dy pamjeve."
+  ],
+  "image_id": "c-sbh-007",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN",
+   "SBH-BFU"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-014",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Pak pas pamjes së dytë, para se të ktheheni djathtas, biçikleta nuk duket më në asnjë pasqyrë. Çfarë bëni?",
+  "options": [
+   "Kthehem sapo pamja në pasqyrën kryesore të djathtë të duket e lirë.",
+   "Nisem ngadalë derisa biçikleta të shfaqet në pasqyrën tjetër.",
+   "Qëndroj i ndaluar derisa të përcaktoj pozicionin e biçikletës dhe të sigurohem se trajektorja e kthimit është e lirë."
+  ],
+  "correct_index": 2,
+  "explanation": "Biçikleta e parë për herë të fundit pranë kabinës mund të jetë ende në zonën e rrezikut.",
+  "option_explanations": [
+   "Një pasqyrë ku nuk duket askush nuk vërteton se korsia është e lirë.",
+   "Edhe nisja e ngadaltë mund ta rrezikojë çiklisten.",
+   "Biçikleta e parë për herë të fundit pranë kabinës mund të jetë ende në zonën e rrezikut."
+  ],
+  "image_id": "c-sbh-007",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN",
+   "SBH-BFU"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-015",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Eingeschränkte Hecksicht",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Cili vend është i përshtatshëm për personin që ju udhëzon gjatë lëvizjes prapa në vijë të drejtë? Personi duhet të jetë i dukshëm dhe jashtë trajektores së mjetit.",
+  "options": [
+   "Vendi II",
+   "Vendi I",
+   "Vendi III"
+  ],
+  "correct_index": 1,
+  "explanation": "Vendi I ndodhet anash, jashtë trajektores së lëvizjes prapa, dhe shihet në pasqyrën e majtë.",
+  "option_explanations": [
+   "Vendi II ndodhet pikërisht në trajektoren e lëvizjes prapa.",
+   "Vendi I ndodhet anash, jashtë trajektores së lëvizjes prapa, dhe shihet në pasqyrën e majtë.",
+   "Në vendin III, muri nuk e lejon drejtuesin ta shohë personin."
+  ],
+  "image_id": "c-sbh-008",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BG-RANG",
+   "SBH-VRV17",
+   "SBH-SUVA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Eingeschränkte Hecksicht"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-016",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Eingeschränkte Hecksicht",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Gjatë lëvizjes prapa, personi që ju udhëzon kalon nga vendi I pas murit, te vendi III. Shenja e fundit ishte «vazhdoni». Si veproni?",
+  "options": [
+   "Vazhdoj deri te shenja tjetër, pasi udhëzimi «vazhdoni» vlen ende.",
+   "Ndaloj menjëherë dhe rivendos kontaktin pamor para se të vazhdoj.",
+   "Vazhdoj me shpejtësinë e ecjes në këmbë për sa kohë nuk dëgjoj thirrje."
+  ],
+  "correct_index": 1,
+  "explanation": "Pa kontakt pamor, drejtuesi nuk mund t’i dallojë me siguri shenjat e reja ose një rrezik.",
+  "option_explanations": [
+   "Gjendja mund të ketë ndryshuar që nga shenja e fundit.",
+   "Pa kontakt pamor, drejtuesi nuk mund t’i dallojë me siguri shenjat e reja ose një rrezik.",
+   "Heshtja nuk konfirmon se trajektorja e lëvizjes prapa është e lirë."
+  ],
+  "image_id": "c-sbh-008",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BG-RANG",
+   "SBH-VRV17",
+   "SBH-SUVA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Eingeschränkte Hecksicht"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-017",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Gjatë kthimit djathtas, rrota e pasme e djathtë ndjek trajektoren e brendshme. Mbi cilën nga shenjat kalon kjo rrotë?",
+  "options": [
+   "Shenjën II",
+   "Shenjën I",
+   "Shenjën III"
+  ],
+  "correct_index": 0,
+  "explanation": "Shenja II ndodhet në trajektoren e shënuar të rrotës së pasme.",
+  "option_explanations": [
+   "Shenja II ndodhet në trajektoren e shënuar të rrotës së pasme.",
+   "Shenja I ndodhet në trajektoren e jashtme të rrotës së përparme.",
+   "Shenja III ndodhet jashtë të dyja trajektoreve të shënuara."
+  ],
+  "image_id": "c-sbh-009",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-018",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Rrota e përparme e djathtë e ka kaluar tashmë shenjën II. Pse vazhdoni ta vëzhgoni zonën në të djathtë?",
+  "options": [
+   "Pasi fillon kthimi, rrota e pasme ndjek të njëjtën trajektore si rrota e përparme.",
+   "Kontrolli mund të përfundojë sapo pjesa e përparme e kabinës të ketë kaluar pa pengesë.",
+   "Rrota e pasme e djathtë e arrin zonën më në brendësi vetëm gjatë kthesës."
+  ],
+  "correct_index": 2,
+  "explanation": "Trajektorja më e ngushtë e rrotës së pasme mund të përshkojë një vend që pjesa e përparme e ka kaluar tashmë.",
+  "option_explanations": [
+   "Në kthesë, trajektorja e rrotës së pasme nuk përputhet me atë të rrotës së përparme.",
+   "Kalimi pa pengesë i pjesës së përparme nuk tregon nëse pjesa e pasme do të kalojë po ashtu.",
+   "Trajektorja më e ngushtë e rrotës së pasme mund të përshkojë një vend që pjesa e përparme e ka kaluar tashmë."
+  ],
+  "image_id": "c-sbh-009",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-019",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Kamerabild und Sichtgrenzen",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Kamera e pasme tregon zonën e vijëzuar. Cili objekt prove prapa mjetit mbetet anash, jashtë pamjes së kamerës?",
+  "options": [
+   "Objekti i provës II",
+   "Objekti i provës III",
+   "Objekti i provës I"
+  ],
+  "correct_index": 2,
+  "explanation": "Objekti I ndodhet anash kufirit të zonës së mbuluar.",
+  "option_explanations": [
+   "Objekti II ndodhet brenda fushës së kamerës.",
+   "Edhe objekti III ndodhet brenda zonës së shënuar.",
+   "Objekti I ndodhet anash kufirit të zonës së mbuluar."
+  ],
+  "image_id": "c-sbh-010",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-BG-RANG",
+   "SBH-OPTIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Kamerabild und Sichtgrenzen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-020",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Eingeschränkte Hecksicht",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Karroceria pengon pamjen e drejtpërdrejtë prapa. Nga zona I mund të hyjnë njerëz në trajektoren e lëvizjes prapa. Çfarë kërkon kjo situatë?",
+  "options": [
+   "Të lëviz prapa pa ndihmë sapo në kamerë të mos duket askush pas mjetit.",
+   "Të kërkoj ndihmën e një personi që të më udhëzojë, sepse rreziku nuk mund të përjashtohet.",
+   "Të lëviz prapa pa ndihmë nëse më parë kam dhënë një sinjal paralajmërues zanor."
+  ],
+  "correct_index": 1,
+  "explanation": "Kur pamja prapa është e kufizuar, duhet ndihma e një personi për të lëvizur prapa, nëse nuk mund të përjashtohet çdo rrezik.",
+  "option_explanations": [
+   "Ekrani nuk e tregon plotësisht mundësinë e afrimit nga zona I.",
+   "Kur pamja prapa është e kufizuar, duhet ndihma e një personi për të lëvizur prapa, nëse nuk mund të përjashtohet çdo rrezik.",
+   "Një sinjal paralajmërues nuk tregon nëse ndodhen njerëz në zonën e rrezikut."
+  ],
+  "image_id": "c-sbh-010",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BG-RANG",
+   "SBH-VRV17"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Eingeschränkte Hecksicht"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-021",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Në vendin e rregullimit, pasqyra e përparme duhet t’i tregojë të dyja shenjat e provës. Cila pamje e plotëson këtë kriter kontrolli?",
+  "options": [
+   "Pamja I",
+   "Pamja II",
+   "Pamja III"
+  ],
+  "correct_index": 2,
+  "explanation": "Në pamjen III duken plotësisht rrethi dhe trekëndëshi.",
+  "option_explanations": [
+   "Në pamjen I mungon trekëndëshi.",
+   "Në pamjen II mungon rrethi.",
+   "Në pamjen III duken plotësisht rrethi dhe trekëndëshi."
+  ],
+  "image_id": "c-sbh-011",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-022",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Pas një goditjeje në krahun mbajtës të pasqyrës, nga pozicioni i pandryshuar i sediljes shihni vetëm pamjen II. Çfarë kontrolloni para nisjes?",
+  "options": [
+   "Vetëm ta ngre sediljen derisa në pamje të shfaqet shenja e dytë.",
+   "Ta lë pasqyrën siç është, nëse shenja e dukshme paraqitet qartë.",
+   "Të kontrolloj që pasqyra të jetë e fiksuar mirë, ta rregulloj dhe ta kontrolloj përsëri fushën e shikimit."
+  ],
+  "correct_index": 2,
+  "explanation": "Goditja mund ta ketë nxjerrë pasqyrën nga pozicioni ose ta ketë liruar. Shenjat e provës shërbejnë për të kontrolluar fushën e shikimit.",
+  "option_explanations": [
+   "Ndryshimi i lartësisë së sediljes nuk e zgjidh një fiksim të liruar.",
+   "Një pamje e pjesshme e qartë nuk tregon nëse zona që mungon mbulohet.",
+   "Goditja mund ta ketë nxjerrë pasqyrën nga pozicioni ose ta ketë liruar. Shenjat e provës shërbejnë për të kontrolluar fushën e shikimit."
+  ],
+  "image_id": "c-sbh-011",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-023",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Dy objekte prove me lartësi të ndryshme ndodhen në të njëjtën largësi para kabinës. Cili duket të paktën pjesërisht përmes xhamit të përparmë?",
+  "options": [
+   "Vetëm objekti i provës më i ulët",
+   "Të dy objektet e provës duken plotësisht.",
+   "Vetëm objekti i provës më i lartë"
+  ],
+  "correct_index": 2,
+  "explanation": "Vetëm maja e objektit më të lartë del mbi vijën e poshtme të shikimit.",
+  "option_explanations": [
+   "Objekti më i ulët mbetet plotësisht nën vijën e shikimit.",
+   "Edhe pjesa e poshtme e objektit më të lartë mbetet e fshehur.",
+   "Vetëm maja e objektit më të lartë del mbi vijën e poshtme të shikimit."
+  ],
+  "image_id": "c-sbh-012",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-024",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Shihni kokën e një personi mbi kufirin e shikimit të treguar. Çfarë dini nga kjo për tokën pikërisht para këmbëve të tij?",
+  "options": [
+   "Toka mund të mbetet e fshehur nga i njëjti pozicion ulur.",
+   "Toka duhet të duket, sepse koka dhe këmbët janë në të njëjtën largësi.",
+   "Toka bëhet e dukshme sapo personi të ngrejë vështrimin drejt kabinës."
+  ],
+  "correct_index": 0,
+  "explanation": "Këtu dukshmëria varet edhe nga lartësia e pikës që vëzhgoni.",
+  "option_explanations": [
+   "Këtu dukshmëria varet edhe nga lartësia e pikës që vëzhgoni.",
+   "Edhe në të njëjtën largësi, koka dhe toka mund të ndodhen në anë të ndryshme të vijës së shikimit.",
+   "Drejtimi i vështrimit të personit nuk e ndryshon vijën e shikimit të drejtuesit."
+  ],
+  "image_id": "c-sbh-012",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-025",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Kaloni në një kamion me karroceri të mbyllur për ngarkesa. Sedilja ka të njëjtën lartësi si në mjetin e mëparshëm me platformë ngarkimi të hapur. Çfarë nënkupton kjo për pamjen prapa?",
+  "options": [
+   "Pamja e drejtpërdrejtë prapa mbetet e njëjtë nëse sedilja ka të njëjtën lartësi.",
+   "Në mjetin e ri duhet të kontrollohet se cilat zona duken në të vërtetë.",
+   "Pasqyrat anësore mbulojnë plotësisht zonën pas mesit të karrocerisë së mbyllur."
+  ],
+  "correct_index": 1,
+  "explanation": "Karroceria e mbyllur për ngarkesa mund të ndërpresë vijat e shikimit. Para manovrimit duhet të përcaktohet se cilat zona duken në të vërtetë.",
+  "option_explanations": [
+   "Vetëm lartësia e syve nuk e përcakton pamjen. Karroceria mund ta bllokojë pamjen prapa.",
+   "Karroceria e mbyllur për ngarkesa mund të ndërpresë vijat e shikimit. Para manovrimit duhet të përcaktohet se cilat zona duken në të vërtetë.",
+   "Pasqyrat anësore tregojnë kryesisht zonat anash. Prej kësaj nuk mund të nxirret se mbulohet plotësisht zona pas mjetit."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-026",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Para nisjes, pasqyrat e jashtme janë të pastra. Nga sedilja ju mezi e dalloni pamjen e tyre përmes xhamit anësor të djathtë të avulluar. Cila masë e rikthen pamjen?",
+  "options": [
+   "T’i kthej pasqyrat më nga jashtë derisa pamja të duket më e ndritshme.",
+   "Ta pastroj xhamin anësor të djathtë nga avulli dhe të kontrolloj nga sedilja që pasqyrat të duken qartë.",
+   "Të ngroh vetëm pasqyrat e jashtme dhe ta lë xhamin anësor të avulluar."
+  ],
+  "correct_index": 1,
+  "explanation": "Edhe vija e shikimit nga syri deri te pasqyra duhet të jetë e lirë.",
+  "option_explanations": [
+   "Ndryshimi i drejtimit të pasqyrave nuk e zgjidh problemin e xhamit anësor të avulluar.",
+   "Edhe vija e shikimit nga syri deri te pasqyra duhet të jetë e lirë.",
+   "Pasqyrat e pastra vlejnë pak, për sa kohë xhami para tyre e pengon pamjen."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-027",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Kamerabild und Sichtgrenzen",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Gjatë provës së funksionimit, mjeti është i ndaluar. Një ndihmës lëviz një tabelë prove në fushën e kamerës, por pamja në ekran nuk ndryshon. Si e vlerësoni pamjen?",
+  "options": [
+   "Mund të përdoret për sa kohë pamja e fundit është e qartë.",
+   "Nuk është e besueshme për të kontrolluar gjendjen e çastit.",
+   "Është e besueshme nëse ekrani nuk shfaq asnjë njoftim për defekt."
+  ],
+  "correct_index": 1,
+  "explanation": "Krahasimi me lëvizjen reale tregon se pamja nuk përditësohet në mënyrë të besueshme.",
+  "option_explanations": [
+   "Një pamje e ngrirë, edhe kur është e qartë, mund të tregojë një gjendje të mëparshme.",
+   "Krahasimi me lëvizjen reale tregon se pamja nuk përditësohet në mënyrë të besueshme.",
+   "Mospërputhja e vërejtur ka rëndësi edhe nëse nuk shfaqet njoftim për gabim."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-BG-RANG",
+   "SBH-OPTIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Kamerabild und Sichtgrenzen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-028",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Para ndërrimit të korsisë majtas, në pasqyrën kryesore të majtë nuk duket asnjë mjet. Një motoçikletë që më parë lëvizte disi prapa në të majtë nuk duket më aty. Cili kontroll mungon?",
+  "options": [
+   "Të kontrolloj në pasqyrën kryesore të djathtë nëse motoçikleta është shfaqur atje.",
+   "Të kontrolloj zonën majtas pranë kabinës me fushat e dukshme që kam në dispozicion, para se të ndërroj korsi.",
+   "Ta mbaj sinjalin majtas të ndezur më gjatë dhe pastaj të ndërroj korsi."
+  ],
+  "correct_index": 1,
+  "explanation": "Motoçikleta mund të ketë kaluar nga zona prapa në zonën pranë kabinës.",
+  "option_explanations": [
+   "Pasqyra kryesore e djathtë nuk mbulon korsinë ngjitur në të majtë.",
+   "Motoçikleta mund të ketë kaluar nga zona prapa në zonën pranë kabinës.",
+   "Sinjali njofton manovrën, por nuk konfirmon se korsia është e lirë."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-029",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Eingeschränkte Hecksicht",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Mund të dilni nga vendi i dorëzimit duke ecur përpara nëpër një rrugë në formë laku ose të dilni duke lëvizur prapa në të njëjtën rrugë, me pamje të kufizuar prapa. Të dyja rrugët janë të lira dhe të lejuara. Cila zgjedhje ul rrezikun që lidhet me pamjen?",
+  "options": [
+   "Të dal duke lëvizur prapa dhe ta lë të ndezur sinjalin zanor.",
+   "Të zgjedh daljen më të shkurtër duke lëvizur prapa dhe t’i kontrolloj me radhë të dyja pasqyrat anësore.",
+   "Të dal duke ecur përpara nëpër rrugën në formë laku."
+  ],
+  "correct_index": 2,
+  "explanation": "Rruga në formë laku shmang manovrën ku zona pas mjetit shihet me vështirësi.",
+  "option_explanations": [
+   "Sinjali zanor nuk e bën të dukshme zonën e fshehur.",
+   "Edhe me të dyja pasqyrat anësore, mund të mbetet një zonë e padukshme menjëherë pas karrocerisë.",
+   "Rruga në formë laku shmang manovrën ku zona pas mjetit shihet me vështirësi."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BG-RANG",
+   "SBH-VRV17"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Eingeschränkte Hecksicht"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-030",
+  "category": "C",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sistemi i asistencës në kthesë nuk jep paralajmërim. Megjithatë, menjëherë në të djathtë të kabinës shihni një fëmijë me monopatinë. Në çfarë e mbështetni vendimin për t’u kthyer djathtas?",
+  "options": [
+   "Në gjendjen që vëzhgoj dhe në faktin që e kam verifikuar se trajektorja është e lirë.",
+   "Në mungesën e paralajmërimit pasi është ndezur sinjali i kthimit.",
+   "Në faktin që sistemi nuk frenon kur mjeti fillon të lëvizë."
+  ],
+  "correct_index": 0,
+  "explanation": "Vëzhgimi juaj tregon një rrezik të mundshëm. Kthehuni vetëm pasi ta keni sqaruar gjendjen dhe trajektorja të jetë e lirë.",
+  "option_explanations": [
+   "Vëzhgimi juaj tregon një rrezik të mundshëm. Kthehuni vetëm pasi ta keni sqaruar gjendjen dhe trajektorja të jetë e lirë.",
+   "Mungesa e një paralajmërimi nuk garanton se ana është e lirë.",
+   "Një ndërhyrje e mundshme e sistemit nuk e zëvendëson vendimin që duhet të merrni para nisjes."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN",
+   "SBH-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-031",
+  "category": "C",
+  "category_code": "2.6",
+  "category_path": "questions/C/sichtbehinderungen",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Rücksicht neben sichthemmender Ladung",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Superstruktura e mbyllur pengon pamjen e drejtpërdrejtë prapa. Ngarkesa del anash saj. Pamjen prapa e kontrolloni me pasqyrat e jashtme. Në të dyja rregullimet, pjesa anësore e rrugës është e dukshme. Cili rregullim siguron gjithashtu largësinë e kërkuar të shikimit prapa në të dyja anët?",
+  "options": [
+   "Rregullimi I.",
+   "Të dyja rregullimet.",
+   "Rregullimi II."
+  ],
+  "correct_index": 2,
+  "explanation": "Në rregullimin II duken të paktën 100 m në secilën anë.",
+  "option_explanations": [
+   "Në rregullimin I, djathtas mungojnë 10 m deri te largësia e kërkuar.",
+   "Fakti që majtas duket më larg nuk plotëson mungesën djathtas.",
+   "Në rregullimin II duken të paktën 100 m në secilën anë."
+  ],
+  "image_id": "c-res-spiegel",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "RES-V58"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Rücksicht neben sichthemmender Ladung"
+  ],
+  "related_categories": [
+   "2.2"
+  ]
+ }
+]

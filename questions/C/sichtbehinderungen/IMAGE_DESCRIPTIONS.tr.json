@@ -1,0 +1,15 @@
+{
+ "c-sbh-001": "Gözden ön kenarın üzerinden geçen en alttaki doğrudan görüş çizgisi. I ve II çizginin zeminle kesiştiği noktadan önce, III ise bu noktadan sonra.",
+ "c-sbh-002": "Göz, direk ve II aynı çizgide; I ve III yanlara kaymış.",
+ "c-sbh-003": "I aracın önünde, II yolcu tarafında kapının yanında, III kabinin sol arkasında.",
+ "c-sbh-004": "Kabinin hemen sağının üstten görünüşü. Üç noktanın hizasında soldan sağa I, koyu sarı alanın sol sınırı, II, mavi alanın sağ sınırı ve III.",
+ "c-sbh-005": "İki şematik dış ayna görüntüsü. İç kenarda araç yan yüzeyinin birinde geniş, diğerinde dar bir şeridi görünüyor.",
+ "c-sbh-006": "Aynı büyüklükte iki ekran. Standart görüntüde otomobil daha büyük, geniş açılı görüntüde aynı otomobil daha küçük.",
+ "c-sbh-007": "Zaman sırasına göre iki üst görünüş. Bisiklet sağ arkadan kabin hizasına kadar ilerliyor.",
+ "c-sbh-008": "Kamyonun arkasındaki geri manevra hattı. I hattın sol yanında, görüş hattı açık; II hattın üzerinde; III ile kabin arasında duvar var.",
+ "c-sbh-009": "Sabit dönüş yayı içinde eş merkezli iki şematik tekerlek izi. I dış izde, II iç izde, III her iki çizginin dışında.",
+ "c-sbh-010": "Üstten görünüşte aracın önü yukarıda. Kameranın görüş alanı arkaya doğru genişliyor. I hizasında sol sınır noktanın sağında kalıyor. II orta eksene yakın; III daha sağda, geniş bölümde.",
+ "c-sbh-011": "Üç şematik ayna görüntüsünde daire, üçgen ve iki hedef işareti gösteriliyor.",
+ "c-sbh-012": "Yandan görünüşte yüksek test cismi gözden taşıt yoluna uzanan çizgiyi kesiyor. Kısa test cisminin tepesi ile bu çizgi arasında boşluk kalıyor.",
+ "c-res-spiegel": "I. ayar: sol 120 m, sağ 90 m. II. ayar: sol ve sağ 100 m."
+}

@@ -1,0 +1,21 @@
+{
+ "c-trv-001": "Sürücü kabini donanım formu. Onaylı koltuk sayısı: sürücü dâhil 3. Koltukların arkasında 1 yatak var; yalnızca araç dururken kullanılabilir.",
+ "c-trv-002": "Toplama aracı verileri. Koltuklar: sürücü dâhil 2. Onaylı ayakta durma yeri: 1. Basamak ek onaylı yer değildir.",
+ "c-trv-003": "Derneğin festival geçidi planı. Araç: açık yük platformlu kamyon. Platformda 12 katılımcı. Güzergâh: kamuya açık yoldaki festival geçidi.",
+ "c-trv-004": "Kaldırım kenarındaki boşaltma yerleri. Boşaltma sırasında en dar açık geçit: I 1,40 m; II 1,55 m; III paletin yanında 1,20 m. Park işareti yok.",
+ "c-trv-005": "Aynı işletmeye teslimat girişleri. Avludaki rampaya giriş açık, depoya 25 m. Yol üzerindeki girişten depoya 8 m. Kamyon taşıt yolunun kenarında durursa bir şeridi kaplıyor.",
+ "c-trv-006": "Virajlı dağ yolundaki yükleme yeri. Kaya duvarı virajın arkasındaki kamyonun görülmesini engelliyor.",
+ "c-trv-007": "Rampada duran araç, üstten görünüş; sürüş yönü sağa. Bir bisikletli sağ arkadan yolcu kapısına yaklaşıyor.",
+ "c-trv-008": "Akşam seferleri. 18 t dizel kamyon; salı, resmî tatil değil. I 21:20–22:10; II 21:05–21:55; III 22:00–22:50.",
+ "c-trv-009": "Depo değişikliği. 12 t dizel kamyon; izin yok. Pazar saat 12:00’de depoda boş; pazartesi iş günü, resmî tatil değil. Sıradaki iş olağan mobilya teslimatı.",
+ "c-trv-010": "Süt teslimatları: işlem ve tüketim süresi; dondurulmuş ürün yok. I pastörize, 10 gün; II UHT, 25 gün; III pastörize, 35 gün.",
+ "c-trv-011": "Basılı ürünlerin üç ayrı pazar teslimatı. I günlük reklam broşürü; II haber içeren günlük gazete; III röportajlar içeren aylık dergi.",
+ "c-trv-012": "Editoryal içerikli günlük gazetelerin dağıtımı. Aracın yük hacmi 32 m³, gazeteler 24 m³. Pazar günü yüksüz gidiş 04:10–04:45.",
+ "c-trv-013": "Pazar görevleri. İzin verilen toplam ağırlığı 16 t olan dizel kamyon. I boş hayvan taşıma kasaları; II yem çuvalları; III canlı koyunlar.",
+ "c-trv-014": "Tiyatro taşımacılığı. Aynı hedefe iki geçilebilir güzergâh: kanton yolu 18 km ve 30 dakika; otoyol 24 km ve 25 dakika. Yük sahne dekoru.",
+ "c-trv-015": "Araç ruhsatından şematik kesit. Araç türü kamyon; izin verilen toplam ağırlık 12 000 kg; kayıt tarihî araç.",
+ "c-res-gebiet": "Bölge bir dikdörtgenle gösteriliyor. Her iki güzergâh da bölgede başlayıp bitiyor. I’in üst yatay bölümü dikdörtgenin üst kenarının üstünde. II’nin alt bölümü dikdörtgenin alt kenarının üstünde.",
+ "c-res-holz": "Direksiyon düzeninin merkezi ile kirişin ön ucu arası 2,80 m. Arka dingil merkezi ile aracın arkası arası 3,80 m. Aracın arkası ile kirişin arka ucu arası 0,80 m.",
+ "c-res-breite": "A’da 2,16 m genişliğindeki levha yana kaydırılmış ve sağ kenardan 8 cm taşıyor. B’de aynı genişlikteki levha ortalanmış.",
+ "c-res-gabel": "A’da açık ve korumasız çatallar, B’de yukarı katlanmış çatallar, C’de belirgin koruyucu kutuya alınmış açık çatallar gösteriliyor."
+}

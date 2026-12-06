@@ -1,0 +1,21 @@
+{
+ "c-trv-001": "Cabine ; fiche d’équipement. Places assises autorisées : 3, siège du conducteur compris. Derrière les sièges : 1 couchette. Utilisation : uniquement à l’arrêt.",
+ "c-trv-002": "Véhicule de collecte ; données du véhicule. Places assises : 2, siège du conducteur compris. Place debout autorisée : 1. Marchepied : aucune autre place autorisée.",
+ "c-trv-003": "Cortège festif ; plan de l’association. Véhicule : camion avec pont de chargement ouvert. Participants : 12 personnes sur le pont. Parcours : cortège sur la voie publique.",
+ "c-trv-004": "Emplacements sur le trottoir ; passage libre le plus étroit lors du déchargement. I : 1,40 m ; II : 1,55 m ; III : 1,20 m à côté de la palette. Pas de signalisation de stationnement.",
+ "c-trv-005": "Livraison ; accès au même commerce. Rampe dans la cour : accès dégagé, 25 m jusqu’à l’entrepôt. Entrée côté rue : 8 m jusqu’à l’entrepôt. Arrêt au bord de la chaussée : le camion occupe une voie.",
+ "c-trv-006": "Lieu de chargement sur une route de montagne sinueuse. Une paroi rocheuse masque le camion derrière le virage.",
+ "c-trv-007": "Arrêt à la rampe ; vue de dessus, sens de marche vers la droite. Une cycliste approche par l’arrière droit de la porte passager.",
+ "c-trv-008": "Tournées du soir ; camion diesel de 18 t ; mardi, non férié. I : 21.20–22.10 ; II : 21.05–21.55 ; III : 22.00–22.50.",
+ "c-trv-009": "Changement de dépôt ; camion diesel de 12 t sans autorisation. Dimanche à 12.00 : camion vide au dépôt. Lundi : jour ouvrable non férié. Prochaine mission : livraison ordinaire de meubles.",
+ "c-trv-010": "Livraisons de lait ; traitement et période de consommation, sans produit surgelé. I : pasteurisé, 10 jours ; II : traité à ultra-haute température, 25 jours ; III : pasteurisé, 35 jours.",
+ "c-trv-011": "Imprimés ; trois livraisons distinctes le dimanche. I : prospectus publicitaire quotidien ; II : quotidien d’information ; III : magazine mensuel de reportages.",
+ "c-trv-012": "Tournée de journaux quotidiens à contenu rédactionnel. Volume de chargement du véhicule : 32 m³ ; journaux : 24 m³. Trajet d’approche à vide le dimanche : 04.10–04.45.",
+ "c-trv-013": "Missions le dimanche ; camion diesel, poids total 16 t. I : caisses de transport d’animaux vides ; II : sacs d’aliments pour animaux ; III : moutons vivants.",
+ "c-trv-014": "Transport de théâtre ; deux itinéraires praticables vers la même destination. Route cantonale : 18 km, 30 minutes. Autoroute : 24 km, 25 minutes. Marchandise : décor de scène.",
+ "c-trv-015": "Permis de circulation ; extrait schématique. Genre : camion ; poids total : 12 000 kg ; mention : véhicule vétéran.",
+ "c-res-gebiet": "La zone est représentée par un rectangle. Les deux itinéraires y commencent et s’y terminent. Le segment horizontal supérieur de I passe au-dessus du bord supérieur ; le segment inférieur de II passe au-dessus du bord inférieur.",
+ "c-res-holz": "Du centre du dispositif de direction à l’avant de la poutre : 2,80 m. Du centre de l’essieu arrière à l’arrière du véhicule : 3,80 m. De l’arrière du véhicule à l’arrière de la poutre : 0,80 m.",
+ "c-res-breite": "En A, la plaque de 2,16 m de large est décalée sur le côté et dépasse de 8 cm du bord droit. En B, une plaque de même largeur est centrée.",
+ "c-res-gabel": "A : fourches déployées et découvertes ; B : fourches relevées ; C : fourches déployées dans un caisson de protection bien visible."
+}

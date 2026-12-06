@@ -1,0 +1,1252 @@
+[
+ {
+  "id": "C-SBH-001",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Lequel des trois points au sol est directement visible à travers le pare-brise ?",
+  "options": [
+   "Point I",
+   "Point III",
+   "Point II"
+  ],
+  "correct_index": 1,
+  "explanation": "Le point III se trouve au-delà de l’intersection de la ligne de visibilité inférieure avec le sol.",
+  "option_explanations": [
+   "Le point I est juste devant la cabine, en dessous de la ligne de visibilité.",
+   "Le point III se trouve au-delà de l’intersection de la ligne de visibilité inférieure avec le sol.",
+   "Le point II est lui aussi sous la ligne de visibilité."
+  ],
+  "image_id": "c-sbh-001",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-002",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Un enfant se trouve maintenant au point I et sa tête reste sous la ligne du schéma. Quel contrôle visuel convient avant de démarrer ?",
+  "options": [
+   "Utiliser l’antéviseur pour vérifier la zone devant la cabine.",
+   "Orienter le rétroviseur principal gauche vers les véhicules qui suivent.",
+   "Regarder au loin par le pare-brise pour examiner la chaussée devant le camion."
+  ],
+  "correct_index": 0,
+  "explanation": "L’antéviseur permet de voir la zone proche cachée par l’avant surélevé du camion. Ne démarrez que si cette zone est libre.",
+  "option_explanations": [
+   "L’antéviseur permet de voir la zone proche cachée par l’avant surélevé du camion. Ne démarrez que si cette zone est libre.",
+   "Le rétroviseur principal gauche montre surtout la circulation sur le côté et vers l’arrière.",
+   "Un regard au loin ne renseigne pas sur ce qui se trouve juste devant le camion."
+  ],
+  "image_id": "c-sbh-001",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL",
+   "SBH-VRV17"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-003",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Quel repère le montant de cabine représenté masque-t-il entièrement depuis la position des yeux indiquée ?",
+  "options": [
+   "Repère II",
+   "Repère I",
+   "Repère III"
+  ],
+  "correct_index": 0,
+  "explanation": "La ligne qui relie l’œil au repère II traverse le montant.",
+  "option_explanations": [
+   "La ligne qui relie l’œil au repère II traverse le montant.",
+   "La ligne de visée vers le repère I passe à gauche du montant.",
+   "La ligne de visée vers le repère III passe à droite du montant."
+  ],
+  "image_id": "c-sbh-002",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-004",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Le camion est à l’arrêt. Comment pouvez-vous contrôler directement la zone masquée par le montant ?",
+  "options": [
+   "Déplacer la tête sur le côté et regarder par-delà le montant.",
+   "Garder le regard fixé plus longtemps sur le même point.",
+   "Regarder alternativement de part et d’autre du montant sans changer la position des yeux."
+  ],
+  "correct_index": 0,
+  "explanation": "Une autre position des yeux modifie le trajet de la ligne de visée.",
+  "option_explanations": [
+   "Une autre position des yeux modifie le trajet de la ligne de visée.",
+   "Regarder plus longtemps ne rend pas le montant transparent.",
+   "Changer de direction de regard sans changer de position ne permet pas de voir la zone masquée."
+  ],
+  "image_id": "c-sbh-002",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-005",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Vous voulez vérifier la bande au sol au repère II. Quel rétroviseur est particulièrement adapté à cette zone proche ?",
+  "options": [
+   "Le miroir d’accostage droit",
+   "Le rétroviseur principal gauche",
+   "L’antéviseur"
+  ],
+  "correct_index": 0,
+  "explanation": "Le repère II se trouve juste à côté de la porte passager, dans le champ du miroir d’accostage.",
+  "option_explanations": [
+   "Le repère II se trouve juste à côté de la porte passager, dans le champ du miroir d’accostage.",
+   "Le rétroviseur principal gauche couvre l’autre côté du véhicule.",
+   "L’antéviseur sert avant tout à voir la zone proche devant la cabine."
+  ],
+  "image_id": "c-sbh-003",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-006",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Une voiture arrive de l’arrière à hauteur du repère III. Quel rétroviseur utilisez-vous d’abord pour l’observer le long de ce côté du véhicule ?",
+  "options": [
+   "Le rétroviseur grand-angle droit",
+   "Le miroir d’accostage droit",
+   "Le rétroviseur principal gauche"
+  ],
+  "correct_index": 2,
+  "explanation": "Le repère III est derrière la cabine, du côté conducteur. Le rétroviseur principal gauche montre la circulation de ce côté.",
+  "option_explanations": [
+   "Le rétroviseur grand-angle droit montre la zone latérale arrière du côté opposé.",
+   "Le miroir d’accostage droit couvre la zone proche de la porte passager.",
+   "Le repère III est derrière la cabine, du côté conducteur. Le rétroviseur principal gauche montre la circulation de ce côté."
+  ],
+  "image_id": "c-sbh-003",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-007",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Lors de cette mesure, quel objet d’essai apparaît dans les deux rétroviseurs droits ?",
+  "options": [
+   "Objet d’essai I",
+   "Objet d’essai II",
+   "Objet d’essai III"
+  ],
+  "correct_index": 1,
+  "explanation": "L’objet d’essai II se trouve dans la zone de recouvrement des deux champs de vision mesurés.",
+  "option_explanations": [
+   "L’objet d’essai I se trouve uniquement dans le champ du rétroviseur principal.",
+   "L’objet d’essai II se trouve dans la zone de recouvrement des deux champs de vision mesurés.",
+   "L’objet d’essai III se trouve uniquement dans le champ du rétroviseur grand-angle."
+  ],
+  "image_id": "c-sbh-004",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-008",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Un vélo se déplace de II à III. D’après les champs de vision mesurés, que devriez-vous observer ?",
+  "options": [
+   "Il reste visible dans le rétroviseur grand-angle après être sorti du champ du rétroviseur principal.",
+   "Il reste visible dans les deux rétroviseurs jusqu’à ce qu’il ait dépassé le camion.",
+   "Il disparaît des deux rétroviseurs en même temps."
+  ],
+  "correct_index": 0,
+  "explanation": "Le trajet se termine dans la zone que seul le rétroviseur grand-angle montre ici.",
+  "option_explanations": [
+   "Le trajet se termine dans la zone que seul le rétroviseur grand-angle montre ici.",
+   "La zone de recouvrement se termine avant III.",
+   "Le rétroviseur grand-angle couvre tout le trajet représenté."
+  ],
+  "image_id": "c-sbh-004",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-009",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Avec le flanc du véhicule toujours visible, lequel des deux réglages du rétroviseur principal laisse le plus de place à la circulation dans l’image ?",
+  "options": [
+   "Réglage II",
+   "Réglage I",
+   "Les deux laissent autant de place à la circulation."
+  ],
+  "correct_index": 0,
+  "explanation": "Avec le réglage II, une mince partie du flanc du véhicule reste visible comme repère et l’image montre davantage ce qui l’entoure.",
+  "option_explanations": [
+   "Avec le réglage II, une mince partie du flanc du véhicule reste visible comme repère et l’image montre davantage ce qui l’entoure.",
+   "Avec le réglage I, le flanc du véhicule occupe une grande partie de l’image.",
+   "La part de l’environnement visible diffère sensiblement."
+  ],
+  "image_id": "c-sbh-005",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-010",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Après le changement de conducteur, la nouvelle conductrice voit du siège l’image I au lieu de l’image II. Dans quel ordre règle-t-elle son poste de conduite ?",
+  "options": [
+   "Régler d’abord les rétroviseurs depuis le marchepied, puis ajuster le siège.",
+   "Déplacer le siège jusqu’à ce que le réglage précédent des rétroviseurs convienne.",
+   "Prendre d’abord une bonne position de conduite, puis régler les rétroviseurs depuis cette position."
+  ],
+  "correct_index": 2,
+  "explanation": "La position des yeux dans une posture de conduite adaptée sert de référence pour vérifier les rétroviseurs.",
+  "option_explanations": [
+   "Depuis le marchepied, les yeux se trouvent à un autre endroit.",
+   "Le siège doit permettre d’actionner correctement les commandes. Les rétroviseurs se règlent en conséquence.",
+   "La position des yeux dans une posture de conduite adaptée sert de référence pour vérifier les rétroviseurs."
+  ],
+  "image_id": "c-sbh-005",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-011",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Weitwinkel und Bildmassstab",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Les deux images montrent la même voiture à l’arrêt au même moment. Pourquoi paraît-elle plus petite à droite ?",
+  "options": [
+   "La voiture est plus éloignée dans la prise de vue de droite.",
+   "L’image de droite ne montre qu’une partie de la largeur de la voiture.",
+   "L’image de droite montre un champ plus large sur la même largeur d’image."
+  ],
+  "correct_index": 2,
+  "explanation": "Le champ de vision plus large fait apparaître la même voiture plus petite.",
+  "option_explanations": [
+   "Le point et le moment de la prise de vue sont identiques ici.",
+   "Les deux images montrent toute la largeur de la voiture.",
+   "Le champ de vision plus large fait apparaître la même voiture plus petite."
+  ],
+  "image_id": "c-sbh-006",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-OPTIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Weitwinkel und Bildmassstab"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-012",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Weitwinkel und Bildmassstab",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Dans l’image de droite, la voiture paraît plus petite. Que peut-on en déduire sur l’espace disponible pour changer de voie ?",
+  "options": [
+   "La taille apparente de la voiture ne suffit pas à évaluer l’espace disponible.",
+   "L’espace suffit dès que la voiture occupe moins d’un tiers de la largeur de l’image.",
+   "L’espace est deux fois plus grand à droite que dans l’image de gauche."
+  ],
+  "correct_index": 0,
+  "explanation": "L’échelle de l’image dépend du champ de vision. Il faut aussi observer le mouvement de la circulation et la vitesse à laquelle les véhicules se rapprochent.",
+  "option_explanations": [
+   "L’échelle de l’image dépend du champ de vision. Il faut aussi observer le mouvement de la circulation et la vitesse à laquelle les véhicules se rapprochent.",
+   "Une proportion fixe de la largeur de l’image ne donne pas une distance de sécurité fiable.",
+   "Les deux images montrent la même situation de circulation."
+  ],
+  "image_id": "c-sbh-006",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-OPTIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Weitwinkel und Bildmassstab"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-013",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Le camion attend avant de tourner à droite. Quel changement entre les deux moments exige un nouveau contrôle à droite ?",
+  "options": [
+   "Le vélo est revenu derrière le camion.",
+   "Le vélo a avancé jusqu’à hauteur de la cabine.",
+   "Le camion a dépassé le vélo."
+  ],
+  "correct_index": 1,
+  "explanation": "La cycliste se trouve maintenant à côté de la cabine et risque d’être mise en danger lorsque le camion tourne.",
+  "option_explanations": [
+   "La seconde position se situe plus en avant.",
+   "La cycliste se trouve maintenant à côté de la cabine et risque d’être mise en danger lorsque le camion tourne.",
+   "Le camion n’a pas bougé entre les deux prises de vue."
+  ],
+  "image_id": "c-sbh-007",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN",
+   "SBH-BFU"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-014",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Peu après la deuxième prise de vue, vous ne voyez plus le vélo dans aucun rétroviseur alors que vous allez tourner à droite. Que faites-vous ?",
+  "options": [
+   "Tourner dès que la voie paraît libre dans le rétroviseur principal droit.",
+   "Avancer lentement pour faire réapparaître le vélo dans le rétroviseur suivant.",
+   "Rester à l’arrêt jusqu’à ce que la position du vélo soit établie et que la trajectoire soit libre."
+  ],
+  "correct_index": 2,
+  "explanation": "Le vélo vu en dernier à côté de la cabine peut encore se trouver dans la zone de danger.",
+  "option_explanations": [
+   "Un rétroviseur qui ne montre personne ne confirme pas que la voie est libre.",
+   "Le simple fait de commencer à avancer peut mettre la cycliste en danger.",
+   "Le vélo vu en dernier à côté de la cabine peut encore se trouver dans la zone de danger."
+  ],
+  "image_id": "c-sbh-007",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN",
+   "SBH-BFU"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-015",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Eingeschränkte Hecksicht",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Quel emplacement convient à la personne qui vous guide en marche arrière en ligne droite ? Elle doit rester visible et en dehors de la trajectoire.",
+  "options": [
+   "Emplacement II",
+   "Emplacement I",
+   "Emplacement III"
+  ],
+  "correct_index": 1,
+  "explanation": "L’emplacement I se trouve sur le côté, hors de la trajectoire de recul, et il est visible dans le rétroviseur gauche.",
+  "option_explanations": [
+   "L’emplacement II se trouve directement sur la trajectoire de recul.",
+   "L’emplacement I se trouve sur le côté, hors de la trajectoire de recul, et il est visible dans le rétroviseur gauche.",
+   "Au point III, le mur masque la personne au conducteur."
+  ],
+  "image_id": "c-sbh-008",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BG-RANG",
+   "SBH-VRV17",
+   "SBH-SUVA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Eingeschränkte Hecksicht"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-016",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Eingeschränkte Hecksicht",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Pendant la marche arrière, la personne qui vous guide quitte l’emplacement I et passe derrière le mur, au point III. Son dernier signe indiquait « continuez ». Comment réagissez-vous ?",
+  "options": [
+   "Continuer jusqu’au signe suivant, puisqu’elle a indiqué « continuez ».",
+   "M’arrêter immédiatement et rétablir le contact visuel avant de poursuivre.",
+   "Continuer à l’allure du pas tant que je n’entends aucun appel."
+  ],
+  "correct_index": 1,
+  "explanation": "Sans contact visuel, le conducteur ne peut pas percevoir de manière fiable un nouveau signe ou un danger.",
+  "option_explanations": [
+   "La situation a pu changer depuis le dernier signe.",
+   "Sans contact visuel, le conducteur ne peut pas percevoir de manière fiable un nouveau signe ou un danger.",
+   "L’absence de cri ne confirme pas que la trajectoire est libre."
+  ],
+  "image_id": "c-sbh-008",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BG-RANG",
+   "SBH-VRV17",
+   "SBH-SUVA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Eingeschränkte Hecksicht"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-017",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Dans le virage à droite, la roue arrière droite suit la trajectoire intérieure. Quel repère se trouve sur cette trajectoire ?",
+  "options": [
+   "Repère II",
+   "Repère I",
+   "Repère III"
+  ],
+  "correct_index": 0,
+  "explanation": "Le repère II se trouve sur la trajectoire de la roue arrière représentée.",
+  "option_explanations": [
+   "Le repère II se trouve sur la trajectoire de la roue arrière représentée.",
+   "Le repère I est sur la trajectoire extérieure de la roue avant.",
+   "Le repère III est en dehors des deux trajectoires représentées."
+  ],
+  "image_id": "c-sbh-009",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-018",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "La roue avant droite a déjà dépassé le repère II. Pourquoi continuez-vous d’observer la zone à droite ?",
+  "options": [
+   "Après le début du virage, la roue arrière suit la même trajectoire que la roue avant.",
+   "Le contrôle peut se terminer dès que l’avant de la cabine a dégagé la zone.",
+   "La roue arrière droite atteint la zone située plus à l’intérieur seulement au cours du virage."
+  ],
+  "correct_index": 2,
+  "explanation": "La trajectoire plus serrée de la roue arrière peut passer par un point que l’avant du véhicule a déjà dépassé.",
+  "option_explanations": [
+   "En virage, la trajectoire de la roue arrière ne coïncide pas avec celle de la roue avant.",
+   "Le passage de l’avant ne garantit pas que l’arrière passera sans danger.",
+   "La trajectoire plus serrée de la roue arrière peut passer par un point que l’avant du véhicule a déjà dépassé."
+  ],
+  "image_id": "c-sbh-009",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-019",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Kamerabild und Sichtgrenzen",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "La caméra de recul montre la zone hachurée. Quel objet d’essai derrière le véhicule reste latéralement hors du champ de la caméra ?",
+  "options": [
+   "Objet d’essai II",
+   "Objet d’essai III",
+   "Objet d’essai I"
+  ],
+  "correct_index": 2,
+  "explanation": "L’objet I est placé à côté de la limite de la zone couverte.",
+  "option_explanations": [
+   "L’objet d’essai II se trouve dans le champ de la caméra.",
+   "L’objet d’essai III se trouve lui aussi dans le champ représenté.",
+   "L’objet I est placé à côté de la limite de la zone couverte."
+  ],
+  "image_id": "c-sbh-010",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-BG-RANG",
+   "SBH-OPTIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Kamerabild und Sichtgrenzen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-020",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Eingeschränkte Hecksicht",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "La carrosserie empêche toute vision directe vers l’arrière. Dans la zone I, des personnes peuvent s’engager sur la trajectoire de recul. Qu’exige cette situation ?",
+  "options": [
+   "Reculer seul dès que personne n’apparaît derrière le véhicule sur l’écran de la caméra.",
+   "Faire appel à une personne pour me guider, car un danger ne peut pas être exclu.",
+   "Reculer seul si j’ai d’abord donné un avertissement sonore."
+  ],
+  "correct_index": 1,
+  "explanation": "Avec une visibilité réduite vers l’arrière, il faut se faire guider pour reculer si tout danger ne peut pas être écarté.",
+  "option_explanations": [
+   "L’écran ne couvre pas entièrement l’accès possible depuis la zone I.",
+   "Avec une visibilité réduite vers l’arrière, il faut se faire guider pour reculer si tout danger ne peut pas être écarté.",
+   "Un avertissement sonore ne permet pas de savoir si des personnes se trouvent dans la zone de danger."
+  ],
+  "image_id": "c-sbh-010",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BG-RANG",
+   "SBH-VRV17"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Eingeschränkte Hecksicht"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-021",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Au poste de réglage, l’antéviseur doit montrer les deux cibles. Quelle image remplit ce critère de contrôle ?",
+  "options": [
+   "Image I",
+   "Image II",
+   "Image III"
+  ],
+  "correct_index": 2,
+  "explanation": "Dans l’image III, le cercle et le triangle sont entièrement visibles.",
+  "option_explanations": [
+   "Le triangle manque dans l’image I.",
+   "Le cercle manque dans l’image II.",
+   "Dans l’image III, le cercle et le triangle sont entièrement visibles."
+  ],
+  "image_id": "c-sbh-011",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-022",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Après un choc sur le bras du rétroviseur, vous ne voyez plus que l’image II alors que le siège n’a pas bougé. Que vérifiez-vous avant de prendre la route ?",
+  "options": [
+   "Relever seulement le siège jusqu’à ce que la deuxième cible apparaisse dans l’image.",
+   "Laisser le rétroviseur tel quel si la cible visible apparaît nettement.",
+   "Vérifier la fixation du rétroviseur, le régler et contrôler de nouveau le champ de vision."
+  ],
+  "correct_index": 2,
+  "explanation": "Le choc a pu dérégler ou desserrer le rétroviseur. Les cibles servent à vérifier le champ de vision.",
+  "option_explanations": [
+   "Modifier la hauteur du siège ne corrige pas un éventuel desserrage.",
+   "La netteté d’une image partielle ne renseigne pas sur la zone qui manque.",
+   "Le choc a pu dérégler ou desserrer le rétroviseur. Les cibles servent à vérifier le champ de vision."
+  ],
+  "image_id": "c-sbh-011",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-023",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Deux objets d’essai de hauteurs différentes sont placés à la même distance devant la cabine. Lequel est au moins partiellement visible à travers le pare-brise ?",
+  "options": [
+   "Seulement l’objet d’essai le plus bas",
+   "Les deux objets d’essai sont entièrement visibles.",
+   "Seulement l’objet d’essai le plus haut"
+  ],
+  "correct_index": 2,
+  "explanation": "Seule la partie supérieure de l’objet le plus haut dépasse la ligne de visibilité inférieure.",
+  "option_explanations": [
+   "L’objet le plus bas reste entièrement sous la ligne de visibilité.",
+   "La partie inférieure de l’objet le plus haut reste elle aussi masquée.",
+   "Seule la partie supérieure de l’objet le plus haut dépasse la ligne de visibilité inférieure."
+  ],
+  "image_id": "c-sbh-012",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-024",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Vous apercevez la tête d’une personne au-dessus de la limite de visibilité représentée. Que savez-vous du sol juste devant ses pieds ?",
+  "options": [
+   "Le sol peut rester masqué depuis la même position assise.",
+   "Le sol doit être visible puisque la tête et les pieds sont à la même distance.",
+   "Le sol devient visible dès que la personne lève les yeux vers la cabine."
+  ],
+  "correct_index": 0,
+  "explanation": "La visibilité dépend aussi de la hauteur du point observé.",
+  "option_explanations": [
+   "La visibilité dépend aussi de la hauteur du point observé.",
+   "Même à distance égale, la tête et le sol peuvent se trouver de part et d’autre de la ligne de visibilité.",
+   "La direction du regard de la personne ne modifie pas la ligne de visée du conducteur."
+  ],
+  "image_id": "c-sbh-012",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-025",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Direkte Sicht und Verdeckung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Vous passez à un camion à caisse fermée. Le siège est à la même hauteur que dans le véhicule précédent, doté d’un plateau ouvert. Qu’est-ce que cela implique pour la visibilité vers l’arrière ?",
+  "options": [
+   "La visibilité directe vers l’arrière reste la même si le siège est à la même hauteur.",
+   "Il faut vérifier sur le nouveau véhicule quelles zones sont effectivement visibles.",
+   "Les rétroviseurs latéraux couvrent entièrement la zone située derrière le milieu de la caisse."
+  ],
+  "correct_index": 1,
+  "explanation": "La caisse fermée peut bloquer certaines lignes de visée. Avant toute manœuvre, il faut déterminer quelles zones sont effectivement visibles.",
+  "option_explanations": [
+   "La hauteur des yeux ne suffit pas à déterminer la visibilité. La carrosserie peut masquer la vue vers l’arrière.",
+   "La caisse fermée peut bloquer certaines lignes de visée. Avant toute manœuvre, il faut déterminer quelles zones sont effectivement visibles.",
+   "Les rétroviseurs latéraux montrent surtout les zones sur les côtés. Ils ne garantissent pas une couverture complète derrière le véhicule."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Direkte Sicht und Verdeckung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-026",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Spiegelfelder und Einstellung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Avant le départ, les rétroviseurs extérieurs sont propres. Depuis le siège, vous distinguez à peine leurs images à travers la vitre latérale droite embuée. Quelle mesure rétablit la visibilité ?",
+  "options": [
+   "Orienter les rétroviseurs plus vers l’extérieur jusqu’à ce que l’image paraisse plus claire.",
+   "Désembuer la vitre latérale droite et vérifier depuis le siège que les rétroviseurs sont bien visibles.",
+   "Chauffer uniquement les rétroviseurs extérieurs et laisser la vitre latérale embuée."
+  ],
+  "correct_index": 1,
+  "explanation": "Le champ entre les yeux et le rétroviseur doit lui aussi être dégagé.",
+  "option_explanations": [
+   "L’orientation ne résout pas le problème de la vitre latérale embuée.",
+   "Le champ entre les yeux et le rétroviseur doit lui aussi être dégagé.",
+   "Des rétroviseurs nets ne servent guère si la vitre devant eux empêche de les voir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-SPIEGEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Spiegelfelder und Einstellung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-027",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Kamerabild und Sichtgrenzen",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Le véhicule est à l’arrêt pendant un essai de fonctionnement. Une personne déplace un panneau d’essai dans le champ de la caméra, mais l’image à l’écran ne change pas. Comment jugez-vous cette image ?",
+  "options": [
+   "Elle reste utilisable tant que la dernière image est nette.",
+   "Elle ne permet pas de vérifier de façon fiable la situation actuelle.",
+   "Elle est fiable si l’écran n’affiche aucun message de défaut."
+  ],
+  "correct_index": 1,
+  "explanation": "La comparaison avec le mouvement réel montre que l’image ne s’actualise pas de manière fiable.",
+  "option_explanations": [
+   "Une image fixe et nette peut montrer une situation antérieure.",
+   "La comparaison avec le mouvement réel montre que l’image ne s’actualise pas de manière fiable.",
+   "L’écart observé compte même en l’absence de message d’erreur."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "SBH-BG-RANG",
+   "SBH-OPTIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Kamerabild und Sichtgrenzen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-028",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Vous vous apprêtez à changer de voie vers la gauche. Le rétroviseur principal gauche ne montre aucun véhicule ; une moto qui roulait auparavant en retrait sur la gauche n’y est plus visible. Quel contrôle manque-t-il ?",
+  "options": [
+   "Vérifier dans le rétroviseur principal droit si la moto y apparaît déjà.",
+   "Vérifier la zone à gauche de la cabine avec les champs de vision disponibles avant de changer de voie.",
+   "Laisser le clignotant gauche allumé plus longtemps, puis changer de voie."
+  ],
+  "correct_index": 1,
+  "explanation": "La moto a pu passer de la zone arrière à la zone à côté de la cabine.",
+  "option_explanations": [
+   "Le rétroviseur principal droit ne couvre pas la voie voisine de gauche.",
+   "La moto a pu passer de la zone arrière à la zone à côté de la cabine.",
+   "Le clignotant annonce la manœuvre, mais ne confirme pas que la voie est libre."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-029",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Eingeschränkte Hecksicht",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Vous pouvez quitter le lieu de livraison en marche avant par une boucle ou ressortir par le même chemin en marche arrière avec une visibilité arrière réduite. Les deux voies sont libres et autorisées. Quel choix réduit le risque lié à la visibilité ?",
+  "options": [
+   "Sortir en marche arrière en laissant l’alarme sonore allumée.",
+   "Prendre le trajet le plus court en marche arrière en observant alternativement les deux rétroviseurs latéraux.",
+   "Choisir la sortie en marche avant par la boucle."
+  ],
+  "correct_index": 2,
+  "explanation": "La boucle évite la manœuvre durant laquelle l’arrière est difficile à surveiller.",
+  "option_explanations": [
+   "Une alarme sonore ne rend pas visible la zone masquée.",
+   "Même avec les deux rétroviseurs latéraux, il peut rester un angle mort juste derrière la caisse.",
+   "La boucle évite la manœuvre durant laquelle l’arrière est difficile à surveiller."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BG-RANG",
+   "SBH-VRV17"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Eingeschränkte Hecksicht"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-030",
+  "category": "C",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Beobachtung während des Manövers",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "L’assistance au changement de direction ne signale rien, mais vous voyez un enfant en trottinette juste à droite de la cabine. Sur quoi fondez-vous votre décision de tourner à droite ?",
+  "options": [
+   "Sur ce que j’observe et sur une trajectoire dont j’ai vérifié qu’elle est libre.",
+   "Sur l’absence d’alerte une fois le clignotant enclenché.",
+   "Sur l’absence de freinage automatique lorsque je commence à avancer."
+  ],
+  "correct_index": 0,
+  "explanation": "Votre observation révèle un danger possible. Ne tournez qu’une fois la situation vérifiée et la trajectoire dégagée.",
+  "option_explanations": [
+   "Votre observation révèle un danger possible. Ne tournez qu’une fois la situation vérifiée et la trajectoire dégagée.",
+   "L’absence d’alerte ne garantit pas que le côté soit libre.",
+   "Un éventuel déclenchement du freinage automatique ne remplace pas la décision à prendre avant de démarrer."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA33",
+   "SBH-BERN",
+   "SBH-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sichtkontrolle",
+   "Beobachtung während des Manövers"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-SBH-031",
+  "category": "C",
+  "category_code": "2.6",
+  "category_path": "questions/C/sichtbehinderungen",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.6",
+  "topic": "Vision arrière le long d’un chargement qui masque la vue",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "La superstructure fermée masque la vision directe vers l’arrière. Le chargement dépasse latéralement de la superstructure. Vous vérifiez la vision vers l’arrière dans les rétroviseurs extérieurs. Les deux réglages permettent de voir la zone latérale de la chaussée. Lequel permet en plus de satisfaire à la portée de vision requise vers l’arrière des deux côtés ?",
+  "options": [
+   "Réglage I.",
+   "Les deux réglages.",
+   "Réglage II."
+  ],
+  "correct_index": 2,
+  "explanation": "Avec II, la vision porte à au moins 100 m à gauche comme à droite.",
+  "option_explanations": [
+   "Avec I, il manque à droite 10 m pour atteindre la portée requise.",
+   "Une meilleure portée à gauche ne compense pas l’insuffisance à droite.",
+   "Avec II, la vision porte à au moins 100 m à gauche comme à droite."
+  ],
+  "image_id": "c-res-spiegel",
+  "source_refs": [
+   "SBH-VZV26",
+   "SBH-ASA31",
+   "RES-V58"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Rücksicht neben sichthemmender Ladung"
+  ],
+  "related_categories": [
+   "2.2"
+  ]
+ }
+]
