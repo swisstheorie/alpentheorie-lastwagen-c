@@ -3,20 +3,20 @@
   "source_question_total": 600,
   "legacy_illustrated": 487,
   "photorealistic_target_minimum": 480,
-  "photorealistic_mapped": 246,
-  "missing_to_target": 234,
+  "photorealistic_mapped": 282,
+  "missing_to_target": 198,
   "by_category": [
     {
       "category": "arbeits-und-ruhezeit",
       "german_questions": 28,
       "legacy_illustrated": 23,
-      "photo_mapped": 15
+      "photo_mapped": 18
     },
     {
       "category": "transportvorschriften",
       "german_questions": 37,
       "legacy_illustrated": 29,
-      "photo_mapped": 8
+      "photo_mapped": 14
     },
     {
       "category": "unfallverhalten",
@@ -34,7 +34,7 @@
       "category": "gewichte-und-abmessungen",
       "german_questions": 78,
       "legacy_illustrated": 63,
-      "photo_mapped": 40
+      "photo_mapped": 43
     },
     {
       "category": "sichtbehinderungen",
@@ -46,7 +46,7 @@
       "category": "reifen",
       "german_questions": 30,
       "legacy_illustrated": 24,
-      "photo_mapped": 23
+      "photo_mapped": 24
     },
     {
       "category": "anhaengerkupplungen",
@@ -70,19 +70,19 @@
       "category": "aggregate-und-systeme",
       "german_questions": 79,
       "legacy_illustrated": 64,
-      "photo_mapped": 17
+      "photo_mapped": 21
     },
     {
       "category": "bremsanlagen",
       "german_questions": 75,
       "legacy_illustrated": 60,
-      "photo_mapped": 15
+      "photo_mapped": 27
     },
     {
       "category": "verkehrsregeln-und-signale",
       "german_questions": 47,
       "legacy_illustrated": 39,
-      "photo_mapped": 23
+      "photo_mapped": 30
     },
     {
       "category": "ladungssicherung",
@@ -95,14 +95,6 @@
     {
       "category": "arbeits-und-ruhezeit",
       "source_task": 1,
-      "original_image_id": "c-arz-001",
-      "question_ids": [
-        "C-ARZ-001"
-      ]
-    },
-    {
-      "category": "arbeits-und-ruhezeit",
-      "source_task": 1,
       "original_image_id": "c-arz-015",
       "question_ids": [
         "C-ARZ-015"
@@ -111,34 +103,9 @@
     {
       "category": "arbeits-und-ruhezeit",
       "source_task": 1,
-      "original_image_id": "c-arz-018",
-      "question_ids": [
-        "C-ARZ-018"
-      ]
-    },
-    {
-      "category": "arbeits-und-ruhezeit",
-      "source_task": 1,
-      "original_image_id": "c-arz-020",
-      "question_ids": [
-        "C-ARZ-020"
-      ]
-    },
-    {
-      "category": "arbeits-und-ruhezeit",
-      "source_task": 1,
       "original_image_id": "c-arz-021",
       "question_ids": [
         "C-ARZ-021"
-      ]
-    },
-    {
-      "category": "transportvorschriften",
-      "source_task": 2,
-      "original_image_id": "c-trv-001",
-      "question_ids": [
-        "C-TRV-001",
-        "C-TRV-002"
       ]
     },
     {
@@ -171,23 +138,6 @@
     {
       "category": "transportvorschriften",
       "source_task": 2,
-      "original_image_id": "c-trv-005",
-      "question_ids": [
-        "C-TRV-009",
-        "C-TRV-010"
-      ]
-    },
-    {
-      "category": "transportvorschriften",
-      "source_task": 2,
-      "original_image_id": "c-trv-006",
-      "question_ids": [
-        "C-TRV-011"
-      ]
-    },
-    {
-      "category": "transportvorschriften",
-      "source_task": 2,
       "original_image_id": "c-trv-007",
       "question_ids": [
         "C-TRV-012"
@@ -208,14 +158,6 @@
       "question_ids": [
         "C-TRV-022",
         "C-TRV-023"
-      ]
-    },
-    {
-      "category": "transportvorschriften",
-      "source_task": 2,
-      "original_image_id": "c-trv-015",
-      "question_ids": [
-        "C-TRV-024"
       ]
     },
     {
@@ -301,16 +243,6 @@
         "C-GAM-025",
         "C-GAM-026",
         "C-GAM-027"
-      ]
-    },
-    {
-      "category": "gewichte-und-abmessungen",
-      "source_task": 5,
-      "original_image_id": "c-gam-011",
-      "question_ids": [
-        "C-GAM-031",
-        "C-GAM-032",
-        "C-GAM-033"
       ]
     },
     {
@@ -422,14 +354,6 @@
       "question_ids": [
         "C-SBH-023",
         "C-SBH-024"
-      ]
-    },
-    {
-      "category": "reifen",
-      "source_task": 7,
-      "original_image_id": "c-rf-layers",
-      "question_ids": [
-        "C-RF-009"
       ]
     },
     {
@@ -621,16 +545,6 @@
     {
       "category": "aggregate-und-systeme",
       "source_task": 11,
-      "original_image_id": "c-ags-004",
-      "question_ids": [
-        "C-AGS-010",
-        "C-AGS-011",
-        "C-AGS-012"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
       "original_image_id": "c-ags-005",
       "question_ids": [
         "C-AGS-013",
@@ -761,26 +675,6 @@
     {
       "category": "bremsanlagen",
       "source_task": 12,
-      "original_image_id": "c-bra-s02",
-      "question_ids": [
-        "C-BRA-004",
-        "C-BRA-005",
-        "C-BRA-006"
-      ]
-    },
-    {
-      "category": "bremsanlagen",
-      "source_task": 12,
-      "original_image_id": "c-bra-s03",
-      "question_ids": [
-        "C-BRA-007",
-        "C-BRA-008",
-        "C-BRA-009"
-      ]
-    },
-    {
-      "category": "bremsanlagen",
-      "source_task": 12,
       "original_image_id": "c-bra-s05",
       "question_ids": [
         "C-BRA-013",
@@ -796,16 +690,6 @@
         "C-BRA-016",
         "C-BRA-017",
         "C-BRA-018"
-      ]
-    },
-    {
-      "category": "bremsanlagen",
-      "source_task": 12,
-      "original_image_id": "c-bra-s07",
-      "question_ids": [
-        "C-BRA-019",
-        "C-BRA-020",
-        "C-BRA-021"
       ]
     },
     {
@@ -861,16 +745,6 @@
     {
       "category": "bremsanlagen",
       "source_task": 12,
-      "original_image_id": "c-bra-s13",
-      "question_ids": [
-        "C-BRA-037",
-        "C-BRA-038",
-        "C-BRA-039"
-      ]
-    },
-    {
-      "category": "bremsanlagen",
-      "source_task": 12,
       "original_image_id": "c-bra-s14",
       "question_ids": [
         "C-BRA-040",
@@ -896,48 +770,6 @@
         "C-BRA-046",
         "C-BRA-047",
         "C-BRA-048"
-      ]
-    },
-    {
-      "category": "verkehrsregeln-und-signale",
-      "source_task": 13,
-      "original_image_id": "c-vs-arten",
-      "question_ids": [
-        "C-VS-008"
-      ]
-    },
-    {
-      "category": "verkehrsregeln-und-signale",
-      "source_task": 13,
-      "original_image_id": "c-vs-gefahr",
-      "question_ids": [
-        "C-VS-009",
-        "C-VS-010"
-      ]
-    },
-    {
-      "category": "verkehrsregeln-und-signale",
-      "source_task": 13,
-      "original_image_id": "c-vs-achse",
-      "question_ids": [
-        "C-VS-012"
-      ]
-    },
-    {
-      "category": "verkehrsregeln-und-signale",
-      "source_task": 13,
-      "original_image_id": "c-vs-hoehe",
-      "question_ids": [
-        "C-VS-013"
-      ]
-    },
-    {
-      "category": "verkehrsregeln-und-signale",
-      "source_task": 13,
-      "original_image_id": "c-vs-abstand",
-      "question_ids": [
-        "C-VS-021",
-        "C-VS-022"
       ]
     },
     {
@@ -1131,14 +963,6 @@
       "original_image_id": "c-res-spiegel",
       "question_ids": [
         "C-SBH-031"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 15,
-      "original_image_id": "c-ags-004",
-      "question_ids": [
-        "C-AGS-076"
       ]
     },
     {
