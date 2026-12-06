@@ -3,8 +3,8 @@
   "source_question_total": 600,
   "legacy_illustrated": 487,
   "photorealistic_target_minimum": 480,
-  "photorealistic_mapped": 342,
-  "missing_to_target": 138,
+  "photorealistic_mapped": 378,
+  "missing_to_target": 102,
   "by_category": [
     {
       "category": "arbeits-und-ruhezeit",
@@ -16,7 +16,7 @@
       "category": "transportvorschriften",
       "german_questions": 37,
       "legacy_illustrated": 29,
-      "photo_mapped": 19
+      "photo_mapped": 24
     },
     {
       "category": "unfallverhalten",
@@ -34,7 +34,7 @@
       "category": "gewichte-und-abmessungen",
       "german_questions": 78,
       "legacy_illustrated": 63,
-      "photo_mapped": 55
+      "photo_mapped": 58
     },
     {
       "category": "sichtbehinderungen",
@@ -70,13 +70,13 @@
       "category": "aggregate-und-systeme",
       "german_questions": 79,
       "legacy_illustrated": 64,
-      "photo_mapped": 36
+      "photo_mapped": 43
     },
     {
       "category": "bremsanlagen",
       "german_questions": 75,
       "legacy_illustrated": 60,
-      "photo_mapped": 27
+      "photo_mapped": 48
     },
     {
       "category": "verkehrsregeln-und-signale",
@@ -95,35 +95,9 @@
     {
       "category": "transportvorschriften",
       "source_task": 2,
-      "original_image_id": "c-trv-002",
-      "question_ids": [
-        "C-TRV-003",
-        "C-TRV-004"
-      ]
-    },
-    {
-      "category": "transportvorschriften",
-      "source_task": 2,
-      "original_image_id": "c-trv-003",
-      "question_ids": [
-        "C-TRV-005",
-        "C-TRV-006"
-      ]
-    },
-    {
-      "category": "transportvorschriften",
-      "source_task": 2,
       "original_image_id": "c-trv-007",
       "question_ids": [
         "C-TRV-012"
-      ]
-    },
-    {
-      "category": "transportvorschriften",
-      "source_task": 2,
-      "original_image_id": "c-trv-013",
-      "question_ids": [
-        "C-TRV-021"
       ]
     },
     {
@@ -169,16 +143,6 @@
         "C-GAM-016",
         "C-GAM-017",
         "C-GAM-018"
-      ]
-    },
-    {
-      "category": "gewichte-und-abmessungen",
-      "source_task": 5,
-      "original_image_id": "c-gam-015",
-      "question_ids": [
-        "C-GAM-043",
-        "C-GAM-044",
-        "C-GAM-045"
       ]
     },
     {
@@ -395,26 +359,6 @@
     {
       "category": "aggregate-und-systeme",
       "source_task": 11,
-      "original_image_id": "c-ags-003",
-      "question_ids": [
-        "C-AGS-007",
-        "C-AGS-008",
-        "C-AGS-009"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
-      "original_image_id": "c-ags-006",
-      "question_ids": [
-        "C-AGS-016",
-        "C-AGS-017",
-        "C-AGS-018"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
       "original_image_id": "c-ags-008",
       "question_ids": [
         "C-AGS-022",
@@ -485,16 +429,6 @@
     {
       "category": "bremsanlagen",
       "source_task": 12,
-      "original_image_id": "c-bra-s01",
-      "question_ids": [
-        "C-BRA-001",
-        "C-BRA-002",
-        "C-BRA-003"
-      ]
-    },
-    {
-      "category": "bremsanlagen",
-      "source_task": 12,
       "original_image_id": "c-bra-s05",
       "question_ids": [
         "C-BRA-013",
@@ -505,41 +439,11 @@
     {
       "category": "bremsanlagen",
       "source_task": 12,
-      "original_image_id": "c-bra-s06",
-      "question_ids": [
-        "C-BRA-016",
-        "C-BRA-017",
-        "C-BRA-018"
-      ]
-    },
-    {
-      "category": "bremsanlagen",
-      "source_task": 12,
-      "original_image_id": "c-bra-s08",
-      "question_ids": [
-        "C-BRA-022",
-        "C-BRA-023",
-        "C-BRA-024"
-      ]
-    },
-    {
-      "category": "bremsanlagen",
-      "source_task": 12,
       "original_image_id": "c-bra-s09",
       "question_ids": [
         "C-BRA-025",
         "C-BRA-026",
         "C-BRA-027"
-      ]
-    },
-    {
-      "category": "bremsanlagen",
-      "source_task": 12,
-      "original_image_id": "c-bra-s10",
-      "question_ids": [
-        "C-BRA-028",
-        "C-BRA-029",
-        "C-BRA-030"
       ]
     },
     {
@@ -560,36 +464,6 @@
         "C-BRA-034",
         "C-BRA-035",
         "C-BRA-036"
-      ]
-    },
-    {
-      "category": "bremsanlagen",
-      "source_task": 12,
-      "original_image_id": "c-bra-s14",
-      "question_ids": [
-        "C-BRA-040",
-        "C-BRA-041",
-        "C-BRA-042"
-      ]
-    },
-    {
-      "category": "bremsanlagen",
-      "source_task": 12,
-      "original_image_id": "c-bra-s15",
-      "question_ids": [
-        "C-BRA-043",
-        "C-BRA-044",
-        "C-BRA-045"
-      ]
-    },
-    {
-      "category": "bremsanlagen",
-      "source_task": 12,
-      "original_image_id": "c-bra-s16",
-      "question_ids": [
-        "C-BRA-046",
-        "C-BRA-047",
-        "C-BRA-048"
       ]
     },
     {
@@ -693,14 +567,6 @@
       "original_image_id": "c-res-gabel",
       "question_ids": [
         "C-TRV-037"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 15,
-      "original_image_id": "c-res-impuls",
-      "question_ids": [
-        "C-AGS-077"
       ]
     },
     {

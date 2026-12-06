@@ -7035,5 +7035,593 @@
       }
     ],
     "sha256": "01ac28647920ea15008ecd837af9f280743dcf342ba525ac8cda2a6542e6d092"
+  },
+  "at18-j02-c-trv-002": {
+    "path": "questions/C/shared/images/at18-j02-c-trv-002.webp",
+    "image_id": "at18-j02-c-trv-002",
+    "question_ids": [
+      "C-TRV-003",
+      "C-TRV-004"
+    ],
+    "categories": [
+      "transportvorschriften"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 59134,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Sammelfahrzeug · Fahrzeugdaten. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "1cbee097515474bb2d69296e970a0f8f81ad281f20722a4d41ffe07eeb94b44c",
+      "batch": "a7c57cee-e884-496f-b640-78bf4a5508a3",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Sitze inkl. Fahrersitz",
+        "value": "2"
+      },
+      {
+        "label": "Bewilligte Stehplätze",
+        "value": "1"
+      },
+      {
+        "label": "Trittbrett",
+        "value": "kein weiterer bewilligter Platz"
+      }
+    ],
+    "sha256": "8e5c3f5acb3cff848c739d44a6a67f91fc060643d7ff193ebfe2f44e5bd0f906"
+  },
+  "at18-j02-c-trv-003": {
+    "path": "questions/C/shared/images/at18-j02-c-trv-003.webp",
+    "image_id": "at18-j02-c-trv-003",
+    "question_ids": [
+      "C-TRV-005",
+      "C-TRV-006"
+    ],
+    "categories": [
+      "transportvorschriften"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 70692,
+    "quality": 75,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Einsatzplan · Festumzug auf öffentlicher Strasse. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "1cbee097515474bb2d69296e970a0f8f81ad281f20722a4d41ffe07eeb94b44c",
+      "batch": "a7c57cee-e884-496f-b640-78bf4a5508a3",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Fahrzeug",
+        "value": "offene Ladebrücke"
+      },
+      {
+        "label": "Teilnehmende auf Ladebrücke",
+        "value": "12 Personen"
+      }
+    ],
+    "sha256": "36df5afeb8c9f28a71b19068505bde853d94f5722d8f44c9f0ff5c6f537a7dd6",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB."
+  },
+  "at18-j02-c-trv-013": {
+    "path": "questions/C/shared/images/at18-j02-c-trv-013.webp",
+    "image_id": "at18-j02-c-trv-013",
+    "question_ids": [
+      "C-TRV-021"
+    ],
+    "categories": [
+      "transportvorschriften"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 61500,
+    "quality": 75,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Sonntag · Diesel-Lastwagen (16 t). Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "1cbee097515474bb2d69296e970a0f8f81ad281f20722a4d41ffe07eeb94b44c",
+      "batch": "a7c57cee-e884-496f-b640-78bf4a5508a3",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Auftrag I",
+        "value": "leere Tiertransportboxen"
+      },
+      {
+        "label": "Auftrag II",
+        "value": "Säcke mit Tierfutter"
+      },
+      {
+        "label": "Auftrag III",
+        "value": "lebende Schafe"
+      }
+    ],
+    "sha256": "75233de580a2f39d492021508672c3290d3c791f8699aa2139e126afcc718521",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB."
+  },
+  "at18-j05-c-gam-015": {
+    "path": "questions/C/shared/images/at18-j05-c-gam-015.webp",
+    "image_id": "at18-j05-c-gam-015",
+    "question_ids": [
+      "C-GAM-043",
+      "C-GAM-044",
+      "C-GAM-045"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 58778,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Aufbauvergleich · Beispielabmessungen. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "1cbee097515474bb2d69296e970a0f8f81ad281f20722a4d41ffe07eeb94b44c",
+      "batch": "a7c57cee-e884-496f-b640-78bf4a5508a3",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Trockenfrachtkoffer",
+        "value": "2,57 m breit"
+      },
+      {
+        "label": "Kühlkoffer",
+        "value": "2,59 m breit"
+      },
+      {
+        "label": "Kühlkoffer · Seitenwand",
+        "value": "46 mm dick"
+      }
+    ],
+    "sha256": "23a602251b28aecbcfe73b73dfae6f62a8c90e86136d44d4006aa2566e2a7774"
+  },
+  "at18-j11-c-ags-006": {
+    "path": "questions/C/shared/images/at18-j11-c-ags-006.webp",
+    "image_id": "at18-j11-c-ags-006",
+    "question_ids": [
+      "C-AGS-016",
+      "C-AGS-017",
+      "C-AGS-018"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 61080,
+    "quality": 75,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Motorkühlung · zwei Rückwege zur Pumpe. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "0099dbd8c0b382b10b0fbfb6cb8c286fb3f98cebbbdae44d31a5455efb784ce2",
+      "batch": "f4783e0e-2c29-4040-8d3b-e63e345bf6fb",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Vorlauf",
+        "value": "Pumpe → Motor → Thermostat"
+      },
+      {
+        "label": "Oberer Rückweg",
+        "value": "durch den Fahrzeugkühler"
+      },
+      {
+        "label": "Unterer Rückweg",
+        "value": "durch den Bypass"
+      }
+    ],
+    "sha256": "7517cfc630bfbe09fd6b9b5877ce483cc26b130b4fc2eede7f8411072b63a2b4",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB."
+  },
+  "at18-j11-c-ags-003": {
+    "path": "questions/C/shared/images/at18-j11-c-ags-003.webp",
+    "image_id": "at18-j11-c-ags-003",
+    "question_ids": [
+      "C-AGS-007",
+      "C-AGS-008",
+      "C-AGS-009"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 41416,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Turbolader · Luft- und Abgaswege. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "88fb75acb18679760f6768a516370a77d5023a4aa4de1c752a0844a07be4115e",
+      "batch": "65bfbb38-b2d5-41c7-a040-8e04a9155154",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Frischluft",
+        "value": "Luftfilter → Verdichter"
+      },
+      {
+        "label": "Ladeluft",
+        "value": "Ladeluftkühler → Zylinder"
+      },
+      {
+        "label": "Abgas",
+        "value": "Zylinder → Turbine"
+      }
+    ],
+    "sha256": "aa94c0d01830aa01a18586bebaf5c26186a83249e9cffad70b6674ca0ed195bd"
+  },
+  "at18-j12-c-bra-s06": {
+    "path": "questions/C/shared/images/at18-j12-c-bra-s06.webp",
+    "image_id": "at18-j12-c-bra-s06",
+    "question_ids": [
+      "C-BRA-016",
+      "C-BRA-017",
+      "C-BRA-018"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 51244,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Relaisventil · Hinterachse. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "84dd1a55483204e02ede33421d13005aa8b7516e93b18c0ca98a6ef9b9a43770",
+      "batch": "4bfe3e4f-7c8f-4155-9399-e4951269b15e",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "P · kurzer Anschluss",
+        "value": "vom örtlichen Vorrat"
+      },
+      {
+        "label": "S · Steuerleitung",
+        "value": "vom Fussbremsventil"
+      },
+      {
+        "label": "Z · Arbeitsleitung",
+        "value": "zum Bremszylinder"
+      }
+    ],
+    "sha256": "206318aaf1ec799b33af3e05de4d3d00775547338461a56a97d7ad72fa66893f"
+  },
+  "at18-j12-c-bra-s10": {
+    "path": "questions/C/shared/images/at18-j12-c-bra-s10.webp",
+    "image_id": "at18-j12-c-bra-s10",
+    "question_ids": [
+      "C-BRA-028",
+      "C-BRA-029",
+      "C-BRA-030"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 55454,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Hinterachse · gleiche Pedalanforderung. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "0bf2702a7f0077b6cead852fe92463d5b0dc0d2627c61afe83b945c0728ad3d1",
+      "batch": "e107da04-f32c-4e2c-b9dc-2df50d440d55",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Fahrzeug L",
+        "value": "leicht belastet"
+      },
+      {
+        "label": "Fahrzeug S",
+        "value": "stark belastet"
+      }
+    ],
+    "sha256": "b9c23872e6f460cc340aa9d9dc1188dde8e9b5ca0008d054c7d5e0e4c854e369"
+  },
+  "at18-j15-c-res-impuls": {
+    "path": "questions/C/shared/images/at18-j15-c-res-impuls.webp",
+    "image_id": "at18-j15-c-res-impuls",
+    "question_ids": [
+      "C-AGS-077"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 49886,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Einspritzfolge · zwei Impulse. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "7401e32d54c78685b9aae3a3e05d87ed8649421bceeb8108b1f122f5b767f712",
+      "batch": "81b4179b-5785-43cc-893d-82805f6293bf",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I · zuerst",
+        "value": "kurzer, kleiner Impuls"
+      },
+      {
+        "label": "II · danach",
+        "value": "grösserer Hauptimpuls"
+      }
+    ],
+    "sha256": "f64e358a80818ab25f304b8122d0011242c7552e9c2549c074ee64bd85d05cb7"
+  },
+  "at18-j12-c-bra-s14": {
+    "path": "questions/C/shared/images/at18-j12-c-bra-s14.webp",
+    "image_id": "at18-j12-c-bra-s14",
+    "question_ids": [
+      "C-BRA-040",
+      "C-BRA-041",
+      "C-BRA-042"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 57908,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Gefällstrecke mit den drei Positionen P vor der Kuppe, Q auf dem längeren Abstieg und R in der engen Kurve.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2070a391920b2b12b856610dcdead16864521a5fffcc8ba316c62dcb992c13a8",
+      "batch": "5bfadbc1-fcdf-41dc-983a-f1657c083c81",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "P",
+        "value": "vor der Kuppe"
+      },
+      {
+        "label": "Q",
+        "value": "langer Abstieg"
+      },
+      {
+        "label": "R",
+        "value": "enge Kurve"
+      }
+    ],
+    "sha256": "1da3eef71f6fac459325640d6d1053e1041070f9d258565a41150fd7b085bd7e"
+  },
+  "at18-j12-c-bra-s08": {
+    "path": "questions/C/shared/images/at18-j12-c-bra-s08.webp",
+    "image_id": "at18-j12-c-bra-s08",
+    "question_ids": [
+      "C-BRA-022",
+      "C-BRA-023",
+      "C-BRA-024"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 44672,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Ansicht der Scheibenbremse entlang der Scheibenkante. Gegenseitige Beläge Y und Bremssattel Z markieren die unveränderten Bezugsbauteile.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2070a391920b2b12b856610dcdead16864521a5fffcc8ba316c62dcb992c13a8",
+      "batch": "5bfadbc1-fcdf-41dc-983a-f1657c083c81",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "X",
+        "value": "Bremsscheibe"
+      },
+      {
+        "label": "Y",
+        "value": "beide Beläge"
+      },
+      {
+        "label": "Z",
+        "value": "Bremssattel"
+      }
+    ],
+    "sha256": "9a945b601f4a7b580980ecb36b363b76d4e9b2aaf8055694affddf7c9a40d437"
+  },
+  "at18-j12-c-bra-s15": {
+    "path": "questions/C/shared/images/at18-j12-c-bra-s15.webp",
+    "image_id": "at18-j12-c-bra-s15",
+    "question_ids": [
+      "C-BRA-043",
+      "C-BRA-044",
+      "C-BRA-045"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 58656,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Geöffnetes Anschauungsmodell eines hydrodynamischen Retarders. Der Rotor ist der Welle zugeordnet, der Stator dem Gehäuse.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "84dd1a55483204e02ede33421d13005aa8b7516e93b18c0ca98a6ef9b9a43770",
+      "batch": "4bfe3e4f-7c8f-4155-9399-e4951269b15e",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "R",
+        "value": "Rotor"
+      },
+      {
+        "label": "S",
+        "value": "Stator"
+      },
+      {
+        "label": "W",
+        "value": "Arbeitsflüssigkeit"
+      }
+    ],
+    "sha256": "cce01d55da1f57ece7737dfbca87c84119acb070285a32b5678da21db17b674e"
+  },
+  "at18-j12-c-bra-s16": {
+    "path": "questions/C/shared/images/at18-j12-c-bra-s16.webp",
+    "image_id": "at18-j12-c-bra-s16",
+    "question_ids": [
+      "C-BRA-046",
+      "C-BRA-047",
+      "C-BRA-048"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 50522,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Modell eines elektrischen Retarders. Markiert sind Magnetspulen, die mit der Welle verbundenen Rotorscheiben und der Luftspalt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2070a391920b2b12b856610dcdead16864521a5fffcc8ba316c62dcb992c13a8",
+      "batch": "5bfadbc1-fcdf-41dc-983a-f1657c083c81",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "1",
+        "value": "Magnetspulen"
+      },
+      {
+        "label": "2",
+        "value": "Rotorscheiben"
+      },
+      {
+        "label": "3",
+        "value": "Luftspalt"
+      }
+    ],
+    "sha256": "09dbe1a35dddbde8db04c23d55cc4f9193f7de58f900913fb8c42e5e52e859cc"
+  },
+  "at18-j12-c-bra-s01": {
+    "path": "questions/C/shared/images/at18-j12-c-bra-s01.webp",
+    "image_id": "at18-j12-c-bra-s01",
+    "question_ids": [
+      "C-BRA-001",
+      "C-BRA-002",
+      "C-BRA-003"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 42218,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Drei getrennte Komponenten der Druckluftversorgung als fotografische Nahaufnahmen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "84dd1a55483204e02ede33421d13005aa8b7516e93b18c0ca98a6ef9b9a43770",
+      "batch": "4bfe3e4f-7c8f-4155-9399-e4951269b15e",
+      "quadrant": 1,
+      "additional_original_sha256": "055d92dc029dd45e4b78d7dc26f92b9c7646c68918cd7987874d885178819e48"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "Luftverdichter"
+      },
+      {
+        "label": "B",
+        "value": "Lufttrockner"
+      },
+      {
+        "label": "C",
+        "value": "Vorratsbehälter"
+      }
+    ],
+    "sha256": "684f7a82482f8f7d00c904e3a8c79ca4605d1691eab18c2c5b74ed9d855b2129"
   }
 }
