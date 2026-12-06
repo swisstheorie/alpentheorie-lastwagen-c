@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "C-FZW-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Ölstand",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Drei Ölstände wurden nach Betriebsanleitung gemessen. Zwischen den beiden Querstrichen liegt der zulässige Bereich. Welcher Peilstab zeigt einen Ölstand in diesem Bereich?",
+    "options": [
+      "Peilstab B",
+      "Peilstab A",
+      "Peilstab C"
+    ],
+    "correct_index": 0,
+    "explanation": "Bei B endet die Ölspur zwischen der unteren und der oberen Markierung.",
+    "option_explanations": [
+      "Die Ölspur liegt zwischen beiden Markierungen.",
+      "Die Ölspur endet unter der unteren Markierung.",
+      "Die Ölspur reicht über die obere Markierung."
+    ],
+    "image_id": "c-fzw-oil",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-SCANIA-OEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Ölstand",
+    "type": "Entscheidung",
+    "difficulty": "Anwendung",
+    "question": "Der Lastwagen zeigt den Ölstand C. Die Messung wurde unter den vorgeschriebenen Bedingungen wiederholt. Wie gehen Sie vor der Abfahrt vor?",
+    "options": [
+      "Den Ölstand dokumentieren und erst beim nächsten regulären Service korrigieren lassen.",
+      "Motor starten und lediglich prüfen, ob die Öldruckwarnung erlischt.",
+      "Die Abfahrt aussetzen und die Korrektur nach Herstellervorgabe veranlassen."
+    ],
+    "correct_index": 2,
+    "explanation": "Der Ölstand liegt oberhalb der oberen Markierung. Ein normaler Öldruck hebt die Vorgabe für den Ölstand nicht auf.",
+    "option_explanations": [
+      "Der reguläre Termin ist kein Grund, einen bereits festgestellten unzulässigen Stand zu ignorieren.",
+      "Die Öldruckanzeige ersetzt die Ölstandskontrolle nicht.",
+      "Der bestätigte Ölstand ausserhalb des Bereichs wird vor der Abfahrt behandelt."
+    ],
+    "image_id": "c-fzw-oil",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-SCANIA-OEL",
+      "FZW-SCANIA-PLAN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Kühlflüssigkeit",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Die drei Bilder zeigen denselben Ausgleichsbehälter an drei Morgen, jeweils bei kaltem Motor und auf ebenem Boden. Bei welcher Kontrolle liegt der Stand unter der unteren Markierung?",
+    "options": [
+      "Bei Kontrolle 1",
+      "Bei Kontrolle 2",
+      "Bei Kontrolle 3"
+    ],
+    "correct_index": 2,
+    "explanation": "Nur bei Kontrolle 3 liegt die Flüssigkeitsoberfläche unter der unteren Markierung.",
+    "option_explanations": [
+      "Die Oberfläche liegt zwischen den Markierungen.",
+      "Die Oberfläche liegt noch oberhalb der unteren Markierung.",
+      "Die Oberfläche liegt unter der unteren Markierung."
+    ],
+    "image_id": "c-fzw-cool",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-SCANIA-KUEHL",
+      "FZW-VOLVO-KONTROLLE"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Kühlflüssigkeit",
+    "type": "Verlauf beurteilen",
+    "difficulty": "Prüfungstraining",
+    "question": "Der Stand zur Kontrolle 2 ist für sich genommen noch zulässig. Was sollten Sie aufgrund des Vergleichs mit Kontrolle 1 festhalten?",
+    "options": [
+      "Dass der Stand unter vergleichbaren Bedingungen gesunken ist; den Verlauf festhalten und nach Vorgabe weiter kontrollieren.",
+      "Dass der Stand gleich geblieben ist, weil er bei beiden Kontrollen zwischen den Markierungen liegt.",
+      "Dass der Kühlkreislauf sicher undicht ist und die genaue Leckstelle schon feststeht."
+    ],
+    "correct_index": 0,
+    "explanation": "Ein sinkender Stand kann schon innerhalb des zulässigen Bereichs sichtbar sein. Die Messreihe allein zeigt aber weder die Ursache noch die Stelle eines möglichen Verlusts.",
+    "option_explanations": [
+      "Die Änderung ist feststellbar, ohne voreilig eine Diagnose zu stellen.",
+      "Zwei Messwerte im zulässigen Bereich können unterschiedlich sein.",
+      "Aus zwei Füllständen lässt sich keine Leckstelle bestimmen."
+    ],
+    "image_id": "c-fzw-cool",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-SCANIA-KUEHL",
+      "FZW-VOLVO-KONTROLLE"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Beleuchtung und Rückstrahler",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Alle drei Streuscheiben gehören zu funktionsgeprüften Leuchten. An welcher ist zuerst eine Reinigung nötig, damit der Lichtaustritt anschliessend beurteilt werden kann?",
+    "options": [
+      "An Leuchte B",
+      "An Leuchte A",
+      "An Leuchte C"
+    ],
+    "correct_index": 1,
+    "explanation": "Auf Leuchte A verdecken Schlammflecken einen Teil der Streuscheibe. Die Funktionsprobe allein macht die Reinigung nicht überflüssig.",
+    "option_explanations": [
+      "Der sichtbare Riss ist ein Schaden, keine Verschmutzung.",
+      "Schlamm verdeckt hier einen Teil der Streuscheibe.",
+      "Die Streuscheibe ist sauber und ohne sichtbaren Schaden."
+    ],
+    "image_id": "c-fzw-light",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-VRV-57",
+      "FZW-VOLVO-KONTROLLE"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Beleuchtung und Rückstrahler",
+    "type": "Entscheidung",
+    "difficulty": "Anwendung",
+    "question": "Die drei Leuchten sind nach derselben Funktionsprobe abgebildet. Welchen sichtbaren Befund melden Sie auch dann zur Prüfung, wenn die Leuchte noch leuchtet?",
+    "options": [
+      "Die Verschmutzung an Leuchte A als nachgewiesenen Gehäusebruch.",
+      "Die gleichmässig klare Streuscheibe an Leuchte C als Bruchschaden.",
+      "Den Riss an Leuchte B."
+    ],
+    "correct_index": 2,
+    "explanation": "Ein Riss ist ein sichtbarer Schaden, obwohl das Leuchtmittel noch funktioniert. Reinigung beseitigt einen Riss nicht.",
+    "option_explanations": [
+      "Schlamm ist kein Nachweis für einen Gehäusebruch; zuerst reinigen und erneut ansehen.",
+      "Die abgebildete intakte Streuscheibe liefert keinen Hinweis auf einen Bruch.",
+      "Der Riss bleibt trotz erfolgreicher Funktionsprobe ein abklärungsbedürftiger Befund."
+    ],
+    "image_id": "c-fzw-light",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-VRV-57",
+      "FZW-SVG-29",
+      "FZW-DVSA-KONTROLLE"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Wischer und Waschanlage",
+    "type": "Bildinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Nach der Reinigung prüfen Sie den Fahrerwischer auf benetzter Scheibe. Welches Bild zeigt im markierten Wischfeld freie Sicht ohne bleibende Schlieren?",
+    "options": [
+      "Bild A",
+      "Bild B",
+      "Bild C"
+    ],
+    "correct_index": 1,
+    "explanation": "In Bild B ist das markierte Wischfeld frei. In A und C verbleiben Wasserstreifen im Feld.",
+    "option_explanations": [
+      "Breite Wasserstreifen liegen im Wischfeld.",
+      "Nach dem Wischen ist das Feld frei.",
+      "Schmale, wiederkehrende Streifen liegen im Wischfeld."
+    ],
+    "image_id": "c-fzw-wiper",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-VRV-57",
+      "FZW-VOLVO-KONTROLLE",
+      "FZW-ASA-3.1"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Wischer und Waschanlage",
+    "type": "Entscheidung",
+    "difficulty": "Anwendung",
+    "question": "Bild C zeigt den Befund nach Reinigung von Glas und Wischerblatt. Bei der Kontrolle finden Sie zusätzlich eine eingerissene Wischerlippe. Was ist vor der Abfahrt die passende Massnahme?",
+    "options": [
+      "Nur mehr Waschflüssigkeit verwenden und die Schlieren bei der Fahrt beobachten.",
+      "Das beschädigte Blatt nach Vorgabe ersetzen lassen und die Wischwirkung erneut prüfen.",
+      "Die Wischer häufiger einschalten, ohne das Blatt vor der Fahrt ersetzen zu lassen."
+    ],
+    "correct_index": 1,
+    "explanation": "Eine eingerissene Wischerlippe erfüllt ihre Aufgabe nicht zuverlässig. Nach dem Ersatz zeigt eine erneute Probe, ob das Wischfeld wieder frei ist.",
+    "option_explanations": [
+      "Mehr Flüssigkeit repariert die Lippe nicht.",
+      "Damit wird der sichtbare Schaden behoben und die Wirkung geprüft.",
+      "Eine höhere Wischhäufigkeit behebt den Schaden am Blatt nicht."
+    ],
+    "image_id": "c-fzw-wiper",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-VRV-57",
+      "FZW-VOLVO-KONTROLLE",
+      "FZW-DVSA-KONTROLLE"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Serviceplanung",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Karte 1 zeigt den heutigen Kilometerstand, Karte 2 die Servicegrenzen und Karte 3 die geplante Fahrt. Der Service ist spätestens bei der zuerst erreichten Grenze fällig. Wie viele Kilometer bleiben am 14.10. vom angezeigten Stand bis zur Kilometergrenze?",
+    "options": [
+      "400 km",
+      "450 km",
+      "600 km"
+    ],
+    "correct_index": 0,
+    "explanation": "287 000 km minus 286 600 km ergibt 400 km bis zur Kilometergrenze.",
+    "option_explanations": [
+      "Die Differenz aus beiden Kilometerständen beträgt 400 km.",
+      "450 km ist die Länge der geplanten Fahrt, nicht die verbleibende Spanne.",
+      "Die letzten drei Ziffern des aktuellen Stands ergeben nicht die Differenz zur Grenze."
+    ],
+    "image_id": "c-fzw-service",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-SCANIA-PLAN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Serviceplanung",
+    "type": "Entscheidung",
+    "difficulty": "Prüfungstraining",
+    "question": "Für diesen Lastwagen gilt die zuerst erreichte Servicegrenze aus Datum und Kilometerstand. Sie möchten die im Bild eingetragene 450-km-Fahrt am 14.10. ohne Zwischenstopp durchführen. Was muss geändert werden?",
+    "options": [
+      "Den Service unverändert für den 16.10. einplanen, da die Fahrt vor diesem Datum beginnt.",
+      "Den Service vor dieser Fahrt einplanen oder diese Fahrt einem anderen geeigneten Fahrzeug zuweisen.",
+      "Den Service erst nach Abschluss der 450-km-Fahrt einplanen, da nur der Kilometerstand bei der Abfahrt zählt."
+    ],
+    "correct_index": 1,
+    "explanation": "Mit 450 km würde der Lastwagen 287 050 km erreichen, 50 km über der Servicegrenze von 287 000 km. Die Zeitgrenze ist kein Aufschub für die Kilometergrenze.",
+    "option_explanations": [
+      "Die Kilometergrenze würde auf der Fahrt vor dem Termindatum erreicht.",
+      "Die Fahrt kann so durchgeführt werden, ohne die frühere der beiden Servicegrenzen zu überschreiten.",
+      "Der Wartungsplan gilt auch für die unterwegs gefahrenen Kilometer."
+    ],
+    "image_id": "c-fzw-service",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-SCANIA-PLAN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Mängel dokumentieren",
+    "type": "Dokument lesen",
+    "difficulty": "Anwendung",
+    "question": "Von links zeigt das betriebliche Kontrollblatt Fahrzeugnummer, erfassten Mangel, Reparatur und Nachkontrolle. Ein Häkchen bestätigt den jeweiligen Schritt. Für welchen Lastwagen fehlt diese Nachkontrolle trotz dokumentierter Reparatur?",
+    "options": [
+      "Für Lastwagen 24",
+      "Für Lastwagen 25",
+      "Für Lastwagen 26"
+    ],
+    "correct_index": 1,
+    "explanation": "Bei 25 ist die Reparatur bestätigt, aber das Feld für die Nachkontrolle ist leer. Bei 24 steht die Reparatur noch aus und bei 26 ist die Nachkontrolle bestätigt.",
+    "option_explanations": [
+      "Hier fehlt schon die Reparaturbestätigung.",
+      "Die Reparatur ist eingetragen, die anschliessende Kontrolle nicht.",
+      "Die Nachkontrolle ist bereits bestätigt."
+    ],
+    "image_id": "c-fzw-log",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-DVSA-KONTROLLE",
+      "FZW-SVG-29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Mängel dokumentieren",
+    "type": "Entscheidung",
+    "difficulty": "Prüfungstraining",
+    "question": "Beim oben aufgeführten Lastwagen 24 wurde eine sicherheitsrelevante lose Fahrzeugverkleidung festgestellt. Welche Übergabe an die Disposition ist mit dem Bild vereinbar?",
+    "options": [
+      "Den Lastwagen 24 einsetzen, da ein auf dem Blatt erfasster Mangel als behoben gilt.",
+      "Den Lastwagen 24 für die Fahrt zurückhalten und den offenen Befund mit Fahrzeugnummer und Stelle weitergeben.",
+      "Den Lastwagen 24 als nachkontrolliert kennzeichnen, weil Lastwagen 26 bereits nachkontrolliert wurde."
+    ],
+    "correct_index": 1,
+    "explanation": "Bei 24 sind weder die Reparatur noch ihre Nachkontrolle bestätigt. Ein sicherheitsrelevanter, offener Befund muss vor dem Einsatz geklärt und behoben werden.",
+    "option_explanations": [
+      "Ein Eintrag allein ist kein Nachweis einer Behebung.",
+      "Die Meldung ordnet einen offenen Befund korrekt dem Fahrzeug zu.",
+      "Die Freigabe eines anderen Lastwagens gilt nicht für Lastwagen 24."
+    ],
+    "image_id": "c-fzw-log",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-DVSA-KONTROLLE",
+      "FZW-SVG-29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Arbeitssicherheit",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Sie wollen den Lastwagen für eine planmässige Aussenkontrolle abstellen. Welcher Platz bietet für diese Arbeit ebenen, festen Boden und Abstand zum vorbeifahrenden Verkehr?",
+    "options": [
+      "Platz A",
+      "Platz C",
+      "Platz B"
+    ],
+    "correct_index": 2,
+    "explanation": "Platz B ist eben und vom Fahrverkehr getrennt. A liegt am Gefälle; bei C verläuft der Verkehr direkt neben dem vorgesehenen Arbeitsbereich.",
+    "option_explanations": [
+      "Das deutliche Gefälle erschwert ein sicheres Abstellen.",
+      "Die vorbeifahrenden Fahrzeuge gefährden die Aussenkontrolle.",
+      "Der Boden ist eben und die Kontrolle findet abseits vom Verkehr statt."
+    ],
+    "image_id": "c-fzw-site",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-SUVA-SICHERN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Arbeitssicherheit",
+    "type": "Verfahren",
+    "difficulty": "Anwendung",
+    "question": "Der Lastwagen steht auf Platz B. Sie sollen bei abgestelltem Motor ein von aussen erreichbares Bauteil prüfen. Welche Vorbereitung ist erforderlich?",
+    "options": [
+      "Nur darauf achten, dass der Lastwagen auf ebenem Boden steht; den Motor jederzeit startbereit lassen.",
+      "Eine zweite Person im Fahrersitz lassen und auf die vorgeschriebene Sicherung verzichten.",
+      "Den Lastwagen gegen Wegrollen sichern und einen unbeabsichtigten Motorstart nach betrieblichen Vorgaben verhindern."
+    ],
+    "correct_index": 2,
+    "explanation": "Auch auf einem geeigneten Platz gehören die Sicherung gegen Bewegung und die erforderlichen Massnahmen gegen unbeabsichtigtes Anlaufen zur Vorbereitung.",
+    "option_explanations": [
+      "Ebener Boden ersetzt die Sicherung nicht.",
+      "Eine zweite Person ersetzt die verlangten Schutzmassnahmen nicht.",
+      "Sie ergänzt den guten Standort durch die vorgeschriebenen Sicherungen."
+    ],
+    "image_id": "c-fzw-site",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-SUVA-SICHERN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Rundumkontrolle",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Ihre Kontrollfolge führt über die Stationen 1 bis 4. Bei 1, 2 und 4 ist die Prüfung bereits abgeschlossen. Welchen Bereich müssen Sie noch aufsuchen?",
+    "options": [
+      "Die Front bei Station 1.",
+      "Die Heckseite bei Station 3.",
+      "Die linke Fahrzeugseite bei Station 2."
+    ],
+    "correct_index": 1,
+    "explanation": "Im Bild liegt Station 3 hinter dem Lastwagen. Die übrigen genannten Bereiche wurden bereits kontrolliert.",
+    "option_explanations": [
+      "Station 1 gehört zu den erledigten Kontrollen.",
+      "Station 3 ist die noch nicht kontrollierte Heckseite.",
+      "Station 2 gehört zu den erledigten Kontrollen."
+    ],
+    "image_id": "c-fzw-round",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-ASA-3.1",
+      "FZW-VRV-57"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-016",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Rundumkontrolle",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Für diesen Kontrollgang sollen Sie den Heck-Kontrollschildträger und die vorderen Beleuchtungskörper beide direkt ansehen. Welche zwei Stationen liegen dazu auf den richtigen Fahrzeugseiten?",
+    "options": [
+      "Stationen 2 und 3.",
+      "Stationen 1 und 4.",
+      "Stationen 1 und 3."
+    ],
+    "correct_index": 2,
+    "explanation": "Station 1 liegt vor der Kabine und Station 3 am Heck. Die seitlichen Stationen ersetzen keine Sichtkontrolle der beiden Stirnseiten.",
+    "option_explanations": [
+      "Station 2 liegt seitlich und ersetzt die Front nicht.",
+      "Station 4 liegt seitlich und ersetzt die Heckseite nicht.",
+      "Damit erreichen Sie Front und Heck."
+    ],
+    "image_id": "c-fzw-round",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-ASA-3.1",
+      "FZW-VRV-57"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-017",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Batterie",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Die Batterien sind für eine Sichtkontrolle von aussen zugänglich. Bei welcher ist die Halterung vollständig, aber die vorgesehene Abdeckung des Pluspols fehlt?",
+    "options": [
+      "Bei Batterie B.",
+      "Bei Batterie A.",
+      "Bei Batterie C."
+    ],
+    "correct_index": 0,
+    "explanation": "Bei B läuft die Halterung durch, aber über dem mit Plus bezeichneten Anschluss fehlt die Abdeckung.",
+    "option_explanations": [
+      "Der Pluspol liegt frei, obwohl die Halterung nicht unterbrochen ist.",
+      "Der Pluspol ist abgedeckt und die Halterung ist vollständig.",
+      "Die Polabdeckung ist vorhanden; hier ist die Halterung unterbrochen."
+    ],
+    "image_id": "c-fzw-battery",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-DVSA-KONTROLLE"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-018",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Batterie",
+    "type": "Entscheidung",
+    "difficulty": "Anwendung",
+    "question": "Bei Batterie C ist die Halterung wie abgebildet unterbrochen. Das Fahrzeug startet normal. Wie gehen Sie vor?",
+    "options": [
+      "Die mangelhafte Befestigung melden und vor der Fahrt nach Herstellervorgabe beheben lassen.",
+      "Den Lastwagen einsetzen und die Befestigung erst prüfen, wenn Anlassprobleme auftreten.",
+      "Die Batterie nur äusserlich reinigen und die unterbrochene Halterung unverändert lassen."
+    ],
+    "correct_index": 0,
+    "explanation": "Eine normal startende Batterie kann trotzdem nicht sicher befestigt sein. Die Halterung ist getrennt von der elektrischen Funktion zu beurteilen.",
+    "option_explanations": [
+      "Der mechanische Befund wird behandelt, bevor das Fahrzeug eingesetzt wird.",
+      "Das Startverhalten prüft die mechanische Sicherung nicht.",
+      "Reinigung stellt keine sichere Befestigung her."
+    ],
+    "image_id": "c-fzw-battery",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-DVSA-KONTROLLE",
+      "FZW-SVG-29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-019",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Luftfilter und Einsatzbedingungen",
+    "type": "Dokument lesen",
+    "difficulty": "Anwendung",
+    "question": "Der ausdrücklich für diese beiden Lastwagen festgelegte Plan zeigt die nächste Luftfilterkontrolle. Bei welchem Fahrzeug ist die Luftfilterkontrolle bei gleichem aktuellem Kilometerstand früher fällig?",
+    "options": [
+      "Lastwagen 32.",
+      "Lastwagen 31.",
+      "Beide Fahrzeuge sind gleich nah am Termin."
+    ],
+    "correct_index": 1,
+    "explanation": "Bei 31 liegen 2 000 km zwischen dem aktuellen Stand und der nächsten Kontrolle; bei 32 sind es 10 000 km.",
+    "option_explanations": [
+      "112 000 km minus 102 000 km ergibt 10 000 km.",
+      "104 000 km minus 102 000 km ergibt 2 000 km.",
+      "Gleicher Kilometerstand bedeutet nicht gleiches Kontrollintervall oder gleiches Fälligkeitsdatum."
+    ],
+    "image_id": "c-fzw-dust",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-SCANIA-PLAN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-020",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Luftfilter und Einsatzbedingungen",
+    "type": "Werkstattplanung",
+    "difficulty": "Prüfungstraining",
+    "question": "Lastwagen 31 wurde bislang auf staubigen Baustellen eingesetzt. Sie wollen die Einsätze der beiden Lastwagen künftig tauschen. Wie behandeln Sie die vorhandenen Luftfilter-Kontrollpläne?",
+    "options": [
+      "Den neuen Einsatz der Werkstatt oder Flottenleitung melden und die Pläne vor einer Änderung überprüfen lassen.",
+      "Die in der Grafik angegebenen nächsten Kilometergrenzen einfach zwischen den Lastwagen tauschen.",
+      "Beide Fahrzeuge künftig nach der jeweils längeren Kilometergrenze warten, da der aktuelle Stand gleich ist."
+    ],
+    "correct_index": 0,
+    "explanation": "Einsatzbedingungen sind eine Grundlage für die Wartungsplanung, aber auch die bisherige Nutzung und der fahrzeugspezifische Plan zählen. Eine eigenmächtige Verlängerung ist nicht begründet.",
+    "option_explanations": [
+      "Der geänderte Einsatz wird sachgerecht berücksichtigt, ohne alte Wartungsstände zu vertauschen.",
+      "Bereits gefahrene Einsätze und der aktuelle Wartungsstand werden dadurch nicht übertragen.",
+      "Ein gleicher Kilometerstand erlaubt nicht, einen kürzeren Kontrollplan zu übergehen."
+    ],
+    "image_id": "c-fzw-dust",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-SCANIA-PLAN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-021",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Winterbetrieb der Waschanlage",
+    "type": "Dokument lesen",
+    "difficulty": "Anwendung",
+    "question": "Die drei abgebildeten, für das Fahrzeug geeigneten Fertigmischungen sollen unverdünnt eingefüllt werden. Es sind bis zu −12 °C angekündigt. Welche zwei erfüllen laut Etikett die erforderliche Temperaturgrenze?",
+    "options": [
+      "Mischungen A und B.",
+      "Mischungen A und C.",
+      "Mischungen B und C."
+    ],
+    "correct_index": 2,
+    "explanation": "Die angegebenen Einsatzgrenzen −15 °C und −25 °C liegen unter der erwarteten Temperatur. Mischung A ist nur bis −5 °C ausgewiesen.",
+    "option_explanations": [
+      "Die Grenze von A ist wärmer als die erwartete Temperatur.",
+      "C reicht aus, A jedoch nicht.",
+      "Beide Etiketten decken −12 °C ab."
+    ],
+    "image_id": "c-fzw-washer",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-VRV-57",
+      "FZW-ASA-3.1",
+      "FZW-VOLVO-KONTROLLE"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-022",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Winterbetrieb der Waschanlage",
+    "type": "Verfahren",
+    "difficulty": "Prüfungstraining",
+    "question": "Sie wählen Mischung B. Im Waschwasserbehälter befindet sich noch eine unbekannte Menge Sommerflüssigkeit. Was sagt die Angabe auf Etikett B über den Frostschutz nach blossem Auffüllen aus?",
+    "options": [
+      "Die Angabe gilt für Mischung B unverdünnt; für den unbekannten Behälterinhalt lässt sich daraus keine Frostgrenze ableiten.",
+      "Der neue Behälterinhalt ist bis zur Angabe auf Etikett B geschützt, sobald Mischung B den grösseren Anteil bildet.",
+      "Der neue Behälterinhalt übernimmt automatisch die Frostgrenze der kälteren Flüssigkeit."
+    ],
+    "correct_index": 0,
+    "explanation": "Etikett B bezieht sich auf das Produkt. Ohne die bekannte Zusammensetzung des gemischten Behälterinhalts ist dessen Frostgrenze nicht aus dem Etikett ableitbar.",
+    "option_explanations": [
+      "Die zugelassene Fertigmischung und ein unbekannter Gemischzustand werden korrekt unterschieden.",
+      "Ein grösserer Anteil allein belegt die Temperaturgrenze nicht.",
+      "Beim Mischen gilt nicht automatisch die tiefere der beiden Temperaturgrenzen."
+    ],
+    "image_id": "c-fzw-washer",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-ASA-3.1",
+      "FZW-VOLVO-KONTROLLE"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-023",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Aufbau und Verschlüsse",
+    "type": "Bildinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Die Grafiken zeigen denselben seitlichen Werkzeugfachverschluss. Laut Betriebsanleitung muss der Riegel vollständig hinter den Halter greifen. Bei welchem Verschluss liegt der Riegel am Halter an, greift aber nicht dahinter?",
+    "options": [
+      "Bei Verschluss B.",
+      "Bei Verschluss A.",
+      "Bei Verschluss C."
+    ],
+    "correct_index": 1,
+    "explanation": "Bei A endet der Riegel an der Vorderkante des Halters. B greift vollständig hinter den Halter und bei C steht der Riegel deutlich offen.",
+    "option_explanations": [
+      "Hier greift der Riegel vollständig hinter den Halter.",
+      "Der Riegel berührt den Halter, erfasst ihn aber nicht.",
+      "Hier liegt der Riegel noch nicht einmal am Halter an."
+    ],
+    "image_id": "c-fzw-latch",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-DVSA-KONTROLLE",
+      "FZW-SVG-29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-024",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Aufbau und Verschlüsse",
+    "type": "Entscheidung",
+    "difficulty": "Prüfungstraining",
+    "question": "Das Fach mit Verschluss A bleibt nach dem Service trotz Schliessversuch in der gezeigten Lage. Welche Massnahme ist vor der Fahrt angezeigt?",
+    "options": [
+      "Den Zustand als geschlossen akzeptieren, solange das Fach beim leichten Zudrücken bündig sitzt.",
+      "Das Werkzeug aus dem Fach nehmen und das Fahrzeug ohne Prüfung der nicht gesicherten Klappe einsetzen.",
+      "Das Fahrzeug bis zur sicheren Befestigung zurückhalten und den Verschluss prüfen lassen."
+    ],
+    "correct_index": 2,
+    "explanation": "Ein bloss anliegender Riegel gewährleistet keine Verriegelung. Auch ein leeres Fach muss so geschlossen sein, dass seine Klappe nicht in den Verkehr ausschwenkt.",
+    "option_explanations": [
+      "Eine bündige Klappe ist kein Nachweis dafür, dass der Riegel greift.",
+      "Das Entfernen der Ladung sichert die Klappe nicht.",
+      "Die Ursache wird vor dem Einsatz geklärt und ein sicheres Schliessen sichergestellt."
+    ],
+    "image_id": "c-fzw-latch",
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-DVSA-KONTROLLE",
+      "FZW-SVG-29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-025",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Öl nachfüllen",
+    "type": "Verfahren",
+    "difficulty": "Anwendung",
+    "question": "Nach der vorgeschriebenen Ölstandskontrolle soll nur der gemäss Betriebsanleitung freigegebene Öltyp nachgefüllt werden. Der vorhandene Kanister nennt dieselbe Viskositätsklasse, aber die verlangte Herstellerfreigabe ist nicht angegeben. Was tun Sie?",
+    "options": [
+      "Den Kanister verwenden, weil die gleiche Viskositätsklasse die Herstellerfreigabe ersetzt.",
+      "Beliebiges Motorenöl in kleiner Menge verwenden, da die Freigabe nur bei einem vollständigen Ölwechsel zählt.",
+      "Freigabe prüfen oder passendes Öl bereitstellen lassen; nicht allein nach der Viskositätsklasse auswählen."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Viskositätsklasse beschreibt nicht alle Anforderungen des Herstellers. Die verlangte Freigabe ist auch beim Nachfüllen zu beachten.",
+    "option_explanations": [
+      "Die Viskositätsangabe allein weist die Freigabe nicht nach.",
+      "Die kleinere Menge hebt die Herstellervorgabe nicht auf.",
+      "Die Eignung wird nach der konkreten Herstelleranforderung geprüft."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-SCANIA-PLAN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-026",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Kühlflüssigkeit und Winterservice",
+    "type": "Verfahren",
+    "difficulty": "Grundlagen",
+    "question": "Beim Winterservice liegt der Kühlflüssigkeitsstand zwischen den Markierungen. Im Wartungsplan steht zusätzlich eine Frostschutzkontrolle. Was veranlassen Sie?",
+    "options": [
+      "Den Frostschutz nach Herstellervorgabe separat prüfen lassen.",
+      "Die Frostschutzkontrolle als erledigt eintragen, weil der Füllstand stimmt.",
+      "Die Frostschutzkontrolle durch einen Blick auf die Kühlmitteltemperaturanzeige nach dem Warmlaufen ersetzen."
+    ],
+    "correct_index": 0,
+    "explanation": "Die Markierungen zeigen die Menge im Behälter, nicht die Zusammensetzung. Ein korrekter Füllstand belegt deshalb keinen ausreichenden Frostschutz.",
+    "option_explanations": [
+      "Die separate Prüfung klärt die im Wartungsplan verlangte Eigenschaft.",
+      "Ein zulässiger Füllstand belegt nur die richtige Menge.",
+      "Die Temperaturanzeige misst nicht den Frostschutz des Gemischs."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-SCANIA-KUEHL",
+      "FZW-SCANIA-PLAN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-027",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Wartungsplan und Abfahrtskontrolle",
+    "type": "Abgrenzung",
+    "difficulty": "Grundlagen",
+    "question": "Der Lastwagen ist gestern vom regulären Service zurückgekehrt. Heute übernehmen Sie ihn für die erste Fahrt Ihrer Schicht. Wie gehen Sie mit der vorgesehenen Abfahrtskontrolle um?",
+    "options": [
+      "Die nächste Abfahrtskontrolle bis zum Ende der Schicht verschieben; der Service deckt den ersten Einsatz ab.",
+      "Den vorgesehenen Kontrollgang vor der Fahrt durchführen; der Service ersetzt ihn nicht.",
+      "Nur das Serviceheft ansehen und die Fahrzeugkontrolle erst bei einer Warnmeldung nachholen."
+    ],
+    "correct_index": 1,
+    "explanation": "Service und Abfahrtskontrolle haben unterschiedliche Aufgaben. Die Kontrolle beurteilt den aktuellen Zustand des Fahrzeugs unmittelbar vor dem Einsatz.",
+    "option_explanations": [
+      "Die Zeit nach der Fahrt ersetzt die Kontrolle vor der Fahrt nicht.",
+      "Sie erfassen auch Veränderungen seit dem Service.",
+      "Papier und Anzeigen allein erfassen nicht alle sichtbaren Befunde."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-ASA-3.1",
+      "FZW-SCANIA-PLAN",
+      "FZW-VOLVO-KONTROLLE"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-028",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Sichere Kontrollen",
+    "type": "Entscheidung",
+    "difficulty": "Anwendung",
+    "question": "Für die vorbeugende Kontrolle sollen Sie von oben eine schwer erreichbare Stelle der Kabine ansehen. Der Betrieb hat dafür ein geeignetes Arbeitspodest bereitgestellt. Wie gehen Sie vor?",
+    "options": [
+      "Das dafür bereitgestellte Podest gemäss Instruktion verwenden.",
+      "Auf die Reifenflanke steigen, weil der Lastwagen am Boden steht.",
+      "Auf den seitlichen Unterfahrschutz steigen, wenn er bei erster Belastung nicht nachgibt."
+    ],
+    "correct_index": 0,
+    "explanation": "Ein vorgesehenes Arbeitspodest bietet einen geeigneten Standplatz. Reifen und Unterfahrschutz sind hier nicht als sichere Aufstiege für diese Tätigkeit vorgesehen.",
+    "option_explanations": [
+      "Das geeignete Arbeitsmittel ist für diese Aufgabe bereitgestellt.",
+      "Die Reifenflanke bietet keinen vorgesehenen, sicheren Arbeitsplatz.",
+      "Ein Bauteil, das nicht nachgibt, ist deswegen kein sicherer Aufstieg."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-SUVA-SICHERN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-029",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Reparatur und Termin",
+    "type": "Entscheidung",
+    "difficulty": "Prüfungstraining",
+    "question": "Ein vorgezogener Werkstatttermin betrifft an Ihrem Lastwagen einen bereits festgestellten sicherheitskritischen Mangel. Der ordentliche Wartungstermin wäre erst in drei Wochen fällig. Welche Entscheidung ist richtig?",
+    "options": [
+      "Bis zum ordentlichen Wartungstermin weiterfahren, da der Fahrplan bereits erstellt ist.",
+      "Den ordentlichen Wartungstermin beibehalten und den Einsatz nur auf kürzere Fahrten beschränken.",
+      "Den Mangel vor dem weiteren Einsatz beheben lassen, unabhängig vom ordentlichen Wartungstermin."
+    ],
+    "correct_index": 2,
+    "explanation": "Für einen bekannten sicherheitskritischen Mangel ist der spätere Rhythmus der vorbeugenden Wartung kein Aufschub. Auch eine kurze Fahrt kann gefährlich sein.",
+    "option_explanations": [
+      "Die Einsatzplanung hat keinen Vorrang vor der Betriebssicherheit.",
+      "Eine kürzere Strecke macht den Mangel nicht unschädlich.",
+      "Die Dringlichkeit des Mangels bestimmt den Zeitpunkt der Behebung."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-SCANIA-PLAN",
+      "FZW-SVG-29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-FZW-030",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.10",
+    "topic": "Saubere Kennzeichnung",
+    "type": "Entscheidung",
+    "difficulty": "Anwendung",
+    "question": "Nach der Winterwäsche bleiben Eiskrusten auf dem hinteren Kontrollschild und auf zwei Rückstrahlern. Die Rückleuchten funktionieren. Was ist vor der Fahrt noch zu tun?",
+    "options": [
+      "Das Kontrollschild lesbar machen und beide Rückstrahler freilegen.",
+      "Nur das Kontrollschild freilegen, da die Rückleuchten die Rückstrahler ersetzen.",
+      "Nur die Rückstrahler freilegen, da das Kontrollschild ab Werk reflektiert."
+    ],
+    "correct_index": 0,
+    "explanation": "Die erforderliche Kennzeichnung muss lesbar sein; saubere Rückstrahler bleiben zusätzlich zu den funktionsfähigen Leuchten nötig.",
+    "option_explanations": [
+      "Damit sind beide getrennten Anforderungen berücksichtigt.",
+      "Funktionsfähige Rückleuchten ersetzen verschmutzte Rückstrahler nicht.",
+      "Die Bauart der Tafel gewährleistet keine Lesbarkeit bei Eisbelag."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "FZW-VZV-2.10",
+      "FZW-ASA-2.2",
+      "FZW-VRV-57",
+      "FZW-ASA-3.1"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]

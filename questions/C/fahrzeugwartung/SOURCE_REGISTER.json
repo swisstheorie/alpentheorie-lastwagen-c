@@ -1,0 +1,90 @@
+{
+  "FZW-VZV-2.10": {
+    "title": "Verkehrszulassungsverordnung (VZV), SR 741.51",
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+    "provision": "Art. 21 Abs. 1; Anhang 11 II Ziff. 2.10 (vorbeugende Wartung und rechtzeitige Veranlassung von Reparaturen)",
+    "version": "Stand 01.01.2026",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "FZW-ASA-2.2": {
+    "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=17",
+    "provision": "2.2 Kontrollen und Wartung, VZV, insbesondere K2/K3",
+    "version": "07.09.2023",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "FZW-ASA-3.1": {
+    "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=23",
+    "provision": "3.1 Vorbereitung zur Fahrt; Rundum- und Abfahrtskontrolle",
+    "version": "07.09.2023",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "FZW-VRV-57": {
+    "title": "Verkehrsregelnverordnung (VRV), SR 741.11",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_57",
+    "provision": "Art. 57 Abs. 1 und 2 (Betriebssicherheit, Lesbarkeit, Sauberkeit)",
+    "version": "Konsolidierte Fassung",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "FZW-SVG-29": {
+    "title": "Strassenverkehrsgesetz (SVG), SR 741.01",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1959/679_705_685/de#art_29",
+    "provision": "Art. 29 Betriebssicherheit",
+    "version": "Konsolidierte Fassung",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "FZW-VOLVO-KONTROLLE": {
+    "title": "Volvo Trucks Driver Guide, Pre-Trip Inspection and Daily Maintenance",
+    "url": "https://driverguide.volvotrucks.us/lang/en/chassi/NRVNL840/topic/296576/",
+    "provision": "Exterior lights, oil/coolant/washer fluid and wipers; technische Referenz, keine Übernahme von Modellwerten",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "FZW-SCANIA-OEL": {
+    "title": "Scania, Bedienungsanleitung OPM 110 en-GB",
+    "url": "https://til.scania.com/idcplg?IdcService=GET_FILE&allowInterrupt=1&dDocName=OPM_0000784_01&dID=778046#page=25",
+    "provision": "Checking the oil level: Messbedingungen, Peilstab und Grenzen; keine Übernahme von Modellspezifikationen",
+    "version": "OPM 110 en-GB 11",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "FZW-SCANIA-KUEHL": {
+    "title": "Scania, Bedienungsanleitung OPM 110 en-GB",
+    "url": "https://til.scania.com/groups/opm_pub/documents/opm/xzaw/mda3/~edisp/opm_0000784_01~1.pdf#page=45",
+    "provision": "Checking the coolant level; Coolant und Antifreeze and corrosion protection; keine Übernahme von Modellwerten",
+    "version": "OPM 110 en-GB 11",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "FZW-SCANIA-PLAN": {
+    "title": "Scania, Vehicle services",
+    "url": "https://www.scania.com/group/en/home/products-and-services/services/vehicle-services.html",
+    "provision": "The optimal service solution; individuelle Wartungsplanung nach Nutzung und Vorgaben, keine Übernahme von Modellintervallen",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "FZW-DVSA-KONTROLLE": {
+    "title": "Driver and Vehicle Standards Agency, Carry out HGV daily walkaround checks",
+    "url": "https://www.gov.uk/guidance/carry-out-daily-heavy-goods-vehicle-hgv-walkaround-checks",
+    "provision": "Visuelle Beispiele für Batterie, Wischer, Leuchten und Aufbau; Mängelmeldung. Nur technische Referenz, keine Übernahme britischer Rechtsvorschriften.",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "FZW-SUVA-SICHERN": {
+    "title": "Suva, Zehn lebenswichtige Regeln für Gewerbe und Industrie",
+    "url": "https://lernprogramme-lwr.suva.ch/TOP/de/02_gefahrensituationen.php",
+    "provision": "Sichere Verkehrswege, Anlagen ausschalten und sichern, Absturz vermeiden",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  }
+}
