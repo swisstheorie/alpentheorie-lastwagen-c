@@ -3,26 +3,26 @@
   "source_question_total": 600,
   "legacy_illustrated": 487,
   "photorealistic_target_minimum": 480,
-  "photorealistic_mapped": 308,
-  "missing_to_target": 172,
+  "photorealistic_mapped": 342,
+  "missing_to_target": 138,
   "by_category": [
     {
       "category": "arbeits-und-ruhezeit",
       "german_questions": 28,
       "legacy_illustrated": 23,
-      "photo_mapped": 21
+      "photo_mapped": 23
     },
     {
       "category": "transportvorschriften",
       "german_questions": 37,
       "legacy_illustrated": 29,
-      "photo_mapped": 16
+      "photo_mapped": 19
     },
     {
       "category": "unfallverhalten",
       "german_questions": 29,
       "legacy_illustrated": 27,
-      "photo_mapped": 13
+      "photo_mapped": 22
     },
     {
       "category": "radwechsel",
@@ -34,7 +34,7 @@
       "category": "gewichte-und-abmessungen",
       "german_questions": 78,
       "legacy_illustrated": 63,
-      "photo_mapped": 43
+      "photo_mapped": 55
     },
     {
       "category": "sichtbehinderungen",
@@ -70,7 +70,7 @@
       "category": "aggregate-und-systeme",
       "german_questions": 79,
       "legacy_illustrated": 64,
-      "photo_mapped": 33
+      "photo_mapped": 36
     },
     {
       "category": "bremsanlagen",
@@ -82,7 +82,7 @@
       "category": "verkehrsregeln-und-signale",
       "german_questions": 47,
       "legacy_illustrated": 39,
-      "photo_mapped": 30
+      "photo_mapped": 35
     },
     {
       "category": "ladungssicherung",
@@ -92,14 +92,6 @@
     }
   ],
   "pending_groups": [
-    {
-      "category": "arbeits-und-ruhezeit",
-      "source_task": 1,
-      "original_image_id": "c-arz-015",
-      "question_ids": [
-        "C-ARZ-015"
-      ]
-    },
     {
       "category": "transportvorschriften",
       "source_task": 2,
@@ -135,41 +127,12 @@
       ]
     },
     {
-      "category": "transportvorschriften",
-      "source_task": 2,
-      "original_image_id": "c-trv-014",
-      "question_ids": [
-        "C-TRV-022",
-        "C-TRV-023"
-      ]
-    },
-    {
       "category": "unfallverhalten",
       "source_task": 3,
       "original_image_id": "c-uv-gleis",
       "question_ids": [
         "C-UV-009",
         "C-UV-010"
-      ]
-    },
-    {
-      "category": "unfallverhalten",
-      "source_task": 3,
-      "original_image_id": "c-uv-velo",
-      "question_ids": [
-        "C-UV-011",
-        "C-UV-012",
-        "C-UV-013",
-        "C-UV-024"
-      ]
-    },
-    {
-      "category": "unfallverhalten",
-      "source_task": 3,
-      "original_image_id": "c-uv-tunnel",
-      "question_ids": [
-        "C-UV-014",
-        "C-UV-015"
       ]
     },
     {
@@ -206,46 +169,6 @@
         "C-GAM-016",
         "C-GAM-017",
         "C-GAM-018"
-      ]
-    },
-    {
-      "category": "gewichte-und-abmessungen",
-      "source_task": 5,
-      "original_image_id": "c-gam-008",
-      "question_ids": [
-        "C-GAM-022",
-        "C-GAM-023",
-        "C-GAM-024"
-      ]
-    },
-    {
-      "category": "gewichte-und-abmessungen",
-      "source_task": 5,
-      "original_image_id": "c-gam-009",
-      "question_ids": [
-        "C-GAM-025",
-        "C-GAM-026",
-        "C-GAM-027"
-      ]
-    },
-    {
-      "category": "gewichte-und-abmessungen",
-      "source_task": 5,
-      "original_image_id": "c-gam-013",
-      "question_ids": [
-        "C-GAM-037",
-        "C-GAM-038",
-        "C-GAM-039"
-      ]
-    },
-    {
-      "category": "gewichte-und-abmessungen",
-      "source_task": 5,
-      "original_image_id": "c-gam-014",
-      "question_ids": [
-        "C-GAM-040",
-        "C-GAM-041",
-        "C-GAM-042"
       ]
     },
     {
@@ -472,16 +395,6 @@
     {
       "category": "aggregate-und-systeme",
       "source_task": 11,
-      "original_image_id": "c-ags-001",
-      "question_ids": [
-        "C-AGS-001",
-        "C-AGS-002",
-        "C-AGS-003"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
       "original_image_id": "c-ags-003",
       "question_ids": [
         "C-AGS-007",
@@ -682,46 +595,6 @@
     {
       "category": "verkehrsregeln-und-signale",
       "source_task": 13,
-      "original_image_id": "c-vs-streifen",
-      "question_ids": [
-        "C-VS-028"
-      ]
-    },
-    {
-      "category": "verkehrsregeln-und-signale",
-      "source_task": 13,
-      "original_image_id": "c-vs-gasse",
-      "question_ids": [
-        "C-VS-029"
-      ]
-    },
-    {
-      "category": "verkehrsregeln-und-signale",
-      "source_task": 13,
-      "original_image_id": "c-vs-eng",
-      "question_ids": [
-        "C-VS-030"
-      ]
-    },
-    {
-      "category": "verkehrsregeln-und-signale",
-      "source_task": 13,
-      "original_image_id": "c-vs-bucht",
-      "question_ids": [
-        "C-VS-031"
-      ]
-    },
-    {
-      "category": "verkehrsregeln-und-signale",
-      "source_task": 13,
-      "original_image_id": "c-vs-berg",
-      "question_ids": [
-        "C-VS-032"
-      ]
-    },
-    {
-      "category": "verkehrsregeln-und-signale",
-      "source_task": 13,
       "original_image_id": "c-vs-berg2",
       "question_ids": [
         "C-VS-033"
@@ -774,37 +647,11 @@
       ]
     },
     {
-      "category": "arbeits-und-ruhezeit",
-      "source_task": 15,
-      "original_image_id": "c-arz-004",
-      "question_ids": [
-        "C-ARZ-026"
-      ]
-    },
-    {
-      "category": "transportvorschriften",
-      "source_task": 15,
-      "original_image_id": "c-trv-014",
-      "question_ids": [
-        "C-TRV-031"
-      ]
-    },
-    {
       "category": "transportvorschriften",
       "source_task": 15,
       "original_image_id": "c-res-gebiet",
       "question_ids": [
         "C-TRV-032"
-      ]
-    },
-    {
-      "category": "unfallverhalten",
-      "source_task": 15,
-      "original_image_id": "c-res-hilfe",
-      "question_ids": [
-        "C-UV-026",
-        "C-UV-027",
-        "C-UV-028"
       ]
     },
     {
@@ -875,10 +722,6 @@
     }
   ],
   "compatibility_review": [
-    {
-      "question_id": "C-ARZ-026",
-      "reason_de": "Reserveaufgabe verwendet dieselbe frühere Bild-ID wie C-ARZ-004, nennt jedoch digitale statt analoge Geräte. Zwei Fahrzeuge mit neutraler Identifikation und übereinstimmendem Szenario prüfen, bevor ein Ersatzbild gemeinsam verwendet wird."
-    },
     {
       "question_id": "C-AK-014",
       "reason_de": "Eine Aufnahme der ungekuppelten Sattelkupplung zeigt keine flächig aufliegende Aufliegerplatte. Erforderlich ist ein neues Foto der gekuppelten Situation mit unveränderten Befunden aus dem Kontrollbericht."
