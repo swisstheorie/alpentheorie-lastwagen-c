@@ -1,0 +1,234 @@
+{
+ "questions": 600,
+ "pairs_compared": 179700,
+ "exact_stems": [],
+ "identical_after_number_mask": [],
+ "method": "Alle Paare: normalisierte Stämme, Zahlenmaske, TF-IDF Zeichenfolgen 3–5 auf Stamm und Schlüssel. Inhaltliche Nachsicht nach Lernziel, Bildmotiv, Lösungsschritt und Kategorie. Ausgewählte begründete Entscheidungen; Score ist kein Duplikatkriterium.",
+ "reviewed_pairs": [
+  {
+   "pair": [
+    "C-LS14-013",
+    "C-LS14-014"
+   ],
+   "similarity": 0.739,
+   "decision": "beibehalten",
+   "reason": "Richtung und Bezugsgrösse wechseln; Einzelgewicht gegenüber zusammengefasster Ladung."
+  },
+  {
+   "pair": [
+    "C-VS-032",
+    "C-VS-033"
+   ],
+   "similarity": 0.565,
+   "decision": "beibehalten",
+   "reason": "Grundregel gegenüber Ausnahme durch nahe Ausweichstelle."
+  },
+  {
+   "pair": [
+    "C-BRA-058",
+    "C-VS-026"
+   ],
+   "similarity": 0.511,
+   "decision": "beibehalten",
+   "reason": "Höhere Streckenlimite gegenüber tieferer Baustellensignalisation."
+  },
+  {
+   "pair": [
+    "C-VS-020",
+    "C-VS-042"
+   ],
+   "similarity": 0.5,
+   "decision": "beibehalten",
+   "reason": "Endsignal erkennen gegenüber Geltung an einer Verzweigung."
+  },
+  {
+   "pair": [
+    "C-LS14-034",
+    "C-LS14-035"
+   ],
+   "similarity": 0.492,
+   "decision": "beibehalten",
+   "reason": "Qualitativer Winkelvergleich gegenüber Berechnung der Einzelkomponente."
+  },
+  {
+   "pair": [
+    "C-GAM-009",
+    "C-GAM-038"
+   ],
+   "similarity": 0.492,
+   "decision": "beibehalten",
+   "reason": "Teilentladung/Rücknahme gegenüber tieferem Ausweiseintrag."
+  },
+  {
+   "pair": [
+    "C-LS14-017",
+    "C-LS14-018"
+   ],
+   "similarity": 0.491,
+   "decision": "beibehalten",
+   "reason": "Reibkraft gegenüber verbleibender Sicherungskraft."
+  },
+  {
+   "pair": [
+    "C-BRA-058",
+    "C-VS-027"
+   ],
+   "similarity": 0.484,
+   "decision": "beibehalten",
+   "reason": "Fahrzeughöchstgeschwindigkeit gegenüber signalisiertem Mindesttempo."
+  },
+  {
+   "pair": [
+    "C-SBH-007",
+    "C-SBH-023"
+   ],
+   "similarity": 0.483,
+   "decision": "beibehalten",
+   "reason": "Spiegelüberlappung gegenüber direkter Sichtlinie über der Front."
+  },
+  {
+   "pair": [
+    "C-ARZ-020",
+    "C-ARZ-021"
+   ],
+   "similarity": 0.482,
+   "decision": "beibehalten",
+   "reason": "Beschädigtes benutztes Blatt aufbewahren gegenüber zulässigem Ersatzblatt."
+  },
+  {
+   "pair": [
+    "C-VS-040",
+    "C-VS-041"
+   ],
+   "similarity": 0.48,
+   "decision": "beibehalten",
+   "reason": "Unterschiedliche Vorrangkriterien: Fahrzeuggewichtsklasse bzw. Anhängerzug."
+  },
+  {
+   "pair": [
+    "C-GAM-024",
+    "C-GAM-027"
+   ],
+   "similarity": 0.473,
+   "decision": "beibehalten",
+   "reason": "Doppelachstabellenwert gegenüber Differenz zweier Dreifachachswerte."
+  },
+  {
+   "pair": [
+    "C-LS14-014",
+    "C-LS14-015"
+   ],
+   "similarity": 0.469,
+   "decision": "beibehalten",
+   "reason": "Gemeinsame Last rückwärts gegenüber Entlastung seitlich."
+  },
+  {
+   "pair": [
+    "C-SBH-007",
+    "C-SBH-019"
+   ],
+   "similarity": 0.468,
+   "decision": "beibehalten",
+   "reason": "Überlappung zweier Spiegel gegenüber blindem Bereich einer Kamera."
+  },
+  {
+   "pair": [
+    "C-LS14-013",
+    "C-LS14-015"
+   ],
+   "similarity": 0.453,
+   "decision": "beibehalten",
+   "reason": "Vorwärtsanforderung gegenüber Änderung der seitlichen Sicherung nach Teilentladung."
+  },
+  {
+   "pair": [
+    "C-BRA-058",
+    "C-VS-037"
+   ],
+   "similarity": 0.407,
+   "decision": "differenzieren",
+   "reason": "Gleiche 80-km/h-Entscheidung bei höherer Signalgrenze; Differenzierung empfohlen."
+  },
+  {
+   "pair": [
+    "C-STO-005",
+    "C-STO-006"
+   ],
+   "similarity": 0.339,
+   "decision": "differenzieren",
+   "reason": "Gleicher Leuchtentest und fast identischer festzustellender Befund."
+  },
+  {
+   "pair": [
+    "C-BRA-059",
+    "C-VS-026"
+   ],
+   "similarity": 0.19,
+   "decision": "beibehalten",
+   "reason": "Begrenzerreaktion gegenüber rechtlich zulässigem Tempo."
+  },
+  {
+   "pair": [
+    "C-GAM-046",
+    "C-GAM-074"
+   ],
+   "similarity": 0.197,
+   "decision": "beibehalten",
+   "reason": "Gesamthöhe aus drei Teilen gegenüber Überschreitung durch zusätzliches Dachgerät."
+  },
+  {
+   "pair": [
+    "C-SBH-014",
+    "C-SBH-028"
+   ],
+   "similarity": 0.102,
+   "decision": "beibehalten",
+   "reason": "Ungeklärte Lage rechts beim Anfahren gegenüber Beobachtung der Nachbarspur während der Fahrt."
+  },
+  {
+   "pair": [
+    "C-ARZ-004",
+    "C-ARZ-026"
+   ],
+   "similarity": 0.258,
+   "decision": "beibehalten",
+   "reason": "Gleicher Fahrzeugwechsel; analoge Kilometerangaben gegenüber Digitalausdrucken bei Kartenverlust."
+  },
+  {
+   "pair": [
+    "C-GAM-013",
+    "C-GAM-078"
+   ],
+   "similarity": 0.193,
+   "decision": "beibehalten",
+   "reason": "Gleiche Achswägung; Betriebsgewicht gegenüber Mindestbelastung der Lenkachse."
+  },
+  {
+   "pair": [
+    "C-RAD-002",
+    "C-VS-047"
+   ],
+   "similarity": 0.293,
+   "decision": "beibehalten",
+   "reason": "Funktion des Keils gegenüber gesetzlicher Pflicht beim Parkieren."
+  },
+  {
+   "pair": [
+    "C-AGS-046",
+    "C-AGS-079"
+   ],
+   "similarity": 0.043,
+   "decision": "beibehalten",
+   "reason": "Nennspannung gegenüber asymmetrischer Entladung."
+  },
+  {
+   "pair": [
+    "C-LS14-002",
+    "C-LS14-048"
+   ],
+   "similarity": 0.255,
+   "decision": "beibehalten",
+   "reason": "Restladung nach Entladen gegenüber seitlichem Verschieben nach erneuter Sicherung."
+  }
+ ]
+}

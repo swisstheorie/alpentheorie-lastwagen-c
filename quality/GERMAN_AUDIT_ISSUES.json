@@ -1,0 +1,1095 @@
+{
+ "unit": "Ein Befund je betroffene Frage und Ursache; identische Quellenfehler können mehrere Fragen betreffen.",
+ "levels": [
+  "KRITISCH",
+  "HOCH",
+  "MITTEL",
+  "NIEDRIG"
+ ],
+ "issues": [
+  {
+   "id": "C-ARZ-015",
+   "category": "2.1",
+   "severity": "KRITISCH",
+   "kind": "Recht",
+   "problem": "Die heutige Fahrt CH–DE setzt ein Gerät ohne automatische Grenzerfassung als Normalfall voraus. Für den gewöhnlichen grenzüberschreitenden Schwerverkehr verlangt das ASTRA seit 19.08.2025 GEN2 V2. Die manuelle Eingabe am Rastplatz legitimiert ein Altgerät nicht.",
+   "correction": "Auf GEN2 V2 und die automatische Grenzaufzeichnung beziehen. Ein Störungsszenario nur mit belegter Rechtsgrundlage und präzisen Voraussetzungen verwenden.",
+   "source": "ARV1-A14B; ASTRA https://www.astra.admin.ch/de/der-intelligente-fahrtschreiber",
+   "translation_impact": "Vorhandene Sprachfassungen fachlich neu abgleichen.",
+   "image_impact": "Grenzkarte und Haltepunkte an revidierten Fall anpassen.",
+   "issue_id": "DE-001"
+  },
+  {
+   "id": "C-ARZ-007",
+   "category": "2.1",
+   "severity": "MITTEL",
+   "kind": "Sprache",
+   "problem": "«Sie hat» hat kein passendes Bezugswort. «Transport» und «Umzug» sind maskulin; die angesprochene Person ist ebenfalls mit «Sie» bezeichnet.",
+   "correction": "«Die Fahrt steht in keinem beruflichen oder gewerblichen Zusammenhang.»",
+   "source": [
+    "VZV-AN11-II-2.1",
+    "ARV1-A2",
+    "ARV1-A4"
+   ],
+   "translation_impact": "Subjekt vor der Übertragung in alle vier Zielsprachen festlegen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-002"
+  },
+  {
+   "id": "C-AK-005",
+   "category": "2.8",
+   "severity": "HOCH",
+   "kind": "Technik",
+   "problem": "Die Begründung macht die Mitte zur alleinigen Sollhöhe. ROCKINGER lässt die untere Hälfte bis höchstens zur Mitte zu. Die drei Linien bilden diesen zulässigen Bereich nicht ab.",
+   "correction": "Zulässigen Höhenbereich nach Abschnitt 2.1 abfragen und die Zugösenmitte dazu klar verorten.",
+   "source": "AK28-RO, Abschnitt 2.1, S. 10",
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Bereich statt einer Soll-Linie zeigen; alle Varianten geometrisch trennen.",
+   "issue_id": "DE-003"
+  },
+  {
+   "id": "C-AK-011",
+   "category": "2.8",
+   "severity": "NIEDRIG",
+   "kind": "Sprache",
+   "problem": "Der Schlüssel «Bolzen und Auflagering.» benennt nur die Teile. Die beiden anderen Optionen enthalten die entscheidende Tätigkeit.",
+   "correction": "Auch den Schlüssel als Handlung formulieren: «Bolzen und Auflagering nachfetten.»",
+   "source": [
+    "AK28-VZV",
+    "AK28-ASA",
+    "AK28-RO"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-004"
+  },
+  {
+   "id": "C-AK-017",
+   "category": "2.8",
+   "severity": "MITTEL",
+   "kind": "Optionen",
+   "problem": "Nur der richtige Satz nennt ein beobachtbares Merkmal mit Farbe, Ursache und Mechanismus. Die kurzen Alternativen benennen lediglich Teile oder Kennwerte.",
+   "correction": "Drei ähnlich konkrete Beobachtungen am Kupplungskopf gegenüberstellen.",
+   "source": [
+    "AK28-VZV",
+    "AK28-ASA",
+    "AK28-AK"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-005"
+  },
+  {
+   "id": "C-FZW-015",
+   "category": "2.10",
+   "severity": "MITTEL",
+   "kind": "Lernziel",
+   "problem": "1, 2 und 4 werden im Stamm bereits ausgeschlossen. Die einzige Option mit Station 3 ist auch ohne Kenntnis der Wartung lösbar.",
+   "correction": "Den noch zu kontrollierenden Heckbereich anhand eines konkreten Wartungsbefunds bestimmen lassen.",
+   "source": [
+    "FZW-VZV-2.10",
+    "FZW-ASA-2.2",
+    "FZW-ASA-3.1",
+    "FZW-VRV-57"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-006"
+  },
+  {
+   "id": "C-STO-005",
+   "category": "2.9",
+   "severity": "MITTEL",
+   "kind": "Sprache",
+   "problem": "«Die linke Leuchte der in der oberen Zeile geprüften Funktion» wiederholt die Tabellenstruktur und benennt die Funktion nicht.",
+   "correction": "Funktion bzw. Schalterstellung eindeutig kennzeichnen und den einseitigen Ausfall kurz benennen.",
+   "source": [
+    "STO-VZV",
+    "ASA22",
+    "SVG29"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-007"
+  },
+  {
+   "id": "C-STO-002",
+   "category": "2.9",
+   "severity": "NIEDRIG",
+   "kind": "Sprache",
+   "problem": "Im Schlüssel fehlt nach dem vorangestellten Nebensatz «Sobald es verkehrssicher möglich ist» das Komma.",
+   "correction": "Komma nach «ist» setzen.",
+   "source": [
+    "STO-VZV",
+    "ASA22",
+    "VG-FL",
+    "SVG29"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-008"
+  },
+  {
+   "id": "C-AGS-071",
+   "category": "2.11",
+   "severity": "MITTEL",
+   "kind": "Technik",
+   "problem": "«Kein Fahrgang kraftschlüssig eingelegt» vermischt Kraftfluss und Verbindungsart. Eine Klauenverbindung im Schaltgetriebe ist formschlüssig.",
+   "correction": "Beschreiben, dass in Neutralstellung kein Fahrgang Eingang und Abtrieb verbindet.",
+   "source": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-KUP",
+    "AGS-ZAHN"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-009"
+  },
+  {
+   "id": "C-AGS-045",
+   "category": "2.11",
+   "severity": "MITTEL",
+   "kind": "Begründung",
+   "problem": "Die Schlüsselbegründung «Ein Stellglied übernimmt die Betätigung» erklärt nur den Pedalersatz. Der gefragte Zweck der Kupplung bleibt offen.",
+   "correction": "Das Unterbrechen und Schliessen des Kraftflusses beim Anfahren und Schalten erklären.",
+   "source": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-AMT",
+    "AGS-KUP"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-010"
+  },
+  {
+   "id": "C-AGS-060",
+   "category": "2.11",
+   "severity": "NIEDRIG",
+   "kind": "Sprache",
+   "problem": "«Wie viel … relativ» verlangt sprachlich einen Betrag, die Optionen geben nur eine Rangfolge an.",
+   "correction": "Nach dem Betriebspunkt mit der grösseren Arbeit pro Umdrehung fragen.",
+   "source": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-ASA34"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-011"
+  },
+  {
+   "id": "C-AGS-076",
+   "category": "2.11",
+   "severity": "MITTEL",
+   "kind": "Optionen",
+   "problem": "Nur der Schlüssel «Bei II.» erscheint ohne die Ortsbeschreibung der beiden Distraktoren; die Abbildung benennt das Rail bei II.",
+   "correction": "Alle drei Optionen gleich aufbauen und den Sensorort aus der Verbindung zum Druckspeicher erschliessen lassen.",
+   "source": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-RAIL"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Benennungen und Indexmarken auf unbeabsichtigte Zuordnung prüfen.",
+   "issue_id": "DE-012"
+  },
+  {
+   "id": "C-AGS-078",
+   "category": "2.11",
+   "severity": "MITTEL",
+   "kind": "Optionen",
+   "problem": "«Zur Kolbenkühlung» im Stamm nennt das gesuchte Bauteil bereits. Die Aufgabe misst hauptsächlich die Zuordnung zur Ziffer.",
+   "correction": "Entweder die Identifikation des Kolbens messen oder die Wärmeabfuhr an seiner Unterseite erklären lassen.",
+   "source": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "RES-KOLBEN"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Neutrale Markierungen; Ölstrahl und Ziel nur zeigen, wenn sie als Ausgangsdaten dienen.",
+   "issue_id": "DE-013"
+  },
+  {
+   "id": "C-AGS-029",
+   "category": "2.11",
+   "severity": "NIEDRIG",
+   "kind": "Begründung",
+   "problem": "Die Begründung zum Schwungrad-Distraktor beschreibt das Gleiten, erklärt jedoch die Rolle des Schwungrads nicht.",
+   "correction": "Zwischen gespeicherter Rotationsenergie und Wärme an den gleitenden Flächen unterscheiden.",
+   "source": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-KUP"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-014"
+  },
+  {
+   "id": "C-VS-045",
+   "category": "2.13",
+   "severity": "NIEDRIG",
+   "kind": "Begründung",
+   "problem": "Die Erklärung sagt, der Lastwagen stehe schon im Feld B. Im Bild steht er ausserhalb der drei Felder.",
+   "correction": "Im Möglichkeitsmodus erklären, dass er vollständig innerhalb von Feld B parkiert werden kann.",
+   "source": [
+    "VS13-VZV",
+    "VS13-ASA",
+    "VS13-S79"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-015"
+  },
+  {
+   "id": "C-GAM-043",
+   "category": "2.5",
+   "severity": "NIEDRIG",
+   "kind": "Begründung",
+   "problem": "Der Kühlkoffer ist im Datenblatt mit 46 mm angegeben. «Erreichen 45 mm» lässt Messwert und Mindestwert zusammenfallen.",
+   "correction": "46 mm als Istwert und mindestens 45 mm als Bedingung nennen.",
+   "source": [
+    "VZV-AN11-II-2.5",
+    "GAM-ASA-1.5",
+    "GAM-VRV-64"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-016"
+  },
+  {
+   "id": "C-FZW-004",
+   "category": "2.10",
+   "severity": "NIEDRIG",
+   "kind": "Sprache",
+   "problem": "Der Schlüssel wiederholt «festhalten» und wechselt vom dass-Satz zum Infinitiv.",
+   "correction": "Befund und Folgemassnahme als zwei kurze parallele Aussagen formulieren.",
+   "source": [
+    "FZW-VZV-2.10",
+    "FZW-ASA-2.2",
+    "FZW-SCANIA-KUEHL",
+    "FZW-VOLVO-KONTROLLE"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-017"
+  },
+  {
+   "id": "C-TRV-022",
+   "category": "2.2",
+   "severity": "MITTEL",
+   "kind": "Optionen",
+   "problem": "Bei den zwei angebotenen Strecken bezeichnen «kürzere Fahrzeit» und «grösserer Autobahnanteil» dieselbe 24-km-Route.",
+   "correction": "Drei verschiedene Entscheidungsregeln abfragen oder drei tatsächlich verschiedene Strecken vorgeben.",
+   "source": [
+    "TRV-VZV-22",
+    "TRV-ASA-15",
+    "TRV-VRV-92"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-018"
+  },
+  {
+   "id": "C-LS14-029",
+   "category": "2.14",
+   "severity": "HOCH",
+   "kind": "Umfang",
+   "problem": "Der Fokus liegt auf Etikettkennwerten bzw. der Bemessung eines einzelnen Zurrstrangs. Die ausdrückliche Zuordnung dieser Vertiefung liegt im asa-Katalog bei 4.4 (CZV), während VZV II.2.14 die Grundlagen nennt.",
+   "correction": "Für C auf grundlegende sichere Verwendung eingrenzen oder den konkreten C-Bezug der Vertiefung durch die Fachprüfung belegen.",
+   "source": "LS14-VZV; LS14-ASA-ABGRENZUNG, asa S. 38 und 42",
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-019"
+  },
+  {
+   "id": "C-LS14-030",
+   "category": "2.14",
+   "severity": "HOCH",
+   "kind": "Umfang",
+   "problem": "Der Fokus liegt auf Etikettkennwerten bzw. der Bemessung eines einzelnen Zurrstrangs. Die ausdrückliche Zuordnung dieser Vertiefung liegt im asa-Katalog bei 4.4 (CZV), während VZV II.2.14 die Grundlagen nennt.",
+   "correction": "Für C auf grundlegende sichere Verwendung eingrenzen oder den konkreten C-Bezug der Vertiefung durch die Fachprüfung belegen.",
+   "source": "LS14-VZV; LS14-ASA-ABGRENZUNG, asa S. 38 und 42",
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-020"
+  },
+  {
+   "id": "C-LS14-031",
+   "category": "2.14",
+   "severity": "HOCH",
+   "kind": "Umfang",
+   "problem": "Der Fokus liegt auf Etikettkennwerten bzw. der Bemessung eines einzelnen Zurrstrangs. Die ausdrückliche Zuordnung dieser Vertiefung liegt im asa-Katalog bei 4.4 (CZV), während VZV II.2.14 die Grundlagen nennt.",
+   "correction": "Für C auf grundlegende sichere Verwendung eingrenzen oder den konkreten C-Bezug der Vertiefung durch die Fachprüfung belegen.",
+   "source": "LS14-VZV; LS14-ASA-ABGRENZUNG, asa S. 38 und 42",
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-021"
+  },
+  {
+   "id": "C-LS14-035",
+   "category": "2.14",
+   "severity": "HOCH",
+   "kind": "Umfang",
+   "problem": "Der Fokus liegt auf Etikettkennwerten bzw. der Bemessung eines einzelnen Zurrstrangs. Die ausdrückliche Zuordnung dieser Vertiefung liegt im asa-Katalog bei 4.4 (CZV), während VZV II.2.14 die Grundlagen nennt.",
+   "correction": "Für C auf grundlegende sichere Verwendung eingrenzen oder den konkreten C-Bezug der Vertiefung durch die Fachprüfung belegen.",
+   "source": "LS14-VZV; LS14-ASA-ABGRENZUNG, asa S. 38 und 42",
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-022"
+  },
+  {
+   "id": "C-GAM-016",
+   "category": "2.5",
+   "severity": "MITTEL",
+   "kind": "Quelle",
+   "problem": "Art. 8 VTS definiert Gewichtsbegriffe. Die angegebene Quelle belegt das Hebelgesetz für die Punktlastrechnung nicht.",
+   "correction": "Beleg für Momentengleichgewicht ergänzen. Beide Auflager und ebene, statische Anordnung ausdrücklich beibehalten.",
+   "source": [
+    "VZV-AN11-II-2.5",
+    "GAM-ASA-1.5",
+    "GAM-VTS-8"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-023"
+  },
+  {
+   "id": "C-GAM-017",
+   "category": "2.5",
+   "severity": "MITTEL",
+   "kind": "Quelle",
+   "problem": "Art. 8 VTS definiert Gewichtsbegriffe. Die angegebene Quelle belegt das Hebelgesetz für die Punktlastrechnung nicht.",
+   "correction": "Beleg für Momentengleichgewicht ergänzen. Beide Auflager und ebene, statische Anordnung ausdrücklich beibehalten.",
+   "source": [
+    "VZV-AN11-II-2.5",
+    "GAM-ASA-1.5",
+    "GAM-VTS-8"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-024"
+  },
+  {
+   "id": "C-AK-013",
+   "category": "2.8",
+   "severity": "MITTEL",
+   "kind": "Optionen",
+   "problem": "Der Kontakt des Königszapfens mit dem Boden unter der Kupplung ist als vermeintlicher Lastpfad offensichtlich unmöglich.",
+   "correction": "Eine reale, für diesen Lastpfad unzutreffende Kontaktstelle als Distraktor verwenden.",
+   "source": [
+    "AK28-VZV",
+    "AK28-ASA",
+    "AK28-R55",
+    "AK28-JSK"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-025"
+  },
+  {
+   "id": "C-AGS-024",
+   "category": "2.11",
+   "severity": "MITTEL",
+   "kind": "Optionen",
+   "problem": "Die Ablenkungen liegen offenkundig ausserhalb der technischen Funktion (trockene oder fest verbundene Lagerflächen bzw. Scheibenreinigung durch Kühlmittel).",
+   "correction": "Naheliegende Verwechslungen innerhalb des jeweiligen Schmier- bzw. Kühlkreislaufs verwenden.",
+   "source": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-OEL"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-026"
+  },
+  {
+   "id": "C-AGS-068",
+   "category": "2.11",
+   "severity": "MITTEL",
+   "kind": "Optionen",
+   "problem": "Die Ablenkungen liegen offenkundig ausserhalb der technischen Funktion (trockene oder fest verbundene Lagerflächen bzw. Scheibenreinigung durch Kühlmittel).",
+   "correction": "Naheliegende Verwechslungen innerhalb des jeweiligen Schmier- bzw. Kühlkreislaufs verwenden.",
+   "source": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-KUEHL"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-027"
+  },
+  {
+   "id": "C-STO-006",
+   "category": "2.9",
+   "severity": "MITTEL",
+   "kind": "Wiederholung",
+   "problem": "Gleiches Leuchtenbild und im Kern derselbe Befund wie C-STO-005. Der Wechsel zur Meldung verlangt fast nur eine längere Wiedergabe.",
+   "correction": "Den zweiten Fall auf eine tatsächlich zusätzliche Diagnoseentscheidung zuspitzen.",
+   "source": [
+    "STO-VZV",
+    "ASA22",
+    "SVG29"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-028"
+  },
+  {
+   "id": "C-VS-037",
+   "category": "2.13",
+   "severity": "MITTEL",
+   "kind": "Wiederholung",
+   "problem": "Die fahrzeugbezogene 80-km/h-Obergrenze auf der Autobahn entscheidet auch C-BRA-058. 100 bzw. 120 km/h als höhere Streckengrenze ändern den Lösungsweg nicht.",
+   "correction": "Die Verkehrsregelfrage mit einer anderen Entscheidung differenzieren und die Begrenzerfrage auf Gerätefunktion ausrichten.",
+   "source": [
+    "VS13-VZV",
+    "VS13-ASA",
+    "VS13-V5"
+   ],
+   "translation_impact": "Revidierte deutsche Begründung bzw. Optionen in den Zielsprachen abgleichen.",
+   "image_impact": "Keine Änderung am Bildmotiv erforderlich.",
+   "issue_id": "DE-029"
+  },
+  {
+   "id": "C-LS14-016",
+   "category": "2.14",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die Überschrift «Gewichtskraft» im Bild nennt wörtlich die gesuchte physikalische Grösse.",
+   "correction": "Eigenschaft aus daN und der Pfeildarstellung ableiten lassen.",
+   "source": [
+    "LS14-VZV",
+    "LS14-ASTAG-KRAFT"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Überschrift entfernen; Zahlen, daN, Richtung und Zuordnung A/B erhalten.",
+   "issue_id": "DE-030"
+  },
+  {
+   "id": "C-AGS-030",
+   "category": "2.11",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die Legende der Datei und die deutsche Beschreibung ordnen Phase I ausdrücklich «getrennt» zu.",
+   "correction": "Messdaten und ein zusätzliches neutrales Merkmal für fehlende Momentübertragung vorgeben: Drehzahldifferenz allein beweist keine vollständige Trennung.",
+   "source": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-KUP"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Für 028–030 gemeinsame neutrale Drehzahltabelle ohne Zustandswörter; Eindeutigkeit für 030 separat prüfen.",
+   "issue_id": "DE-031"
+  },
+  {
+   "id": "C-UV-023",
+   "category": "2.3",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die Textzeile unter dem Werkhofplan liefert beide Teile des korrekten Notrufberichts direkt.",
+   "correction": "Beobachtungen als Ausgangslage darstellen und nach der begründeten Meldung fragen.",
+   "source": [
+    "UV23-VZV",
+    "UV23-ASA"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Zustand der zweiten Person erkennbar ungeklärt lassen; keine fertige Notrufantwort einblenden.",
+   "issue_id": "DE-032"
+  },
+  {
+   "id": "C-BRA-034",
+   "category": "2.12",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die Grafik schreibt den gesuchten Übertragungsweg in derselben Reihenfolge aus wie die richtige Option.",
+   "correction": "Den Weg über sichtbare Anschlüsse, Komponenten und neutrale Markierungen erschliessen lassen.",
+   "source": [
+    "VZV-AN11-II-2.12",
+    "BRA-ASA-2.1",
+    "BRA-EBS"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Fertige Wortkette entfernen; Leitungen bzw. mechanische und elektrische Verbindungen erkennbar erhalten.",
+   "issue_id": "DE-033"
+  },
+  {
+   "id": "C-AGS-049",
+   "category": "2.11",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die Grafik schreibt den gesuchten Übertragungsweg in derselben Reihenfolge aus wie die richtige Option.",
+   "correction": "Den Weg über sichtbare Anschlüsse, Komponenten und neutrale Markierungen erschliessen lassen.",
+   "source": [
+    "AGS-VZV",
+    "AGS-ASA25",
+    "AGS-GEN",
+    "AGS-START"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Fertige Wortkette entfernen; Leitungen bzw. mechanische und elektrische Verbindungen erkennbar erhalten.",
+   "issue_id": "DE-034"
+  },
+  {
+   "id": "C-AGS-010",
+   "category": "2.11",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Über Baustein I steht bereits «Pumpe». Die Aufgabe fragt, welcher Baustein den Druck erzeugt.",
+   "correction": "Pumpenbauart und Verbindung zum Rail zeigen und gleichwertig neutral beschriften.",
+   "source": [
+    "AGS-VZV",
+    "AGS-ASA24",
+    "AGS-RAIL",
+    "AGS-PUMPE",
+    "AGS-INJEKT"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Keine Beschriftung, die I mit der gefragten Pumpe gleichsetzt.",
+   "issue_id": "DE-035"
+  },
+  {
+   "id": "C-AK-001",
+   "category": "2.8",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die Manifestbeschreibung benennt sämtliche gesuchten Gegenstücke mit den zugehörigen Buchstaben. Bei Anzeige als Alternativtext ist die Zuordnung vorgegeben.",
+   "correction": "In der Lernendenansicht Formen und Lage beschreiben. Die Teileliste intern als Produktionsvorgabe behalten.",
+   "source": [
+    "AK28-VZV",
+    "AK28-ASA",
+    "AK28-R55"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Öse, Pfanne und Zapfen in den definierten Ansichten und unter A/B/C beibehalten.",
+   "issue_id": "DE-036"
+  },
+  {
+   "id": "C-AK-002",
+   "category": "2.8",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die Manifestbeschreibung benennt sämtliche gesuchten Gegenstücke mit den zugehörigen Buchstaben. Bei Anzeige als Alternativtext ist die Zuordnung vorgegeben.",
+   "correction": "In der Lernendenansicht Formen und Lage beschreiben. Die Teileliste intern als Produktionsvorgabe behalten.",
+   "source": [
+    "AK28-VZV",
+    "AK28-ASA",
+    "AK28-R55"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Öse, Pfanne und Zapfen in den definierten Ansichten und unter A/B/C beibehalten.",
+   "issue_id": "DE-037"
+  },
+  {
+   "id": "C-ARZ-011",
+   "category": "2.1",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "«Bereitschaftsquadrat» in der Beschreibung nennt die gesuchte Zeitart.",
+   "correction": "Nur Form und Diagonale beschreiben.",
+   "source": [
+    "ASA-6.2",
+    "ARV1-A14",
+    "VDO-DTCO41-P33",
+    "VDO-DTCO41-P34"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Amtliches Piktogramm korrekt abbilden; Zeitart nicht in Legende oder Alternativtext nennen.",
+   "issue_id": "DE-038"
+  },
+  {
+   "id": "C-SBH-007",
+   "category": "2.6",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die vorhandene Beschreibung löst die gefragte räumliche Zuordnung bzw. Grenzlage für die markierten Varianten bereits ausdrücklich auf.",
+   "correction": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "source": [
+    "SBH-VZV26",
+    "SBH-ASA31",
+    "SBH-SPIEGEL"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Beschreibung und Beschriftung auf Lösungshinweise prüfen; Lage, Grenzen und Varianten aus dem internen Brief erhalten.",
+   "issue_id": "DE-039"
+  },
+  {
+   "id": "C-SBH-019",
+   "category": "2.6",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die vorhandene Beschreibung löst die gefragte räumliche Zuordnung bzw. Grenzlage für die markierten Varianten bereits ausdrücklich auf.",
+   "correction": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "source": [
+    "SBH-VZV26",
+    "SBH-ASA31",
+    "SBH-BG-RANG",
+    "SBH-OPTIK"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Beschreibung und Beschriftung auf Lösungshinweise prüfen; Lage, Grenzen und Varianten aus dem internen Brief erhalten.",
+   "issue_id": "DE-040"
+  },
+  {
+   "id": "C-SBH-023",
+   "category": "2.6",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die vorhandene Beschreibung löst die gefragte räumliche Zuordnung bzw. Grenzlage für die markierten Varianten bereits ausdrücklich auf.",
+   "correction": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "source": [
+    "SBH-VZV26",
+    "SBH-ASA33"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Beschreibung und Beschriftung auf Lösungshinweise prüfen; Lage, Grenzen und Varianten aus dem internen Brief erhalten.",
+   "issue_id": "DE-041"
+  },
+  {
+   "id": "C-FZW-001",
+   "category": "2.10",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die vorhandene Beschreibung löst die gefragte räumliche Zuordnung bzw. Grenzlage für die markierten Varianten bereits ausdrücklich auf.",
+   "correction": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "source": [
+    "FZW-VZV-2.10",
+    "FZW-ASA-2.2",
+    "FZW-SCANIA-OEL"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Beschreibung und Beschriftung auf Lösungshinweise prüfen; Lage, Grenzen und Varianten aus dem internen Brief erhalten.",
+   "issue_id": "DE-042"
+  },
+  {
+   "id": "C-FZW-003",
+   "category": "2.10",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die vorhandene Beschreibung löst die gefragte räumliche Zuordnung bzw. Grenzlage für die markierten Varianten bereits ausdrücklich auf.",
+   "correction": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "source": [
+    "FZW-VZV-2.10",
+    "FZW-ASA-2.2",
+    "FZW-SCANIA-KUEHL",
+    "FZW-VOLVO-KONTROLLE"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Beschreibung und Beschriftung auf Lösungshinweise prüfen; Lage, Grenzen und Varianten aus dem internen Brief erhalten.",
+   "issue_id": "DE-043"
+  },
+  {
+   "id": "C-LS14-005",
+   "category": "2.14",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die vorhandene Beschreibung löst die gefragte räumliche Zuordnung bzw. Grenzlage für die markierten Varianten bereits ausdrücklich auf.",
+   "correction": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "source": [
+    "LS14-VZV",
+    "LS14-ASTAG-STABIL"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Beschreibung und Beschriftung auf Lösungshinweise prüfen; Lage, Grenzen und Varianten aus dem internen Brief erhalten.",
+   "issue_id": "DE-044"
+  },
+  {
+   "id": "C-LS14-021",
+   "category": "2.14",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die vorhandene Beschreibung löst die gefragte räumliche Zuordnung bzw. Grenzlage für die markierten Varianten bereits ausdrücklich auf.",
+   "correction": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "source": [
+    "LS14-VZV",
+    "LS14-ASTAG-FORM"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Beschreibung und Beschriftung auf Lösungshinweise prüfen; Lage, Grenzen und Varianten aus dem internen Brief erhalten.",
+   "issue_id": "DE-045"
+  },
+  {
+   "id": "C-TRV-032",
+   "category": "2.2",
+   "severity": "MITTEL",
+   "kind": "Bild",
+   "problem": "Die vorhandene Beschreibung löst die gefragte räumliche Zuordnung bzw. Grenzlage für die markierten Varianten bereits ausdrücklich auf.",
+   "correction": "Für Lernende die Beobachtungsdaten zugänglich machen, ohne die gesuchte Zuordnung zu benennen. Bei rein visueller Erkennung gleichwertige barrierefreie Aufgabenfassung prüfen.",
+   "source": [
+    "TRV-VZV-22",
+    "TRV-ASA-15",
+    "RES-V93"
+   ],
+   "translation_impact": "Lokalisierte Beschreibung und Aufgabenfassung gemeinsam prüfen.",
+   "image_impact": "Beschreibung und Beschriftung auf Lösungshinweise prüfen; Lage, Grenzen und Varianten aus dem internen Brief erhalten.",
+   "issue_id": "DE-046"
+  },
+  {
+   "id": "C-UV-014",
+   "category": "2.3",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "UV23-TUN – HTTP 404 beim Direktabruf.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen. Ersatzbeleg: https://blog.astra.admin.ch/panne-im-tunnel-was-tun/",
+   "source": [
+    "UV23-TUN"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-047"
+  },
+  {
+   "id": "C-UV-015",
+   "category": "2.3",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "UV23-TUN – HTTP 404 beim Direktabruf.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen. Ersatzbeleg: https://blog.astra.admin.ch/panne-im-tunnel-was-tun/",
+   "source": [
+    "UV23-TUN"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-048"
+  },
+  {
+   "id": "C-SBH-011",
+   "category": "2.6",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "SBH-OPTIK – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "SBH-OPTIK"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-049"
+  },
+  {
+   "id": "C-SBH-012",
+   "category": "2.6",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "SBH-OPTIK – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "SBH-OPTIK"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-050"
+  },
+  {
+   "id": "C-SBH-019",
+   "category": "2.6",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "SBH-OPTIK – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "SBH-OPTIK"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-051"
+  },
+  {
+   "id": "C-SBH-027",
+   "category": "2.6",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "SBH-OPTIK – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "SBH-OPTIK"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-052"
+  },
+  {
+   "id": "C-AK-017",
+   "category": "2.8",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "AK28-AK – HTTP 404 beim Direktabruf.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "AK28-AK"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-053"
+  },
+  {
+   "id": "C-AK-018",
+   "category": "2.8",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "AK28-AK – HTTP 404 beim Direktabruf.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "AK28-AK"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-054"
+  },
+  {
+   "id": "C-AK-030",
+   "category": "2.8",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "AK28-AK – HTTP 404 beim Direktabruf.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "AK28-AK"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-055"
+  },
+  {
+   "id": "C-STO-013",
+   "category": "2.9",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "VG-CAM – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "VG-CAM"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-056"
+  },
+  {
+   "id": "C-STO-014",
+   "category": "2.9",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "VG-CAM – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "VG-CAM"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-057"
+  },
+  {
+   "id": "C-STO-028",
+   "category": "2.9",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "VG-HV – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "VG-HV"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-058"
+  },
+  {
+   "id": "C-AGS-001",
+   "category": "2.11",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "AGS-MOTOR – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "AGS-MOTOR"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-059"
+  },
+  {
+   "id": "C-AGS-002",
+   "category": "2.11",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "AGS-MOTOR – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "AGS-MOTOR"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-060"
+  },
+  {
+   "id": "C-AGS-003",
+   "category": "2.11",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "AGS-MOTOR – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "AGS-MOTOR"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-061"
+  },
+  {
+   "id": "C-AGS-004",
+   "category": "2.11",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "AGS-MOTOR – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "AGS-MOTOR"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-062"
+  },
+  {
+   "id": "C-AGS-005",
+   "category": "2.11",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "AGS-MOTOR – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "AGS-MOTOR"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-063"
+  },
+  {
+   "id": "C-AGS-006",
+   "category": "2.11",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "AGS-MOTOR – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "AGS-MOTOR"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-064"
+  },
+  {
+   "id": "C-AGS-061",
+   "category": "2.11",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "AGS-MOTOR – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "AGS-MOTOR"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-065"
+  },
+  {
+   "id": "C-AGS-065",
+   "category": "2.11",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "AGS-MOTOR – Weiterleitung auf allgemeine Seite statt des zitierten Fachdokuments.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "AGS-MOTOR"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-066"
+  },
+  {
+   "id": "C-AGS-063",
+   "category": "2.11",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "AGS-FUNK – HTTP 404 beim Direktabruf.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen. Ersatzbeleg: https://www.bosch-mobility.com/de/loesungen/zuendung/zuendkerze/",
+   "source": [
+    "AGS-FUNK"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-067"
+  },
+  {
+   "id": "C-BRA-043",
+   "category": "2.12",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "BRA-HYD – HTTP 404 beim Direktabruf.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "BRA-HYD"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-068"
+  },
+  {
+   "id": "C-BRA-044",
+   "category": "2.12",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "BRA-HYD – HTTP 404 beim Direktabruf.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "BRA-HYD"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-069"
+  },
+  {
+   "id": "C-BRA-045",
+   "category": "2.12",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "BRA-HYD – HTTP 404 beim Direktabruf.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen.",
+   "source": [
+    "BRA-HYD"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-070"
+  },
+  {
+   "id": "C-UV-029",
+   "category": "2.3",
+   "severity": "HOCH",
+   "kind": "Quelle",
+   "problem": "RES-TUN – HTTP 404 beim Direktabruf.",
+   "correction": "Stabilen fachlich einschlägigen Nachweis mit Ausgabe und genauer Fundstelle hinterlegen. Ersatzbeleg: https://blog.astra.admin.ch/panne-im-tunnel-was-tun/",
+   "source": [
+    "RES-TUN"
+   ],
+   "translation_impact": "Nach Quellenabgleich nur betroffene Aussagen synchronisieren.",
+   "image_impact": "Nachweis vor Verwendung technischer Details im Bild prüfen.",
+   "issue_id": "DE-071"
+  },
+  {
+   "id": "C-SBH-031",
+   "category": "2.6",
+   "severity": "MITTEL",
+   "kind": "Zuordnung",
+   "problem": "Der Stamm prüft die 100-m-Vorschrift bei sichthemmender Ladung. Die Behinderung entsteht durch Ladung, während II.2.6 ausdrücklich die Fahrzeugbauart anspricht.",
+   "correction": "Kategorienübergreifend mit 2.2 verknüpfen oder ein bauartbedingtes Sichtproblem zur Hauptentscheidung machen.",
+   "source": [
+    "RES-V58",
+    "SBH-VZV26"
+   ],
+   "translation_impact": "Kategorienzuordnung und geänderte Begründung angleichen.",
+   "image_impact": "Messstrecke bei unveränderter Rechtsfrage erhalten.",
+   "issue_id": "DE-072"
+  }
+ ]
+}
