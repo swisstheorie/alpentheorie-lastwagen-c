@@ -415,6 +415,24 @@
       "source_commit": "3d3bfb5784691a290384a966b6e632113889fa83"
     },
     {
+      "question_id": "C-AGS-052",
+      "original_image_id": "c-ags-018",
+      "new_image_id": "at18-o11-c-ags-018",
+      "source_commit": "3d3bfb5784691a290384a966b6e632113889fa83"
+    },
+    {
+      "question_id": "C-AGS-053",
+      "original_image_id": "c-ags-018",
+      "new_image_id": "at18-o11-c-ags-018",
+      "source_commit": "3d3bfb5784691a290384a966b6e632113889fa83"
+    },
+    {
+      "question_id": "C-AGS-054",
+      "original_image_id": "c-ags-018",
+      "new_image_id": "at18-o11-c-ags-018",
+      "source_commit": "3d3bfb5784691a290384a966b6e632113889fa83"
+    },
+    {
       "question_id": "C-AGS-055",
       "original_image_id": "c-ags-019",
       "new_image_id": "at18-k11-c-ags-019",
@@ -508,6 +526,12 @@
       "question_id": "C-AK-006",
       "original_image_id": "c-ak-fit",
       "new_image_id": "at18-a08-c-ak-fit",
+      "source_commit": "4f05c141873bd813fd791098f3ef1e036cbdbfad"
+    },
+    {
+      "question_id": "C-AK-007",
+      "original_image_id": "c-ak-pin",
+      "new_image_id": "at18-o08-c-ak-pin",
       "source_commit": "4f05c141873bd813fd791098f3ef1e036cbdbfad"
     },
     {
@@ -895,6 +919,24 @@
       "source_commit": "dc4fbc4dc28f870d92d4692909bcd95e33502ae1"
     },
     {
+      "question_id": "C-BRA-025",
+      "original_image_id": "c-bra-s09",
+      "new_image_id": "at18-o12-c-bra-s09",
+      "source_commit": "dc4fbc4dc28f870d92d4692909bcd95e33502ae1"
+    },
+    {
+      "question_id": "C-BRA-026",
+      "original_image_id": "c-bra-s09",
+      "new_image_id": "at18-o12-c-bra-s09",
+      "source_commit": "dc4fbc4dc28f870d92d4692909bcd95e33502ae1"
+    },
+    {
+      "question_id": "C-BRA-027",
+      "original_image_id": "c-bra-s09",
+      "new_image_id": "at18-o12-c-bra-s09",
+      "source_commit": "dc4fbc4dc28f870d92d4692909bcd95e33502ae1"
+    },
+    {
       "question_id": "C-BRA-028",
       "original_image_id": "c-bra-s10",
       "new_image_id": "at18-j12-c-bra-s10",
@@ -1129,6 +1171,18 @@
       "source_commit": "3d04b24f07eeac42c2849bf2e8d0b6a0b3c31316"
     },
     {
+      "question_id": "C-FZW-007",
+      "original_image_id": "c-fzw-wiper",
+      "new_image_id": "at18-o10-c-fzw-wiper",
+      "source_commit": "3d04b24f07eeac42c2849bf2e8d0b6a0b3c31316"
+    },
+    {
+      "question_id": "C-FZW-008",
+      "original_image_id": "c-fzw-wiper",
+      "new_image_id": "at18-o10-c-fzw-wiper",
+      "source_commit": "3d04b24f07eeac42c2849bf2e8d0b6a0b3c31316"
+    },
+    {
       "question_id": "C-FZW-009",
       "original_image_id": "c-fzw-service",
       "new_image_id": "at18-a10-c-fzw-service",
@@ -1300,6 +1354,24 @@
       "question_id": "C-GAM-015",
       "original_image_id": "c-gam-005",
       "new_image_id": "at18-a05-c-gam-005",
+      "source_commit": "a98e84da8750cd5946f40416d710e5a2e5b6e8a7"
+    },
+    {
+      "question_id": "C-GAM-016",
+      "original_image_id": "c-gam-006",
+      "new_image_id": "at18-o05-c-gam-006",
+      "source_commit": "a98e84da8750cd5946f40416d710e5a2e5b6e8a7"
+    },
+    {
+      "question_id": "C-GAM-017",
+      "original_image_id": "c-gam-006",
+      "new_image_id": "at18-o05-c-gam-006",
+      "source_commit": "a98e84da8750cd5946f40416d710e5a2e5b6e8a7"
+    },
+    {
+      "question_id": "C-GAM-018",
+      "original_image_id": "c-gam-006",
+      "new_image_id": "at18-o05-c-gam-006",
       "source_commit": "a98e84da8750cd5946f40416d710e5a2e5b6e8a7"
     },
     {
@@ -2161,6 +2233,18 @@
       "source_commit": "8ce38a2f2aaa56d03ca431796026897e953996fc"
     },
     {
+      "question_id": "C-SBH-015",
+      "original_image_id": "c-sbh-008",
+      "new_image_id": "at18-o06-c-sbh-008",
+      "source_commit": "8ce38a2f2aaa56d03ca431796026897e953996fc"
+    },
+    {
+      "question_id": "C-SBH-016",
+      "original_image_id": "c-sbh-008",
+      "new_image_id": "at18-o06-c-sbh-008",
+      "source_commit": "8ce38a2f2aaa56d03ca431796026897e953996fc"
+    },
+    {
       "question_id": "C-SBH-017",
       "original_image_id": "c-sbh-009",
       "new_image_id": "at18-m06-c-sbh-009",
@@ -2182,6 +2266,18 @@
       "question_id": "C-SBH-020",
       "original_image_id": "c-sbh-010",
       "new_image_id": "at18-h06-c-sbh-010",
+      "source_commit": "8ce38a2f2aaa56d03ca431796026897e953996fc"
+    },
+    {
+      "question_id": "C-SBH-021",
+      "original_image_id": "c-sbh-011",
+      "new_image_id": "at18-o06-c-sbh-011",
+      "source_commit": "8ce38a2f2aaa56d03ca431796026897e953996fc"
+    },
+    {
+      "question_id": "C-SBH-022",
+      "original_image_id": "c-sbh-011",
+      "new_image_id": "at18-o06-c-sbh-011",
       "source_commit": "8ce38a2f2aaa56d03ca431796026897e953996fc"
     },
     {
@@ -2494,6 +2590,12 @@
       "question_id": "C-TRV-031",
       "original_image_id": "c-trv-014",
       "new_image_id": "at18-i02-c-trv-014",
+      "source_commit": "36601846787c8df00682e3f69818b46a1674004d"
+    },
+    {
+      "question_id": "C-TRV-032",
+      "original_image_id": "c-res-gebiet",
+      "new_image_id": "at18-o15-c-res-gebiet",
       "source_commit": "36601846787c8df00682e3f69818b46a1674004d"
     },
     {

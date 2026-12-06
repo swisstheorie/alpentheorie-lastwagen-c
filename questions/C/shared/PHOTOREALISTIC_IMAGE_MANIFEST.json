@@ -9309,5 +9309,353 @@
     "sha256": "ea6a51e8b539afe52521019949103e7c32a4b9ed33c57d2a6dc96dcecb0f71bc",
     "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB.",
     "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=104"
+  },
+  "at18-o10-c-fzw-wiper": {
+    "path": "questions/C/shared/images/at18-o10-c-fzw-wiper.webp",
+    "image_id": "at18-o10-c-fzw-wiper",
+    "question_ids": [
+      "C-FZW-007",
+      "C-FZW-008"
+    ],
+    "categories": [
+      "fahrzeugwartung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 52796,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Drei Wischproben desselben Felds bei benetzter Scheibe. Benachbarte Form, Blickposition und Umgebung bleiben vergleichbar.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "95f9c3ab47f6391309a7ac5899dcf2a4c79b6aed6f3abbb3f53f19f722b7a7e7",
+      "batch": "74f6f38e-0029-4e83-9edc-be118ee50ada",
+      "quadrant": 1,
+      "quadrants": [
+        1,
+        2,
+        3
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "breite Wasserstreifen"
+      },
+      {
+        "label": "B",
+        "value": "freies Wischfeld"
+      },
+      {
+        "label": "C",
+        "value": "schmale Schlieren"
+      }
+    ],
+    "sha256": "1efdda460f9231a0b2b3b1a32ca3aaeefbc98fcfc48be047f1dd9236be22ba02"
+  },
+  "at18-o08-c-ak-pin": {
+    "path": "questions/C/shared/images/at18-o08-c-ak-pin.webp",
+    "image_id": "at18-o08-c-ak-pin",
+    "question_ids": [
+      "C-AK-007"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 30380,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Sichtkontrolle zweier gleich aufgebauter Gehäuseseiten. Kontrollstift X liegt bündig, Y steht deutlich hervor.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "5d57318d8086ee6c3b6a3cd76a2c86aa8edc415db5f6b28aa80e47ebb1d09789",
+      "batch": "303dcebc-6a2b-4fae-828e-5ceb79853f98",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "X",
+        "value": "bündig"
+      },
+      {
+        "label": "Y",
+        "value": "hervorstehend"
+      }
+    ],
+    "sha256": "072958af4c780a335ae26add55a63291e11f91a157f10ce82fa6f97b97ad1e8b"
+  },
+  "at18-o05-c-gam-006": {
+    "path": "questions/C/shared/images/at18-o05-c-gam-006.webp",
+    "image_id": "at18-o05-c-gam-006",
+    "question_ids": [
+      "C-GAM-016",
+      "C-GAM-017",
+      "C-GAM-018"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 34358,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Vereinfachtes Rechenmodell · ebener Boden. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "5d57318d8086ee6c3b6a3cd76a2c86aa8edc415db5f6b28aa80e47ebb1d09789",
+      "batch": "303dcebc-6a2b-4fae-828e-5ceb79853f98",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Radstand",
+        "value": "4,0 m"
+      },
+      {
+        "label": "Kiste · als Punktlast",
+        "value": "2,0 t"
+      },
+      {
+        "label": "Abstand ab Vorderachse",
+        "value": "3,0 m"
+      }
+    ],
+    "sha256": "94896bc18096d1fce8d438cd84fe5c7084c9b18b06a84a08d966f209c99e6091"
+  },
+  "at18-o06-c-sbh-008": {
+    "path": "questions/C/shared/images/at18-o06-c-sbh-008.webp",
+    "image_id": "at18-o06-c-sbh-008",
+    "question_ids": [
+      "C-SBH-015",
+      "C-SBH-016"
+    ],
+    "categories": [
+      "sichtbehinderungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 27776,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Statischer Platz für die Einweisung. Zwei Masslinien markieren die gerade Rückfahrspur. Die Wand trennt den dritten Standort ab.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f88e1e2591d2836fce8338df6f5d3478179b51789b7a2875ba5b20ee9465a2a2",
+      "batch": "db219619-0523-4836-b191-f4298425befa",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "seitlich, Sicht zur Kabine"
+      },
+      {
+        "label": "II",
+        "value": "in der Rückfahrspur"
+      },
+      {
+        "label": "III",
+        "value": "hinter der Wand"
+      }
+    ],
+    "sha256": "11902b43bfa0adbef9422d459469afbe6718f664baf3bb1772afd5f8f1a4154f"
+  },
+  "at18-o06-c-sbh-011": {
+    "path": "questions/C/shared/images/at18-o06-c-sbh-011.webp",
+    "image_id": "at18-o06-c-sbh-011",
+    "question_ids": [
+      "C-SBH-021",
+      "C-SBH-022"
+    ],
+    "categories": [
+      "sichtbehinderungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 21750,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Drei fotografische Ausschnitte vom Einstellplatz. Die Zielmarken bleiben neutral.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "b6f41c3b149464b6cd087b3dc092deb4e2d23d4e3d05e1439ff7bce4faf60064",
+      "batch": "52162584-e341-45ab-aca9-a7c06c13cc61",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "Kreis"
+      },
+      {
+        "label": "II",
+        "value": "Dreieck"
+      },
+      {
+        "label": "III",
+        "value": "beide Zielmarken"
+      }
+    ],
+    "sha256": "04d3b4252e1ef22cb214ffebfa5ba01885e3e961a4b160a7b2bb9d05b0b35323"
+  },
+  "at18-o12-c-bra-s09": {
+    "path": "questions/C/shared/images/at18-o12-c-bra-s09.webp",
+    "image_id": "at18-o12-c-bra-s09",
+    "question_ids": [
+      "C-BRA-025",
+      "C-BRA-026",
+      "C-BRA-027"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 59858,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei fotografische Ausschnitte der Trommelbremse mit äusserer Betätigung und innenliegendem Nocken.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "fb74da58175f08c71b9af26af4b3c8d1f5324ddd5ef4ad0d1dbd4adb06f1e1b5",
+      "batch": "b8b88916-82b0-436e-a972-582d81081ae2",
+      "quadrant": 4,
+      "additional_original_sha256": "055d92dc029dd45e4b78d7dc26f92b9c7646c68918cd7987874d885178819e48"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "Druckstange und Hebel"
+      },
+      {
+        "label": "B",
+        "value": "S-Nocken"
+      },
+      {
+        "label": "C",
+        "value": "Bremsbacken"
+      }
+    ],
+    "sha256": "484d2c8d5efebdc034e77e51012f20d3de80f9ead28026a9d17a9b8ce2896f62"
+  },
+  "at18-o11-c-ags-018": {
+    "path": "questions/C/shared/images/at18-o11-c-ags-018.webp",
+    "image_id": "at18-o11-c-ags-018",
+    "question_ids": [
+      "C-AGS-052",
+      "C-AGS-053",
+      "C-AGS-054"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 43886,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei Leuchtenzweige · 24-V-Bordnetz. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "384e071cdf9039670fbab21cdc3892667aa86c0764e56ae13e36c9d2b3f590c0",
+      "batch": "5e2ed3b2-a76b-4b59-bbf6-ae44941f188e",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Zweig I",
+        "value": "Plus → Schalter I → Leuchte I"
+      },
+      {
+        "label": "Zweig II",
+        "value": "Plus → Schalter II → Leuchte II"
+      },
+      {
+        "label": "Rückleiter",
+        "value": "beide Leuchten an Masse"
+      },
+      {
+        "label": "Ausgangslage",
+        "value": "beide Schalter geschlossen"
+      }
+    ],
+    "sha256": "3757839f9a224b005a0a8100c368d22358395717abeef7a0df1227467b9c8f95"
+  },
+  "at18-o15-c-res-gebiet": {
+    "path": "questions/C/shared/images/at18-o15-c-res-gebiet.webp",
+    "image_id": "at18-o15-c-res-gebiet",
+    "question_ids": [
+      "C-TRV-032"
+    ],
+    "categories": [
+      "transportvorschriften"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 86138,
+    "quality": 75,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei Routen über einem fotografischen Ortsplan. I verlässt die weiss gestrichelte Gebietsgrenze und tritt wieder ein. II bleibt innerhalb.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "5d57318d8086ee6c3b6a3cd76a2c86aa8edc415db5f6b28aa80e47ebb1d09789",
+      "batch": "303dcebc-6a2b-4fae-828e-5ceb79853f98",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "S",
+        "value": "Start"
+      },
+      {
+        "label": "Z",
+        "value": "Ziel"
+      },
+      {
+        "label": "Weisse Striche",
+        "value": "Gebietsgrenze"
+      },
+      {
+        "label": "I und II",
+        "value": "Touren"
+      }
+    ],
+    "sha256": "1430d7eab031ddb5d38528e14413abebe5f0a53c8e2cc6635ebf6d4ef9a55113",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB."
   }
 }

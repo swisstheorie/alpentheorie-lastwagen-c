@@ -1,10 +1,10 @@
 {
-  "status": "incomplete_draft_expert_pending",
+  "status": "coverage_met_draft_expert_pending",
   "source_question_total": 600,
   "legacy_illustrated": 487,
   "photorealistic_target_minimum": 480,
-  "photorealistic_mapped": 465,
-  "missing_to_target": 15,
+  "photorealistic_mapped": 482,
+  "missing_to_target": 0,
   "by_category": [
     {
       "category": "arbeits-und-ruhezeit",
@@ -16,7 +16,7 @@
       "category": "transportvorschriften",
       "german_questions": 37,
       "legacy_illustrated": 29,
-      "photo_mapped": 26
+      "photo_mapped": 27
     },
     {
       "category": "unfallverhalten",
@@ -34,13 +34,13 @@
       "category": "gewichte-und-abmessungen",
       "german_questions": 78,
       "legacy_illustrated": 63,
-      "photo_mapped": 60
+      "photo_mapped": 63
     },
     {
       "category": "sichtbehinderungen",
       "german_questions": 31,
       "legacy_illustrated": 25,
-      "photo_mapped": 21
+      "photo_mapped": 25
     },
     {
       "category": "reifen",
@@ -52,7 +52,7 @@
       "category": "anhaengerkupplungen",
       "german_questions": 30,
       "legacy_illustrated": 24,
-      "photo_mapped": 23
+      "photo_mapped": 24
     },
     {
       "category": "stoerungssuche",
@@ -64,19 +64,19 @@
       "category": "fahrzeugwartung",
       "german_questions": 30,
       "legacy_illustrated": 24,
-      "photo_mapped": 20
+      "photo_mapped": 22
     },
     {
       "category": "aggregate-und-systeme",
       "german_questions": 79,
       "legacy_illustrated": 64,
-      "photo_mapped": 61
+      "photo_mapped": 64
     },
     {
       "category": "bremsanlagen",
       "german_questions": 75,
       "legacy_illustrated": 60,
-      "photo_mapped": 57
+      "photo_mapped": 60
     },
     {
       "category": "verkehrsregeln-und-signale",
@@ -92,79 +92,6 @@
     }
   ],
   "pending_groups": [
-    {
-      "category": "gewichte-und-abmessungen",
-      "source_task": 5,
-      "original_image_id": "c-gam-006",
-      "question_ids": [
-        "C-GAM-016",
-        "C-GAM-017",
-        "C-GAM-018"
-      ]
-    },
-    {
-      "category": "sichtbehinderungen",
-      "source_task": 6,
-      "original_image_id": "c-sbh-008",
-      "question_ids": [
-        "C-SBH-015",
-        "C-SBH-016"
-      ]
-    },
-    {
-      "category": "sichtbehinderungen",
-      "source_task": 6,
-      "original_image_id": "c-sbh-011",
-      "question_ids": [
-        "C-SBH-021",
-        "C-SBH-022"
-      ]
-    },
-    {
-      "category": "anhaengerkupplungen",
-      "source_task": 8,
-      "original_image_id": "c-ak-pin",
-      "question_ids": [
-        "C-AK-007"
-      ]
-    },
-    {
-      "category": "fahrzeugwartung",
-      "source_task": 10,
-      "original_image_id": "c-fzw-wiper",
-      "question_ids": [
-        "C-FZW-007",
-        "C-FZW-008"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
-      "original_image_id": "c-ags-018",
-      "question_ids": [
-        "C-AGS-052",
-        "C-AGS-053",
-        "C-AGS-054"
-      ]
-    },
-    {
-      "category": "bremsanlagen",
-      "source_task": 12,
-      "original_image_id": "c-bra-s09",
-      "question_ids": [
-        "C-BRA-025",
-        "C-BRA-026",
-        "C-BRA-027"
-      ]
-    },
-    {
-      "category": "transportvorschriften",
-      "source_task": 15,
-      "original_image_id": "c-res-gebiet",
-      "question_ids": [
-        "C-TRV-032"
-      ]
-    },
     {
       "category": "transportvorschriften",
       "source_task": 15,
