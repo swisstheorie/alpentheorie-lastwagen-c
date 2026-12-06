@@ -1,0 +1,21 @@
+{
+ "c-ak-pairs": "A: unazë me zgjatim anësor. B: guaskë e lakuar, e hapur nga poshtë. C: pllakë me kunj që del poshtë dhe ka një shkallëzim.",
+ "c-ak-maul": "Prerje gjatësore e lidhëses me kunj. Kunji te gryka udhëzuese, unaza mbështetëse te udhëzuesi i poshtëm.",
+ "c-ak-height": "RO 400: lartësitë e qendrës së unazës së tërheqjes. Ka tri vija lartësie; vija II është në mes të grykës udhëzuese.",
+ "c-ak-fit": "Përputhshmëria RO 400: unazë tërheqjeje 40 DIN 74054. Unaza / përmasa nominale / standardi: A / 50 mm / DIN 74053; B / 40 mm / DIN 74054; C / 40 mm / DIN 11026.",
+ "c-ak-pin": "RO 400: kunji i kontrollit në trupin e lidhëses. X rrafsh me sipërfaqen e trupit; Y del dukshëm përjashta.",
+ "c-ak-meter": "RO 400: pjesa e mysët e kunjit. Minimumi / P / Q / R: 36,5 mm / 36,3 mm / 36,6 mm / 37,1 mm.",
+ "c-ak-bush": "RO 400: procesverbali i servisit. Pika e kontrollit / kufiri / matja: brendësia e bokullës / maksimumi 31,5 mm / 31,8 mm; pjesa e mysët e kunjit / minimumi 36,5 mm / 36,9 mm.",
+ "c-ak-play": "RO 400: hapësira e lirë vertikale. Pika e matjes / maksimumi / matja: koka, aksi i kunjit / 3,0 mm / 2,6 mm; kunji në gjendje të mbyllur / 2,0 mm / 2,4 mm.",
+ "c-ak-wash": "RO 400: pikat e kontaktit. Kunji te gryka udhëzuese, unaza mbështetëse te udhëzuesi i poshtëm.",
+ "c-ak-plate": "Pllaka e gjysmërimorkios dhe shala lidhëse. Te A pllakat preken, te B ka hapësirë ndërmjet tyre. Prerje skematike.",
+ "c-ak-lock": "JSK 37: raporti i kontrollit. Pika e kontrollit / vëzhgimi: pllaka e gjysmërimorkios / mbështetet në gjithë sipërfaqen; shuli i sigurisë / është lart.",
+ "c-ak-load": "Vlerat karakteristike të lidhëses së pasme. D / S: 17 kN / 100 kg.",
+ "c-ak-limits": "Shembull i ngarkesave vertikale të lejuara në pikën e lidhjes. Mjeti tërheqës / pajisja lidhëse / rimorkioja: 75 kg / 100 kg / 90 kg.",
+ "c-ak-ball": "AK 161: fletë kontrolli. Pika e kontrollit / vëzhgimi: doreza / horizontale; treguesi i sigurisë / ende i papërcaktuar¹; shenja e konsumimit / në zonën pozitive.",
+ "c-ak-friction": "AKS: kontakti te sfera. Dy jastëkë fërkimi përballë njëri-tjetrit te sfera, në prerje skematike.",
+ "c-ak-class": "Pasqyrë e magazinës: klasat e pjesëve. Ndarja / shënimi: 01 / A50; 02 / B50; 03 / D50.",
+ "c-ak-transfer": "Lidhësja e pasme: rruga e ngarkesës. Në të ndodhen pajisja lidhëse, mbajtësja M dhe korniza e shasisë.",
+ "c-ak-log": "JSK 37: pjesë nga ditari i mjetit. Koha / shënimi: dje në orën 16:00 / u kontrollua mbyllja; sot para nisjes / nuk ka shënim.",
+ "c-ak-axis": "Lidhja e shufrës së tërheqjes te rimorkioja. A: nyjë në planin vertikal; B: lidhje e ngurtë."
+}

@@ -1,0 +1,3115 @@
+[
+ {
+  "id": "C-AGS-001",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Viertaktverfahren",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "In quale fase il motore diesel a quattro tempi raffigurato aspira aria fresca?",
+  "options": [
+   "I",
+   "II",
+   "IV"
+  ],
+  "correct_index": 0,
+  "explanation": "La valvola di aspirazione è aperta e il pistone che scende aumenta il volume nel cilindro.",
+  "option_explanations": [
+   "La valvola di aspirazione è aperta e il pistone che scende aumenta il volume nel cilindro.",
+   "Con le valvole chiuse, il pistone che sale comprime l’aria intrappolata.",
+   "La valvola di scarico aperta permette ai gas di scarico di uscire mentre il pistone sale."
+  ],
+  "image_id": "c-ags-001",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viertaktverfahren"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-002",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Viertaktverfahren",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Perché l’aria nella fase II si scalda già prima dell’iniezione?",
+  "options": [
+   "La valvola di scarico reimmette gas di scarico caldi.",
+   "Durante la compressione, il pistone compie lavoro sull’aria.",
+   "L’iniettore scalda l’aria con una scintilla."
+  ],
+  "correct_index": 1,
+  "explanation": "Con le valvole chiuse, il volume diminuisce e la temperatura aumenta.",
+  "option_explanations": [
+   "Nella fase rappresentata, la valvola di scarico è chiusa.",
+   "Con le valvole chiuse, il volume diminuisce e la temperatura aumenta.",
+   "Un iniettore diesel dosa il carburante e non produce scintille di accensione."
+  ],
+  "image_id": "c-ags-001",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viertaktverfahren"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-003",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Viertaktverfahren",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Nelle fasi I e III il pistone scende. Che cosa distingue la fase III dalla fase I?",
+  "options": [
+   "I gas della combustione, espandendosi, spingono il pistone.",
+   "Il pistone aspira aria fresca attraverso la valvola di aspirazione aperta.",
+   "Il pistone espelle i gas attraverso la valvola di scarico aperta."
+  ],
+  "correct_index": 0,
+  "explanation": "Nella fase utile i gas trasmettono energia al manovellismo.",
+  "option_explanations": [
+   "Nella fase utile i gas trasmettono energia al manovellismo.",
+   "Questo descrive la fase I.",
+   "Succede durante la corsa ascendente nella fase IV."
+  ],
+  "image_id": "c-ags-001",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viertaktverfahren"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-004",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kurbeltrieb",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Quale componente collega, nella sezione illustrata, lo spinotto del pistone al perno di manovella?",
+  "options": [
+   "I",
+   "III",
+   "II"
+  ],
+  "correct_index": 2,
+  "explanation": "La biella collega il pistone al perno eccentrico dell’albero motore.",
+  "option_explanations": [
+   "Il pistone riceve la pressione dei gas. Non arriva fino al perno di manovella.",
+   "L’albero motore porta il perno di manovella e fornisce il moto rotatorio in uscita.",
+   "La biella collega il pistone al perno eccentrico dell’albero motore."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kurbeltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-005",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kurbeltrieb",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Qual è l’effetto dello scostamento del perno di manovella rispetto all’asse di rotazione III?",
+  "options": [
+   "La forza della biella può generare una coppia sull’albero motore.",
+   "Determina la durata di apertura delle valvole.",
+   "Dosa la quantità di carburante iniettata."
+  ],
+  "correct_index": 0,
+  "explanation": "Al di fuori dei punti morti, il perno eccentrico fornisce alla forza un braccio di leva efficace.",
+  "option_explanations": [
+   "Al di fuori dei punti morti, il perno eccentrico fornisce alla forza un braccio di leva efficace.",
+   "La durata di apertura è stabilita dalla distribuzione.",
+   "Il dosaggio avviene nel sistema di iniezione."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kurbeltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-006",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kurbeltrieb",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Che cosa fa il componente I quando l’albero motore compie due giri in un ciclo completo a quattro tempi?",
+  "options": [
+   "Compie due corse.",
+   "Compie otto corse.",
+   "Compie quattro corse."
+  ],
+  "correct_index": 2,
+  "explanation": "Per ogni giro dell’albero motore il pistone si muove una volta verso l’alto e una verso il basso. 2 × 2 = 4 corse.",
+  "option_explanations": [
+   "Due corse corrispondono soltanto a un giro dell’albero motore.",
+   "Otto corse richiederebbero quattro giri dell’albero motore.",
+   "Per ogni giro dell’albero motore il pistone si muove una volta verso l’alto e una verso il basso. 2 × 2 = 4 corse."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kurbeltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-007",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Abgasturbolader und Ladeluft",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Quale flusso aziona la girante della turbina nello schema?",
+  "options": [
+   "Il gas di scarico proveniente dal cilindro.",
+   "L’aria fresca proveniente dal filtro dell’aria.",
+   "L’aria di sovralimentazione a valle del refrigeratore."
+  ],
+  "correct_index": 0,
+  "explanation": "Il gas in uscita trasferisce energia alla turbina.",
+  "option_explanations": [
+   "Il gas in uscita trasferisce energia alla turbina.",
+   "L’aria fresca raggiunge il compressore e vi viene compressa.",
+   "L’aria refrigerata va all’aspirazione e non aziona la turbina."
+  ],
+  "image_id": "c-ags-003",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TURBO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasturbolader und Ladeluft"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-008",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Abgasturbolader und Ladeluft",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Che cosa trasmette il collegamento tratteggiato tra le due giranti?",
+  "options": [
+   "La coppia tramite un albero comune.",
+   "La pressione dei gas di scarico tramite un condotto di collegamento.",
+   "L’aria di sovralimentazione di ritorno verso il lato di scarico."
+  ],
+  "correct_index": 0,
+  "explanation": "La turbina aziona meccanicamente il compressore.",
+  "option_explanations": [
+   "La turbina aziona meccanicamente il compressore.",
+   "I percorsi dei gas qui sono separati.",
+   "L’albero non è un condotto dell’aria."
+  ],
+  "image_id": "c-ags-003",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TURBO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasturbolader und Ladeluft"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-009",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Abgasturbolader und Ladeluft",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Quale effetto ha il refrigeratore nel percorso dell’aria evidenziato in turchese, a pressione pressoché costante?",
+  "options": [
+   "Il refrigeratore sostituisce la compressione dell’aria aspirata.",
+   "L’aria di sovralimentazione raffreddata ha una densità più elevata.",
+   "L’aria di sovralimentazione raffreddata ha una percentuale di ossigeno più elevata."
+  ],
+  "correct_index": 1,
+  "explanation": "Nello stesso volume si trova quindi una massa d’aria maggiore.",
+  "option_explanations": [
+   "È la girante del compressore ad aumentare la pressione.",
+   "Nello stesso volume si trova quindi una massa d’aria maggiore.",
+   "Il raffreddamento modifica qui la densità, non la composizione dell’aria secca."
+  ],
+  "image_id": "c-ags-003",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TURBO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasturbolader und Ladeluft"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-010",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Common-Rail-Einspritzung",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "In questo sistema common rail, il componente I non eroga più carburante. Che cosa accade alla pressione nel rail mentre l’iniezione prosegue?",
+  "options": [
+   "Sale perché gli iniettori erogano carburante.",
+   "Resta costante indefinitamente grazie al volume dell’accumulatore.",
+   "Scende perché viene prelevato carburante senza che ne venga fornito altro."
+  ],
+  "correct_index": 2,
+  "explanation": "Senza apporto dalla pompa ad alta pressione, la pressione scende se il prelievo continua.",
+  "option_explanations": [
+   "Il prelievo non aumenta la pressione nell’accumulatore.",
+   "Il rail attenua le oscillazioni di pressione, ma non sostituisce l’alimentazione.",
+   "Senza apporto dalla pompa ad alta pressione, la pressione scende se il prelievo continua."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL",
+   "AGS-PUMPE",
+   "AGS-INJEKT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Common-Rail-Einspritzung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-011",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Common-Rail-Einspritzung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Quale funzione svolge il componente II tra una pompa e più iniettori?",
+  "options": [
+   "Associare meccanicamente a ogni cilindro una corsa distinta della pompa.",
+   "Mettere il carburante sotto pressione a disposizione degli iniettori tramite un sistema comune.",
+   "Ripartire la quantità d’aria tra i cilindri."
+  ],
+  "correct_index": 1,
+  "explanation": "Il rail accumula carburante e alimenta più uscite.",
+  "option_explanations": [
+   "Nel sistema common rail, la generazione della pressione e l’iniezione sono separate.",
+   "Il rail accumula carburante e alimenta più uscite.",
+   "I condotti disegnati trasportano gasolio."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL",
+   "AGS-PUMPE",
+   "AGS-INJEKT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Common-Rail-Einspritzung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-012",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Common-Rail-Einspritzung",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Il motore deve iniettare in un altro momento, a parità di pressione nel rail. Quale evento deve cambiare tempistica?",
+  "options": [
+   "L’apertura dell’iniettore interessato.",
+   "L’inizio della mandata della pompa di alimentazione.",
+   "L’apertura della valvola di aspirazione."
+  ],
+  "correct_index": 0,
+  "explanation": "Il comando dell’iniettore determina l’inizio dell’iniezione.",
+  "option_explanations": [
+   "Il comando dell’iniettore determina l’inizio dell’iniezione.",
+   "La pompa di alimentazione assicura l’apporto di carburante e non avvia le singole iniezioni.",
+   "La distribuzione stabilisce i tempi di ricambio dei gas, non invia il comando all’iniettore."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL",
+   "AGS-PUMPE",
+   "AGS-INJEKT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Common-Rail-Einspritzung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-013",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Treibstoffaufbereitung",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Che cosa rimane trattenuto nel materiale filtrante in corrispondenza di I?",
+  "options": [
+   "Particelle solide di impurità del gasolio.",
+   "Tutto il carburante liquido.",
+   "L’aria aspirata per la combustione."
+  ],
+  "correct_index": 0,
+  "explanation": "Il materiale filtrante trattiene le particelle che potrebbero compromettere il sistema di iniezione.",
+  "option_explanations": [
+   "Il materiale filtrante trattiene le particelle che potrebbero compromettere il sistema di iniezione.",
+   "Il gasolio pulito deve poter attraversare il materiale filtrante.",
+   "Il flusso d’aria non passa attraverso il filtro del gasolio."
+  ],
+  "image_id": "c-ags-005",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FILTER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffaufbereitung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-014",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Treibstoffaufbereitung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Quale liquido è previsto che si raccolga nella camera II?",
+  "options": [
+   "L’acqua separata.",
+   "Il gasolio filtrato destinato all’iniezione.",
+   "La condensa del refrigeratore dell’aria di sovralimentazione."
+  ],
+  "correct_index": 0,
+  "explanation": "Il separatore estrae l’acqua dal carburante e la raccoglie a parte.",
+  "option_explanations": [
+   "Il separatore estrae l’acqua dal carburante e la raccoglie a parte.",
+   "Il gasolio filtrato esce dall’unità dal lato pulito.",
+   "La camera fa parte del circuito del carburante."
+  ],
+  "image_id": "c-ags-005",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FILTER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffaufbereitung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-015",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Treibstoffaufbereitung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Perché l’unità raffigurata è posta sul percorso verso il sistema di iniezione?",
+  "options": [
+   "Protegge i componenti di precisione a valle da particelle e acqua.",
+   "Genera la pressione d’iniezione dopo il filtro.",
+   "Determina la quantità iniettata dopo il filtro."
+  ],
+  "correct_index": 0,
+  "explanation": "Particelle e acqua vengono rimosse prima che il gasolio raggiunga questi componenti.",
+  "option_explanations": [
+   "Particelle e acqua vengono rimosse prima che il gasolio raggiunga questi componenti.",
+   "Per aumentare la pressione è necessaria una pompa.",
+   "La quantità di carburante da iniettare è dosata dal sistema di iniezione."
+  ],
+  "image_id": "c-ags-005",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FILTER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffaufbereitung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-016",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kühlmittelkreislauf",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Nel sistema a due circuiti illustrato, quale percorso resta inizialmente quasi chiuso per effetto del termostato a motore freddo?",
+  "options": [
+   "L’intero percorso attraverso il motore.",
+   "Il percorso attraverso il radiatore del veicolo.",
+   "Il percorso di ritorno dal bypass alla pompa."
+  ],
+  "correct_index": 1,
+  "explanation": "Così, durante il riscaldamento, il motore cede meno calore attraverso il radiatore grande.",
+  "option_explanations": [
+   "Il liquido di raffreddamento deve poter circolare anche nel circuito piccolo.",
+   "Così, durante il riscaldamento, il motore cede meno calore attraverso il radiatore grande.",
+   "Qui questo percorso fa parte del circuito piccolo."
+  ],
+  "image_id": "c-ags-006",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelkreislauf"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-017",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kühlmittelkreislauf",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Quale componente mantiene in circolazione il liquido anche quando il ramo del radiatore è chiuso?",
+  "options": [
+   "La pompa del liquido di raffreddamento.",
+   "Il termostato.",
+   "La ventola del radiatore."
+  ],
+  "correct_index": 0,
+  "explanation": "Fa circolare il liquido nel circuito piccolo ancora aperto.",
+  "option_explanations": [
+   "Fa circolare il liquido nel circuito piccolo ancora aperto.",
+   "Modifica il percorso del flusso, ma non svolge la funzione di una pompa.",
+   "Muove l’aria, non il liquido di raffreddamento nel motore."
+  ],
+  "image_id": "c-ags-006",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelkreislauf"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-018",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kühlmittelkreislauf",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "All’aumentare della temperatura, il regolatore apre maggiormente il ramo superiore. Che cosa cambia subito?",
+  "options": [
+   "La ventola deve girare allo stesso regime della pompa.",
+   "Può circolare più liquido di raffreddamento attraverso il radiatore del veicolo.",
+   "Aumenta la quantità di liquido di raffreddamento nel sistema."
+  ],
+  "correct_index": 1,
+  "explanation": "Un passaggio più ampio consente di cedere più calore attraverso il radiatore.",
+  "option_explanations": [
+   "L’apertura del passaggio del liquido non collega i regimi di rotazione.",
+   "Un passaggio più ampio consente di cedere più calore attraverso il radiatore.",
+   "Aprire un ramo non aggiunge liquido al sistema chiuso."
+  ],
+  "image_id": "c-ags-006",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelkreislauf"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-019",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Wärmeabgabe am Kühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Con le temperature in entrata mostrate, in quale direzione si trasferisce il calore?",
+  "options": [
+   "Dall’aria al liquido di raffreddamento più caldo.",
+   "Dalla massa radiante all’aria.",
+   "Non c’è trasferimento di calore finché i due fluidi non si mescolano."
+  ],
+  "correct_index": 1,
+  "explanation": "Il liquido di raffreddamento, più caldo, cede calore all’aria circostante attraverso le pareti del radiatore.",
+  "option_explanations": [
+   "Questa sarebbe la direzione opposta del flusso di calore.",
+   "Il liquido di raffreddamento, più caldo, cede calore all’aria circostante attraverso le pareti del radiatore.",
+   "Il calore arriva all’aria anche attraverso le pareti dei tubi che separano i fluidi e attraverso le alette."
+  ],
+  "image_id": "c-ags-007",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wärmeabgabe am Kühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-020",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Wärmeabgabe am Kühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "L’autocarro è fermo a motore acceso. Quale elemento può mantenere il flusso d’aria disegnato anche in assenza di aria generata dal movimento del veicolo?",
+  "options": [
+   "La pompa del liquido di raffreddamento.",
+   "La ventola in funzione.",
+   "Il vaso di espansione."
+  ],
+  "correct_index": 1,
+  "explanation": "Il flusso d’aria che genera è efficace anche quando il veicolo è fermo.",
+  "option_explanations": [
+   "Muove il liquido nel circuito di raffreddamento.",
+   "Il flusso d’aria che genera è efficace anche quando il veicolo è fermo.",
+   "Lascia spazio alle variazioni di volume del liquido di raffreddamento."
+  ],
+  "image_id": "c-ags-007",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wärmeabgabe am Kühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-021",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Wärmeabgabe am Kühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Perché è utile un’ampia superficie alettata tra i tubi del liquido di raffreddamento?",
+  "options": [
+   "Aumenta allo stesso modo la quantità di liquido contenuta.",
+   "Agisce da pompa aumentando la pressione del liquido di raffreddamento.",
+   "Aumenta la superficie di scambio termico con l’aria."
+  ],
+  "correct_index": 2,
+  "explanation": "Una superficie utile più ampia facilita la cessione di calore.",
+  "option_explanations": [
+   "Le alette sono sul lato dell’aria e non formano un serbatoio supplementare per il liquido.",
+   "Le alette sono superfici passive di scambio termico.",
+   "Una superficie utile più ampia facilita la cessione di calore."
+  ],
+  "image_id": "c-ags-007",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wärmeabgabe am Kühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-022",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Druckumlaufschmierung",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Da quale zona aspira l’olio la pompa nel sistema a carter umido illustrato?",
+  "options": [
+   "Dalla coppa dell’olio.",
+   "Dall’alloggiamento del filtro dell’aria.",
+   "Dal vaso di espansione del liquido di raffreddamento."
+  ],
+  "correct_index": 0,
+  "explanation": "Qui si raccoglie l’olio che ritorna dal motore.",
+  "option_explanations": [
+   "Qui si raccoglie l’olio che ritorna dal motore.",
+   "Il filtro dell’aria fa parte del condotto di aspirazione.",
+   "Il vaso contiene liquido di raffreddamento e appartiene a un circuito separato."
+  ],
+  "image_id": "c-ags-008",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckumlaufschmierung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-023",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Druckumlaufschmierung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Qual è lo scopo del filtro nel percorso di mandata illustrato?",
+  "options": [
+   "Trattenere le particelle trasportate dall’olio prima dei punti di lubrificazione.",
+   "Separare completamente il flusso d’olio dal cuscinetto.",
+   "Provvedere alla rotazione della pompa dell’olio."
+  ],
+  "correct_index": 0,
+  "explanation": "L’olio filtrato attraversa il materiale filtrante e prosegue verso i cuscinetti.",
+  "option_explanations": [
+   "L’olio filtrato attraversa il materiale filtrante e prosegue verso i cuscinetti.",
+   "Un percorso di mandata interrotto impedirebbe la lubrificazione.",
+   "Il filtro non svolge una funzione di azionamento meccanico."
+  ],
+  "image_id": "c-ags-008",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckumlaufschmierung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-024",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Druckumlaufschmierung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Quale effetto deve produrre l’olio apportato tra le superfici mobili del cuscinetto?",
+  "options": [
+   "Limitare la pressione dell’olio a un valore fisso per tutti i cuscinetti.",
+   "Formare un film lubrificante capace di sostenere il carico.",
+   "Trattenere le particelle di usura nel gioco del cuscinetto."
+  ],
+  "correct_index": 1,
+  "explanation": "Il film riduce il contatto diretto e l’usura.",
+  "option_explanations": [
+   "La limitazione della pressione avviene nel circuito dell’olio e non è la funzione principale del meato di lubrificazione.",
+   "Il film riduce il contatto diretto e l’usura.",
+   "Le particelle devono essere portate via e trattenute dal filtro."
+  ],
+  "image_id": "c-ags-008",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckumlaufschmierung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-025",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorölkühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Quali due fluidi attraversano il refrigeratore dell’olio motore illustrato?",
+  "options": [
+   "Olio motore e liquido di raffreddamento.",
+   "Olio motore e aria di aspirazione.",
+   "Gasolio e liquido di raffreddamento."
+  ],
+  "correct_index": 0,
+  "explanation": "I due condotti separati sono destinati a questi due fluidi.",
+  "option_explanations": [
+   "I due condotti separati sono destinati a questi due fluidi.",
+   "In questo esempio il secondo condotto trasporta liquido del circuito di raffreddamento.",
+   "Il condotto caldo è collegato al circuito di lubrificazione."
+  ],
+  "image_id": "c-ags-009",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TAUSCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorölkühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-026",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorölkühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "L’olio entra a una temperatura più alta del liquido di raffreddamento. In quale direzione passa il calore attraverso la parete divisoria?",
+  "options": [
+   "Dal liquido di raffreddamento all’olio più caldo.",
+   "Dall’olio al liquido di raffreddamento.",
+   "Esclusivamente nel senso di scorrimento dell’olio."
+  ],
+  "correct_index": 1,
+  "explanation": "La differenza di temperatura fa passare il calore dal fluido più caldo a quello più freddo.",
+  "option_explanations": [
+   "Questo contraddirebbe la differenza di temperatura indicata.",
+   "La differenza di temperatura fa passare il calore dal fluido più caldo a quello più freddo.",
+   "Il calore può passare attraverso la parete anche trasversalmente al flusso."
+  ],
+  "image_id": "c-ags-009",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TAUSCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorölkühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-027",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorölkühler",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Che cosa implica la parete divisoria continua durante il normale funzionamento?",
+  "options": [
+   "Il calore può attraversarla, ma i due fluidi restano separati.",
+   "Piccole quantità di olio devono passare nel condotto di raffreddamento.",
+   "I due fluidi devono avere la stessa pressione di esercizio."
+  ],
+  "correct_index": 0,
+  "explanation": "In uno scambiatore di calore non è necessario mescolare i fluidi per trasferire calore.",
+  "option_explanations": [
+   "In uno scambiatore di calore non è necessario mescolare i fluidi per trasferire calore.",
+   "Qui non è previsto alcuno scambio di materia.",
+   "Circuiti separati possono avere pressioni diverse."
+  ],
+  "image_id": "c-ags-009",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TAUSCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorölkühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-028",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Reibkupplung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "In quale fase della misurazione, mentre la frizione ad attrito trasmette il carico, non c’è differenza di regime tra i suoi due lati?",
+  "options": [
+   "I",
+   "III",
+   "II"
+  ],
+  "correct_index": 1,
+  "explanation": "In III entrambi i lati girano a 1200 giri/min. Secondo la prova, la frizione è innestata.",
+  "option_explanations": [
+   "Il lato motore gira mentre il lato cambio è fermo.",
+   "In III entrambi i lati girano a 1200 giri/min. Secondo la prova, la frizione è innestata.",
+   "Tra 1100 e 600 giri/min c’è ancora slittamento."
+  ],
+  "image_id": "c-ags-010",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Reibkupplung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-029",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Reibkupplung",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Nella fase II la frizione trasmette coppia. Dove viene trasformata in calore una parte dell’energia a causa dei due regimi diversi?",
+  "options": [
+   "Solo nei denti del cambio che ingranano tra loro.",
+   "Solo nel volano, sotto forma di energia di rotazione supplementare.",
+   "Sulle superfici di attrito che slittano l’una sull’altra."
+  ],
+  "correct_index": 2,
+  "explanation": "Lo slittamento sotto carico genera calore per attrito.",
+  "option_explanations": [
+   "La differenza di regime misurata è già presente tra i due lati della frizione.",
+   "Il volano accumula energia sotto forma di moto rotatorio. Il calore per attrito si produce dove le superfici della frizione scorrono l’una sull’altra sotto carico.",
+   "Lo slittamento sotto carico genera calore per attrito."
+  ],
+  "image_id": "c-ags-010",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Reibkupplung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-030",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Reibkupplung",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Nella fase I la frizione è completamente disinnestata. È inserita una marcia e il motore gira. Come può il veicolo rimanere comunque fermo?",
+  "options": [
+   "Il rapporto finale dell’asse azzera il regime alla ruota.",
+   "La frizione frena l’albero motore fino ad arrestarlo.",
+   "Tra il motore e l’ingresso del cambio non si trasmette coppia motrice."
+  ],
+  "correct_index": 2,
+  "explanation": "Con le superfici di attrito separate, il motore può girare indipendentemente dagli organi di trasmissione fermi.",
+  "option_explanations": [
+   "Il rapporto finale fisso non interrompe la trasmissione.",
+   "Il motore continua a girare. La frizione disinnestata non ne arresta l’albero.",
+   "Con le superfici di attrito separate, il motore può girare indipendentemente dagli organi di trasmissione fermi."
+  ],
+  "image_id": "c-ags-010",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Reibkupplung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-031",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Mechanischer Kraftweg",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "In quale punto della trazione posteriore illustrata si trova il collegamento disinnestabile subito prima del cambio?",
+  "options": [
+   "In II",
+   "In I",
+   "In III"
+  ],
+  "correct_index": 1,
+  "explanation": "I rappresenta la frizione tra il motore e il cambio.",
+  "option_explanations": [
+   "II copre la distanza tra il cambio e il gruppo di trasmissione dell’asse.",
+   "I rappresenta la frizione tra il motore e il cambio.",
+   "III è nella zona del gruppo di trasmissione dell’asse."
+  ],
+  "image_id": "c-ags-011",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WELLE",
+   "AGS-DIFF",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Mechanischer Kraftweg"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-032",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Mechanischer Kraftweg",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Quale componente nel tratto II trasmette la coppia longitudinalmente al gruppo di trasmissione dell’asse posteriore?",
+  "options": [
+   "L’albero a camme.",
+   "L’albero di trasmissione cardanico.",
+   "Il semiasse laterale."
+  ],
+  "correct_index": 1,
+  "explanation": "Collega l’uscita del cambio al gruppo di trasmissione dell’asse, situato a distanza.",
+  "option_explanations": [
+   "Fa parte della distribuzione del motore.",
+   "Collega l’uscita del cambio al gruppo di trasmissione dell’asse, situato a distanza.",
+   "Il semiasse va dal differenziale alla ruota."
+  ],
+  "image_id": "c-ags-011",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WELLE",
+   "AGS-DIFF",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Mechanischer Kraftweg"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-033",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Mechanischer Kraftweg",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Dopo III il percorso della coppia si biforca. Quali elementi trasmettono la coppia da lì alle due ruote?",
+  "options": [
+   "L’albero di ingresso e l’albero di uscita del cambio.",
+   "L’albero a camme di aspirazione e quello di scarico.",
+   "Il semiasse sinistro e il semiasse destro."
+  ],
+  "correct_index": 2,
+  "explanation": "Ogni ruota motrice è collegata al differenziale mediante il proprio semiasse.",
+  "option_explanations": [
+   "Questi alberi si trovano a monte dell’albero di trasmissione cardanico.",
+   "Questi alberi comandano le valvole e non azionano le ruote.",
+   "Ogni ruota motrice è collegata al differenziale mediante il proprio semiasse."
+  ],
+  "image_id": "c-ags-011",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WELLE",
+   "AGS-DIFF",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Mechanischer Kraftweg"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-034",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Zahnradpaar",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "A quale regime gira la ruota dentata II se la ruota dentata I, più piccola, la aziona a 1200 giri/min?",
+  "options": [
+   "400 giri/min",
+   "600 giri/min",
+   "3600 giri/min"
+  ],
+  "correct_index": 0,
+  "explanation": "Il rapporto è 60 : 20 = 3. L’uscita gira a 1200 ÷ 3 = 400 giri/min.",
+  "option_explanations": [
+   "Il rapporto è 60 : 20 = 3. L’uscita gira a 1200 ÷ 3 = 400 giri/min.",
+   "Per questo valore servirebbe un rapporto di riduzione di 2 anziché di 3.",
+   "Questo valore si ottiene scambiando l’organo motore e quello condotto."
+  ],
+  "image_id": "c-ags-012",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Zahnradpaar"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-035",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Zahnradpaar",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Se alla ruota dentata I si applicano 150 Nm, quale coppia si ottiene idealmente alla ruota dentata II?",
+  "options": [
+   "50 Nm",
+   "150 Nm",
+   "450 Nm"
+  ],
+  "correct_index": 2,
+  "explanation": "Senza perdite la coppia aumenta di un fattore 60 ÷ 20 = 3. Si ottengono quindi 150 × 3 = 450 Nm.",
+  "option_explanations": [
+   "Dividere per tre corrisponde al rapporto inverso.",
+   "Una coppia uguale sarebbe da attendersi con un rapporto senza perdite di 1 : 1.",
+   "Senza perdite la coppia aumenta di un fattore 60 ÷ 20 = 3. Si ottengono quindi 150 × 3 = 450 Nm."
+  ],
+  "image_id": "c-ags-012",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Zahnradpaar"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-036",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Zahnradpaar",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "In quale direzione ruotano le due ruote con dentatura esterna raffigurate quando ingranano direttamente?",
+  "options": [
+   "In direzioni opposte.",
+   "Nella stessa direzione a regimi differenti.",
+   "Alternativamente, con una ruota ferma mentre gira l’altra."
+  ],
+  "correct_index": 0,
+  "explanation": "Nel punto di ingranamento, un dente spinge la ruota opposta in senso di rotazione contrario.",
+  "option_explanations": [
+   "Nel punto di ingranamento, un dente spinge la ruota opposta in senso di rotazione contrario.",
+   "I regimi sono effettivamente diversi, ma le ruote girano in sensi opposti.",
+   "Quando sono in presa e il sistema è in funzione, entrambe le ruote ruotano contemporaneamente."
+  ],
+  "image_id": "c-ags-012",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Zahnradpaar"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-037",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Getriebestufen",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "A parità di coppia in ingresso, quale stadio fornisce idealmente la coppia più elevata in uscita?",
+  "options": [
+   "Stadio I",
+   "Stadio II",
+   "Stadio III"
+  ],
+  "correct_index": 0,
+  "explanation": "La maggiore riduzione moltiplica maggiormente la coppia.",
+  "option_explanations": [
+   "La maggiore riduzione moltiplica maggiormente la coppia.",
+   "Il rapporto di riduzione intermedio moltiplica la coppia meno dello stadio I.",
+   "Con un rapporto 1 : 1, in condizioni ideali la coppia è trasmessa senza variazioni."
+  ],
+  "image_id": "c-ags-013",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Getriebestufen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-038",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Getriebestufen",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Passando alla marcia superiore da II a III, il regime in uscita rimane invariato. Come varia il regime necessario in ingresso?",
+  "options": [
+   "Raddoppia.",
+   "Non cambia.",
+   "Si dimezza."
+  ],
+  "correct_index": 2,
+  "explanation": "Il rapporto scende da 2 : 1 a 1 : 1. A parità di regime in uscita, in ingresso occorre la metà del regime precedente.",
+  "option_explanations": [
+   "Ciò varrebbe nel passaggio inverso, da III a II.",
+   "Il nuovo rapporto richiede un regime d’ingresso diverso a parità di regime in uscita.",
+   "Il rapporto scende da 2 : 1 a 1 : 1. A parità di regime in uscita, in ingresso occorre la metà del regime precedente."
+  ],
+  "image_id": "c-ags-013",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Getriebestufen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-039",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Getriebestufen",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Con quale stadio l’albero d’ingresso e quello d’uscita girano allo stesso regime?",
+  "options": [
+   "III",
+   "II",
+   "I"
+  ],
+  "correct_index": 0,
+  "explanation": "Per III, la tabella indica il rapporto 1 : 1.",
+  "option_explanations": [
+   "Per III, la tabella indica il rapporto 1 : 1.",
+   "Con un rapporto 2 : 1, l’ingresso gira a velocità doppia rispetto all’uscita.",
+   "Con un rapporto 4 : 1, l’ingresso gira a velocità quadrupla."
+  ],
+  "image_id": "c-ags-013",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Getriebestufen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-040",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Achsdifferenzial",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Quale ruota dell’asse motore percorre il tratto più lungo nella curva a sinistra raffigurata?",
+  "options": [
+   "La ruota sinistra.",
+   "Entrambe percorrono tratti della stessa lunghezza.",
+   "La ruota destra."
+  ],
+  "correct_index": 2,
+  "explanation": "Segue l’arco esterno della curva, che ha raggio maggiore.",
+  "option_explanations": [
+   "È più vicina al centro della curva.",
+   "A parità di durata, raggi diversi non implicano la stessa distanza percorsa.",
+   "Segue l’arco esterno della curva, che ha raggio maggiore."
+  ],
+  "image_id": "c-ags-014",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-DIFF"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Achsdifferenzial"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-041",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Achsdifferenzial",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "In che modo il differenziale dell’asse non bloccato consente di percorrere la curva illustrata con pneumatici di uguali dimensioni che rotolano senza slittare?",
+  "options": [
+   "Obbliga entrambe le ruote a girare allo stesso regime.",
+   "Consente alle ruote di girare a regimi diversi.",
+   "Separa completamente la ruota interna alla curva dalla trasmissione."
+  ],
+  "correct_index": 1,
+  "explanation": "La ruota esterna può compiere più giri nello stesso tempo.",
+  "option_explanations": [
+   "In tal caso, non si potrebbero percorrere entrambe le traiettorie indicate senza slittamento.",
+   "La ruota esterna può compiere più giri nello stesso tempo.",
+   "Per compensare la differenza di regime non occorre separare la ruota dalla trasmissione."
+  ],
+  "image_id": "c-ags-014",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-DIFF"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Achsdifferenzial"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-042",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Achsdifferenzial",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Quale conseguenza avrebbe il bloccaggio rigido del differenziale dell’asse nella stessa curva su una carreggiata con buona aderenza?",
+  "options": [
+   "La ruota esterna potrebbe girare ancora più velocemente in modo indipendente.",
+   "Il raggio di curva delle due tracce diventerebbe uguale.",
+   "Verrebbe impedita la necessaria differenza di regime."
+  ],
+  "correct_index": 2,
+  "explanation": "I diversi tragitti dovrebbero essere compensati dallo slittamento degli pneumatici o da tensioni nella trasmissione.",
+  "option_explanations": [
+   "Il bloccaggio vincola i due semiassi allo stesso regime.",
+   "La carreggiata del veicolo rimane la stessa anche con il differenziale bloccato.",
+   "I diversi tragitti dovrebbero essere compensati dallo slittamento degli pneumatici o da tensioni nella trasmissione."
+  ],
+  "image_id": "c-ags-014",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-DIFF"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Achsdifferenzial"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-043",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Automatisiertes Schaltgetriebe",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Nello schema del cambio automatizzato, quale elemento decide, sulla base dei dati di funzionamento, se richiedere un cambio di marcia?",
+  "options": [
+   "L’attuatore della frizione.",
+   "La centralina.",
+   "La forcella del cambio."
+  ],
+  "correct_index": 1,
+  "explanation": "Elabora i segnali in ingresso e comanda gli attuatori.",
+  "option_explanations": [
+   "Esegue il comando di regolazione della frizione.",
+   "Elabora i segnali in ingresso e comanda gli attuatori.",
+   "Esegue un movimento meccanico nel cambio."
+  ],
+  "image_id": "c-ags-015",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-AMT",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Automatisiertes Schaltgetriebe"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-044",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Automatisiertes Schaltgetriebe",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Quale elemento attuatore muove il comando della frizione in questo sistema?",
+  "options": [
+   "Attuatore II.",
+   "Sensore di regime.",
+   "Attuatore I."
+  ],
+  "correct_index": 2,
+  "explanation": "I è collegato al meccanismo di disinnesto.",
+  "option_explanations": [
+   "II è collegato al comando delle marce.",
+   "Trasmette un valore misurato e non muove la frizione.",
+   "I è collegato al meccanismo di disinnesto."
+  ],
+  "image_id": "c-ags-015",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-AMT",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Automatisiertes Schaltgetriebe"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-045",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Automatisiertes Schaltgetriebe",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Perché questo cambio automatizzato ha bisogno di una frizione pur non avendo un pedale della frizione?",
+  "options": [
+   "Per fissare in modo permanente il rapporto finale dell’asse.",
+   "Per sostituire tutti i rapporti selezionabili a ingranaggi.",
+   "Per interrompere e ripristinare la trasmissione di coppia alla partenza e durante il cambio marcia."
+  ],
+  "correct_index": 2,
+  "explanation": "Alla partenza la frizione ristabilisce il collegamento gradualmente. Durante il cambio marcia l’attuatore può interrompere e ristabilire la trasmissione di coppia.",
+  "option_explanations": [
+   "Il rapporto è determinato dalle dentature degli ingranaggi.",
+   "I rapporti selezionabili restano parte integrante del cambio.",
+   "Alla partenza la frizione ristabilisce il collegamento gradualmente. Durante il cambio marcia l’attuatore può interrompere e ristabilire la trasmissione di coppia."
+  ],
+  "image_id": "c-ags-015",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-AMT",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Automatisiertes Schaltgetriebe"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-046",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Batteriesatz",
+  "type": "Berechnung",
+  "difficulty": "Grundlagen",
+  "question": "Qual è la tensione nominale tra i due poli esterni del collegamento in serie illustrato?",
+  "options": [
+   "12 V",
+   "48 V",
+   "24 V"
+  ],
+  "correct_index": 2,
+  "explanation": "Collegando le batterie in serie con lo stesso verso, le tensioni si sommano: 12 V + 12 V = 24 V.",
+  "option_explanations": [
+   "È la tensione nominale di una sola batteria.",
+   "Servirebbero quattro di queste batterie in serie.",
+   "Collegando le batterie in serie con lo stesso verso, le tensioni si sommano: 12 V + 12 V = 24 V."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Batteriesatz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-047",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Batteriesatz",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Qual è la capacità nominale in Ah del gruppo raffigurato, costituito da due batterie uguali?",
+  "options": [
+   "200 Ah",
+   "100 Ah",
+   "50 Ah"
+  ],
+  "correct_index": 1,
+  "explanation": "Con il collegamento in serie attraversa entrambe le batterie la stessa corrente. La capacità rimane di 100 Ah.",
+  "option_explanations": [
+   "I valori in Ah si sommerebbero con un collegamento in parallelo.",
+   "Con il collegamento in serie attraversa entrambe le batterie la stessa corrente. La capacità rimane di 100 Ah.",
+   "Il collegamento in serie non dimezza la capacità in Ah."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Batteriesatz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-048",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Batteriesatz",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Qual è il contenuto energetico nominale calcolato dell’intero gruppo raffigurato?",
+  "options": [
+   "1,2 kWh",
+   "4,8 kWh",
+   "2,4 kWh"
+  ],
+  "correct_index": 2,
+  "explanation": "24 V × 100 Ah = 2400 Wh = 2,4 kWh.",
+  "option_explanations": [
+   "12 V × 100 Ah corrisponde soltanto a una delle due batterie.",
+   "Calcolare con 24 V e 200 Ah significherebbe raddoppiare contemporaneamente tensione e capacità.",
+   "24 V × 100 Ah = 2400 Wh = 2,4 kWh."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Batteriesatz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-049",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Start- und Ladesystem",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Il motore diesel è fermo. Durante il tentativo di avviamento il motorino fa girare l’albero motore. Quale conversione di energia avviene nel motorino?",
+  "options": [
+   "L’energia meccanica di rotazione si trasforma in energia elettrica.",
+   "L’energia chimica del gasolio si trasforma in energia di rotazione.",
+   "L’energia elettrica si trasforma in energia meccanica di rotazione."
+  ],
+  "correct_index": 2,
+  "explanation": "Il motore elettrico del dispositivo di avviamento è alimentato dalla batteria e fornisce coppia.",
+  "option_explanations": [
+   "Questa direzione è tipica di un generatore.",
+   "Il motorino di avviamento non brucia carburante.",
+   "Il motore elettrico del dispositivo di avviamento è alimentato dalla batteria e fornisce coppia."
+  ],
+  "image_id": "c-ags-017",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-GEN",
+   "AGS-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Start- und Ladesystem"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-050",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Start- und Ladesystem",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Che cosa avviene nel generatore del sistema di ricarica illustrato?",
+  "options": [
+   "La potenza elettrica serve a far girare l’albero motore all’avviamento.",
+   "L’energia elettrica è immagazzinata chimicamente per il prossimo avviamento.",
+   "La potenza meccanica di azionamento è convertita in potenza elettrica."
+  ],
+  "correct_index": 2,
+  "explanation": "L’albero motore aziona il generatore, che alimenta la rete elettrica di bordo.",
+  "option_explanations": [
+   "Questo è il compito del motorino di avviamento.",
+   "Questo è il compito della batteria durante la ricarica.",
+   "L’albero motore aziona il generatore, che alimenta la rete elettrica di bordo."
+  ],
+  "image_id": "c-ags-017",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-GEN",
+   "AGS-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Start- und Ladesystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-051",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Start- und Ladesystem",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Il motore gira e il generatore eroga più corrente di quanta ne richiedano le altre utenze. Dove può andare l’eccedenza se la batteria può riceverla?",
+  "options": [
+   "Al pignone del motorino di avviamento, che rimane sempre in presa.",
+   "Nella batteria, come corrente di carica.",
+   "Al collegamento a massa, come accumulatore di energia elettrica."
+  ],
+  "correct_index": 1,
+  "explanation": "La batteria può immagazzinare sotto forma chimica l’energia apportata.",
+  "option_explanations": [
+   "Il motorino di avviamento è disinnestato dopo l’avviamento.",
+   "La batteria può immagazzinare sotto forma chimica l’energia apportata.",
+   "Il collegamento a massa costituisce una via di ritorno e non accumula energia di carica."
+  ],
+  "image_id": "c-ags-017",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-GEN",
+   "AGS-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Start- und Ladesystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-052",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Verbraucher am Bordnetz",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Con conduttori ideali, quale tensione è presente ai capi di ciascuna delle due luci accese?",
+  "options": [
+   "12 V per ciascuna.",
+   "48 V per ciascuna.",
+   "24 V per ciascuna."
+  ],
+  "correct_index": 2,
+  "explanation": "Entrambi i rami sono direttamente tra le stesse linee di alimentazione.",
+  "option_explanations": [
+   "Ci si attenderebbe una divisione della tensione con due utenze uguali in serie.",
+   "Utenze in parallelo non aumentano la tensione di alimentazione.",
+   "Entrambi i rami sono direttamente tra le stesse linee di alimentazione."
+  ],
+  "image_id": "c-ags-018",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-STROM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Verbraucher am Bordnetz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-053",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Verbraucher am Bordnetz",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Si apre l’interruttore I; l’interruttore II rimane chiuso. Che cosa succede nel circuito illustrato?",
+  "options": [
+   "Entrambe le luci si spengono.",
+   "Ora la luce II è alimentata a tensione doppia.",
+   "Soltanto la luce II rimane accesa."
+  ],
+  "correct_index": 2,
+  "explanation": "Il suo ramo in parallelo mantiene un percorso chiuso per la corrente.",
+  "option_explanations": [
+   "L’interruttore I interrompe solo il suo ramo.",
+   "La tensione tra le linee rimane invariata.",
+   "Il suo ramo in parallelo mantiene un percorso chiuso per la corrente."
+  ],
+  "image_id": "c-ags-018",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-STROM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Verbraucher am Bordnetz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-054",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Verbraucher am Bordnetz",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Quale intensità di corrente attraversa il conduttore comune di alimentazione se il ramo I assorbe 2 A e il ramo II 3 A?",
+  "options": [
+   "5 A",
+   "3 A",
+   "1 A"
+  ],
+  "correct_index": 0,
+  "explanation": "Le correnti dei rami si sommano: 2 + 3 = 5 A.",
+  "option_explanations": [
+   "Le correnti dei rami si sommano: 2 + 3 = 5 A.",
+   "La corrente di un solo ramo, anche se maggiore, non comprende l’assorbimento di entrambi.",
+   "Le correnti fluiscono verso le utenze e non si sottraggono l’una dall’altra."
+  ],
+  "image_id": "c-ags-018",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-STROM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Verbraucher am Bordnetz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-055",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Scheibenwaschanlage",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Nello schema quale componente manda il liquido dal serbatoio al parabrezza?",
+  "options": [
+   "La pompa elettrica del lavacristallo.",
+   "Il motorino del tergicristallo.",
+   "L’ugello spruzzatore."
+  ],
+  "correct_index": 0,
+  "explanation": "Fa fluire il liquido dal serbatoio agli ugelli.",
+  "option_explanations": [
+   "Fa fluire il liquido dal serbatoio agli ugelli.",
+   "Muove la tiranteria del tergicristallo e non manda liquido.",
+   "Dà forma al getto in uscita, ma non genera il flusso."
+  ],
+  "image_id": "c-ags-019",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-WASCH",
+   "AGS-WISCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-056",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Scheibenwaschanlage",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Quale compito svolge l’ultimo componente del percorso del liquido?",
+  "options": [
+   "Dirigere e distribuire il liquido lavacristalli sul parabrezza.",
+   "Muovere la spazzola sul parabrezza.",
+   "Raccogliere il liquido lavacristalli dopo l’uso."
+  ],
+  "correct_index": 0,
+  "explanation": "L’ugello determina come si distribuisce il getto in uscita.",
+  "option_explanations": [
+   "L’ugello determina come si distribuisce il getto in uscita.",
+   "A questo serve il comando meccanico separato.",
+   "Il percorso illustrato termina sul parabrezza."
+  ],
+  "image_id": "c-ags-019",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-WASCH",
+   "AGS-WISCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-057",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Scheibenwaschanlage",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Perché lo schema mostra due percorsi verso il parabrezza benché le due funzioni di pulizia siano azionate insieme?",
+  "options": [
+   "La spazzola è azionata dalla pressione del liquido lavacristalli.",
+   "L’ugello riceve liquido attraverso la tiranteria del tergicristallo.",
+   "Il liquido viene mandato al parabrezza e la spazzola è azionata meccanicamente."
+  ],
+  "correct_index": 2,
+  "explanation": "Le due funzioni si integrano, ma richiedono percorsi di azionamento distinti.",
+  "option_explanations": [
+   "Nello schema il movimento è prodotto dal motorino del tergicristallo.",
+   "Il tubo proveniente dalla pompa porta il liquido.",
+   "Le due funzioni si integrano, ma richiedono percorsi di azionamento distinti."
+  ],
+  "image_id": "c-ags-019",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-WASCH",
+   "AGS-WISCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-058",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorcharakteristik",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "In quale punto di funzionamento il motore eroga la coppia maggiore secondo la tabella dei valori caratteristici?",
+  "options": [
+   "In I.",
+   "In II.",
+   "In III."
+  ],
+  "correct_index": 1,
+  "explanation": "1800 Nm sono più sia di 1400 sia di 1500 Nm.",
+  "option_explanations": [
+   "1400 Nm sono meno dei 1800 Nm in II.",
+   "1800 Nm sono più sia di 1400 sia di 1500 Nm.",
+   "Un regime più alto non significa automaticamente una coppia più elevata."
+  ],
+  "image_id": "c-ags-020",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ASA34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorcharakteristik"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-059",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorcharakteristik",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Come si confronta la potenza del motore in III con quella in II? Confrontate il prodotto coppia × regime.",
+  "options": [
+   "In III è minore.",
+   "In III è maggiore.",
+   "È uguale."
+  ],
+  "correct_index": 1,
+  "explanation": "1500 × 1800 = 2 700 000 contro 1800 × 1200 = 2 160 000. Il fattore di conversione è lo stesso.",
+  "option_explanations": [
+   "Il regime più alto compensa più che interamente la coppia minore.",
+   "1500 × 1800 = 2 700 000 contro 1800 × 1200 = 2 160 000. Il fattore di conversione è lo stesso.",
+   "I prodotti di coppia e regime sono diversi."
+  ],
+  "image_id": "c-ags-020",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ASA34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorcharakteristik"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-060",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motorcharakteristik",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "In quale punto di funzionamento il motore compie più lavoro meccanico per ogni giro dell’albero motore? La relativa coppia rimane costante durante il giro.",
+  "options": [
+   "La stessa quantità in entrambi.",
+   "In I più che in II.",
+   "In II più che in I."
+  ],
+  "correct_index": 2,
+  "explanation": "A parità di angolo, il lavoro aumenta con la coppia. 1800 Nm sono più di 1400 Nm.",
+  "option_explanations": [
+   "Il solo angolo di rotazione uguale non determina il lavoro.",
+   "A parità di angolo, la coppia minore in I comporta meno lavoro.",
+   "A parità di angolo, il lavoro aumenta con la coppia. 1800 Nm sono più di 1400 Nm."
+  ],
+  "image_id": "c-ags-020",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ASA34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorcharakteristik"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-061",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Selbstzündung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Durante l’avviamento, il motore diesel comprime inizialmente soltanto aria. Che cosa avvia in seguito la combustione del gasolio iniettato?",
+  "options": [
+   "Una scintilla all’iniettore.",
+   "La pressione nel serbatoio del carburante.",
+   "L’elevata temperatura dell’aria compressa."
+  ],
+  "correct_index": 2,
+  "explanation": "Il gasolio finemente nebulizzato si autoaccende dopo un breve ritardo nell’aria calda.",
+  "option_explanations": [
+   "L’iniettore nebulizza il carburante e non produce scintille.",
+   "La pressione del serbatoio non riscalda l’aria del cilindro fino alla temperatura di accensione.",
+   "Il gasolio finemente nebulizzato si autoaccende dopo un breve ritardo nell’aria calda."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR",
+   "AGS-GLUEH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Selbstzündung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-062",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Glühkerze",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundlagen",
+  "question": "Che funzione ha la candeletta all’avviamento a freddo di un motore diesel che ne è dotato?",
+  "options": [
+   "Accende ogni singola iniezione con una scintilla.",
+   "Fornisce calore supplementare per l’autoaccensione.",
+   "Inietta una piccola quantità di gasolio per l’avviamento."
+  ],
+  "correct_index": 1,
+  "explanation": "L’elemento riscaldante facilita la combustione nelle condizioni di avviamento a freddo.",
+  "option_explanations": [
+   "La candeletta riscalda la propria superficie e non produce scintille di accensione temporizzate.",
+   "L’elemento riscaldante facilita la combustione nelle condizioni di avviamento a freddo.",
+   "Il dosaggio e l’iniezione spettano all’iniettore."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-GLUEH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Glühkerze"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-063",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Fremdzündung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Secondo la descrizione del veicolo, un autocarro a gas ha un motore a ciclo Otto ad accensione comandata. Che cosa dà inizio alla combustione normale?",
+  "options": [
+   "La candeletta, come fiamma libera continua.",
+   "L’autoaccensione del gas per effetto della sola compressione.",
+   "Una scintilla della candela generata al momento comandato."
+  ],
+  "correct_index": 2,
+  "explanation": "La scintilla accende la miscela combustibile di gas e aria.",
+  "option_explanations": [
+   "L’incandescenza non è una fiamma libera e non costituisce qui il metodo di accensione previsto.",
+   "Il motore descritto è ad accensione comandata.",
+   "La scintilla accende la miscela combustibile di gas e aria."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FUNK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Fremdzündung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-064",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Schwungrad",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Tra due fasi utili il cilindro non fornisce nuovo lavoro di combustione. Che cosa contribuisce a rendere più uniforme la rotazione dell’albero motore?",
+  "options": [
+   "La riserva di carburante nel rail.",
+   "L’energia cinetica accumulata nel volano.",
+   "Il solo precarico delle molle delle valvole."
+  ],
+  "correct_index": 1,
+  "explanation": "La massa in rotazione accumula energia e la restituisce durante il ciclo.",
+  "option_explanations": [
+   "Il rail immagazzina carburante sotto pressione, non il moto rotatorio dell’albero motore.",
+   "La massa in rotazione accumula energia e la restituisce durante il ciclo.",
+   "Le molle chiudono le valvole e non sostituiscono la massa del volano."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-SCHWUNG"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Schwungrad"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-065",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Ventiltrieb",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Con quale elemento la distribuzione meccanica sincronizza l’apertura delle valvole con il movimento del pistone?",
+  "options": [
+   "Con l’albero di trasmissione cardanico sincronizzato con il regime delle ruote.",
+   "Con l’albero a camme sincronizzato con l’albero motore.",
+   "Con il regime della ventola del radiatore."
+  ],
+  "correct_index": 1,
+  "explanation": "La posizione delle camme determina l’azionamento delle valvole nel ciclo di lavoro.",
+  "option_explanations": [
+   "Il regime delle ruote può variare a seconda della marcia, indipendentemente dalla fasatura del motore.",
+   "La posizione delle camme determina l’azionamento delle valvole nel ciclo di lavoro.",
+   "Il fabbisogno d’aria di raffreddamento non determina la fasatura delle valvole."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Ventiltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-066",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Viskosität",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundlagen",
+  "question": "Quale proprietà indica la viscosità dell’olio motore?",
+  "options": [
+   "La capacità termica per chilogrammo.",
+   "La resistenza allo scorrimento.",
+   "La massa per litro."
+  ],
+  "correct_index": 1,
+  "explanation": "La viscosità descrive come l’olio scorre a una determinata temperatura.",
+  "option_explanations": [
+   "La capacità termica indica il calore necessario per variare la temperatura.",
+   "La viscosità descrive come l’olio scorre a una determinata temperatura.",
+   "La massa per unità di volume è la densità."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-VISKO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viskosität"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-067",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Ausgleichsbehälter",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Perché un sistema di raffreddamento chiuso ha un vaso con spazio di espansione?",
+  "options": [
+   "Il vaso deve cedere all’aria tutto il calore del motore.",
+   "Il vaso determina quando si aprono le valvole del motore.",
+   "Il liquido di raffreddamento può aumentare di volume scaldandosi."
+  ],
+  "correct_index": 2,
+  "explanation": "Lo spazio di espansione accoglie la variazione di volume del liquido nel circuito.",
+  "option_explanations": [
+   "La maggior parte del calore è ceduta all’aria attraverso il radiatore.",
+   "Il momento di apertura è stabilito dalla distribuzione.",
+   "Lo spazio di espansione accoglie la variazione di volume del liquido nel circuito."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Ausgleichsbehälter"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-068",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kühlmittelzusätze",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Quali due funzioni svolge un additivo approvato per il liquido di raffreddamento, oltre al trasporto di calore da parte della miscela?",
+  "options": [
+   "Protezione contro il gelo e contro la corrosione.",
+   "Regolazione del regime della pompa e della pressione del sistema.",
+   "Comando della ventola e del termostato."
+  ],
+  "correct_index": 0,
+  "explanation": "Una miscela idonea evita il congelamento e protegge i materiali del circuito.",
+  "option_explanations": [
+   "Una miscela idonea evita il congelamento e protegge i materiali del circuito.",
+   "L’azionamento della pompa e la regolazione della pressione sono compiti svolti da componenti del circuito.",
+   "La regolazione della temperatura avviene tramite i componenti a ciò destinati."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelzusätze"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-069",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Drehmomentwandler",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "In che cosa differisce la funzione della girante della pompa di un convertitore da quella di un disco d’attrito a secco?",
+  "options": [
+   "La girante della pompa accelera l’olio e trasmette così potenza alla girante della turbina.",
+   "La girante della pompa preme guarnizioni d’attrito a secco contro la girante della turbina.",
+   "La girante della pompa seleziona una coppia di ingranaggi spostandosi."
+  ],
+  "correct_index": 0,
+  "explanation": "Quando il convertitore non è bloccato, la potenza si trasmette tramite il liquido in movimento.",
+  "option_explanations": [
+   "Quando il convertitore non è bloccato, la potenza si trasmette tramite il liquido in movimento.",
+   "Non è questo il principio di funzionamento idrodinamico.",
+   "Selezionare una marcia è una funzione diversa dalla trasmissione di potenza nel convertitore."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WANDLER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Drehmomentwandler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-070",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Wandlerüberbrückung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Qual è l’effetto della frizione di bloccaggio completamente innestata di un convertitore di coppia?",
+  "options": [
+   "Aumenta lo slittamento tra la girante della pompa e quella della turbina.",
+   "Collega meccanicamente l’ingresso all’uscita, eliminando lo slittamento del convertitore.",
+   "Disaccoppia completamente il motore dal cambio."
+  ],
+  "correct_index": 1,
+  "explanation": "La coppia può seguire un percorso che esclude la trasmissione idrodinamica.",
+  "option_explanations": [
+   "Un collegamento meccanico innestato rende uguali i due regimi.",
+   "La coppia può seguire un percorso che esclude la trasmissione idrodinamica.",
+   "Il bloccaggio crea proprio un collegamento meccanico."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WANDLER",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wandlerüberbrückung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-071",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Neutralstellung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Il motore gira, la frizione è innestata e il cambio è in folle. Perché non si trasmette il moto fino alle ruote?",
+  "options": [
+   "In folle il differenziale scollega entrambi i semiassi.",
+   "Nessuna marcia collega l’albero d’ingresso del cambio con l’uscita.",
+   "L’albero motore rimane fermo quando il motore gira."
+  ],
+  "correct_index": 1,
+  "explanation": "L’albero d’ingresso gira con il motore. In folle, nessuna marcia ne trasmette la coppia all’albero d’uscita.",
+  "option_explanations": [
+   "L’interruzione avviene già nel cambio.",
+   "L’albero d’ingresso gira con il motore. In folle, nessuna marcia ne trasmette la coppia all’albero d’uscita.",
+   "Quando un motore a pistoni gira, ruota anche il suo albero motore."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Neutralstellung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-072",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Leitungsschutz",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "A che cosa serve un fusibile di portata adeguata nel ramo del circuito di un’utenza elettrica?",
+  "options": [
+   "Limita continuamente la tensione al valore stampato in ampere.",
+   "Immagazzina temporaneamente corrente per l’accensione.",
+   "Interrompe il circuito quando la sovracorrente ha intensità e durata sufficienti."
+  ],
+  "correct_index": 2,
+  "explanation": "Si protegge così il conduttore da un riscaldamento eccessivo.",
+  "option_explanations": [
+   "L’ampere indica l’intensità della corrente. Un fusibile non è un regolatore di tensione.",
+   "Non accumula energia.",
+   "Si protegge così il conduttore da un riscaldamento eccessivo."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-SICH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Leitungsschutz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-073",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Spannungsregelung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Su quale grandezza agisce il regolatore del generatore per mantenere adeguata l’alimentazione elettrica al variare del regime del motore?",
+  "options": [
+   "Sull’eccitazione del generatore, quindi sulla sua tensione di uscita.",
+   "Sul rapporto della marcia inserita.",
+   "Sul rapporto di trasmissione del pignone del motorino di avviamento."
+  ],
+  "correct_index": 0,
+  "explanation": "Il regolatore adegua la potenza del generatore alle condizioni di funzionamento.",
+  "option_explanations": [
+   "Il regolatore adegua la potenza del generatore alle condizioni di funzionamento.",
+   "Questa è una funzione del cambio.",
+   "Durante la marcia normale il motorino di avviamento non è in presa."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-REGLER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Spannungsregelung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-074",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Masseverbindung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "In un autocarro con il negativo a massa la luce è raggiunta da un solo cavo positivo. Come si può chiudere il circuito?",
+  "options": [
+   "Con un collegamento a massa conduttivo di ritorno al polo negativo.",
+   "Attraverso lo pneumatico verso la carreggiata e da lì alla batteria.",
+   "Tramite il solo cavo positivo, senza collegamento all’altro morsetto della batteria."
+  ],
+  "correct_index": 0,
+  "explanation": "La massa del veicolo e il cavo di massa costituiscono il conduttore di ritorno.",
+  "option_explanations": [
+   "La massa del veicolo e il cavo di massa costituiscono il conduttore di ritorno.",
+   "Nel circuito elettrico di bordo non è previsto un ritorno attraverso la strada.",
+   "Un solo collegamento senza conduttore di ritorno non chiude il circuito."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-MASSE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Masseverbindung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-075",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Gesamtübersetzung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Una marcia ha un rapporto di riduzione di 3 : 1 e il gruppo di trasmissione dell’asse a valle di 4 : 1. Quanti giri compie l’ingresso del cambio per ogni giro di ruota in rettilineo?",
+  "options": [
+   "7 giri.",
+   "12 giri.",
+   "4 giri."
+  ],
+  "correct_index": 1,
+  "explanation": "Le riduzioni agiscono in successione. 3 × 4 = 12 giri in ingresso per ogni giro della ruota.",
+  "option_explanations": [
+   "I rapporti si moltiplicano. La somma 3 + 4 non descrive il rapporto di trasmissione complessivo.",
+   "Le riduzioni agiscono in successione. 3 × 4 = 12 giri in ingresso per ogni giro della ruota.",
+   "Questo considera soltanto la trasmissione dell’asse, senza tenere conto della marcia inserita."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Gesamtübersetzung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-076",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Druckrückmeldung beim Common Rail",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "La centralina deve confrontare la pressione effettiva nell’accumulatore comune con il valore nominale. In quale componente contrassegnato il sensore di pressione del rail rileva il valore?",
+  "options": [
+   "Nel punto di misura I.",
+   "Nel punto di misura II.",
+   "Nel punto di misura III."
+  ],
+  "correct_index": 1,
+  "explanation": "II indica il rail. La pressione rilevata in quel punto è il segnale di retroazione per la regolazione.",
+  "option_explanations": [
+   "L’ingresso della pompa è a monte della generazione dell’alta pressione.",
+   "II indica il rail. La pressione rilevata in quel punto è il segnale di retroazione per la regolazione.",
+   "L’uscita dell’ugello non è dove si misura la pressione nell’accumulatore comune."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckrückmeldung beim Common Rail"
+  ]
+ },
+ {
+  "id": "C-AGS-077",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Voreinspritzung im Dieselmotor",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Il diagramma mostra due impulsi di iniezione dello stesso iniettore in un ciclo di lavoro. A che cosa serve la piccola quantità dell’impulso I prima dell’iniezione principale?",
+  "options": [
+   "Aumentare la temperatura dei gas di scarico dopo la conclusione della combustione principale.",
+   "Iniettare già tutto il gasolio previsto per questa fase.",
+   "Rendere più graduale l’inizio della combustione della quantità principale."
+  ],
+  "correct_index": 2,
+  "explanation": "Una piccola preiniezione può ridurre l’aumento di pressione durante la combustione principale e attenuare il rumore di combustione.",
+  "option_explanations": [
+   "Un’iniezione successiva si collocherebbe dopo quella principale.",
+   "Nel diagramma, la quota maggiore è erogata soltanto dall’impulso II.",
+   "Una piccola preiniezione può ridurre l’aumento di pressione durante la combustione principale e attenuare il rumore di combustione."
+  ],
+  "image_id": "c-res-impuls",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "RES-PILOT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Voreinspritzung im Dieselmotor"
+  ]
+ },
+ {
+  "id": "C-AGS-078",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Ölkühlung des Kolbens",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Un getto d’olio colpisce il componente I dal basso. Perché l’olio viene diretto in questo punto?",
+  "options": [
+   "Isola la camera di combustione dal condotto di aspirazione.",
+   "Regola la pressione d’iniezione nella camera di combustione.",
+   "Assorbe calore dalla parte inferiore del pistone."
+  ],
+  "correct_index": 2,
+  "explanation": "L’olio asporta calore dal pistone caldo e rientra nel circuito di lubrificazione.",
+  "option_explanations": [
+   "Il getto d’olio non assicura la tenuta delle valvole.",
+   "La pressione d’iniezione è generata dal sistema di alimentazione del carburante.",
+   "L’olio asporta calore dal pistone caldo e rientra nel circuito di lubrificazione."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "RES-KOLBEN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Ölkühlung des Kolbens"
+  ]
+ },
+ {
+  "id": "C-AGS-079",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Unsymmetrische Belastung der Starterbatterien",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Per un’utenza da 12 V si propone di collegarsi solo alla batteria sinistra del gruppo illustrato. Perché è preferibile l’alimentazione a 24/12 V prevista dal veicolo?",
+  "options": [
+   "Prelevare corrente da una sola batteria scarica le due batterie in misura diversa.",
+   "Prelevare corrente da una sola batteria applica tutti i 24 V all’utenza da 12 V.",
+   "Prelevare corrente da una sola batteria collega in parallelo entrambe le batterie per tutte le utenze."
+  ],
+  "correct_index": 0,
+  "explanation": "Solo la batteria sinistra fornirebbe la corrente supplementare. Il convertitore adatto sfrutta invece l’intero gruppo.",
+  "option_explanations": [
+   "Solo la batteria sinistra fornirebbe la corrente supplementare. Il convertitore adatto sfrutta invece l’intero gruppo.",
+   "Tra i poli di una singola batteria c’è qui la sua tensione nominale di 12 V.",
+   "Un’utenza supplementare su una batteria non trasforma il collegamento tra le batterie in un collegamento in parallelo."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "RES-BATT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Unsymmetrische Belastung der Starterbatterien"
+  ]
+ }
+]

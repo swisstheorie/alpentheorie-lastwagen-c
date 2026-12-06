@@ -1,0 +1,21 @@
+{
+ "c-ak-pairs": "A: anello con sporgenza laterale. B: calotta bombata aperta verso il basso. C: piastra con perno sporgente verso il basso e spallamento.",
+ "c-ak-maul": "Sezione longitudinale dell’attacco a perno. Il perno è nella bocca di invito e l’anello di appoggio in corrispondenza della guida inferiore.",
+ "c-ak-height": "RO 400: altezze del centro dell’occhione di traino. Tre linee di altezza; II è al centro dell’apertura della bocca di invito.",
+ "c-ak-fit": "Approvazione RO 400: occhione di traino 40 DIN 74054. Occhione / dimensione nominale / norma: A / 50 mm / DIN 74053; B / 40 mm / DIN 74054; C / 40 mm / DIN 11026.",
+ "c-ak-pin": "RO 400: perno di controllo sulla scatola. X a filo della superficie; Y visibilmente sporgente.",
+ "c-ak-meter": "RO 400: tratto bombato del perno. Quota minima / P / Q / R: 36,5 mm / 36,3 mm / 36,6 mm / 37,1 mm.",
+ "c-ak-bush": "RO 400: verbale d’officina. Punto di controllo / limite / misura: interno della boccola / max 31,5 mm / 31,8 mm; parte bombata del perno / min 36,5 mm / 36,9 mm.",
+ "c-ak-play": "RO 400: gioco verticale. Punto di misura / valore massimo / effettivo: testa, asse del perno / 3,0 mm / 2,6 mm; perno in posizione chiusa / 2,0 mm / 2,4 mm.",
+ "c-ak-wash": "RO 400: punti di contatto. Perno nella bocca di invito, anello di appoggio in corrispondenza della guida inferiore.",
+ "c-ak-plate": "Contropiastra del semirimorchio e ralla: in A le piastre sono a contatto, in B c’è uno spazio fra le piastre. Vista schematica parziale.",
+ "c-ak-lock": "JSK 37: verbale di controllo. Punto verificato / osservazione: contropiastra del semirimorchio / appoggia su tutta la superficie; nottolino di sicurezza / in alto.",
+ "c-ak-load": "Valori caratteristici di un gancio posteriore: D / S, 17 kN / 100 kg.",
+ "c-ak-limits": "Carichi d’appoggio ammissibili, esempio. Veicolo trattore / gancio / rimorchio: 75 kg / 100 kg / 90 kg.",
+ "c-ak-ball": "AK 161: scheda di controllo. Punto verificato / osservazione: impugnatura / orizzontale; indicatore di sicurezza / ancora da rilevare¹; marcatura di usura / nella zona positiva.",
+ "c-ak-friction": "AKS: contatto sulla sfera. Due pastiglie di attrito contrapposte sulla sfera, sezione schematica.",
+ "c-ak-class": "Estratto di magazzino: classi dei componenti. Scomparto / marcatura: 01 / A50; 02 / B50; 03 / D50.",
+ "c-ak-transfer": "Gancio posteriore: percorso delle forze attraverso il gancio, il supporto M e il telaio del veicolo.",
+ "c-ak-log": "JSK 37: estratto del giornale di bordo. Momento / annotazione: ieri, 16.00 / chiusura controllata; oggi, prima della partenza / nessuna annotazione.",
+ "c-ak-axis": "Attacco del timone sul rimorchio: A articolazione sul piano verticale, B collegamento rigido."
+}

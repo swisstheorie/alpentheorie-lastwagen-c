@@ -1,0 +1,23 @@
+{
+ "c-ags-001": "Tabella delle fasi da I a IV, con direzione di movimento del pistone e posizione delle valvole.",
+ "c-ags-002": "I indica il pistone, II la biella e III l’asse di rotazione dell’albero motore; il perno di manovella è disassato.",
+ "c-ags-003": "Filtro dell’aria, compressore e intercooler portano al cilindro. I gas di scarico passano dal cilindro alla turbina; l’albero comune è tratteggiato.",
+ "c-ags-004": "A sinistra, I è collegato a II da una tubazione. Da II partono tre tubazioni verso i tre componenti contrassegnati III.",
+ "c-ags-005": "Il carburante arriva da sinistra, passa attraverso il materiale filtrante I e raggiunge la pompa ad alta pressione. Un flusso separato va nella camera di raccolta inferiore II.",
+ "c-ags-006": "Pompa, motore e termostato. Ritorno superiore attraverso il radiatore, ritorno inferiore attraverso il bypass.",
+ "c-ags-007": "Rete di tubi con alette: liquido di raffreddamento a 90 °C in ingresso e 82 °C in uscita; flusso d’aria laterale a 20 °C in ingresso.",
+ "c-ags-008": "Coppa dell’olio, pompa, filtro e supporto formano un circuito con frecce, con ritorno dal supporto alla coppa.",
+ "c-ags-009": "Due canali separati in controcorrente: olio motore a 105 °C e liquido di raffreddamento a 80 °C ai rispettivi ingressi.",
+ "c-ags-010": "Misure lato motore / lato cambio, in giri/min: I 800/0, II 1100/600, III 1200/1200.",
+ "c-ags-011": "Motore, I, cambio manuale, II e III in serie. Da III parte un’uscita per la ruota sinistra e una per la ruota destra.",
+ "c-ags-012": "Pignone motore piccolo I a 20 denti e ruota condotta grande II a 60 denti, con ingranamento esterno diretto.",
+ "c-ags-013": "Rapporti da I a III: quattro, due o un giro in ingresso per ogni giro in uscita.",
+ "c-ags-014": "Asse all’inizio di una curva a sinistra, centro della curva a sinistra. Due tracce concentriche; quella a destra è esterna.",
+ "c-ags-015": "Centralina con segnali di regime e due attuatori. I agisce sul sistema di disinnesto della frizione, II sul comando delle marce.",
+ "c-ags-016": "Due batterie da 12 V e 100 Ah ciascuna. Il polo positivo della batteria di sinistra è collegato al polo negativo di quella di destra.",
+ "c-ags-017": "Due file separate mostrano i componenti durante l’avviamento e la ricarica. Nella fila superiore il motorino di avviamento è collegato all’albero motore.",
+ "c-ags-018": "Due rami di illuminazione in parallelo tra il positivo e la massa, ciascuno con il proprio interruttore chiuso.",
+ "c-ags-019": "In alto, il liquido va dal serbatoio all’ugello attraverso la pompa; in basso, la trasmissione meccanica va dal motorino alla spazzola del tergicristallo.",
+ "c-ags-020": "Valori d’esempio I, II e III: regimi di 900, 1200 e 1800 giri/min e coppie di 1400, 1800 e 1500 Nm.",
+ "c-res-impuls": "Un impulso breve e piccolo I precede l’impulso principale II, più grande."
+}

@@ -1,0 +1,21 @@
+{
+ "c-ak-pairs": "A: yanında çıkıntı olan bir halka. B: aşağıya açık, kavisli bir çanak. C: aşağıya uzanan kademeli bir pim bulunan plaka.",
+ "c-ak-maul": "Pimli bağlantının boyuna kesiti. Pim kılavuz ağızda, destek halkası alt kılavuzda.",
+ "c-ak-height": "RO 400: çeki halkası merkezinin yükseklikleri. Üç yükseklik çizgisi var; II numaralı çizgi kılavuz ağzın ortasında.",
+ "c-ak-fit": "RO 400 uyumluluğu: 40 DIN 74054 çeki halkası. Halka / anma ölçüsü / standart: A / 50 mm / DIN 74053; B / 40 mm / DIN 74054; C / 40 mm / DIN 11026.",
+ "c-ak-pin": "RO 400: gövdedeki kontrol pimi. X gövde yüzeyiyle aynı hizada; Y gözle görülür biçimde dışarıda.",
+ "c-ak-meter": "RO 400: pimin bombeli bölümü. Asgari ölçü / P / Q / R: 36,5 mm / 36,3 mm / 36,6 mm / 37,1 mm.",
+ "c-ak-bush": "RO 400: servis tutanağı. Kontrol noktası / sınır / ölçüm: burcun içi / en çok 31,5 mm / 31,8 mm; pimin bombeli kısmı / en az 36,5 mm / 36,9 mm.",
+ "c-ak-play": "RO 400: düşey boşluk. Ölçüm yeri / üst sınır / ölçülen: başlık, pim ekseni / 3,0 mm / 2,6 mm; pim, kapalı / 2,0 mm / 2,4 mm.",
+ "c-ak-wash": "RO 400: temas noktaları. Pim kılavuz ağızda, destek halkası alt kılavuzda.",
+ "c-ak-plate": "Yarı römork bağlantı tablası ve beşinci teker. A’da tablalar temas ediyor, B’de aralarında boşluk var. Şematik kesit.",
+ "c-ak-lock": "JSK 37: kontrol raporu. Kontrol noktası / gözlem: yarı römork bağlantı tablası / tüm yüzeyiyle oturuyor; emniyet mandalı / yukarıda.",
+ "c-ak-load": "Arka bağlantının teknik değerleri. D / S: 17 kN / 100 kg.",
+ "c-ak-limits": "İzin verilen çeki oku düşey yüklerine örnek. Çeken araç / bağlantı tertibatı / römork: 75 kg / 100 kg / 90 kg.",
+ "c-ak-ball": "AK 161: kontrol formu. Kontrol noktası / gözlem: kol / yatay; emniyet göstergesi / henüz açık¹; aşınma işareti / pozitif bölgede.",
+ "c-ak-friction": "AKS: topuzdaki temas. Şematik kesitte topuzun iki yanında birbirine bakan iki sürtünme pabucu.",
+ "c-ak-class": "Depo dökümü: parça sınıfları. Bölme / işaret: 01 / A50; 02 / B50; 03 / D50.",
+ "c-ak-transfer": "Arka bağlantı: yük aktarımı. Yük yolunda bağlantı tertibatı, M taşıyıcısı ve şasi çerçevesi.",
+ "c-ak-log": "JSK 37: araç kayıt defterinden kesit. Zaman / kayıt: dün 16:00 / kilit kontrol edildi; bugün hareketten önce / kayıt yok.",
+ "c-ak-axis": "Römorktaki çeki oku bağlantısı. A: düşey düzlemde mafsallı; B: sabit bağlantı."
+}

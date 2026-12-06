@@ -1,0 +1,998 @@
+[
+ {
+  "id": "C-ARZ-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "İsviçre içinde yük taşıyan üç araç da bataryalı elektrikli ve römorksuzdur. Sefer sırasındaki fiilî ağırlık, her araç için ruhsatta yer alan toplam ağırlığa eşit (sol sütun). Sağ sütunda elektrikli tahrik sisteminin ek ağırlığı gösteriliyor. ARV 1’in 4. maddesinin 4. fıkrasındaki istisna hangi araç için geçerlidir?",
+  "options": [
+   "A aracı için",
+   "B aracı için",
+   "C aracı için"
+  ],
+  "correct_index": 1,
+  "explanation": "B, İsviçre içinde yük taşımacılığında kullanılan emisyonsuz tahrikli bir araçtır. Ağırlığı 3,5 t’nin üzerinde ve en fazla 4,25 t’dir. 3,5 t’yi aşan 4,25 − 3,50 = 0,75 t’nin tamamı elektrikli tahrik sisteminden kaynaklanır.",
+  "option_explanations": [
+   "3,5 t’yi aşan 0,70 t’nin yalnızca 0,50 t’si emisyonsuz tahrik sisteminden kaynaklanır.",
+   "Araç 4,25 t üst sınırını aşmaz ve 3,5 t’nin üzerindeki ağırlığın tamamı tahrik sisteminden kaynaklanır.",
+   "Araç 4,25 t üst sınırını aşar."
+  ],
+  "image_id": "c-arz-001",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A3",
+   "ARV1-A4",
+   "VTS-A9A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-002",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrtschreiber und Symbole",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Park hâlindeki kamyona yük yüklüyorsunuz. Dijital takografta hangi simgeyi seçersiniz?",
+  "options": [
+   "Simge 1",
+   "Simge 2",
+   "Simge 3"
+  ],
+  "correct_index": 0,
+  "explanation": "Yükleme, diğer çalışma süresi sayılır ve çapraz alet simgesiyle kaydedilir.",
+  "option_explanations": [
+   "Çapraz aletler diğer çalışma süresini gösterir.",
+   "Yatak simgesi mola veya dinlenme sürelerini gösterir.",
+   "Direksiyon simgesi sürüş süresini gösterir."
+  ],
+  "image_id": "c-arz-002",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A2",
+   "ARV1-A14",
+   "VDO-DTCO41-P33",
+   "VDO-DTCO41-P34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-003",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrerkarte und digitale Aufzeichnungen",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Gösterilen süre boyunca kamyondan uzakta, depoda kesintisiz çalışıyorsunuz. Yola devam etmeden önce dijital takografa hangi kaydı sonradan girersiniz?",
+  "options": [
+   "45 dakika diğer çalışma süresi",
+   "50 dakika hazır bulunma süresi",
+   "50 dakika diğer çalışma süresi"
+  ],
+  "correct_index": 2,
+  "explanation": "06:55 ile 07:00 arasında 5 dakika, sonrasında ise 45 dakika daha geçer. Depodaki bu 50 dakikalık çalışma, diğer çalışma süresi olarak sonradan kaydedilmelidir.",
+  "option_explanations": [
+   "Toplam süre 50 dakikadır.",
+   "Depoda fiilen çalışmak, diğer çalışma süresi sayılır.",
+   "50 dakika diğer çalışma süresi kaydedilir."
+  ],
+  "image_id": "c-arz-003",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-004",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Saat 10:30’da A kamyonundan B kamyonuna geçiyorsunuz. Her ikisinde de analog takograf var. Bu araç değişikliği için kayıt diskine hangi kilometre değerlerini yazarsınız?",
+  "options": [
+   "182 410 km ve 396 202 km",
+   "182 495 km ve 396 202 km",
+   "182 410 km ve 182 495 km"
+  ],
+  "correct_index": 1,
+  "explanation": "Esas alınan değerler, değişimin yapıldığı saat 10:30’daki her iki kamyonun kilometre sayacından okunan değerlerdir.",
+  "option_explanations": [
+   "182 410 km, A kamyonunun saat 07:00’deki önceki kilometre değeridir.",
+   "Her iki değer de değişim sırasında okunmuştur: A için 182 495 km ve B için 396 202 km.",
+   "Her ikisi de A kamyonuna ait değerlerdir. B kamyonunun değeri eksiktir."
+  ],
+  "image_id": "c-arz-004",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-005",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Strassenkontrolle und Nachweispflichten",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "İsviçre’de ticari yük taşırken ARV 1 kapsamına giren, analog takograflı bir kamyon kullanıyorsunuz. Yol kontrolünde hangi kayıt disklerini ibraz edebilmelisiniz?",
+  "options": [
+   "İçinde bulunulan günün diski ve önceki 56 günde kullanılan diskler",
+   "İçinde bulunulan günün diski ve önceki 28 günde kullanılan diskler",
+   "İçinde bulunulan günün diski ve önceki 30 günde kullanılan diskler"
+  ],
+  "correct_index": 0,
+  "explanation": "Yetkili makam, bugünün kayıt diski ile önceki 56 takvim gününde kullanılan diskleri isteyebilir. Sürücü kartı olanlar ayrıca kartlarını da ibraz edebilmelidir.",
+  "option_explanations": [
+   "Önceki 56 takvim günü, içinde bulunulan güne ek olarak hesaba katılır.",
+   "Bu kamyon için geriye dönük süre 56 gündür.",
+   "30 günlük bir süre de istenen 56 günü karşılamaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Dokumentanwendung",
+  "difficulty": "Grundlagen",
+  "question": "Gösterilen dizel kamyonla İsviçre içinde ticari yük taşıyorsunuz. Geçerli bir istisna yok. ARV 1 kapsamına girip girmediğinizi hangi değer belirler?",
+  "options": [
+   "Tartıda ölçülen 3,40 t fiilî ağırlık",
+   "Ruhsatta yazan 3,10 t boş ağırlık",
+   "Ruhsatta yazan 7,20 t toplam ağırlık"
+  ],
+  "correct_index": 2,
+  "explanation": "Bu motorlu araçla ticari yük taşımacılığında, ruhsattaki toplam ağırlık esas alınır. 7,20 t, 3,5 t’nin üzerindedir.",
+  "option_explanations": [
+   "Aracın az yüklü olması, ruhsata göre yapılan sınıflandırmayı değiştirmez.",
+   "Esas alınan değer, ruhsatta kayıtlı toplam ağırlıktır.",
+   "Ruhsatta kayıtlı toplam ağırlık 3,5 t’yi aşar."
+  ],
+  "image_id": "c-arz-006",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "İsviçre’de kişisel bir taşınma için kendi mobilyalarınızı dizel kamyonla götürüyorsunuz. Bu taşıma için kimse ücret almıyor ve kimse gelir elde etmiyor. Bu yolculuğun mesleki veya ticari bir faaliyetle bağlantısı yoktur. Gösterilen araç bilgilerine göre hangisi doğrudur?",
+  "options": [
+   "Ticari olmayan yük taşımacılığı istisnası geçerlidir.",
+   "Ruhsatta kayıtlı toplam ağırlık nedeniyle istisna uygulanmaz.",
+   "İstisna yalnızca fiilî ağırlık en fazla 3,5 t ise geçerlidir."
+  ],
+  "correct_index": 0,
+  "explanation": "Ticari olmayan yük taşımacılığında istisna, toplam ağırlığı 7,5 t’ye kadar olan araçlar için geçerlidir. Bu kişisel sefer gerekli koşulları karşılar.",
+  "option_explanations": [
+   "7,5 t toplam ağırlık, istisnaya dahil olan üst sınıra tam olarak eşittir.",
+   "7,5 t sınır değeri istisnaya dahildir.",
+   "Bu ticari olmayan taşımada toplam ağırlık sınırı 7,5 t’dir."
+  ],
+  "image_id": "c-arz-007",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A2",
+   "ARV1-A4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 3,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Arıza yardımına özel, buna uygun donanımı olan bir çekici, işaretli merkezden göreve çıkıyor. Hangi mesafe, ARV 1’deki arıza yardımı istisnası için esas alınır?",
+  "options": [
+   "Kullanılabilir en kısa yol güzergâhındaki 105 km",
+   "Merkez ile görev yeri arasındaki kuş uçuşu 95 km",
+   "Fiilen kullanılan güzergâhtaki 110 km"
+  ],
+  "correct_index": 1,
+  "explanation": "İstisna, özel donanımlı arıza yardım aracının merkezinden itibaren 100 km yarıçap içinde geçerlidir. Burada kuş uçuşu mesafe 95 km’dir.",
+  "option_explanations": [
+   "Yarıçap hesabında karayolu güzergâhının uzunluğu dikkate alınmaz.",
+   "Yarıçap, merkezden itibaren kuş uçuşu mesafeyi gösterir.",
+   "Dolambaçlı bir güzergâh da merkez ile görev yeri arasındaki kuş uçuşu mesafeyi değiştirmez."
+  ],
+  "image_id": "c-arz-008",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Bir marangoz, toplam ağırlığı 7,5 t olan bir kamyon kullanıyor. İşletmenin el işçiliğiyle ürettiği mobilyaları, işletme merkezinden en fazla 80 km uzağa teslim ediyor. Taşıma işletmesinin hesabına yapılıyor. Gösterilen haftalık çalışma dökümüne göre zanaatkâr istisnası uygulanır mı?",
+  "options": [
+   "Evet, çünkü toplam ağırlık ve yarıçap sınırlarına uyuluyor.",
+   "Hayır, 7,5 t toplam ağırlık istisnanın uygulanmasını engeller.",
+   "Hayır, sürüş çalışma süresinin yarısından fazlasını alıyor."
+  ],
+  "correct_index": 2,
+  "explanation": "40 saatin yarısı 20 saattir. 21 saatlik sürüş süresi bu sınırı aşar. Verilen diğer bilgiler, istisnanın kalan koşullarını karşılar.",
+  "option_explanations": [
+   "Ayrıca haftalık ortalamada sürüşün payı, çalışma süresinin en fazla yarısı olmalıdır.",
+   "7,5 t, ağırlık sınırına dahildir.",
+   "21 saatlik sürüş, 40 saatin yarısından fazladır."
+  ],
+  "image_id": "c-arz-009",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Toplam ağırlığı 6 t olan bir yük taşıtının ruhsatında izin verilen azami hız 40 km/sa olarak belirtiliyor. ARV 1 hakkında hangisi doğrudur?",
+  "options": [
+   "Hız istisnası yalnızca 40 km/sa hızın altında geçerlidir.",
+   "Hız istisnası 40 km/sa hızda geçerlidir.",
+   "3,5 t ağırlık sınırı, istisnanın uygulanmasını engeller."
+  ],
+  "correct_index": 1,
+  "explanation": "ARV 1, izin verilen azami hızı en fazla 40 km/sa olan araçları kapsam dışında tutar.",
+  "option_explanations": [
+   "Tam 40 km/sa de istisna kapsamındadır.",
+   "İzin verilen azami hız, en fazla 40 km/sa olmalıdır.",
+   "Hız istisnasında ağırlık sınırı yoktur."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A3",
+   "ARV1-A4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-011",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrtschreiber und Symbole",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Dijital takografın ekranında görseldeki faaliyet simgesi beliriyor. Hangi süre türünü gösteriyor?",
+  "options": [
+   "Hazır bulunma süresi",
+   "Diğer çalışma süresi",
+   "Mola ve dinlenme süresi"
+  ],
+  "correct_index": 0,
+  "explanation": "Köşegenle bölünmüş kare, hazır bulunma süresini gösterir.",
+  "option_explanations": [
+   "Köşegenle bölünmüş kare, hazır bulunmayı gösterir.",
+   "Diğer çalışma süresi çapraz aletlerle gösterilir.",
+   "Mola ve dinlenme süreleri yatak simgesiyle gösterilir."
+  ],
+  "image_id": "c-arz-011",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14",
+   "VDO-DTCO41-P33",
+   "VDO-DTCO41-P34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-012",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrtschreiber und Symbole",
+  "type": "Gerätebedienung",
+  "difficulty": "Anwendung",
+  "question": "Kamyonda iki sürücü var. Hareket etmeden önce Nora direksiyon başında, Elias ise yan koltukta. Kişisel sürücü kartlarını gösterilen yuvalara nasıl takarlar?",
+  "options": [
+   "Elias 1. yuvaya, Nora 2. yuvaya takar.",
+   "Nora 1. yuvaya takar, Elias kartını yanında tutar.",
+   "Nora 1. yuvaya, Elias 2. yuvaya takar."
+  ],
+  "correct_index": 2,
+  "explanation": "Nora’nın kartı 1. yuvada ve Elias’ınki 2. yuvada olduğunda cihaz, faaliyetleri doğru kişilere kaydedebilir.",
+  "option_explanations": [
+   "Böyle yapılırsa sürücülerin görevleri kayda ters geçer.",
+   "Mesleki faaliyet sırasında yan koltuktaki sürücünün kartı da takılı kalır.",
+   "1. yuva direksiyon başındaki, 2. yuva yan koltuktaki sürücüye aittir."
+  ],
+  "image_id": "c-arz-012",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14",
+   "ARV1-A14B",
+   "ASTRA-FT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-013",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrtschreiber und Symbole",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Görselde dijital takograf kaydından bir kesit var. Saat 08:20 ile 09:05 arasında hangi faaliyet kaydedilmiş?",
+  "options": [
+   "Diğer çalışma süresi",
+   "Sürüş süresi",
+   "Hazır bulunma süresi"
+  ],
+  "correct_index": 1,
+  "explanation": "Direksiyon simgesi sürüş süresini gösterir. Gösterilen bölüm 08:20’den 09:05’e kadar sürer.",
+  "option_explanations": [
+   "Diğer çalışma süresi, çapraz aletlerle gösterilir.",
+   "Direksiyon simgesi, direksiyon başında geçen süreyi gösterir.",
+   "Hazır bulunma, köşegenle bölünmüş bir kareyle gösterilir."
+  ],
+  "image_id": "c-arz-013",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14",
+   "VDO-DTCO41-P33",
+   "VDO-DTCO41-P34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-014",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrerkarte und digitale Aufzeichnungen",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Bir iş arkadaşınız ilk sürücü kartının çıkmasını bekliyor. Kendi seferinde kullanmak için kartınızı ödünç istiyor. Hangisi geçerlidir?",
+  "options": [
+   "Sürücü kartınızı kullanamaz.",
+   "Aynı şirkette çalışıyorsa sürücü kartınızı kullanabilir.",
+   "Onay verirseniz sürücü kartınızı kullanabilir."
+  ],
+  "correct_index": 0,
+  "explanation": "Sürücü kartı kişiye özeldir. Başkası kendi seferinde bu kartı kullanamaz.",
+  "option_explanations": [
+   "Her sürücü kartı kişiye özeldir ve devredilemez.",
+   "Aynı şirkette çalışsalar bile her kart kendi sahibine aittir.",
+   "Kart sahibinin kişisel onayı, kartı devredilebilir hâle getirmez."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A13B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-015",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Sınır ötesi taşımada takograf donanımı",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "İsviçre’de tescilli 18 t’lik bir kamyonla görseldeki güzergâhta gidiyorsunuz. Ticari yük taşımacılığı ARV 1 kapsamındadır. Bu yolculukta 19 Ağustos 2025’ten beri hangi takograf zorunludur?",
+  "options": [
+   "Ülke bilgisinin elle girildiği birinci nesil dijital takograf.",
+   "Ülke bilgisinin elle girildiği GEN2 V1 akıllı takograf.",
+   "Sınır geçişini otomatik kaydeden GEN2 V2 akıllı takograf."
+  ],
+  "correct_index": 2,
+  "explanation": "Almanya’daki bu taşımada GEN2 V2 zorunludur. Cihaz sınır geçişini otomatik olarak kaydeder.",
+  "option_explanations": [
+   "Bu sınır ötesi taşımada birinci nesil cihaz Ocak 2025’ten itibaren zaten yeterli değildi.",
+   "GEN2 V1 için geçiş süresi dolmuştur. Elle kayıt yapmak zorunlu donanımın yerini tutmaz.",
+   "Almanya’daki bu taşımada GEN2 V2 zorunludur. Cihaz sınır geçişini otomatik olarak kaydeder."
+  ],
+  "image_id": "c-arz-015",
+  "source_refs": [
+   "ASA-6.2",
+   "VTS-222R",
+   "ASTRA-GEN2"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 3,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-016",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrerkarte und digitale Aufzeichnungen",
+  "type": "Dokumentanwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Sürücü kartınız hasarlı ve mesai başında, çalışır durumdaki takograf kartı okuyamıyor. İzin verilen alternatif kayıt usulüyle sürüşe devam ediyorsunuz. Görseldeki hangi iki saatte çıktı almanız gerekir?",
+  "options": [
+   "Saat 06:30 ve 16:00’da",
+   "Saat 06:30 ve 11:45’te",
+   "Saat 11:45 ve 16:00’da"
+  ],
+  "correct_index": 0,
+  "explanation": "Mesleki faaliyetin başında ve sonunda birer çıktı alınır. Her ikisine de soyadı, ad, sürücü belgesi numarası, tarih ve imza eklenir. Faaliyet sonunda alınan çıktıya, cihazın kaydetmediği çalışma, hazır bulunma, mola ve dinlenme süreleri de yazılır.",
+  "option_explanations": [
+   "İşin başında araç bilgilerini, işin sonunda ise kaydedilen verileri gösteren çıktı alınır.",
+   "Mola sırasında alınan çıktı, iş sonunda alınması gereken çıktının yerini tutmaz.",
+   "Araç bilgilerini içeren çıktı, daha işin başında alınmalıdır."
+  ],
+  "image_id": "c-arz-016",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-017",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrerkarte und digitale Aufzeichnungen",
+  "type": "Dokumentanwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Dijital takograf arızalandı. Görselde belirtilen süreler doğru kaydedilemiyor, çıktıları alınamıyor ve verileri indirilemiyor. Bu bilgileri nasıl kayda alırsınız?",
+  "options": [
+   "Onarıma kadar bir kâğıda yalnızca gidilen kilometreleri not edersiniz.",
+   "Süreleri zorunlu bilgilerle birlikte ayrı bir kâğıda kaydedersiniz.",
+   "Onarımdan sonra yalnızca toplam çalışma süresini girersiniz."
+  ],
+  "correct_index": 1,
+  "explanation": "İlgili süreleri ayrı bir kâğıda kaydedin. Soyadınızı, adınızı, sürücü kartı veya sürücü belgesi numaranızı, araç plakasını, mesleki faaliyetin başlangıç ve bitiş yerlerini ve tarihi ekleyip imzalayın.",
+  "option_explanations": [
+   "Kat edilen mesafe, farklı süre türlerine ait bilgilerin yerini tutmaz.",
+   "Kâğıt, eksik kaydın yerini tutar ve diğer bilgilerle birlikte tarih ve imza taşımalıdır.",
+   "Arıza sırasında, etkilenen her süre türü ayrı ayrı belgelenmelidir."
+  ],
+  "image_id": "c-arz-017",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-018",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki kayıt diski henüz takografa takılmadı. Boş alana gösterilen değerlerden hangisini yazarsınız?",
+  "options": [
+   "178 420",
+   "05.12.2026",
+   "ZH 246 810"
+  ],
+  "correct_index": 2,
+  "explanation": "Bu alana kullanılan kamyonun plakası yazılmalıdır. Plaka ZH 246 810’dur.",
+  "option_explanations": [
+   "Bu değer, sürüş öncesi kilometre göstergesinden alınmıştır ve kilometre alanına yazılır.",
+   "Tarih, plaka alanına değil tarih alanına yazılır.",
+   "Plaka, disk takılmadan önce diske yazılmalıdır."
+  ],
+  "image_id": "c-arz-018",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-019",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Günün bütün seferlerini aynı kamyonla yaptınız. Son seferden sonra kayıt diskini çıkarıyorsunuz. Verilen iki kilometre değerinden yola çıkarak kat edilen toplam mesafe olarak ne yazarsınız?",
+  "options": [
+   "88 km",
+   "108 km",
+   "118 km"
+  ],
+  "correct_index": 1,
+  "explanation": "Günlük toplam 248 488 − 248 380 = 108 km’dir. Diske yeni kilometre değeri de yazılmalıdır.",
+  "option_explanations": [
+   "88, bitiş değerinin son iki rakamıdır. Kat edilen mesafe için iki değerin farkı alınmalıdır.",
+   "248 488 km bitiş değerinden 248 380 km başlangıç değeri çıkarıldığında 108 km kalır.",
+   "118 km çıkması için başlangıç değerinin 10 km daha düşük olması gerekirdi."
+  ],
+  "image_id": "c-arz-019",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-020",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki kayıt diski, üzerine kayıt işlendikten sonra hasar görüyor. Onaylı bir yedek disk takıyorsunuz. Hasarlı diski ne yaparsınız?",
+  "options": [
+   "Kullandığınız yedek diske eklersiniz.",
+   "Okunabilen değerleri kopyalayıp hasarlı diski atarsınız.",
+   "Yedek diskten ayrı saklarsınız."
+  ],
+  "correct_index": 0,
+  "explanation": "Üzerinde kayıt bulunan hasarlı disk, onun yerine kullanılan diske eklenir.",
+  "option_explanations": [
+   "Böylece önceden alınan kayıtlar yedek diskle birlikte saklanır.",
+   "Bilgileri kopyalamak, hasarlı orijinal diski saklamanın yerini tutmaz.",
+   "Hasarlı disk, yedek diske eklenmelidir."
+  ],
+  "image_id": "c-arz-020",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-021",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Analog takografınız için «125 km/h» işaretli kayıt diskleri onaylıdır. Boş bir yedek diske ihtiyacınız var. Gösterilen disklerden hangisini kullanabilirsiniz?",
+  "options": [
+   "B diski",
+   "C diski",
+   "A diski"
+  ],
+  "correct_index": 2,
+  "explanation": "Disk, ilgili takograf için onaylı, temiz ve hasarsız olmalıdır.",
+  "option_explanations": [
+   "Diskte «125 km/h» yerine «140 km/h» yazıyor.",
+   "Hasarlı kayıt diskleri kullanılmamalıdır.",
+   "Bu disk, söz konusu cihaz için onaylı ve hasarsızdır."
+  ],
+  "image_id": "c-arz-021",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-022",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Strassenkontrolle und Nachweispflichten",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Yalnızca dijital takograflı bir kamyon kullanıyorsunuz. Yol kontrolünde, kayıtlı faaliyetlerinize ilişkin kişisel belge olarak gösterilen belgelerden hangisini ibraz edebilmelisiniz?",
+  "options": [
+   "Belge A",
+   "Belge B",
+   "Belge C"
+  ],
+  "correct_index": 1,
+  "explanation": "Dijital takograflı bir araç kullanırken sürücü kartınızı denetim makamına ibraz edebilmelisiniz.",
+  "option_explanations": [
+   "Sürücü belgesi, araç kullanma yetkinizi belgeler.",
+   "Sürücü kartı, dijital takografa ilişkin kişisel belgedir.",
+   "Araç ruhsatı, kamyonun tescilli olduğunu belgeler."
+  ],
+  "image_id": "c-arz-022",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-023",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Strassenkontrolle und Nachweispflichten",
+  "type": "Bildinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Dönüşümlü olarak analog ve dijital takograflı kamyonlar kullanıyorsunuz. Görseldeki çıktılar, sürücü kartı arızalandığı için alınmış. Diğer gerekli belgelerin tamamı yanınızda. Yol kontrolü için önceki seferlere ait hangi belgeler ayrıca hazır bulundurulmalıdır?",
+  "options": [
+   "Belge A ve belge B",
+   "Belge A ve belge C",
+   "Belge B ve belge C"
+  ],
+  "correct_index": 0,
+  "explanation": "İki tür takograf da kullanıldığında, önceki 56 takvim günü içinde sürüş yapılan günlere ilişkin belgeler ibraz edilmelidir. 12 ve 43 gün önceki belgeler bu süreye girer; 61 gün önceki belge girmez.",
+  "option_explanations": [
+   "Her iki belge de önceki 56 güne ve sürüş yapılan günlere aittir.",
+   "61 gün önce alınan çıktı süre dışındadır. 43 gün önce alınan çıktı süreye dahildir.",
+   "12 gün önceki kayıt diski süreye dahildir. 61 gün önce alınan çıktı süre dışındadır."
+  ],
+  "image_id": "c-arz-023",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14B",
+   "ARV1-A14C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-024",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Strassenkontrolle und Nachweispflichten",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Yol kontrolünde denetim makamı, bugünkü araç değişikliğinden önce hangi kamyonu kullandığınızı öğrenmek istiyor. Bir kaydı denetlemek için bu bilgi gerekli. Ne yaparsınız?",
+  "options": [
+   "Bu bilgi için yetkilileri sevk birimine yönlendirirsiniz.",
+   "Bilgiyi vermek için bir sonraki işletme denetimini beklersiniz.",
+   "İstenen bilgiyi denetim makamına verirsiniz."
+  ],
+  "correct_index": 2,
+  "explanation": "Sürücüler, yetkili makama ARV 1 denetimi için gerekli bilgileri vermekle yükümlüdür.",
+  "option_explanations": [
+   "Bilgi verme yükümlülüğü sürücü olarak sizin için de geçerlidir.",
+   "Bilgi, devam eden denetim için gereklidir.",
+   "ARV 1’in uygulanması ve denetlenmesi için gerekli bilgiler verilmelidir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A18"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-ARZ-025",
+  "category": "C",
+  "category_code": "2.1",
+  "category_path": "questions/C/arbeits-und-ruhezeit",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "Sürücü kartı kaybında süre",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Sürücü kartınızı kaybettiniz. Yerine geçecek kayıt yöntemi için bütün şartları karşılıyorsunuz. Takvimde kartsız ilk gün gösteriliyor. Aracın bulunduğu yere dönmek için daha uzun bir sürüş gerekmiyorsa normal azami süre ne zaman sona erer?",
+  "options": [
+   "16 Mart dahil.",
+   "19 Mart dahil.",
+   "15 Mart dahil."
+  ],
+  "correct_index": 2,
+  "explanation": "1 Mart, 15 takvim gününün ilkidir. 15 Mart, 15. gündür.",
+  "option_explanations": [
+   "16 Mart, on altıncı gün olur.",
+   "Planda boş olan günler de hesaba katılır.",
+   "1 Mart, 15 takvim gününün ilkidir. 15 Mart, 15. gündür."
+  ],
+  "image_id": "c-res-tage",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ASA-6.2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Frist bei Kartenverlust"
+  ]
+ },
+ {
+  "id": "C-ARZ-026",
+  "category": "C",
+  "category_code": "2.1",
+  "category_path": "questions/C/arbeits-und-ruhezeit",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "Geçici kayıt yönteminde araç değişikliği",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Görseldeki iki kamyonda da dijital takograf var. Kartınızı kaybettikten sonra takograf çıktılarıyla kurallara uygun sürüş yapıyorsunuz. Bu iş gününü belgelemek için hangi aracın kayıtları gerekir?",
+  "options": [
+   "A ve B’nin, her biriyle çalıştığınız zaman dilimine ait kayıtları.",
+   "Yalnız A’nın kayıtları, çünkü işe A ile başlandı.",
+   "Son sürüşten sonra çıktı alınırsa yalnız B’nin kayıtları."
+  ],
+  "correct_index": 0,
+  "explanation": "Saat 10.30’daki araç değişimi, faaliyeti iki cihaza böler. Her iki araçtan da ilgili çıktılar alınmalıdır.",
+  "option_explanations": [
+   "Saat 10.30’daki araç değişimi, faaliyeti iki cihaza böler. Her iki araçtan da ilgili çıktılar alınmalıdır.",
+   "A’nın kayıtları B ile yapılan sonraki işi içermez.",
+   "B’deki cihaz A ile yapılan sürüşü kaydetmemiştir."
+  ],
+  "image_id": "c-arz-004",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ASA-6.2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Fahrzeugwechsel im Ersatzverfahren"
+  ]
+ },
+ {
+  "id": "C-ARZ-027",
+  "category": "C",
+  "category_code": "2.1",
+  "category_path": "questions/C/arbeits-und-ruhezeit",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "Analog takograf kayıt diskinin kullanım süresi",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki analog takograf kayıt diski 24 saat için tasarlanmış. Bir sonraki görev salı günü saat 05.40’ta başlayıp 08.00’de bitiyor. Bu görev bütünüyle aynı diske kaydedilebilir mi?",
+  "options": [
+   "Hayır, diskin izin verilen süresi görev sırasında sona erer.",
+   "Evet, sürüş saatlerinin toplamı 24’ün altında kalıyor.",
+   "Evet, görev salı günü 06.00’dan önce başlıyor."
+  ],
+  "correct_index": 0,
+  "explanation": "Pazartesi 06.00’da başlayan 24 saat salı günü 06.00’da dolar. Kaydın devamı için uygun yeni bir disk zamanında takılmalıdır.",
+  "option_explanations": [
+   "Pazartesi 06.00’da başlayan 24 saat salı günü 06.00’da dolar. Kaydın devamı için uygun yeni bir disk zamanında takılmalıdır.",
+   "Durulan süreler diskin öngörülen kullanım süresini uzatmaz.",
+   "Kaydın sonu da diskin kullanım süresi içinde kalmalıdır."
+  ],
+  "image_id": "c-res-blatt",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Nutzungsdauer des Einlageblatts"
+  ]
+ },
+ {
+  "id": "C-ARZ-028",
+  "category": "C",
+  "category_code": "2.1",
+  "category_path": "questions/C/arbeits-und-ruhezeit",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "Sürücü kartı takılıyken çıktı alabilme",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Geçerli sürücü kartınızı taktınız. Dijital takografın kâğıt rulosu bitmek üzere. Depoda yalnızca aynı genişlikte, hasarsız kasa kâğıdı var. Sefere çıkmadan önce ne gereklidir?",
+  "options": [
+   "Kasa rulosu yazıcı haznesine sığıyorsa yanınıza almak.",
+   "Yanınıza cihaz için onaylı, yeterli miktarda yazıcı kâğıdı almak.",
+   "Kart verileri kaydettiğinden, mevcut ruloda kalan kâğıtla sefere çıkmak."
+  ],
+  "correct_index": 1,
+  "explanation": "Sürücü kartı varken de çıktı almaya uygun, yeterli miktarda kâğıt araçta bulunmalıdır.",
+  "option_explanations": [
+   "Kâğıdın genişliği, bu takograf için onaylandığını göstermez.",
+   "Sürücü kartı varken de çıktı almaya uygun, yeterli miktarda kâğıt araçta bulunmalıdır.",
+   "Karttaki kayıtlar, gerektiğinde çıktı alabilme zorunluluğunun yerini tutmaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ASA-6.2",
+   "RES-PAPIER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckbereitschaft trotz Fahrerkarte"
+  ]
+ }
+]

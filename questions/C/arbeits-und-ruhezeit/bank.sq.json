@@ -1,0 +1,998 @@
+[
+ {
+  "id": "C-ARZ-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Tre automjete me bateri elektrike, pa rimorkio, transportojnë mallra brenda Zvicrës. Pesha faktike gjatë udhëtimit përkon për secilin automjet me peshën totale të lejuar në lejen e qarkullimit (majtas). Djathtas jepet pesha shtesë e sistemit elektrik të lëvizjes. Për cilin automjet vlen përjashtimi sipas nenit 4, paragrafit 4, të ARV 1?",
+  "options": [
+   "Për automjetin A",
+   "Për automjetin B",
+   "Për automjetin C"
+  ],
+  "correct_index": 1,
+  "explanation": "B është automjet për transport mallrash brenda vendit me sistem lëvizjeje pa emetime. Peshon mbi 3,5 t dhe jo më shumë se 4,25 t. E gjithë pesha mbi 3,5 t, pra 4,25 − 3,50 = 0,75 t, vjen nga sistemi elektrik i lëvizjes.",
+  "option_explanations": [
+   "Nga 0,70 t mbi 3,5 t, vetëm 0,50 t vijnë nga sistemi i lëvizjes pa emetime.",
+   "Kufiri i sipërm prej 4,25 t respektohet dhe sistemi i lëvizjes përbën të gjithë peshën shtesë mbi 3,5 t.",
+   "Automjeti e tejkalon kufirin e sipërm prej 4,25 t."
+  ],
+  "image_id": "c-arz-001",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A3",
+   "ARV1-A4",
+   "VTS-A9A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-002",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrtschreiber und Symbole",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Po ngarkoni kamionin e ndalur. Cilën ikonë zgjidhni në tahografin digjital?",
+  "options": [
+   "Ikona 1",
+   "Ikona 2",
+   "Ikona 3"
+  ],
+  "correct_index": 0,
+  "explanation": "Ngarkimi llogaritet si kohë tjetër pune dhe regjistrohet me simbolin e veglave të kryqëzuara.",
+  "option_explanations": [
+   "Veglat e kryqëzuara tregojnë kohën tjetër të punës.",
+   "Shtrati tregon pushimet ose periudhat e çlodhjes.",
+   "Timoni tregon kohën e drejtimit."
+  ],
+  "image_id": "c-arz-002",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A2",
+   "ARV1-A14",
+   "VDO-DTCO41-P33",
+   "VDO-DTCO41-P34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-003",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrerkarte und digitale Aufzeichnungen",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Gjatë gjithë periudhës së treguar punoni në magazinë, larg kamionit. Çfarë regjistroni prapaveprueshëm në tahografin digjital para se të vazhdoni udhëtimin?",
+  "options": [
+   "45 minuta kohë tjetër pune",
+   "50 minuta kohë gatishmërie",
+   "50 minuta kohë tjetër pune"
+  ],
+  "correct_index": 2,
+  "explanation": "Nga ora 06:55 deri në 07:00 kalojnë 5 minuta dhe më pas edhe 45 minuta. Këto 50 minuta punë në magazinë duhen regjistruar prapaveprueshëm si kohë tjetër pune.",
+  "option_explanations": [
+   "Periudha zgjat 50 minuta.",
+   "Puna aktive në magazinë llogaritet si kohë tjetër pune.",
+   "Regjistrohen 50 minuta kohë tjetër pune."
+  ],
+  "image_id": "c-arz-003",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-004",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Në orën 10:30 kaloni nga kamioni A te kamioni B. Të dy kanë tahograf analog. Cilat lexime të kilometrazhit shënoni në fletën e regjistrimit për këtë ndërrim automjeti?",
+  "options": [
+   "182 410 km dhe 396 202 km",
+   "182 495 km dhe 396 202 km",
+   "182 410 km dhe 182 495 km"
+  ],
+  "correct_index": 1,
+  "explanation": "Vendimtare janë leximet e kilometrazhit të të dy kamionëve në çastin e ndërrimit, në orën 10:30.",
+  "option_explanations": [
+   "182 410 km është leximi i mëparshëm i kamionit A në orën 07:00.",
+   "Të dy leximet u morën gjatë ndërrimit: 182 495 km për A dhe 396 202 km për B.",
+   "Këto janë dy lexime të kamionit A. Mungon leximi i kamionit B."
+  ],
+  "image_id": "c-arz-004",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-005",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Strassenkontrolle und Nachweispflichten",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Gjatë një transporti tregtar mallrash në Zvicër drejtoni një kamion me tahograf analog që i nënshtrohet ARV 1. Cilat fletë regjistrimi duhet të jeni në gjendje të paraqitni gjatë një kontrolli rrugor?",
+  "options": [
+   "Fletën e ditës në vazhdim dhe fletët e përdorura në 56 ditët pararendëse",
+   "Fletën e ditës në vazhdim dhe fletët e përdorura në 28 ditët pararendëse",
+   "Fletën e ditës në vazhdim dhe fletët e përdorura në 30 ditët pararendëse"
+  ],
+  "correct_index": 0,
+  "explanation": "Autoriteti mund të kërkojë fletën e sotme dhe fletët e regjistrimit të përdorura në 56 ditët kalendarike pararendëse. Kush ka kartë drejtuesi duhet të jetë në gjendje të paraqesë edhe atë.",
+  "option_explanations": [
+   "56 ditët kalendarike pararendëse llogariten veçmas nga dita në vazhdim.",
+   "Për këtë kamion periudha pararendëse është 56 ditë.",
+   "As periudha prej 30 ditësh nuk mbulon 56 ditët e kërkuara."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Dokumentanwendung",
+  "difficulty": "Grundlagen",
+  "question": "Kryeni dërgesa tregtare mallrash brenda Zvicrës me kamionin me naftë të paraqitur. Nuk zbatohet asnjë përjashtim. Cila vlerë përcakton nëse zbatohet ARV 1?",
+  "options": [
+   "Pesha faktike prej 3,40 t, sipas peshores",
+   "Pesha pa ngarkesë prej 3,10 t, sipas lejes së qarkullimit",
+   "Pesha totale e lejuar prej 7,20 t, sipas lejes së qarkullimit"
+  ],
+  "correct_index": 2,
+  "explanation": "Për transportin tregtar të mallrave me këtë automjet motorik merret për bazë pesha totale e lejuar sipas lejes së qarkullimit. Me 7,20 t, ajo i kalon 3,5 t.",
+  "option_explanations": [
+   "Ngarkesa e vogël nuk e ndryshon klasifikimin sipas lejes së qarkullimit.",
+   "Vendimtare është pesha totale e lejuar e shënuar në lejen e qarkullimit.",
+   "Pesha totale e lejuar e shënuar i kalon 3,5 t."
+  ],
+  "image_id": "c-arz-006",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A3"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Po transportoni mobiliet tuaja me një kamion me naftë për një zhvendosje private brenda Zvicrës. Askush nuk paguhet për transportin dhe askush nuk nxjerr të ardhura prej tij. Ky udhëtim nuk lidhet me ndonjë veprimtari profesionale apo tregtare. Cili pohim është i saktë duke pasur parasysh të dhënat e paraqitura të automjetit?",
+  "options": [
+   "Zbatohet përjashtimi për transportin jotregtar të mallrave.",
+   "Përjashtimi nuk zbatohet për shkak të peshës totale të lejuar të shënuar.",
+   "Përjashtimi zbatohet vetëm kur pesha faktike nuk i kalon 3,5 t."
+  ],
+  "correct_index": 0,
+  "explanation": "Për transportin jotregtar të mallrave përjashtimi zbatohet deri në 7,5 t peshë totale të lejuar. Udhëtimi privat i plotëson kushtet.",
+  "option_explanations": [
+   "Pesha totale e lejuar prej 7,5 t është pikërisht në kufirin e sipërm, i cili përfshihet.",
+   "Vlera kufitare prej 7,5 t përfshihet në përjashtim.",
+   "Për këtë transport jotregtar vlen kufiri prej 7,5 t peshë totale të lejuar."
+  ],
+  "image_id": "c-arz-007",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A2",
+   "ARV1-A4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 3,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Një automjet i specializuar dhe i pajisur për tërheqjen e mjeteve të prishura niset nga vendndodhja e shënuar. Cila largësi deri në pikën e ndërhyrjes merret për bazë për përjashtimin e ARV 1 për asistencën në rast defekti?",
+  "options": [
+   "105 km nëpër rrugën më të shkurtër të kalueshme",
+   "95 km në vijë të drejtë ndërmjet vendndodhjes dhe pikës së ndërhyrjes",
+   "110 km nëpër itinerarin e përshkuar faktikisht"
+  ],
+  "correct_index": 1,
+  "explanation": "Përjashtimi vlen brenda një rrezeje prej 100 km nga vendndodhja e automjetit të pajisur posaçërisht për asistencë në rast defekti. Këtu largësia në vijë të drejtë është 95 km.",
+  "option_explanations": [
+   "Gjatësia e itinerarit rrugor nuk ndikon te rrezja.",
+   "Rrezja mat largësinë në vijë të drejtë nga vendndodhja.",
+   "As një devijim nuk e ndryshon largësinë në vijë të drejtë nga vendndodhja."
+  ],
+  "image_id": "c-arz-008",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Një zdrukthëtare drejton një kamion me peshë totale të lejuar prej 7,5 t. Ajo shpërndan mobilie të punuara në mënyrë artizanale nga ndërmarrja, jo më larg se 80 km nga selia e saj. Transporti kryhet për llogari të ndërmarrjes së saj. A vlen përjashtimi për artizanët sipas pasqyrës javore të paraqitur?",
+  "options": [
+   "Po, sepse respektohen kufijtë e peshës totale të lejuar dhe të rrezes.",
+   "Jo, me peshë totale të lejuar prej 7,5 t ky përjashtim nuk vlen.",
+   "Jo, drejtimi zë më shumë se gjysmën e kohës së punës."
+  ],
+  "correct_index": 2,
+  "explanation": "Gjysma e 40 orëve është 20 orë. Me 21 orë drejtim, ky kufi tejkalohet. Të dhënat e tjera i plotësojnë kushtet e tjera të përjashtimit.",
+  "option_explanations": [
+   "Për më tepër, drejtimi mesatarisht gjatë javës nuk duhet të zërë më shumë se gjysmën e kohës së punës.",
+   "Kufiri i peshës përfshin edhe 7,5 t.",
+   "21 orë drejtim janë më shumë se gjysma e 40 orëve."
+  ],
+  "image_id": "c-arz-009",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "ARV 1 Geltungsbereich und Ausnahmen",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Një automjet mallrash me peshë të përgjithshme prej 6 t ka shpejtësi maksimale të lejuar prej 40 km/h sipas lejes së qarkullimit. Cili pohim për ARV 1 është i saktë?",
+  "options": [
+   "Përjashtimi i lidhur me shpejtësinë zbatohet vetëm nën 40 km/h.",
+   "Përjashtimi i lidhur me shpejtësinë zbatohet edhe në 40 km/h.",
+   "Kufiri i peshës prej 3,5 t pengon zbatimin e përjashtimit."
+  ],
+  "correct_index": 1,
+  "explanation": "ARV 1 përjashton automjetet me shpejtësi maksimale të lejuar jo më të madhe se 40 km/h.",
+  "option_explanations": [
+   "Pikërisht 40 km/h përfshihen në përjashtim.",
+   "Shpejtësia maksimale e lejuar nuk duhet të kalojë 40 km/h.",
+   "Përjashtimi i lidhur me shpejtësinë nuk ka kufi peshe."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ARV1-A3",
+   "ARV1-A4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-011",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrtschreiber und Symbole",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Në ekranin e një tahografi digjital shfaqet simboli i aktivitetit në figurë. Çfarë lloj kohe tregon ai?",
+  "options": [
+   "Kohë gatishmërie",
+   "Kohë tjetër pune",
+   "Koha e pushimeve të shkurtra dhe e periudhave të çlodhjes"
+  ],
+  "correct_index": 0,
+  "explanation": "Katrori i ndarë diagonalisht tregon kohën e gatishmërisë.",
+  "option_explanations": [
+   "Katrori i ndarë diagonalisht tregon gatishmërinë.",
+   "Puna tjetër paraqitet me vegla të kryqëzuara.",
+   "Pushimet e shkurtra dhe periudhat e çlodhjes paraqiten me simbolin e shtratit."
+  ],
+  "image_id": "c-arz-011",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14",
+   "VDO-DTCO41-P33",
+   "VDO-DTCO41-P34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-012",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrtschreiber und Symbole",
+  "type": "Gerätebedienung",
+  "difficulty": "Anwendung",
+  "question": "Kamioni ka ekuipazh prej dy personash. Para nisjes Nora është në timon, ndërsa Eliasi udhëton bashkë me të. Si i futin të dy kartat e tyre personale të drejtuesit në foletë e paraqitura?",
+  "options": [
+   "Eliasi në folenë 1, Nora në folenë 2.",
+   "Nora në folenë 1, Eliasi e mban kartën me vete.",
+   "Nora në folenë 1, Eliasi në folenë 2."
+  ],
+  "correct_index": 2,
+  "explanation": "Me folenë 1 për Norën dhe folenë 2 për Eliasin, pajisja mund t'ia atribuojë pa mëdyshje secilit aktivitetet e veta.",
+  "option_explanations": [
+   "Në këtë mënyrë rolet e drejtuesve do të regjistroheshin të këmbyera.",
+   "Edhe karta e personit që udhëton bashkë me drejtuesin mbetet e futur gjatë veprimtarisë profesionale.",
+   "Foleja 1 i takon personit në timon, foleja 2 personit që udhëton me të."
+  ],
+  "image_id": "c-arz-012",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14",
+   "ARV1-A14B",
+   "ASTRA-FT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-013",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrtschreiber und Symbole",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Figura tregon një fragment të regjistrimit të një tahografi digjital. Cili aktivitet është regjistruar nga ora 08:20 deri në 09:05?",
+  "options": [
+   "Kohë tjetër pune",
+   "Kohë drejtimi",
+   "Kohë gatishmërie"
+  ],
+  "correct_index": 1,
+  "explanation": "Simboli i timonit tregon kohën e drejtimit. Periudha e paraqitur zgjat nga ora 08:20 deri në 09:05.",
+  "option_explanations": [
+   "Puna tjetër shënohet me veglat e kryqëzuara.",
+   "Simboli i timonit tregon kohën e kaluar në timon.",
+   "Gatishmëria shënohet me një katror të ndarë diagonalisht."
+  ],
+  "image_id": "c-arz-013",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14",
+   "VDO-DTCO41-P33",
+   "VDO-DTCO41-P34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-014",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrerkarte und digitale Aufzeichnungen",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Një kolege po pret kartën e saj të parë të drejtuesit. Ju kërkon t'ia huazoni kartën tuaj për udhëtimin e saj. Çfarë vlen në këtë rast?",
+  "options": [
+   "Nuk i lejohet të përdorë kartën tuaj të drejtuesit.",
+   "I lejohet të përdorë kartën tuaj të drejtuesit brenda së njëjtës ndërmarrje.",
+   "I lejohet të përdorë kartën tuaj të drejtuesit me pëlqimin tuaj."
+  ],
+  "correct_index": 0,
+  "explanation": "Karta e drejtuesit është personale. Një person tjetër nuk mund ta përdorë për udhëtimin e vet.",
+  "option_explanations": [
+   "Çdo kartë drejtuesi është personale dhe nuk transferohet.",
+   "Edhe brenda së njëjtës ndërmarrje çdo kartë i përket vetëm mbajtësit të saj.",
+   "Pëlqimi privat nuk e bën të transferueshme kartën e drejtuesit."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A13B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-015",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Pajisja me tahograf në transportin ndërkufitar",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Përshkoni itinerarin e paraqitur me një kamion 18 t të regjistruar në Zvicër. Transporti tregtar i mallrave i nënshtrohet ARV 1. Cili tahograf është i detyrueshëm për këtë udhëtim që nga 19 gushti 2025?",
+  "options": [
+   "Tahograf digjital i gjeneratës së parë, ku shteti shënohet manualisht.",
+   "Tahograf inteligjent GEN2 V1, ku shteti shënohet manualisht.",
+   "Tahograf inteligjent GEN2 V2, që regjistron automatikisht kalimin e kufirit."
+  ],
+  "correct_index": 2,
+  "explanation": "Për këtë transport në Gjermani kërkohet GEN2 V2. Pajisja e regjistron automatikisht kalimin e kufirit.",
+  "option_explanations": [
+   "Për këtë udhëtim ndërkufitar, pajisja e gjeneratës së parë nuk mjaftonte më që nga janari 2025.",
+   "Afati kalimtar për GEN2 V1 ka përfunduar. Shënimi manual nuk e zëvendëson pajisjen e detyrueshme.",
+   "Për këtë transport në Gjermani kërkohet GEN2 V2. Pajisja e regjistron automatikisht kalimin e kufirit."
+  ],
+  "image_id": "c-arz-015",
+  "source_refs": [
+   "ASA-6.2",
+   "VTS-222R",
+   "ASTRA-GEN2"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 3,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-016",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrerkarte und digitale Aufzeichnungen",
+  "type": "Dokumentanwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Karta juaj e drejtuesit është dëmtuar dhe tahografi, megjithëse funksionon, nuk e lexon para fillimit të punës. Vazhdoni drejtimin sipas procedurës së lejuar zëvendësuese. Në cilat dy orare të figurës ju duhen printime?",
+  "options": [
+   "Në orën 06:30 dhe në orën 16:00",
+   "Në orën 06:30 dhe në orën 11:45",
+   "Në orën 11:45 dhe në orën 16:00"
+  ],
+  "correct_index": 0,
+  "explanation": "Duhet një printim në fillim dhe një tjetër në fund të veprimtarisë profesionale. Në të dyja shënohen mbiemri, emri, numri i lejes së drejtimit, data dhe nënshkrimi. Në printimin e fundit shënohen edhe kohët e punës dhe të gatishmërisë, pushimet e shkurtra dhe periudhat e çlodhjes që pajisja nuk i ka regjistruar.",
+  "option_explanations": [
+   "Në fillim të punës printohen të dhënat e automjetit dhe në fund të punës të dhënat e regjistruara.",
+   "Printimi gjatë pushimit nuk e zëvendëson printimin në fund të punës.",
+   "Printimi me të dhënat e automjetit duhet bërë që në fillim të punës."
+  ],
+  "image_id": "c-arz-016",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-017",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Fahrerkarte und digitale Aufzeichnungen",
+  "type": "Dokumentanwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Tahografi digjital ka dalë jashtë funksionit. Kohët e treguara në figurë nuk mund të regjistrohen saktë, të printohen ose të shkarkohen. Si i ruani këto të dhëna?",
+  "options": [
+   "Deri në riparim shënoni në një letër vetëm kilometrat e përshkuar.",
+   "Shënoni kohët dhe të dhënat e detyrueshme në një fletë të veçantë.",
+   "Pas riparimit plotësoni vetëm kohëzgjatjen totale të punës."
+  ],
+  "correct_index": 1,
+  "explanation": "Shënoni kohët përkatëse në një fletë të veçantë. Shtoni mbiemrin, emrin, numrin e kartës së drejtuesit ose të lejes së drejtimit, numrin e targës, vendet ku filloi dhe mbaroi veprimtaria profesionale, si dhe datën e nënshkrimin.",
+  "option_explanations": [
+   "Largësia nuk i zëvendëson të dhënat për llojet e ndryshme të kohës.",
+   "Fleta zëvendëson regjistrimin që mungon; ndër të tjera, ajo datësohet dhe nënshkruhet.",
+   "Çdo lloj kohe i prekur duhet dokumentuar gjatë mosfunksionimit."
+  ],
+  "image_id": "c-arz-017",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-018",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Fleta e regjistrimit në figurë nuk është futur ende në tahograf. Cilën nga vlerat e paraqitura shënoni në fushën bosh?",
+  "options": [
+   "178 420",
+   "05.12.2026",
+   "ZH 246 810"
+  ],
+  "correct_index": 2,
+  "explanation": "Në këtë fushë duhet shënuar numri i targës së kamionit të përdorur. Ai është ZH 246 810.",
+  "option_explanations": [
+   "Kjo vlerë është leximi i kilometrazhit para udhëtimit dhe shënohet në fushën e kilometrave.",
+   "Data shënohet në fushën e datës, jo në atë të targës.",
+   "Numri i targës shënohet në fletë para se ajo të futet në tahograf."
+  ],
+  "image_id": "c-arz-018",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-019",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Të gjitha udhëtimet e ditës i keni kryer me të njëjtin kamion. Pas udhëtimit të fundit hiqni fletën e regjistrimit. Cilin total kilometrash të përshkuar shënoni duke u bazuar në dy leximet?",
+  "options": [
+   "88 km",
+   "108 km",
+   "118 km"
+  ],
+  "correct_index": 1,
+  "explanation": "Për totalin ditor llogaritni 248 488 − 248 380 = 108 km. Në fletë shënohet edhe leximi i ri i kilometrazhit.",
+  "option_explanations": [
+   "88 janë dy shifrat e fundit të leximit përfundimtar. Për largësinë e përshkuar duhet diferenca ndërmjet të dy leximeve.",
+   "Nga leximi përfundimtar 248 488 km zbritet leximi fillestar 248 380 km dhe rezultojnë 108 km.",
+   "118 km do të kërkonin një lexim fillestar 10 km më të ulët."
+  ],
+  "image_id": "c-arz-019",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-020",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Fleta e paraqitur e regjistrimit dëmtohet pasi janë bërë regjistrime në të. Futni një fletë zëvendësuese të miratuar. Çfarë bëni me fletën e dëmtuar?",
+  "options": [
+   "Ia bashkëngjitni fletës zëvendësuese që përdorët.",
+   "Kopjoni vlerat e lexueshme dhe e hidhni fletën.",
+   "E mbani të ndarë nga fleta zëvendësuese."
+  ],
+  "correct_index": 0,
+  "explanation": "Fleta e dëmtuar që përmban regjistrime i bashkëngjitet fletës së përdorur në vend të saj.",
+  "option_explanations": [
+   "Kështu, regjistrimet e bëra tashmë ruhen bashkë me fletën zëvendësuese.",
+   "Kopja nuk e zëvendëson origjinalin e dëmtuar.",
+   "Fleta e dëmtuar duhet t'i bashkëngjitet fletës zëvendësuese."
+  ],
+  "image_id": "c-arz-020",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-021",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Analoger Fahrtschreiber und Einlageblatt",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Për tahografin tuaj analog janë miratuar fletët e regjistrimit me shënimin «125 km/h». Ju duhet një fletë zëvendësuese e papërdorur. Cilën nga fletët e paraqitura mund të përdorni?",
+  "options": [
+   "Fletën B",
+   "Fletën C",
+   "Fletën A"
+  ],
+  "correct_index": 2,
+  "explanation": "Duhet një fletë e miratuar për tahografin në fjalë, e pastër dhe e padëmtuar.",
+  "option_explanations": [
+   "Fleta ka shënimin «140 km/h» në vend të «125 km/h».",
+   "Fletët e dëmtuara të regjistrimit nuk lejohen të përdoren.",
+   "Fleta është e miratuar për këtë pajisje dhe është e padëmtuar."
+  ],
+  "image_id": "c-arz-021",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-022",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Strassenkontrolle und Nachweispflichten",
+  "type": "Dokumentanwendung",
+  "difficulty": "Anwendung",
+  "question": "Drejtoni vetëm një kamion me tahograf digjital. Cilin nga dokumentet e paraqitura duhet të jeni në gjendje të paraqitni gjatë një kontrolli rrugor si dëshmi personale për aktivitetet e regjistruara?",
+  "options": [
+   "Dokumentin A",
+   "Dokumentin B",
+   "Dokumentin C"
+  ],
+  "correct_index": 1,
+  "explanation": "Kur drejtoni një automjet me tahograf digjital, duhet të mund t'ia paraqitni kartën e drejtuesit autoritetit mbikëqyrës.",
+  "option_explanations": [
+   "Leja e drejtimit dëshmon të drejtën për të drejtuar automjetin.",
+   "Karta e drejtuesit është dëshmia personale për tahografin digjital.",
+   "Leja e qarkullimit dëshmon se kamioni është i autorizuar të qarkullojë."
+  ],
+  "image_id": "c-arz-022",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-023",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Strassenkontrolle und Nachweispflichten",
+  "type": "Bildinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Drejtoni me radhë kamionë me tahograf analog dhe digjital. Secila nga fletët e printuara në figurë është nxjerrë për shkak të një defekti të kartës së drejtuesit. Të gjitha dëshmitë e tjera janë në dispozicion. Cilat dokumente të udhëtimeve të mëparshme duhet të keni gjithashtu në dispozicion për kontrollin rrugor?",
+  "options": [
+   "Dokumentet A dhe B",
+   "Dokumentet A dhe C",
+   "Dokumentet B dhe C"
+  ],
+  "correct_index": 0,
+  "explanation": "Kur përdorni të dy llojet e tahografit, duhet të paraqitni dokumentet përkatëse për ditët kur keni drejtuar automjetin gjatë 56 ditëve kalendarike pararendëse. 12 dhe 43 ditë hyjnë në këtë periudhë, ndërsa 61 ditë jo.",
+  "option_explanations": [
+   "Të dyja dëshmitë janë brenda 56 ditëve pararendëse dhe u përkasin ditëve me aktivitet drejtimi.",
+   "Printimi i 61 ditëve më parë është jashtë periudhës. Printimi i 43 ditëve më parë përfshihet.",
+   "Fleta e regjistrimit e 12 ditëve më parë përfshihet. Printimi i 61 ditëve më parë është jashtë periudhës."
+  ],
+  "image_id": "c-arz-023",
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A14B",
+   "ARV1-A14C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-024",
+  "category": "C",
+  "objective_id": "6.2",
+  "topic": "Strassenkontrolle und Nachweispflichten",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Gjatë një kontrolli rrugor, autoriteti mbikëqyrës dëshiron të dijë se cilin kamion keni drejtuar para ndërrimit të sotëm të automjetit. Ky informacion nevojitet për të kontrolluar një regjistrim. Çfarë bëni?",
+  "options": [
+   "Për këtë informacion e drejtoni autoritetin te zyra që planifikon transportet tuaja.",
+   "Prisni deri në kontrollin tjetër në ndërmarrje për ta dhënë informacionin.",
+   "Ia jepni autoritetit mbikëqyrës informacionin që kërkon."
+  ],
+  "correct_index": 2,
+  "explanation": "Drejtuesit duhet t'ia japin autoritetit kompetent informacionin që i nevojitet për kontrollin sipas ARV 1.",
+  "option_explanations": [
+   "Detyrimi për të dhënë informacion vlen edhe për ju si drejtues.",
+   "Informacioni nevojitet për kontrollin që po kryhet.",
+   "Duhet të jepen informacionet e nevojshme për zbatimin dhe kontrollin e ARV 1."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "ASA-6.2",
+   "ARV1-A18"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-ARZ-025",
+  "category": "C",
+  "category_code": "2.1",
+  "category_path": "questions/C/arbeits-und-ruhezeit",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "Frist bei Kartenverlust",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Ju ka humbur karta e drejtuesit. Plotësohen të gjitha kushtet për procedurën zëvendësuese. Kalendari tregon ditën e parë pa kartë. Deri kur zgjat afati maksimal i zakonshëm, nëse nuk nevojitet udhëtim më i gjatë për kthim te vendndodhja e mjetit?",
+  "options": [
+   "Deri më 16 mars, përfshirë atë ditë.",
+   "Deri më 19 mars, përfshirë atë ditë.",
+   "Deri më 15 mars, përfshirë atë ditë."
+  ],
+  "correct_index": 2,
+  "explanation": "1 marsi numërohet si dita e parë e 15 ditëve kalendarike. 15 marsi është dita e 15-të.",
+  "option_explanations": [
+   "16 marsi do të ishte tashmë dita e gjashtëmbëdhjetë.",
+   "Numërohen edhe ditët e lira në plan.",
+   "1 marsi numërohet si dita e parë e 15 ditëve kalendarike. 15 marsi është dita e 15-të."
+  ],
+  "image_id": "c-res-tage",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ASA-6.2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Frist bei Kartenverlust"
+  ]
+ },
+ {
+  "id": "C-ARZ-026",
+  "category": "C",
+  "category_code": "2.1",
+  "category_path": "questions/C/arbeits-und-ruhezeit",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "Fahrzeugwechsel im Ersatzverfahren",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Të dy kamionët në figurë kanë tahograf digjital. Pas humbjes së kartës, drejtoni me printime sipas procedurës së lejuar. Nga cili mjet ju duhen regjistrimet për të dokumentuar këtë ditë pune?",
+  "options": [
+   "Nga A dhe B, secili për periudhën e vet të përdorimit.",
+   "Vetëm nga A, sepse puna nisi me A.",
+   "Vetëm nga B, nëse printimi i tij bëhet pas udhëtimit të fundit."
+  ],
+  "correct_index": 0,
+  "explanation": "Ndërrimi në orën 10.30 e ndan veprimtarinë mes dy pajisjeve. Duhen printimet përkatëse nga të dy mjetet.",
+  "option_explanations": [
+   "Ndërrimi në orën 10.30 e ndan veprimtarinë mes dy pajisjeve. Duhen printimet përkatëse nga të dy mjetet.",
+   "Veprimtaria pasuese me B mungon në regjistrimet e A.",
+   "Pajisja e B nuk e ka regjistruar udhëtimin me A."
+  ],
+  "image_id": "c-arz-004",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ASA-6.2",
+   "ARV1-A14B"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Fahrzeugwechsel im Ersatzverfahren"
+  ]
+ },
+ {
+  "id": "C-ARZ-027",
+  "category": "C",
+  "category_code": "2.1",
+  "category_path": "questions/C/arbeits-und-ruhezeit",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "Nutzungsdauer des Einlageblatts",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Fleta e regjistrimit e tahografit analog në figurë është parashikuar për 24 orë. Udhëtimi tjetër nis të martën në 05.40 dhe mbaron në 08.00. A mund të regjistrohet i gjithë në këtë fletë?",
+  "options": [
+   "Jo, afati i lejuar i fletës mbaron gjatë udhëtimit.",
+   "Po, sepse numri i orëve të drejtimit mbetet nën 24.",
+   "Po, sepse udhëtimi nis të martën para orës 06.00."
+  ],
+  "correct_index": 0,
+  "explanation": "24 orët që nisin të hënën në 06.00 mbarojnë të martën në 06.00. Për të vazhduar regjistrimin duhet të vendosni në kohë një fletë të re të përshtatshme.",
+  "option_explanations": [
+   "24 orët që nisin të hënën në 06.00 mbarojnë të martën në 06.00. Për të vazhduar regjistrimin duhet të vendosni në kohë një fletë të re të përshtatshme.",
+   "Koha kur mjeti nuk lëviz nuk e zgjat afatin e fletës.",
+   "Edhe fundi i regjistrimit duhet të jetë brenda afatit të fletës."
+  ],
+  "image_id": "c-res-blatt",
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ASA-6.2",
+   "ARV1-A14A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Nutzungsdauer des Einlageblatts"
+  ]
+ },
+ {
+  "id": "C-ARZ-028",
+  "category": "C",
+  "category_code": "2.1",
+  "category_path": "questions/C/arbeits-und-ruhezeit",
+  "locale": "sq",
+  "objective_id": "VZV-AN11-II-2.1",
+  "topic": "Druckbereitschaft trotz Fahrerkarte",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Keni futur kartën e vlefshme të drejtuesit. Rrotulla e letrës në tahografin digjital është pothuajse bosh. Në depo ka vetëm letër arke të padëmtuar me të njëjtën gjerësi. Çfarë duhet para nisjes së itinerarit?",
+  "options": [
+   "Merrni rrotullën e arkës, nëse hyn në folenë e printerit.",
+   "Merrni letër printimi të mjaftueshme dhe të miratuar për pajisjen.",
+   "Nisuni me letrën e mbetur, sepse të dhënat ruhen në kartë."
+  ],
+  "correct_index": 1,
+  "explanation": "Edhe me kartën duhet të keni në mjet letër të mjaftueshme e të përshtatshme për printim.",
+  "option_explanations": [
+   "Gjerësia nuk provon se letra është miratuar për këtë tahograf.",
+   "Edhe me kartën duhet të keni në mjet letër të mjaftueshme e të përshtatshme për printim.",
+   "Regjistrimet në kartë nuk zëvendësojnë mundësinë e kërkuar për të printuar."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.1",
+   "ASA-6.2",
+   "RES-PAPIER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckbereitschaft trotz Fahrerkarte"
+  ]
+ }
+]

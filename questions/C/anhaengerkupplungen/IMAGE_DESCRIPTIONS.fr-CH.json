@@ -1,0 +1,21 @@
+{
+ "c-ak-pairs": "A : anneau avec une saillie latérale. B : coque bombée ouverte vers le bas. C : plaque avec un pivot qui dépasse vers le bas et un épaulement.",
+ "c-ak-maul": "Coupe longitudinale de l’attelage à axe. L’axe est dans le pavillon et la bague d’appui au niveau du guide inférieur.",
+ "c-ak-height": "RO 400 : hauteurs du centre de l’anneau d’attelage. Trois lignes de hauteur ; II est au milieu de l’ouverture du pavillon.",
+ "c-ak-fit": "Approbation RO 400 : anneau d’attelage 40 DIN 74054. Anneau / dimension nominale / norme : A / 50 mm / DIN 74053 ; B / 40 mm / DIN 74054 ; C / 40 mm / DIN 11026.",
+ "c-ak-pin": "RO 400 : téton de contrôle sur le boîtier. X affleure la surface du boîtier ; Y dépasse visiblement.",
+ "c-ak-meter": "RO 400 : partie bombée de l’axe. Cote minimale / P / Q / R : 36,5 mm / 36,3 mm / 36,6 mm / 37,1 mm.",
+ "c-ak-bush": "RO 400 : relevé d’atelier. Point contrôlé / limite / mesure : intérieur de la douille / max. 31,5 mm / 31,8 mm ; partie bombée de l’axe / min. 36,5 mm / 36,9 mm.",
+ "c-ak-play": "RO 400 : jeu vertical. Point de mesure / maximum / valeur réelle : tête, axe du pivot / 3,0 mm / 2,6 mm ; axe d’attelage en position fermée / 2,0 mm / 2,4 mm.",
+ "c-ak-wash": "RO 400 : points de contact. Axe dans le pavillon, bague d’appui au niveau du guide inférieur.",
+ "c-ak-plate": "Plaque de la semi-remorque et sellette d’attelage : A, plaques en contact ; B, espace libre entre les plaques. Vue partielle schématique.",
+ "c-ak-lock": "JSK 37 : rapport de contrôle. Point vérifié / observation : plaque de la semi-remorque / repose sur toute la surface ; cliquet de sécurité / en position haute.",
+ "c-ak-load": "Valeurs caractéristiques d’un attelage arrière : D / S, 17 kN / 100 kg.",
+ "c-ak-limits": "Charges d’appui admissibles, exemple. Véhicule tracteur / attelage / remorque : 75 kg / 100 kg / 90 kg.",
+ "c-ak-ball": "AK 161 : fiche de contrôle. Point vérifié / observation : poignée / horizontale ; témoin de sécurité / encore indéterminé¹ ; repère d’usure / dans la plage positive.",
+ "c-ak-friction": "AKS : contact sur la boule. Deux garnitures de friction opposées au contact de la boule, coupe schématique.",
+ "c-ak-class": "Extrait de stock : classes de composants. Casier / marquage : 01 / A50 ; 02 / B50 ; 03 / D50.",
+ "c-ak-transfer": "Attelage arrière : cheminement des efforts par l’attelage, le support M et le châssis du véhicule.",
+ "c-ak-log": "JSK 37 : extrait du carnet de bord. Moment / inscription : hier, 16.00 / verrouillage vérifié ; aujourd’hui, avant le départ / aucune inscription.",
+ "c-ak-axis": "Liaison du timon sur la remorque : A articulation dans le plan vertical, B liaison rigide."
+}
