@@ -1,0 +1,277 @@
+{
+  "VZV-AN11-II-2.1": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+    "title": "Verkehrszulassungsverordnung (VZV), SR 741.51",
+    "provision": "Art. 21 Abs. 1 und Anhang 11 Ziff. II.2.1",
+    "version": "2026-01-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.1",
+    "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "ASA-6.2": {
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=58",
+    "title": "asa Katalog der Handlungskompetenzen und Lernziele",
+    "provision": "6.2, S. 56 und 58 (VZV/CZV)",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "related_objective": "6.2",
+    "reuse_conditions": "Referenz und eigene Zusammenfassung. Nachdruck nur mit ausdrücklicher Genehmigung der asa.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "ARV1-A14B": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+    "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+    "provision": "Art. 14b Abs. 1–6",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "6.2",
+    "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "ARV1-A14A": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+    "title": "Chauffeurverordnung (ARV 1), SR 822.221",
+    "provision": "Art. 14a Abs. 1 Bst. a–e und Abs. 4–5",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "6.2",
+    "reuse_conditions": "Amtlicher Erlass; Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending"
+  },
+  "RES-PAPIER": {
+    "title": "Chauffeurverordnung, SR 822.221",
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20261001-de-pdf-a.pdf",
+    "provision": "Art. 14b Abs. 7, Druckerpapier",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "TRV-VZV-22": {
+    "title": "Verkehrszulassungsverordnung (SR 741.51)",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de",
+    "provision": "Anhang 11 Ziff. II.2.2",
+    "version": "2026-01-01",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "TRV-ASA-15": {
+    "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=13",
+    "provision": "1.5 Allgemeine Vorschriften, S. 13",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RES-V93": {
+    "title": "Verkehrsregelnverordnung, SR 741.11",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_93",
+    "provision": "Art. 93 Abs. 1–2: Streckenbindung und Geltungsgebiet",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "RES-V73": {
+    "title": "Verkehrsregelnverordnung, SR 741.11",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_73",
+    "provision": "Art. 73 Abs. 1–4, 7: Anordnung, Überhang, Ladefläche und abtropfende Ladung",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "UV23-VZV": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de",
+    "provision": "VZV, Art. 21 und Anhang 11 II.2.3",
+    "version": "konsolidierte Fassung",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "UV23-ASA": {
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=65",
+    "provision": "asa, Kapitel 7.2, S. 65 und 67, VZV/CZV",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "UV23-V56": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/de#art_56",
+    "provision": "VRV, Art. 56",
+    "version": "konsolidierte Fassung",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RES-SRC": {
+    "title": "Swiss Resuscitation Council, Kursrichtlinien 2025",
+    "url": "https://www.resuscitation.ch/fileadmin/user_upload/Kursinformationen/Kursinformationen_2025/SRC_Kursrichtlinien_V1.1_24.11.25.pdf#page=33",
+    "provision": "BLS-AED-SRC für Ersthelfende: Erkennen, Herzdruckmassage, AED",
+    "version": "V1.1, 24.11.2025",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "RES-BLUT": {
+    "title": "Samariter Schweiz, Wundversorgung",
+    "url": "https://www.samariter.ch/de/wundversorgung-0",
+    "provision": "Blutstillung, direkter Druck mit Kompresse",
+    "version": "Webfassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "RES-TUN": {
+    "title": "ASTRA, Sicherheit im Tunnel",
+    "url": "https://www.astra.admin.ch/dam/astra/de/dokumente/abteilung_strasseninfrastrukturallgemein/broschuere_sicherheitimtunnel.pdf.download.pdf/broschuere_sicherheitimtunnel.pdf#page=5",
+    "provision": "Brand des eigenen Fahrzeugs, S. 5",
+    "version": "Broschüre, Fassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "VZV-AN11-II-2.5": {
+    "title": "Verkehrszulassungsverordnung (SR 741.51)",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de",
+    "version": "2026-01-01",
+    "provision": "Anhang 11 II.2.5, Kategorie C",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.5",
+    "expert_review": "pending"
+  },
+  "GAM-ASA-1.5": {
+    "title": "asa, Katalog der Handlungskompetenzen und Lernziele",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=13",
+    "version": "2023-09-07",
+    "provision": "1.5, erlaubte Masse und Gewichte schwerer Motorwagen und Anhänger",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.5",
+    "expert_review": "pending"
+  },
+  "RES-V58": {
+    "title": "Verkehrsregelnverordnung, SR 741.11",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_58",
+    "provision": "Art. 58 Abs. 2bis, 3, 5, 6: Kennzeichnung, Hebegabeln, Rückspiegel und Aerodynamik",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "LS14-VZV": {
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+    "title": "Verkehrszulassungsverordnung (VZV), SR 741.51",
+    "provision": "Art. 21 Abs. 1 und Anhang 11 Ziff. II.2.14",
+    "version": "2026-01-01",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Amtlicher Erlass, Art. 5 Abs. 1 Bst. a URG.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending",
+    "scope_note": "Verbindlicher Prüfungsbezug: Grundlagen der Ladungssicherung. Lastverteilung wird nur für die Stabilität, Lage und Sicherung der Ladung behandelt."
+  },
+  "LS14-ASA-ABGRENZUNG": {
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=38",
+    "title": "asa Katalog der Handlungskompetenzen und Lernziele",
+    "provision": "Übersicht Kapitel 4, insbesondere 4.2 und 4.4",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "related_objective": "VZV-AN11-II-2.14",
+    "reuse_conditions": "Quellenabgleich und eigene Zusammenfassung. Abbildungen und Aufgaben wurden eigenständig erstellt.",
+    "reviewer": "Codex (interner Quellenabgleich)",
+    "expert_review": "pending",
+    "scope_note": "Die Übersicht ordnet 4.2 und 4.4 dem CZV zu. Dieser Eintrag dokumentiert die Abgrenzung. Prüfungsziel der Fragen ist VZV Anhang 11 II.2.14. Vertiefte CZV-Aufgaben, Sondertransporte und Berechnungen zulässiger Achslasten sind ausgeschlossen."
+  },
+  "SBH-VZV26": {
+    "title": "Verkehrszulassungsverordnung, SR 741.51",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de",
+    "provision": "Anhang 11 II Ziff. 2.6, bauartbedingte Sichtbehinderung",
+    "version": "2026-01-01",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending",
+    "reviewer": "Interner Quellenabgleich"
+  },
+  "SBH-ASA31": {
+    "title": "asa: Katalog der Handlungskompetenzen und Lernziele",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=23",
+    "provision": "3.1 Vorbereitung zur Fahrt; VZV-Zuordnung S. 22",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending",
+    "reviewer": "Interner Quellenabgleich"
+  },
+  "VS13-VZV": {
+    "url": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de",
+    "provision": "Art. 21 und Anhang 11 II.2.13",
+    "version": "konsolidierte Fassung",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "VS13-ASA": {
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf",
+    "provision": "asa 1.1–1.4, VZV, Signale und Markierungen, Geschwindigkeiten, Regeln und Infrastruktur",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RES-V22": {
+    "title": "Verkehrsregelnverordnung, SR 741.11",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1962/1364_1409_1420/20261001/de#art_22",
+    "provision": "Art. 22 Abs. 2–3: Sicherung im Gefälle",
+    "version": "2026-10-01",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "AGS-VZV": {
+    "title": "Verkehrszulassungsverordnung, SR 741.51",
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+    "provision": "Anhang 11 II.2.11, S. 132",
+    "version": "2026-01-01",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-ASA24": {
+    "title": "asa: Katalog der Handlungskompetenzen und Lernziele",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=19",
+    "provision": "2.4 Antrieb, S. 19",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "AGS-RAIL": {
+    "title": "Hochdruckrail für Common-Rail-Systeme",
+    "url": "https://www.bosch-mobility.com/de/loesungen/kraftstoffversorgung/hochdruckrail-fuer-common-rail-systeme/",
+    "provision": "Hochdruckrail für Common-Rail-Systeme",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RES-PILOT": {
+    "title": "Landesamt für Umweltschutz, Partikelemissionen aus Dieselfahrzeugen",
+    "url": "https://opus.htwg-konstanz.de/files/1044/partikelemissionen_dieselkraftfahrzeuge.pdf#page=12",
+    "provision": "Pilot-Einspritzung: Verbrennungsverlauf und Geräusch",
+    "version": "PDF-Fassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "RES-KOLBEN": {
+    "title": "Motorservice, Kolbenschäden erkennen und beheben",
+    "url": "https://www.ms-motorservice.com/Rheinmetall%20Insurance%20Services/MediaAssets/kolbenschaeden-erkennen-und-beheben_51711.pdf#page=23",
+    "provision": "Ölspritzdüsen und Kühlung der Kolbenunterseite",
+    "version": "PDF-Fassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "AGS-ASA25": {
+    "title": "asa: Katalog der Handlungskompetenzen und Lernziele",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=20",
+    "provision": "2.5 Elektrische Anlage, S. 20",
+    "version": "2023-09-07",
+    "verified_on": "2026-12-05",
+    "expert_review": "pending"
+  },
+  "RES-BATT": {
+    "title": "Victron Energy, Wiring Unlimited",
+    "url": "https://www.victronenergy.com/upload/documents/The_Wiring_Unlimited_book/43562-Wiring_Unlimited-pdf-en.pdf#page=23",
+    "provision": "Battery bank midpoint: loads and DC-DC conversion",
+    "version": "PDF-Fassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  }
+}

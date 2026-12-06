@@ -1,0 +1,1083 @@
+[
+  {
+    "id": "C-ARZ-025",
+    "category": "C",
+    "category_code": "2.1",
+    "category_path": "questions/C/arbeits-und-ruhezeit",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.1",
+    "topic": "Frist bei Kartenverlust",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Ihre Fahrerkarte ist verloren. Alle Voraussetzungen für das Ersatzverfahren sind erfüllt. Der Kalender zeigt den ersten Tag ohne Karte. Bis wann reicht die ordentliche Höchstdauer, wenn keine längere Rückfahrt zum Fahrzeugstandort nötig ist?",
+    "options": [
+      "Bis und mit 16. März.",
+      "Bis und mit 19. März.",
+      "Bis und mit 15. März."
+    ],
+    "correct_index": 2,
+    "explanation": "Der 1. März zählt als erster der 15 Kalendertage. Der 15. März ist Tag 15.",
+    "option_explanations": [
+      "Der 16. März wäre bereits der sechzehnte Tag.",
+      "Auch die im Plan freien Tage zählen mit.",
+      "Der 1. März zählt als erster der 15 Kalendertage. Der 15. März ist Tag 15."
+    ],
+    "image_id": "c-res-tage",
+    "source_refs": [
+      "VZV-AN11-II-2.1",
+      "ASA-6.2",
+      "ARV1-A14B"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Frist bei Kartenverlust"
+    ]
+  },
+  {
+    "id": "C-ARZ-026",
+    "category": "C",
+    "category_code": "2.1",
+    "category_path": "questions/C/arbeits-und-ruhezeit",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.1",
+    "topic": "Fahrzeugwechsel im Ersatzverfahren",
+    "type": "Schemaauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Beide abgebildeten Lastwagen haben digitale Fahrtschreiber. Sie fahren nach einem Kartenverlust zulässigerweise mit Ausdrucken. Von welchem Fahrzeug brauchen Sie Aufzeichnungen für die Dokumentation dieses Arbeitstags?",
+    "options": [
+      "Von A und B, jeweils für den eigenen Einsatzabschnitt.",
+      "Nur von A, weil die Arbeit auf A begonnen hat.",
+      "Nur von B, wenn dessen Ausdruck nach der letzten Fahrt erstellt wird."
+    ],
+    "correct_index": 0,
+    "explanation": "Der Wechsel um 10.30 Uhr teilt die Tätigkeit auf zwei Geräte auf. Beide Fahrzeuge brauchen die entsprechenden Ausdrucke.",
+    "option_explanations": [
+      "Der Wechsel um 10.30 Uhr teilt die Tätigkeit auf zwei Geräte auf. Beide Fahrzeuge brauchen die entsprechenden Ausdrucke.",
+      "Die anschliessende Tätigkeit auf B fehlt in den Aufzeichnungen von A.",
+      "Das Gerät in B hat die Fahrt mit A nicht aufgezeichnet."
+    ],
+    "image_id": "c-arz-004",
+    "source_refs": [
+      "VZV-AN11-II-2.1",
+      "ASA-6.2",
+      "ARV1-A14B"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Fahrzeugwechsel im Ersatzverfahren"
+    ]
+  },
+  {
+    "id": "C-ARZ-027",
+    "category": "C",
+    "category_code": "2.1",
+    "category_path": "questions/C/arbeits-und-ruhezeit",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.1",
+    "topic": "Nutzungsdauer des Einlageblatts",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Das gezeigte analoge Einlageblatt ist für 24 Stunden bestimmt. Der nächste Einsatz beginnt am Dienstag um 05.40 Uhr und endet um 08.00 Uhr. Kann er vollständig auf diesem Blatt aufgezeichnet werden?",
+    "options": [
+      "Nein, die zulässige Blattdauer endet während des Einsatzes.",
+      "Ja, weil die Summe der Lenkstunden unter 24 bleibt.",
+      "Ja, weil der Einsatz am Dienstag vor 06.00 Uhr beginnt."
+    ],
+    "correct_index": 0,
+    "explanation": "Die 24 Stunden ab Montag 06.00 Uhr enden am Dienstag um 06.00 Uhr. Für die weitere Aufzeichnung ist rechtzeitig ein geeignetes neues Blatt nötig.",
+    "option_explanations": [
+      "Die 24 Stunden ab Montag 06.00 Uhr enden am Dienstag um 06.00 Uhr. Für die weitere Aufzeichnung ist rechtzeitig ein geeignetes neues Blatt nötig.",
+      "Stillstandszeiten verlängern die vorgesehene Laufzeit des Blatts nicht.",
+      "Auch das Ende der Aufzeichnung muss innerhalb der Blattdauer liegen."
+    ],
+    "image_id": "c-res-blatt",
+    "source_refs": [
+      "VZV-AN11-II-2.1",
+      "ASA-6.2",
+      "ARV1-A14A"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Nutzungsdauer des Einlageblatts"
+    ]
+  },
+  {
+    "id": "C-ARZ-028",
+    "category": "C",
+    "category_code": "2.1",
+    "category_path": "questions/C/arbeits-und-ruhezeit",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.1",
+    "topic": "Druckbereitschaft trotz Fahrerkarte",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Sie haben Ihre gültige Fahrerkarte gesteckt. Im digitalen Fahrtschreiber ist die Papierrolle fast leer. Im Depot liegt nur unbeschädigtes Kassenpapier derselben Breite. Was ist vor der Tour nötig?",
+    "options": [
+      "Die Kassenrolle einpacken, wenn sie in das Druckerfach passt.",
+      "Genügend für das Gerät zugelassenes Druckerpapier mitnehmen.",
+      "Mit der Restrolle abfahren, da die Karte die Daten speichert."
+    ],
+    "correct_index": 1,
+    "explanation": "Auch mit Fahrerkarte muss genügend geeignetes Papier für Ausdrucke an Bord sein.",
+    "option_explanations": [
+      "Die Breite belegt keine Zulassung für diesen Fahrtschreiber.",
+      "Auch mit Fahrerkarte muss genügend geeignetes Papier für Ausdrucke an Bord sein.",
+      "Aufzeichnungen auf der Karte ersetzen die vorgeschriebene Möglichkeit zum Ausdrucken nicht."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.1",
+      "ASA-6.2",
+      "RES-PAPIER"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Druckbereitschaft trotz Fahrerkarte"
+    ]
+  },
+  {
+    "id": "C-TRV-031",
+    "category": "C",
+    "category_code": "2.2",
+    "category_path": "questions/C/transportvorschriften",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Bindung an eine bewilligte Strecke",
+    "type": "Schemaauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Die Einzelfahrt in der Nacht ist ausdrücklich über die Kantonsstrasse bewilligt. Diese ist nun gesperrt. Was bedeutet die zweite Route im Plan für die Abfahrt?",
+    "options": [
+      "Vor der Fahrt über die Autobahn die geänderte Strecke bewilligen lassen.",
+      "Die Autobahn benutzen, weil der gleiche Empfänger erreicht wird.",
+      "Die Autobahn benutzen, wenn die Fahrzeit im bewilligten Zeitfenster bleibt."
+    ],
+    "correct_index": 0,
+    "explanation": "Die Autobahn ist eine andere Strecke. Die Einzelfahrtbewilligung bezeichnet neben Ladegut und Zeit auch die Fahrstrecke.",
+    "option_explanations": [
+      "Die Autobahn ist eine andere Strecke. Die Einzelfahrtbewilligung bezeichnet neben Ladegut und Zeit auch die Fahrstrecke.",
+      "Das gleiche Ziel macht zwei Routen rechtlich nicht zur selben bewilligten Strecke.",
+      "Auch die zeitlich kürzere Fahrt muss von der Streckenbewilligung erfasst sein."
+    ],
+    "image_id": "c-trv-014",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "RES-V93"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Bindung an eine bewilligte Strecke"
+    ]
+  },
+  {
+    "id": "C-TRV-032",
+    "category": "C",
+    "category_code": "2.2",
+    "category_path": "questions/C/transportvorschriften",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Räumlicher Umfang einer Dauerbewilligung",
+    "type": "Schemaauswertung",
+    "difficulty": "Anwendung",
+    "question": "Eine Dauerbewilligung erfasst das im Plan umrandete Gebiet, das Ladegut und das heutige Zeitfenster. Welche Tour ist vollständig gedeckt?",
+    "options": [
+      "Tour II.",
+      "Tour I.",
+      "Beide Touren."
+    ],
+    "correct_index": 0,
+    "explanation": "Tour II verläuft auf der ganzen Strecke innerhalb des Gebiets.",
+    "option_explanations": [
+      "Tour II verläuft auf der ganzen Strecke innerhalb des Gebiets.",
+      "Bei Tour I liegt ein Teilstück ausserhalb, obwohl Start und Ziel innerhalb liegen.",
+      "Die Bewilligung umfasst wiederholte Fahrten nur innerhalb ihres räumlichen und zeitlichen Geltungsbereichs."
+    ],
+    "image_id": "c-res-gebiet",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "RES-V93"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Räumlicher Umfang einer Dauerbewilligung"
+    ]
+  },
+  {
+    "id": "C-TRV-033",
+    "category": "C",
+    "category_code": "2.2",
+    "category_path": "questions/C/transportvorschriften",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Abtropfende Ladung bei Glatteisgefahr",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "Ein Kipper soll nassen Kies befördern. Wasser tropft aus der Mulde auf die öffentliche Strasse, auf der wegen Vereisung Gleitgefahr besteht. Welche Entscheidung trifft der Fahrer?",
+    "options": [
+      "Die Fahrt mit abgedecktem Kies ausführen, auch wenn die Mulde weiter tropft.",
+      "Die Fahrt ausführen, sobald das Betriebsgewicht nach dem Ablaufen eines Teils des Wassers stimmt.",
+      "Die Fahrt erst ausführen, wenn kein Wasser mehr auf die Strasse tropft oder die Vereisungsgefahr entfällt."
+    ],
+    "correct_index": 2,
+    "explanation": "Bei dieser Gleitgefahr darf von der Ware kein Wasser auf die Strasse tropfen.",
+    "option_explanations": [
+      "Eine Abdeckung gegen Fahrtwind beseitigt den Wasseraustritt unten nicht.",
+      "Die Gewichtsgrenze löst das Problem der Glatteisbildung nicht.",
+      "Bei dieser Gleitgefahr darf von der Ware kein Wasser auf die Strasse tropfen."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "RES-V73"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Abtropfende Ladung bei Glatteisgefahr"
+    ]
+  },
+  {
+    "id": "C-TRV-034",
+    "category": "C",
+    "category_code": "2.2",
+    "category_path": "questions/C/transportvorschriften",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Transport an der Ladegabel",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Eine Maschine hängt gesichert an der Ladegabel eines Motorwagens. Für eine kurze Fahrt auf öffentlicher Strasse kann sie nicht auf der Ladefläche abgesetzt werden. Welche Freigabe käme aus zwingenden Gründen in Betracht?",
+    "options": [
+      "Eine schriftliche Freigabe des Verladers mit Angabe des Maschinengewichts.",
+      "Eine Bestätigung des Herstellers, dass die Tragfähigkeit der Gabel ausreicht.",
+      "Eine Ausnahmebewilligung der kantonalen Behörde mit Sicherheitsmassnahmen."
+    ],
+    "correct_index": 2,
+    "explanation": "Für besondere Güter an einer Ladegabel kann der Kanton unter diesen Voraussetzungen eine Ausnahme vom Transport auf der Ladefläche bewilligen.",
+    "option_explanations": [
+      "Der Verlader kann die behördliche Ausnahme nicht erteilen.",
+      "Die Tragfähigkeit ist eine technische Eigenschaft und keine Transportbewilligung.",
+      "Für besondere Güter an einer Ladegabel kann der Kanton unter diesen Voraussetzungen eine Ausnahme vom Transport auf der Ladefläche bewilligen."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "RES-V73"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Transport an der Ladegabel"
+    ]
+  },
+  {
+    "id": "C-UV-025",
+    "category": "C",
+    "category_code": "2.3",
+    "category_path": "questions/C/unfallverhalten",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Erst nachträglich bemerkter Unfall",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Nach der Abfahrt meldet der Empfänger, Ihr Lastwagen könnte beim Wegfahren ein parkiertes Auto berührt haben. Sie haben nichts bemerkt. Was tun Sie?",
+    "options": [
+      "Bei der nächsten Ablieferung zuerst nach frischen Spuren am Lastwagen suchen.",
+      "Den Empfänger um Fotos bitten und die Tour bis zur sicheren Bestätigung fortsetzen.",
+      "Unverzüglich zurückkehren oder sich beim nächsten Polizeiposten melden."
+    ],
+    "correct_index": 2,
+    "explanation": "Schon die nachträgliche Kenntnis einer möglichen eigenen Unfallbeteiligung löst diese Pflicht aus.",
+    "option_explanations": [
+      "Eine spätere eigene Kontrolle ersetzt die unverzügliche Rückkehr oder Meldung nicht.",
+      "Eine zweifelsfreie Bestätigung durch Fotos muss nicht abgewartet werden.",
+      "Schon die nachträgliche Kenntnis einer möglichen eigenen Unfallbeteiligung löst diese Pflicht aus."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "UV23-V56"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Erst nachträglich bemerkter Unfall"
+    ]
+  },
+  {
+    "id": "C-UV-026",
+    "category": "C",
+    "category_code": "2.3",
+    "category_path": "questions/C/unfallverhalten",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Abnormale Atmung erkennen",
+    "type": "Schemaauswertung",
+    "difficulty": "Anwendung",
+    "question": "Zwei Erwachsene werden an der gesicherten Unfallstelle betreut. Die Sanitätsnotrufzentrale ist am Telefon. Bei wem beginnen Sie aufgrund des gezeigten Befunds unverzüglich mit der Wiederbelebung?",
+    "options": [
+      "Bei Person B.",
+      "Bei Person A.",
+      "Erst bei A, wenn auch die vereinzelten Atemzüge ganz aufhören."
+    ],
+    "correct_index": 1,
+    "explanation": "A reagiert nicht und zeigt nur Schnappatmung. Das ist keine normale Atmung.",
+    "option_explanations": [
+      "B ist ansprechbar. Ihre starke Blutung braucht Blutstillung.",
+      "A reagiert nicht und zeigt nur Schnappatmung. Das ist keine normale Atmung.",
+      "Das Abwarten würde bei A den Beginn der Herzdruckmassage verzögern."
+    ],
+    "image_id": "c-res-hilfe",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "RES-SRC"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Abnormale Atmung erkennen"
+    ]
+  },
+  {
+    "id": "C-UV-027",
+    "category": "C",
+    "category_code": "2.3",
+    "category_path": "questions/C/unfallverhalten",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Äussere Blutung stillen",
+    "type": "Schemaauswertung",
+    "difficulty": "Grundlagen",
+    "question": "Eine Helferin übernimmt A. Sie haben Handschuhe und Kompressen. Welche Hilfe hat bei B jetzt Vorrang, während die Ambulanz unterwegs ist?",
+    "options": [
+      "Mit einer Kompresse unmittelbar und anhaltend auf die blutende Stelle drücken.",
+      "Den Unterarm hochlagern und den Verlauf ohne Druck beobachten.",
+      "Die Wunde zuerst gründlich auswaschen und danach locker abdecken."
+    ],
+    "correct_index": 0,
+    "explanation": "B ist ansprechbar und blutet stark. Direkter Druck hilft, den Blutverlust sofort zu begrenzen.",
+    "option_explanations": [
+      "B ist ansprechbar und blutet stark. Direkter Druck hilft, den Blutverlust sofort zu begrenzen.",
+      "Hochlagern allein stillt eine starke äussere Blutung nicht zuverlässig.",
+      "Die Reinigung würde die vorrangige Blutstillung verzögern."
+    ],
+    "image_id": "c-res-hilfe",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "RES-BLUT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Äussere Blutung stillen"
+    ]
+  },
+  {
+    "id": "C-UV-028",
+    "category": "C",
+    "category_code": "2.3",
+    "category_path": "questions/C/unfallverhalten",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Wiederbelebung bei eintreffendem AED",
+    "type": "Schemaauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Bei A läuft die Herzdruckmassage. Ein zweiter Helfer bedient den AED. In welchem der drei gezeigten Schritte müssen alle die Person für die Rhythmusprüfung loslassen?",
+    "options": [
+      "Schon ab Schritt I bis zum Ende von III.",
+      "Vom Beginn von Schritt II bis zum Ende von III.",
+      "In Schritt III."
+    ],
+    "correct_index": 2,
+    "explanation": "Bei der Analyse braucht der AED ein ungestörtes Signal. Auch bei einer Schockabgabe darf niemand A berühren. Den Geräteansagen folgen.",
+    "option_explanations": [
+      "Während der zweite Helfer das Gerät öffnet, kann die Herzdruckmassage weiterlaufen.",
+      "Die Elektroden können durch den zweiten Helfer möglichst ohne Unterbrechung der Massage aufgeklebt werden.",
+      "Bei der Analyse braucht der AED ein ungestörtes Signal. Auch bei einer Schockabgabe darf niemand A berühren. Den Geräteansagen folgen."
+    ],
+    "image_id": "c-res-hilfe",
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "RES-SRC"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Wiederbelebung bei eintreffendem AED"
+    ]
+  },
+  {
+    "id": "C-UV-029",
+    "category": "C",
+    "category_code": "2.3",
+    "category_path": "questions/C/unfallverhalten",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.3",
+    "topic": "Brand am eigenen Fahrzeug vor dem Portal",
+    "type": "Situation",
+    "difficulty": "Grundlagen",
+    "question": "In Ihrem eigenen Lastwagen entsteht im Tunnel ein Brand. Das Ausfahrtsportal liegt unmittelbar vor Ihnen. Sie können den Tunnel vorwärts ohne zusätzliche Gefährdung verlassen. Wohin lenken Sie den Lastwagen zunächst?",
+    "options": [
+      "Bis zur nächsten SOS-Nische im Tunnel.",
+      "Durch das Portal ins Freie.",
+      "Zurück zum Einfahrtsportal."
+    ],
+    "correct_index": 1,
+    "explanation": "Wenn das gefahrlos möglich ist, soll das brennende Fahrzeug aus dem Tunnel gefahren werden.",
+    "option_explanations": [
+      "Ein Halt im Tunnel ist hier vermeidbar und würde Rauch im Verkehrsraum belassen.",
+      "Wenn das gefahrlos möglich ist, soll das brennende Fahrzeug aus dem Tunnel gefahren werden.",
+      "Wenden oder Rückwärtsfahren im Tunnel würde andere gefährden."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "UV23-VZV",
+      "UV23-ASA",
+      "RES-TUN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Brand am eigenen Fahrzeug vor dem Portal"
+    ]
+  },
+  {
+    "id": "C-GAM-076",
+    "category": "C",
+    "category_code": "2.5",
+    "category_path": "questions/C/gewichte-und-abmessungen",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Vorderer Ladungsüberhang",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Ein Balken ragt vorne über die Ladefläche. Welche zusätzliche Länge dürfte er im Plan nach vorne einnehmen, wenn nur die Vorschrift zum vorderen Ladungsüberhang begrenzt?",
+    "options": [
+      "0,80 m.",
+      "0,20 m.",
+      "1,20 m."
+    ],
+    "correct_index": 1,
+    "explanation": "Ab der Mitte der Lenkvorrichtung sind höchstens 3,00 m zulässig. 3,00 − 2,80 = 0,20 m.",
+    "option_explanations": [
+      "0,80 m ist ein Mass am Fahrzeugheck und keine vordere Reserve.",
+      "Ab der Mitte der Lenkvorrichtung sind höchstens 3,00 m zulässig. 3,00 − 2,80 = 0,20 m.",
+      "Eine Verlängerung um 1,20 m ergäbe vorne 4,00 m ab der Lenkvorrichtung."
+    ],
+    "image_id": "c-res-holz",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "RES-V73"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Vorderer Ladungsüberhang"
+    ]
+  },
+  {
+    "id": "C-GAM-077",
+    "category": "C",
+    "category_code": "2.5",
+    "category_path": "questions/C/gewichte-und-abmessungen",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Hinterer Überhang ab Achsmitte",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Beim gezeigten Zweiachser wird der Balken durch einen längeren ersetzt. Sein hinteres Ende reicht neu 1,50 m hinter das Fahrzeugheck. Um wie viel verfehlt diese Anordnung die hintere Überhanggrenze?",
+    "options": [
+      "Sie unterschreitet sie um 0,30 m.",
+      "Sie unterschreitet sie um 3,50 m.",
+      "Sie überschreitet sie um 0,30 m."
+    ],
+    "correct_index": 2,
+    "explanation": "Von der Hinterachsmitte bis zum neuen Ende sind es 3,80 + 1,50 = 5,30 m. Zulässig sind 5,00 m.",
+    "option_explanations": [
+      "Die Summe ist grösser als 5,00 m, nicht kleiner.",
+      "Die 5,00 m beginnen bei der Hinterachsmitte, nicht am Fahrzeugheck.",
+      "Von der Hinterachsmitte bis zum neuen Ende sind es 3,80 + 1,50 = 5,30 m. Zulässig sind 5,00 m."
+    ],
+    "image_id": "c-res-holz",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "RES-V73"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Hinterer Überhang ab Achsmitte"
+    ]
+  },
+  {
+    "id": "C-TRV-035",
+    "category": "C",
+    "category_code": "2.2",
+    "category_path": "questions/C/transportvorschriften",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Kennzeichnung am Ladungsende",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Beim ursprünglichen Balken im Bild haben Sie den Überhang vermessen. Sie verlängern ihn nur hinten um 0,30 m. Was ändert sich für die Kennzeichnung am Heck?",
+    "options": [
+      "Die Kennzeichnung ist erst beim Überschreiten von 5 m ab Hinterachse erforderlich.",
+      "Das hintere Ladungsende muss nun deutlich gekennzeichnet werden.",
+      "Die Kennzeichnung entfällt, weil die Fahrzeugbreite unverändert bleibt."
+    ],
+    "correct_index": 1,
+    "explanation": "Der Überstand am Heck wächst von 0,80 auf 1,10 m. Bei mehr als 1 m ist das Ende zu kennzeichnen.",
+    "option_explanations": [
+      "Die 5-m-Grenze für den Überhang regelt nicht den Beginn der Kennzeichnungspflicht.",
+      "Der Überstand am Heck wächst von 0,80 auf 1,10 m. Bei mehr als 1 m ist das Ende zu kennzeichnen.",
+      "Auch bei schmaler Ladung zählt der Überstand nach hinten."
+    ],
+    "image_id": "c-res-holz",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "RES-V58"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Kennzeichnung am Ladungsende"
+    ]
+  },
+  {
+    "id": "C-GAM-078",
+    "category": "C",
+    "category_code": "2.5",
+    "category_path": "questions/C/gewichte-und-abmessungen",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.5",
+    "topic": "Mindestbelastung der Lenkachse",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Am gezeigten Zweiachser lenkt nur die Vorderachse. Welche Mindestmasse muss sie bei diesem gewogenen Betriebsgewicht nach der 20-Prozent-Regel tragen?",
+    "options": [
+      "3,44 t.",
+      "3,60 t.",
+      "4,30 t."
+    ],
+    "correct_index": 0,
+    "explanation": "Das Fahrzeug wiegt 6,4 + 10,8 = 17,2 t. Davon sind 0,20 × 17,2 = 3,44 t.",
+    "option_explanations": [
+      "Das Fahrzeug wiegt 6,4 + 10,8 = 17,2 t. Davon sind 0,20 × 17,2 = 3,44 t.",
+      "3,60 t sind 20 Prozent des zulässigen Gesamtgewichts von 18 t. Massgebend ist das Betriebsgewicht.",
+      "4,30 t ergeben sich aus 25 Prozent. Hier wird die Lenkachsregel geprüft."
+    ],
+    "image_id": "c-gam-005",
+    "source_refs": [
+      "VZV-AN11-II-2.5",
+      "GAM-ASA-1.5",
+      "RES-V73"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Mindestbelastung der Lenkachse"
+    ]
+  },
+  {
+    "id": "C-TRV-036",
+    "category": "C",
+    "category_code": "2.2",
+    "category_path": "questions/C/transportvorschriften",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Seitlicher Überstand auf schmaler Ladebrücke",
+    "type": "Schemaauswertung",
+    "difficulty": "Anwendung",
+    "question": "Ein gewöhnlicher Lastwagen transportiert handelsübliche Platten. Es gilt keine Ausnahmebewilligung. Die Ladebrücke bildet die breiteste Stelle des Fahrzeugs. Welche Variante ist allein hinsichtlich des seitlichen Überstands zulässig?",
+    "options": [
+      "Variante A.",
+      "Variante B.",
+      "Beide Varianten."
+    ],
+    "correct_index": 1,
+    "explanation": "In B bleibt die Ladung auf beiden Seiten innerhalb der Fahrzeugbreite.",
+    "option_explanations": [
+      "In A steht die Platte rechts um 8 cm vor. Die allgemeine Höchstbreite des Lastwagens macht diesen Überstand nicht zulässig.",
+      "In B bleibt die Ladung auf beiden Seiten innerhalb der Fahrzeugbreite.",
+      "Auch wenn das beladene Fahrzeug unter 2,55 m bleibt, darf diese Ladung seitlich nicht überragen."
+    ],
+    "image_id": "c-res-breite",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "RES-V73"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Seitlicher Überstand auf schmaler Ladebrücke"
+    ]
+  },
+  {
+    "id": "C-LS14-061",
+    "category": "C",
+    "category_code": "2.14",
+    "category_path": "questions/C/ladungssicherung",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.14",
+    "topic": "Schwerpunkt am Zentralachsanhänger",
+    "type": "Schemaauswertung",
+    "difficulty": "Anwendung",
+    "question": "Die Kreuze zeigen den gemeinsamen Schwerpunkt von Anhänger und Ladung in drei Beladevarianten. Welche Lage erfüllt die Vorschrift für den Zentralachsanhänger? Alle übrigen Lastgrenzen sind gesondert zu prüfen.",
+    "options": [
+      "II.",
+      "I.",
+      "III."
+    ],
+    "correct_index": 1,
+    "explanation": "I liegt auf der Deichselseite vor der Achse.",
+    "option_explanations": [
+      "II liegt genau über der Achse. Gefordert ist eine Lage vor der Achse.",
+      "I liegt auf der Deichselseite vor der Achse.",
+      "III liegt hinter der Achse und kann die Deichsel entlasten."
+    ],
+    "image_id": "c-res-achse",
+    "source_refs": [
+      "LS14-VZV",
+      "TRV-ASA-15",
+      "LS14-ASA-ABGRENZUNG",
+      "RES-V73"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Schwerpunkt am Zentralachsanhänger"
+    ]
+  },
+  {
+    "id": "C-TRV-037",
+    "category": "C",
+    "category_code": "2.2",
+    "category_path": "questions/C/transportvorschriften",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.2",
+    "topic": "Schutz leerer Hebegabeln",
+    "type": "Schemaauswertung",
+    "difficulty": "Grundlagen",
+    "question": "Der Motorwagen fährt mit leeren Hebegabeln auf die öffentliche Strasse. Bei welcher gezeigten Ausführung fehlt die erforderliche Schutzvorkehrung?",
+    "options": [
+      "Bei A.",
+      "Bei B.",
+      "Bei C."
+    ],
+    "correct_index": 0,
+    "explanation": "In A stehen die Gabeln ausgeklappt ohne Schutzkasten vor.",
+    "option_explanations": [
+      "In A stehen die Gabeln ausgeklappt ohne Schutzkasten vor.",
+      "In B sind die Gabeln hochgeklappt.",
+      "In C deckt der gut sichtbare Schutzkasten die Gabeln ab."
+    ],
+    "image_id": "c-res-gabel",
+    "source_refs": [
+      "TRV-VZV-22",
+      "TRV-ASA-15",
+      "RES-V58"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Schutz leerer Hebegabeln"
+    ]
+  },
+  {
+    "id": "C-SBH-031",
+    "category": "C",
+    "category_code": "2.6",
+    "category_path": "questions/C/sichtbehinderungen",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.6",
+    "topic": "Rücksicht neben sichthemmender Ladung",
+    "type": "Schemaauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Eine sichthemmende Ladung erfordert die Kontrolle beider Aussenspiegel. Der seitliche Fahrbahnbereich ist bei beiden Einstellungen einsehbar. Welche Einstellung erreicht zusätzlich auf beiden Seiten die erforderliche Sichtweite nach hinten?",
+    "options": [
+      "Einstellung I.",
+      "Beide Einstellungen.",
+      "Einstellung II."
+    ],
+    "correct_index": 2,
+    "explanation": "Bei II sind links und rechts jeweils mindestens 100 m einsehbar.",
+    "option_explanations": [
+      "Bei I fehlen rechts 10 m bis zur geforderten Sichtweite.",
+      "Eine grössere Sichtweite links gleicht die Lücke rechts nicht aus.",
+      "Bei II sind links und rechts jeweils mindestens 100 m einsehbar."
+    ],
+    "image_id": "c-res-spiegel",
+    "source_refs": [
+      "SBH-VZV26",
+      "SBH-ASA31",
+      "RES-V58"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Rücksicht neben sichthemmender Ladung"
+    ]
+  },
+  {
+    "id": "C-VS-046",
+    "category": "C",
+    "category_code": "2.13",
+    "category_path": "questions/C/verkehrsregeln-und-signale",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Einziehbare aerodynamische Heckelemente",
+    "type": "Schemaauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Die ausgeklappten Heckelemente ragen 600 mm über die höchstzulässige Fahrzeuglänge hinaus. Auf den abgebildeten Abschnitt folgt eine mit 50 km/h signalisierte Strecke. Wo verlangt die besondere Vorschrift das Einziehen?",
+    "options": [
+      "Schon auf dem abgebildeten Abschnitt allein wegen der 600 mm.",
+      "Auf der anschliessenden 50-km/h-Strecke.",
+      "Erst auf einer Strecke mit weniger als 50 km/h."
+    ],
+    "correct_index": 1,
+    "explanation": "Mehr als 500 mm Überstand und eine signalisierte Höchstgeschwindigkeit von höchstens 50 km/h treffen dort zusammen.",
+    "option_explanations": [
+      "Die abgebildeten 60 km/h liegen über der Geschwindigkeitsschwelle dieser Vorschrift.",
+      "Mehr als 500 mm Überstand und eine signalisierte Höchstgeschwindigkeit von höchstens 50 km/h treffen dort zusammen.",
+      "Die Grenze schliesst genau 50 km/h ein."
+    ],
+    "image_id": "c-vs-tempo",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "RES-V58"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Einziehbare aerodynamische Heckelemente"
+    ]
+  },
+  {
+    "id": "C-VS-047",
+    "category": "C",
+    "category_code": "2.13",
+    "category_path": "questions/C/verkehrsregeln-und-signale",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Parkieren eines schweren Motorwagens im Gefälle",
+    "type": "Schemaauswertung",
+    "difficulty": "Anwendung",
+    "question": "Sie parkieren einen schweren Lastwagen auf einer Strasse mit leichtem Gefälle. Die Feststellbremse ist angezogen und der niedrigste Gang eingelegt. Wann müssen Sie das abgebildete Sicherungsmittel zusätzlich einsetzen?",
+    "options": [
+      "Bereits bei diesem leichten Gefälle.",
+      "Erst bei starkem Gefälle.",
+      "Nur wenn kein Gang eingelegt werden kann."
+    ],
+    "correct_index": 0,
+    "explanation": "Für schwere Motorwagen sind Unterlegkeile auch bei leichterem Gefälle vorgeschrieben.",
+    "option_explanations": [
+      "Für schwere Motorwagen sind Unterlegkeile auch bei leichterem Gefälle vorgeschrieben.",
+      "Die besondere Regel für schwere Motorwagen setzt schon früher ein.",
+      "Der eingelegte Gang ersetzt den für diese Fahrzeugart zusätzlich verlangten Keil nicht."
+    ],
+    "image_id": "c-rad-002",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "RES-V22"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Parkieren eines schweren Motorwagens im Gefälle"
+    ]
+  },
+  {
+    "id": "C-AGS-076",
+    "category": "C",
+    "category_code": "2.11",
+    "category_path": "questions/C/aggregate-und-systeme",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.11",
+    "topic": "Druckrückmeldung beim Common Rail",
+    "type": "Schemaauswertung",
+    "difficulty": "Anwendung",
+    "question": "Das Steuergerät soll den tatsächlichen Druck im gemeinsamen Speicher mit dem Sollwert vergleichen. An welchem markierten Bauteil erfasst der Raildrucksensor diesen Wert?",
+    "options": [
+      "Bei I am Pumpeneintritt.",
+      "Bei II.",
+      "Bei III am Austritt in den Brennraum."
+    ],
+    "correct_index": 1,
+    "explanation": "II bezeichnet das Rail. Der dort erfasste Druck ist die Rückmeldung für die Regelung.",
+    "option_explanations": [
+      "Der Pumpeneintritt liegt vor der Hochdruckerzeugung.",
+      "II bezeichnet das Rail. Der dort erfasste Druck ist die Rückmeldung für die Regelung.",
+      "Der Düsenaustritt ist nicht der Messort für den Druck im gemeinsamen Speicher."
+    ],
+    "image_id": "c-ags-004",
+    "source_refs": [
+      "AGS-VZV",
+      "AGS-ASA24",
+      "AGS-RAIL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Druckrückmeldung beim Common Rail"
+    ]
+  },
+  {
+    "id": "C-AGS-077",
+    "category": "C",
+    "category_code": "2.11",
+    "category_path": "questions/C/aggregate-und-systeme",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.11",
+    "topic": "Voreinspritzung im Dieselmotor",
+    "type": "Schemaauswertung",
+    "difficulty": "Anwendung",
+    "question": "Das Diagramm zeigt zwei Einspritzimpulse desselben Injektors in einem Arbeitsspiel. Was bezweckt die kleine Menge in Impuls I vor der Hauptmenge?",
+    "options": [
+      "Nach abgeschlossener Hauptverbrennung die Abgastemperatur anheben.",
+      "Den gesamten für diesen Takt vorgesehenen Diesel bereits einspritzen.",
+      "Den Verbrennungsbeginn der Hauptmenge weicher gestalten."
+    ],
+    "correct_index": 2,
+    "explanation": "Eine kleine Voreinspritzung kann den Druckanstieg bei der Hauptverbrennung und das Verbrennungsgeräusch mindern.",
+    "option_explanations": [
+      "Eine Nacheinspritzung läge zeitlich hinter der Hauptmenge.",
+      "Den grössten Anteil liefert im Diagramm erst Impuls II.",
+      "Eine kleine Voreinspritzung kann den Druckanstieg bei der Hauptverbrennung und das Verbrennungsgeräusch mindern."
+    ],
+    "image_id": "c-res-impuls",
+    "source_refs": [
+      "AGS-VZV",
+      "AGS-ASA24",
+      "RES-PILOT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Voreinspritzung im Dieselmotor"
+    ]
+  },
+  {
+    "id": "C-AGS-078",
+    "category": "C",
+    "category_code": "2.11",
+    "category_path": "questions/C/aggregate-und-systeme",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.11",
+    "topic": "Ölkühlung des Kolbens",
+    "type": "Schemaauswertung",
+    "difficulty": "Anwendung",
+    "question": "Eine Ölspritzdüse ist bei diesem Diesel zur Kolbenkühlung ausgelegt. Welches markierte Bauteil soll der Strahl dazu von unten erreichen?",
+    "options": [
+      "Bauteil II.",
+      "Bauteil III.",
+      "Bauteil I."
+    ],
+    "correct_index": 2,
+    "explanation": "I ist der Kolben. Das Öl nimmt Wärme an seiner Unterseite auf.",
+    "option_explanations": [
+      "II ist das Pleuel. Es überträgt Kolbenkräfte, ist aber nicht das hier vorgesehene Kühlziel.",
+      "III bezeichnet die Drehachse der Kurbelwelle.",
+      "I ist der Kolben. Das Öl nimmt Wärme an seiner Unterseite auf."
+    ],
+    "image_id": "c-ags-002",
+    "source_refs": [
+      "AGS-VZV",
+      "AGS-ASA24",
+      "RES-KOLBEN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Ölkühlung des Kolbens"
+    ]
+  },
+  {
+    "id": "C-AGS-079",
+    "category": "C",
+    "category_code": "2.11",
+    "category_path": "questions/C/aggregate-und-systeme",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.11",
+    "topic": "Unsymmetrische Belastung der Starterbatterien",
+    "type": "Schemaauswertung",
+    "difficulty": "Prüfungstraining",
+    "question": "Für einen 12-V-Verbraucher wird ein Anschluss nur an die linke Batterie des abgebildeten Satzes vorgeschlagen. Warum ist die dafür vorgesehene 24/12-V-Versorgung des Fahrzeugs vorzuziehen?",
+    "options": [
+      "Der Einzelabgriff entlädt die beiden Batterien unterschiedlich.",
+      "Der Einzelabgriff legt die vollen 24 V an den 12-V-Verbraucher.",
+      "Der Einzelabgriff schaltet beide Batterien für alle Verbraucher parallel."
+    ],
+    "correct_index": 0,
+    "explanation": "Nur die linke Batterie würde den zusätzlichen Strom liefern. Der geeignete Wandler nutzt dagegen den ganzen Satz.",
+    "option_explanations": [
+      "Nur die linke Batterie würde den zusätzlichen Strom liefern. Der geeignete Wandler nutzt dagegen den ganzen Satz.",
+      "An den Polen einer einzelnen Batterie liegt hier deren Nennspannung von 12 V.",
+      "Ein zusätzlicher Verbraucher an einer Batterie ändert die Verbindung zwischen den Batterien nicht in eine Parallelschaltung."
+    ],
+    "image_id": "c-ags-016",
+    "source_refs": [
+      "AGS-VZV",
+      "AGS-ASA25",
+      "RES-BATT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1,
+    "academy_ref": null,
+    "reuse_tags": [
+      "Unsymmetrische Belastung der Starterbatterien"
+    ]
+  }
+]

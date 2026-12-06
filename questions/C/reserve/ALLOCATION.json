@@ -1,0 +1,221 @@
+{
+  "purpose": "Temporärer Integrationsbestand; Zuordnung nach category_path und category_code. Keine eigene Prüfungskategorie.",
+  "baseline": [
+    {
+      "category": "2.1",
+      "branch": "work-task-001-bank",
+      "commit": "664dbbbdff6057a3355a3120437893fc143f14ac",
+      "questions": 24,
+      "illustrated": 20,
+      "images": 20
+    },
+    {
+      "category": "2.2",
+      "branch": "work-task-002-transportvorschriften",
+      "commit": "4bd2a596406010d528606e506c15d881e34f8cc6",
+      "questions": 30,
+      "illustrated": 24,
+      "images": 15
+    },
+    {
+      "category": "2.3",
+      "branch": "work-task-003-unfallverhalten",
+      "commit": "01f8b4d40d8d5157ab3a133c61dcfeb17a9581b5",
+      "questions": 24,
+      "illustrated": 24,
+      "images": 9
+    },
+    {
+      "category": "2.4",
+      "branch": "work-task-004-radwechsel",
+      "commit": "e1093127146ba5497003429d7fd3d6fe4fef3fc3",
+      "questions": 15,
+      "illustrated": 12,
+      "images": 12
+    },
+    {
+      "category": "2.5",
+      "branch": "work-task-005-gewichte-und-abmessungen",
+      "commit": "a98e84da8750cd5946f40416d710e5a2e5b6e8a7",
+      "questions": 75,
+      "illustrated": 60,
+      "images": 20
+    },
+    {
+      "category": "2.6",
+      "branch": "work-task-006-sichtbehinderungen",
+      "commit": "8ce38a2f2aaa56d03ca431796026897e953996fc",
+      "questions": 30,
+      "illustrated": 24,
+      "images": 12
+    },
+    {
+      "category": "2.7",
+      "branch": "work-task-007-reifen",
+      "commit": "3be7680d0dacdb6196c03dc0540c35730f09d124",
+      "questions": 30,
+      "illustrated": 24,
+      "images": 21
+    },
+    {
+      "category": "2.8",
+      "branch": "work-task-008-anhaengerkupplungen",
+      "commit": "4f05c141873bd813fd791098f3ef1e036cbdbfad",
+      "questions": 30,
+      "illustrated": 24,
+      "images": 19
+    },
+    {
+      "category": "2.9",
+      "branch": "work-task-009-stoerungssuche",
+      "commit": "16666773781696fc82cfc9f7bd2961aa171b5f57",
+      "questions": 30,
+      "illustrated": 24,
+      "images": 12
+    },
+    {
+      "category": "2.10",
+      "branch": "work-task-010-fahrzeugwartung",
+      "commit": "3d04b24f07eeac42c2849bf2e8d0b6a0b3c31316",
+      "questions": 30,
+      "illustrated": 24,
+      "images": 12
+    },
+    {
+      "category": "2.11",
+      "branch": "work-task-011-aggregate-und-systeme",
+      "commit": "3d3bfb5784691a290384a966b6e632113889fa83",
+      "questions": 75,
+      "illustrated": 60,
+      "images": 20
+    },
+    {
+      "category": "2.12",
+      "branch": "work-task-012-bremsanlagen",
+      "commit": "dc4fbc4dc28f870d92d4692909bcd95e33502ae1",
+      "questions": 75,
+      "illustrated": 60,
+      "images": 20
+    },
+    {
+      "category": "2.13",
+      "branch": "work-task-013-verkehrsregeln-und-signale",
+      "commit": "fc4d708e134b8de41aa47d62ddf97193bd20f6bf",
+      "questions": 45,
+      "illustrated": 37,
+      "images": 30
+    },
+    {
+      "category": "2.14",
+      "branch": "work-task-014-ladungssicherung",
+      "commit": "7ca70f9b3df7e6ad7049f2c0c5b4cf129c50a43a",
+      "questions": 60,
+      "illustrated": 48,
+      "images": 12
+    }
+  ],
+  "allocation": [
+    {
+      "category": "2.1",
+      "target": "questions/C/arbeits-und-ruhezeit",
+      "new_questions": 4,
+      "gap": "Die bisherigen Aufgaben behandeln einzelne Ausdrucke und Blattangaben. Ergänzt werden Dauer des Ersatzverfahrens, Dokumentation über zwei digitale Geräte, Blattlaufzeit und Druckbereitschaft.",
+      "ids": [
+        "C-ARZ-025",
+        "C-ARZ-026",
+        "C-ARZ-027",
+        "C-ARZ-028"
+      ]
+    },
+    {
+      "category": "2.2",
+      "target": "questions/C/transportvorschriften",
+      "new_questions": 7,
+      "gap": "Ergänzt werden die Bindung an Route oder Gebiet einer Bewilligung und konkrete Abfahrtsentscheide bei abtropfender Ware, Gabeln sowie vorstehender Ladung.",
+      "ids": [
+        "C-TRV-031",
+        "C-TRV-032",
+        "C-TRV-033",
+        "C-TRV-034",
+        "C-TRV-035",
+        "C-TRV-036",
+        "C-TRV-037"
+      ]
+    },
+    {
+      "category": "2.3",
+      "target": "questions/C/unfallverhalten",
+      "new_questions": 5,
+      "gap": "Neben Meldepflicht und Absicherung fehlen Entscheidungen zur unmittelbaren Hilfe an Erwachsenen, zur nachträglich erkannten Beteiligung und zum noch erreichbaren Portal bei Brand im eigenen Fahrzeug.",
+      "ids": [
+        "C-UV-025",
+        "C-UV-026",
+        "C-UV-027",
+        "C-UV-028",
+        "C-UV-029"
+      ]
+    },
+    {
+      "category": "2.5",
+      "target": "questions/C/gewichte-und-abmessungen",
+      "new_questions": 3,
+      "gap": "Die vorhandenen Masse und Achswägungen werden um die unterschiedlichen Bezugspunkte für überhängende Ladung und die Mindestbelastung der Lenkachse ergänzt.",
+      "ids": [
+        "C-GAM-076",
+        "C-GAM-077",
+        "C-GAM-078"
+      ]
+    },
+    {
+      "category": "2.6",
+      "target": "questions/C/sichtbehinderungen",
+      "new_questions": 1,
+      "gap": "Die gesetzliche Reichweite der Rücksicht auf beiden Seiten einer sichthemmenden Ladung ergänzt die geometrischen Nahfeldaufgaben.",
+      "ids": [
+        "C-SBH-031"
+      ]
+    },
+    {
+      "category": "2.11",
+      "target": "questions/C/aggregate-und-systeme",
+      "new_questions": 4,
+      "gap": "Ergänzt werden die Druckrückmeldung des Rails, die Wirkung der Voreinspritzung, die örtliche Kolbenkühlung und das Verhalten eines asymmetrisch belasteten Batteriesatzes.",
+      "ids": [
+        "C-AGS-076",
+        "C-AGS-077",
+        "C-AGS-078",
+        "C-AGS-079"
+      ]
+    },
+    {
+      "category": "2.13",
+      "target": "questions/C/verkehrsregeln-und-signale",
+      "new_questions": 2,
+      "gap": "Neu sind die Verbindung von signalisierter Geschwindigkeit und aerodynamischem Hecküberstand sowie die besondere Keilpflicht beim Parkieren schwerer Motorwagen.",
+      "ids": [
+        "C-VS-046",
+        "C-VS-047"
+      ]
+    },
+    {
+      "category": "2.14",
+      "target": "questions/C/ladungssicherung",
+      "new_questions": 1,
+      "gap": "Die allgemeine Schwerpunktlehre wird um die vorgeschriebene Richtung der Schwerpunktlage beim Zentralachsanhänger ergänzt.",
+      "ids": [
+        "C-LS14-061"
+      ]
+    }
+  ],
+  "review_notes_for_task_016": [
+    {
+      "id": "C-ARZ-007",
+      "finding": "Im Satz «Sie hat keinen beruflichen oder gewerblichen Zusammenhang» ist der Bezug von «Sie» sprachlich unklar. Gemeint ist die Fahrt."
+    },
+    {
+      "id": "C-AGS-030",
+      "finding": "Die Legende der gemeinsamen Abbildung c-ags-010 nennt die gesuchte Stellung I ausdrücklich als «getrennt». Für diese Frage eine Fassung ohne Zustandslegende prüfen."
+    }
+  ],
+  "review_status": "draft_expert_pending"
+}
