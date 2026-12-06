@@ -3088,5 +3088,381 @@
       }
     ],
     "sha256": "c361e1a7f9fe93ba9d0f60b75e0e32eb3815dc56412a1c1b1279e54d0c9ebbb8"
+  },
+  "at18-d06-c-sbh-006": {
+    "path": "questions/C/shared/images/at18-d06-c-sbh-006.webp",
+    "image_id": "at18-d06-c-sbh-006",
+    "question_ids": [
+      "C-SBH-011",
+      "C-SBH-012"
+    ],
+    "categories": [
+      "sichtbehinderungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 52012,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Gleichzeitige Darstellung des stehenden Autos im Standard- und weiteren Bildausschnitt; beide Bilder gleich gross.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "25225205bc08ee68101e814ad5f3a5685bffa88fc9e9f7a80e5a227cf0083691",
+      "batch": "c2e93819-0279-46b9-9fa1-d8fc0ef79451",
+      "quadrant": 3,
+      "quadrants": [
+        3,
+        4
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Standard",
+        "value": "camA"
+      },
+      {
+        "label": "Weitwinkel",
+        "value": "camB"
+      }
+    ],
+    "sha256": "1c025ae3b931e240d1a29250262a550949ae6be85f1238bc8aade3ff0d766034"
+  },
+  "at18-d06-c-sbh-007": {
+    "path": "questions/C/shared/images/at18-d06-c-sbh-007.webp",
+    "image_id": "at18-d06-c-sbh-007",
+    "question_ids": [
+      "C-SBH-013",
+      "C-SBH-014"
+    ],
+    "categories": [
+      "sichtbehinderungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 55314,
+    "quality": 80,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Stehender Lastwagen vor dem Rechtsabbiegen. Das Velo rückt rechts von hinten bis auf Höhe der Kabine vor.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "25225205bc08ee68101e814ad5f3a5685bffa88fc9e9f7a80e5a227cf0083691",
+      "batch": "c2e93819-0279-46b9-9fa1-d8fc0ef79451",
+      "quadrant": 1,
+      "quadrants": [
+        1,
+        2
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Zuerst",
+        "value": "cycleA"
+      },
+      {
+        "label": "Danach",
+        "value": "cycleB"
+      }
+    ],
+    "sha256": "976866861da407352233ebee0fd70cda06c0307793fc63c5ef901c42881bec43"
+  },
+  "at18-d14-ls14-06": {
+    "path": "questions/C/shared/images/at18-d14-ls14-06.webp",
+    "image_id": "at18-d14-ls14-06",
+    "question_ids": [
+      "C-LS14-021",
+      "C-LS14-022",
+      "C-LS14-023",
+      "C-LS14-024"
+    ],
+    "categories": [
+      "ladungssicherung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 33890,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "A: Kiste liegt an der Stirnwand. B: Abstand zu allen Wänden. C: seitlicher Kontakt links, freie Lücke zur Stirnwand.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "ca40b6bf5b5f14f2c0ee83637896505506320eb2aa054b4f7b42c896dde4eee2",
+      "batch": "b9e70559-c991-40c6-bf67-f4e609ad130f",
+      "quadrant": 1,
+      "quadrants": [
+        1,
+        2,
+        3
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "formA"
+      },
+      {
+        "label": "B",
+        "value": "formB"
+      },
+      {
+        "label": "C",
+        "value": "formC"
+      }
+    ],
+    "sha256": "6f6d7b469dfded4d1b8b69d0078fd7e957e0e5691683b43a0d866eb2a354fa4d"
+  },
+  "at18-d14-ls14-07": {
+    "path": "questions/C/shared/images/at18-d14-ls14-07.webp",
+    "image_id": "at18-d14-ls14-07",
+    "question_ids": [
+      "C-LS14-025",
+      "C-LS14-026",
+      "C-LS14-027",
+      "C-LS14-028"
+    ],
+    "categories": [
+      "ladungssicherung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 29642,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "A: durchgehender Gurt über der Last. B: einzelner straffer Direktzurrstrang zum tiefer links gelegenen Fahrzeugzurrpunkt. Ausschnitte einer statischen Demonstration.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "7371cec7cd14209c6b909780c76f0d52c3d9ff5c0c95575b720844c345bae27c",
+      "batch": "6cd6767f-4f4f-4309-9b4f-1831a972567b",
+      "quadrant": 1,
+      "quadrants": [
+        1,
+        2
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "tieA"
+      },
+      {
+        "label": "B",
+        "value": "tieB"
+      }
+    ],
+    "sha256": "d23adb099f5d9af6690324b1fd6aa1a2444322bdb6387a7003117ff2493675aa"
+  },
+  "at18-d14-ls14-02": {
+    "path": "questions/C/shared/images/at18-d14-ls14-02.webp",
+    "image_id": "at18-d14-ls14-02",
+    "question_ids": [
+      "C-LS14-005",
+      "C-LS14-006",
+      "C-LS14-007",
+      "C-LS14-008"
+    ],
+    "categories": [
+      "ladungssicherung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 35938,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Gleich grosse und gleich schwere Lasten. Die präzisen Schwerpunktmarken zeigen A tiefer und B höher im Kistenkörper.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "ca40b6bf5b5f14f2c0ee83637896505506320eb2aa054b4f7b42c896dde4eee2",
+      "batch": "b9e70559-c991-40c6-bf67-f4e609ad130f",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "Schwerpunkt tiefer"
+      },
+      {
+        "label": "B",
+        "value": "Schwerpunkt höher"
+      }
+    ],
+    "sha256": "c4dbd1401834f27635761156ae61570fdc331ec8bea11f2ba25944bc30c650f2"
+  },
+  "at18-d14-ls14-03": {
+    "path": "questions/C/shared/images/at18-d14-ls14-03.webp",
+    "image_id": "at18-d14-ls14-03",
+    "question_ids": [
+      "C-LS14-009",
+      "C-LS14-010",
+      "C-LS14-011",
+      "C-LS14-012"
+    ],
+    "categories": [
+      "ladungssicherung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 52374,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Senkrechte Blickrichtung auf eine Kiste. A zur Kabine, B zum Heck, C quer nach rechts. Neutrale Richtungspfeile.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "ca40b6bf5b5f14f2c0ee83637896505506320eb2aa054b4f7b42c896dde4eee2",
+      "batch": "b9e70559-c991-40c6-bf67-f4e609ad130f",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "vorne"
+      },
+      {
+        "label": "B",
+        "value": "hinten"
+      },
+      {
+        "label": "C",
+        "value": "rechts"
+      }
+    ],
+    "sha256": "8fd35e00e75926e9222ff1459b5033c348fcb5d2c6dff0fc0b49bbb2920b1e6e"
+  },
+  "at18-d01-c-arz-002": {
+    "path": "questions/C/shared/images/at18-d01-c-arz-002.webp",
+    "image_id": "at18-d01-c-arz-002",
+    "question_ids": [
+      "C-ARZ-002"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 36406,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Am digitalen Fahrtschreiber die drei unveränderten Aufgabenpiktogramme ohne Hervorhebung einsetzen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "88fb8f4bfac6bf33d24e61a4b3177012b1f45325d1fe79ae7726962615d49294",
+      "batch": "4a25aa1a-247b-49a6-8a62-027d44bd2025",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "1",
+        "value": "gekreuzte Werkzeuge"
+      },
+      {
+        "label": "2",
+        "value": "Bett"
+      },
+      {
+        "label": "3",
+        "value": "Lenkrad"
+      }
+    ],
+    "sha256": "d9f40e7fb93b760917823ecea19804705e996bcbc536f5b64e2834f09b4c04fb"
+  },
+  "at18-d01-c-arz-011": {
+    "path": "questions/C/shared/images/at18-d01-c-arz-011.webp",
+    "image_id": "at18-d01-c-arz-011",
+    "question_ids": [
+      "C-ARZ-011"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 36084,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Nahaufnahme mit unverändertem diagonal geteiltem Aktivitätssymbol und Originalzeitangabe.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "88fb8f4bfac6bf33d24e61a4b3177012b1f45325d1fe79ae7726962615d49294",
+      "batch": "4a25aa1a-247b-49a6-8a62-027d44bd2025",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Display",
+        "value": "diagonal geteiltes Quadrat, 00:38"
+      }
+    ],
+    "sha256": "c370aea014f893eea702df0b319ade00333d0ed2944801fabb986a36a70ec470"
+  },
+  "at18-d01-c-arz-013": {
+    "path": "questions/C/shared/images/at18-d01-c-arz-013.webp",
+    "image_id": "at18-d01-c-arz-013",
+    "question_ids": [
+      "C-ARZ-013"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 29486,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Foto des realistischen Fahrtschreibers mit getreu wiedergegebenem Aktivitätsauszug.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "88fb8f4bfac6bf33d24e61a4b3177012b1f45325d1fe79ae7726962615d49294",
+      "batch": "4a25aa1a-247b-49a6-8a62-027d44bd2025",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "gekreuzte Werkzeuge",
+        "value": "07:45–08:20"
+      },
+      {
+        "label": "Lenkrad",
+        "value": "08:20–09:05"
+      },
+      {
+        "label": "gekreuzte Werkzeuge",
+        "value": "09:05–09:25"
+      }
+    ],
+    "sha256": "2ea95a1cbf0de9b38c01dfdaeb006d96a72918ac6866e22aa4db6426e7fa7842"
   }
 }

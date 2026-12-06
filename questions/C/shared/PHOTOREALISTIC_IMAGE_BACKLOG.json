@@ -3,14 +3,14 @@
   "source_question_total": 600,
   "legacy_illustrated": 487,
   "photorealistic_target_minimum": 480,
-  "photorealistic_mapped": 162,
-  "missing_to_target": 318,
+  "photorealistic_mapped": 185,
+  "missing_to_target": 295,
   "by_category": [
     {
       "category": "arbeits-und-ruhezeit",
       "german_questions": 28,
       "legacy_illustrated": 23,
-      "photo_mapped": 10
+      "photo_mapped": 13
     },
     {
       "category": "transportvorschriften",
@@ -40,7 +40,7 @@
       "category": "sichtbehinderungen",
       "german_questions": 31,
       "legacy_illustrated": 25,
-      "photo_mapped": 2
+      "photo_mapped": 6
     },
     {
       "category": "reifen",
@@ -88,7 +88,7 @@
       "category": "ladungssicherung",
       "german_questions": 61,
       "legacy_illustrated": 49,
-      "photo_mapped": 24
+      "photo_mapped": 40
     }
   ],
   "pending_groups": [
@@ -98,14 +98,6 @@
       "original_image_id": "c-arz-001",
       "question_ids": [
         "C-ARZ-001"
-      ]
-    },
-    {
-      "category": "arbeits-und-ruhezeit",
-      "source_task": 1,
-      "original_image_id": "c-arz-002",
-      "question_ids": [
-        "C-ARZ-002"
       ]
     },
     {
@@ -122,22 +114,6 @@
       "original_image_id": "c-arz-008",
       "question_ids": [
         "C-ARZ-008"
-      ]
-    },
-    {
-      "category": "arbeits-und-ruhezeit",
-      "source_task": 1,
-      "original_image_id": "c-arz-011",
-      "question_ids": [
-        "C-ARZ-011"
-      ]
-    },
-    {
-      "category": "arbeits-und-ruhezeit",
-      "source_task": 1,
-      "original_image_id": "c-arz-013",
-      "question_ids": [
-        "C-ARZ-013"
       ]
     },
     {
@@ -514,24 +490,6 @@
       "question_ids": [
         "C-SBH-007",
         "C-SBH-008"
-      ]
-    },
-    {
-      "category": "sichtbehinderungen",
-      "source_task": 6,
-      "original_image_id": "c-sbh-006",
-      "question_ids": [
-        "C-SBH-011",
-        "C-SBH-012"
-      ]
-    },
-    {
-      "category": "sichtbehinderungen",
-      "source_task": 6,
-      "original_image_id": "c-sbh-007",
-      "question_ids": [
-        "C-SBH-013",
-        "C-SBH-014"
       ]
     },
     {
@@ -1407,50 +1365,6 @@
       "original_image_id": "c-vs-park",
       "question_ids": [
         "C-VS-045"
-      ]
-    },
-    {
-      "category": "ladungssicherung",
-      "source_task": 14,
-      "original_image_id": "ls14-02",
-      "question_ids": [
-        "C-LS14-005",
-        "C-LS14-006",
-        "C-LS14-007",
-        "C-LS14-008"
-      ]
-    },
-    {
-      "category": "ladungssicherung",
-      "source_task": 14,
-      "original_image_id": "ls14-03",
-      "question_ids": [
-        "C-LS14-009",
-        "C-LS14-010",
-        "C-LS14-011",
-        "C-LS14-012"
-      ]
-    },
-    {
-      "category": "ladungssicherung",
-      "source_task": 14,
-      "original_image_id": "ls14-06",
-      "question_ids": [
-        "C-LS14-021",
-        "C-LS14-022",
-        "C-LS14-023",
-        "C-LS14-024"
-      ]
-    },
-    {
-      "category": "ladungssicherung",
-      "source_task": 14,
-      "original_image_id": "ls14-07",
-      "question_ids": [
-        "C-LS14-025",
-        "C-LS14-026",
-        "C-LS14-027",
-        "C-LS14-028"
       ]
     },
     {
