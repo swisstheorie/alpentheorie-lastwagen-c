@@ -1,0 +1,2769 @@
+[
+ {
+  "id": "C-GAM-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Fahrzeugdaten",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Araç ruhsatındaki bilgilere göre faydalı yük kapasitesi ne kadardır?",
+  "options": [
+   "2 000 kg",
+   "8 800 kg",
+   "6 800 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "16 000 − 9 200 = 6 800 kg.",
+  "option_explanations": [
+   "Bu, teknik azami ağırlık ile ruhsattaki toplam ağırlığın farkıdır.",
+   "Burada daha yüksek olan teknik azami ağırlık esas alınmıştır.",
+   "16 000 − 9 200 = 6 800 kg."
+  ],
+  "image_id": "c-gam-001",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Fahrzeugdaten",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Yüklü dağıtım kamyonu 16,4 t geliyor. Ruhsatta kayıtlı toplam ağırlığı aşmamak için en az ne kadar yük indirilmelidir?",
+  "options": [
+   "400 kg",
+   "2 400 kg",
+   "0 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "16 400 − 16 000 = 400 kg.",
+  "option_explanations": [
+   "16 400 − 16 000 = 400 kg.",
+   "Bu kadar yük indirilse araç 14 t’ye düşerdi. İndirilmesi gereken miktar 400 kg’dır.",
+   "Teknik olarak izin verilen 18 t, ruhsattaki daha düşük sınırı geçersiz kılmaz."
+  ],
+  "image_id": "c-gam-001",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Fahrzeugdaten",
+  "type": "Beurteilung",
+  "difficulty": "Grundwissen",
+  "question": "Üretici teknik olarak izin verilen azami ağırlığı kaç ton olarak belirlemiştir?",
+  "options": [
+   "18 t",
+   "16 t",
+   "9,2 t"
+  ],
+  "correct_index": 0,
+  "explanation": "Teknik azami ağırlık, üreticinin belirlediği üst sınırdır.",
+  "option_explanations": [
+   "Teknik azami ağırlık, üreticinin belirlediği üst sınırdır.",
+   "Bu, tescil için ruhsata yazılan değerdir.",
+   "Bu, aracın boş ağırlığıdır."
+  ],
+  "image_id": "c-gam-001",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Waagbeleg",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Başka hiçbir şey değişmediyse yüklenen inşaat malzemeleri kaç kilogramdır?",
+  "options": [
+   "350 kg",
+   "6 300 kg",
+   "6 650 kg"
+  ],
+  "correct_index": 1,
+  "explanation": "17 650 − 11 350 = 6 300 kg.",
+  "option_explanations": [
+   "Bu, yükleme sonrasında kalan kapasitedir.",
+   "17 650 − 11 350 = 6 300 kg.",
+   "Bu, yüklemeden önceki kapasitenin tamamı olurdu."
+  ],
+  "image_id": "c-gam-002",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Waagbeleg",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "İkinci tartımdan sonra kalan ağırlık kapasitesine her biri 120 kg olan kaç yük birimi daha sığar? Dingil yükleri buna elverişlidir.",
+  "options": [
+   "3 yük birimi",
+   "2 yük birimi",
+   "1 yük birimi"
+  ],
+  "correct_index": 1,
+  "explanation": "Kalan 350 kg kapasite 240 kg için yeterli, 360 kg için yetersizdir.",
+  "option_explanations": [
+   "Üç birim 360 kg gelir ve kalan kapasiteyi 10 kg aşar.",
+   "Kalan 350 kg kapasite 240 kg için yeterli, 360 kg için yetersizdir.",
+   "İki birimin ağırlığı da 350 kg’ın altında kalır."
+  ],
+  "image_id": "c-gam-002",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Waagbeleg",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "İkinci tartım sürücü araçtayken yapılmıştır. Ardından 85 kg ağırlığında bir yolcu biner. Aracın fiilî ağırlığı ne olur?",
+  "options": [
+   "17 650 kg",
+   "17 735 kg",
+   "17 810 kg"
+  ],
+  "correct_index": 1,
+  "explanation": "17 650 + 85 = 17 735 kg.",
+  "option_explanations": [
+   "Ek yolcu da fiilî ağırlığa dahildir.",
+   "17 650 + 85 = 17 735 kg.",
+   "Sürücü tartım sırasında zaten araçtaydı; ağırlığı tekrar eklenmez."
+  ],
+  "image_id": "c-gam-002",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Liefertour",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Başka hiçbir şey değişmediyse, yük indirilip iade yükler alındıktan sonra kamyonun fiilî ağırlığı kaç kilogramdır?",
+  "options": [
+   "12 920 kg",
+   "13 880 kg",
+   "13 400 kg"
+  ],
+  "correct_index": 1,
+  "explanation": "15 800 − 2 400 + 480 = 13 880 kg.",
+  "option_explanations": [
+   "Burada alınan iade yüklerin ağırlığı çıkarılmıştır.",
+   "15 800 − 2 400 + 480 = 13 880 kg.",
+   "Bu, iade yükler alınmadan önceki ağırlık olurdu."
+  ],
+  "image_id": "c-gam-003",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Liefertour",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Kamyon bu duraktan sonra yola çıkış anına göre ne kadar hafiflemiştir?",
+  "options": [
+   "2 400 kg",
+   "1 920 kg",
+   "2 880 kg"
+  ],
+  "correct_index": 1,
+  "explanation": "Net azalma 2 400 − 480 = 1 920 kg’dır.",
+  "option_explanations": [
+   "Yalnızca indirilen yükü hesaba katmak, alınan iade yükleri göz ardı eder.",
+   "Net azalma 2 400 − 480 = 1 920 kg’dır.",
+   "Bu, indirilen ve alınan yüklerin ağırlıkları toplamıdır."
+  ],
+  "image_id": "c-gam-003",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Liefertour",
+  "type": "Beurteilung",
+  "difficulty": "Prüfungstraining",
+  "question": "Ruhsatta kayıtlı toplam ağırlık 16 t’dir. Tek kısıt bu ağırlıksa, yük indirildikten hemen sonra en fazla kaç kilogram iade yük alınabilir?",
+  "options": [
+   "2 400 kg",
+   "200 kg",
+   "2 600 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "Yük indirildikten sonra kamyon 13 400 kg gelir. 16 000 kg’a kadar 2 600 kg kapasite kalır.",
+  "option_explanations": [
+   "Yola çıkarken boş olan 200 kg kapasiteye, indirilen yükün ağırlığı da eklenir.",
+   "Bu, yalnızca yük indirilmeden önceki boş kapasitedir.",
+   "Yük indirildikten sonra kamyon 13 400 kg gelir. 16 000 kg’a kadar 2 600 kg kapasite kalır."
+  ],
+  "image_id": "c-gam-003",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Palettenauftrag",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Ağırlık sınırı bakımından en fazla kaç tam yüklü palet alabilirsiniz?",
+  "options": [
+   "6",
+   "7",
+   "5"
+  ],
+  "correct_index": 0,
+  "explanation": "Bir palet yüküyle birlikte 500 kg’dır. Altı palet 3 000 kg, yedi palet 3 500 kg gelir.",
+  "option_explanations": [
+   "Bir palet yüküyle birlikte 500 kg’dır. Altı palet 3 000 kg, yedi palet 3 500 kg gelir.",
+   "Yedi palet kalan kapasiteyi 400 kg aşar.",
+   "Beş palet alındıktan sonra hâlâ 600 kg boş kapasite vardır."
+  ],
+  "image_id": "c-gam-004",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Palettenauftrag",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Bu tür altı paletin yalnızca ambalajı, kalan ağırlık kapasitesinin ne kadarını kullanır?",
+  "options": [
+   "150 kg",
+   "2 850 kg",
+   "25 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "Paletlerin kendi ağırlığı 6 × 25 = 150 kg’dır.",
+  "option_explanations": [
+   "Paletlerin kendi ağırlığı 6 × 25 = 150 kg’dır.",
+   "Bu, altı paletteki malın ambalajsız ağırlığıdır.",
+   "Bu, tek bir paletin ambalaj ağırlığıdır."
+  ],
+  "image_id": "c-gam-004",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Palettenauftrag",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Müşteri beş dolu palet ve bir makine göndermek istiyor. Tek kısıt kalan ağırlık kapasitesiyse makine, taşıma sehpasıyla birlikte en fazla kaç kilogram olabilir?",
+  "options": [
+   "600 kg",
+   "725 kg",
+   "500 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "3 100 − 5 × (475 + 25) = 600 kg.",
+  "option_explanations": [
+   "3 100 − 5 × (475 + 25) = 600 kg.",
+   "Burada beş boş paletin ağırlığı hesaba katılmamıştır.",
+   "Yüklü bir palet 500 kg’dır. Kalan kapasite daha fazladır."
+  ],
+  "image_id": "c-gam-004",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Achswägung",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Tek başına duran bu kamyon için iki ölçümün toplamı hangi değeri verir?",
+  "options": [
+   "17,2 t fiilî ağırlık",
+   "4,4 t fiilî ağırlık",
+   "18,0 t fiilî ağırlık"
+  ],
+  "correct_index": 0,
+  "explanation": "Yola aktarılan toplam ağırlık 6,4 + 10,8 = 17,2 t’dir.",
+  "option_explanations": [
+   "Yola aktarılan toplam ağırlık 6,4 + 10,8 = 17,2 t’dir.",
+   "Dingil yükleri arasındaki fark, araç ağırlığını vermez.",
+   "18,0 t, ruhsatta yazan azami değerdir."
+  ],
+  "image_id": "c-gam-005",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Achswägung",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "İşletme, arka dingil için ruhsatta yazan 11,0 t’yi üst sınır olarak alıyor. Plana göre bu dingile ne kadar ek yük binebilir?",
+  "options": [
+   "0,8 t",
+   "0,2 t",
+   "0,7 t"
+  ],
+  "correct_index": 1,
+  "explanation": "Arka dingilde kalan kapasite 11,0 − 10,8 = 0,2 t’dir.",
+  "option_explanations": [
+   "Bu, toplam ağırlık için hesaplanan boş kapasitedir.",
+   "Arka dingilde kalan kapasite 11,0 − 10,8 = 0,2 t’dir.",
+   "Bu değer planlama sınırı yerine 11,5 t esas alınarak bulunmuştur."
+  ],
+  "image_id": "c-gam-005",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Achswägung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Yeni bir kasa ön dingile 0,1 t, arka dingile 0,6 t ek yük bindiriyor. 18,0 t toplam ağırlık ve 11,0 t kayıtlı arka dingil yüküyle karşılaştırıldığında sonuç nedir?",
+  "options": [
+   "Toplam ağırlık sınırı aşılmaz, arka dingile aşırı yük biner.",
+   "Toplam ağırlık sınırı aşılır, arka dingil sınırı aşılmaz.",
+   "İki sınır da aşılmaz."
+  ],
+  "correct_index": 0,
+  "explanation": "17,2 + 0,7 = 17,9 t. Arka dingildeki 11,4 t, 11,0 t’nin %2 fazlasını da aşar.",
+  "option_explanations": [
+   "17,2 + 0,7 = 17,9 t. Arka dingildeki 11,4 t, 11,0 t’nin %2 fazlasını da aşar.",
+   "17,9 t, 18,0 t’nin altındadır; ancak 11,4 t, izin verilen arka dingil değerini aşar.",
+   "Toplam ağırlıkta boş kapasite kalması arka dingildeki aşımı telafi etmez."
+  ],
+  "image_id": "c-gam-005",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Lastverteilung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "İki dingilli araç düz zeminde duruyor. Kasa, basitleştirilmiş modelde noktasal yük kabul ediliyor. Kasanın kütlesinin ne kadarı arka dingile ek yük olarak biner?",
+  "options": [
+   "0,5 t",
+   "1,0 t",
+   "1,5 t"
+  ],
+  "correct_index": 2,
+  "explanation": "Ön dingil etrafındaki moment hesabı 2,0 × 3,0 ÷ 4,0 = 1,5 t sonucunu verir.",
+  "option_explanations": [
+   "Bu pay ön dingile düşer.",
+   "Yük ancak kasa tam ortadaysa ikiye eşit bölünürdü.",
+   "Ön dingil etrafındaki moment hesabı 2,0 × 3,0 ÷ 4,0 = 1,5 t sonucunu verir."
+  ],
+  "image_id": "c-gam-006",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "STATIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Lastverteilung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "İki dingilli araç düz zeminde duruyor. Dingil mesafesi değişmeden kasa tam iki dingilin ortasına alınıyor. Görseldeki konumla karşılaştırıldığında ön dingile binen ek yük nasıl değişir?",
+  "options": [
+   "0,5 t azalır.",
+   "1,0 t artar.",
+   "0,5 t artar."
+  ],
+  "correct_index": 2,
+  "explanation": "Başta ön dingile 2 × 1 ÷ 4 = 0,5 t, kasa ortadayken ise 1,0 t biner.",
+  "option_explanations": [
+   "Kasayı öne almak ön dingile binen yükü artırır.",
+   "1,0 t yeni yük payıdır, değişim miktarı değildir.",
+   "Başta ön dingile 2 × 1 ÷ 4 = 0,5 t, kasa ortadayken ise 1,0 t biner."
+  ],
+  "image_id": "c-gam-006",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "STATIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Lastverteilung",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Bir sonraki teslimatta aynı kasa arka dingilin tam üstüne konuyor. Basitleştirilmiş modelde görseldeki konuma göre ne değişmez?",
+  "options": [
+   "Arka dingile binen yük.",
+   "Kamyonun fiilî ağırlığı.",
+   "Ön dingile binen yük."
+  ],
+  "correct_index": 1,
+  "explanation": "Aynı kasa aynı araçta kalır.",
+  "option_explanations": [
+   "Kasa doğrudan arka dingilin üzerindeyken kasa yükünün tamamı bu dingile biner.",
+   "Aynı kasa aynı araçta kalır.",
+   "Kasanın ön dingile binen önceki yük payı ortadan kalkar."
+  ],
+  "image_id": "c-gam-006",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Wiegeprotokoll",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Arka dingil grubu yola toplam ne kadar yük aktarır?",
+  "options": [
+   "24,0 t",
+   "16,4 t",
+   "8,2 t"
+  ],
+  "correct_index": 1,
+  "explanation": "8,1 + 8,3 = 16,4 t.",
+  "option_explanations": [
+   "Bu, üç dingile binen yüklerin toplamıdır.",
+   "8,1 + 8,3 = 16,4 t.",
+   "Ortalama değer, grubun toplam yükü değildir."
+  ],
+  "image_id": "c-gam-007",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Wiegeprotokoll",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Bu geleneksel üç dingilli dizel kamyon için olağan sınır 25 t’dir. Tartım kaydına göre bu sınırın yüzde kaçı kullanılmıştır?",
+  "options": [
+   "%100",
+   "%92",
+   "%96"
+  ],
+  "correct_index": 2,
+  "explanation": "24,0 ÷ 25,0 × 100 = %96.",
+  "option_explanations": [
+   "Bunun için üç dingil yükünün toplamının 25 t’ye ulaşması gerekirdi.",
+   "%92 yalnızca 23 t’ye karşılık gelir.",
+   "24,0 ÷ 25,0 × 100 = %96."
+  ],
+  "image_id": "c-gam-007",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Wiegeprotokoll",
+  "type": "Beurteilung",
+  "difficulty": "Grundwissen",
+  "question": "Arka dingillerden yalnızca birincisi tahriklidir. Tartıma göre tahrikli dingillere binen ağırlık ne kadardır?",
+  "options": [
+   "8,3 t",
+   "8,1 t",
+   "16,4 t"
+  ],
+  "correct_index": 1,
+  "explanation": "Belirleyici olan tahrikli dingile binen yüktür.",
+  "option_explanations": [
+   "Bu, tahriksiz ikinci arka dingilin değeridir.",
+   "Belirleyici olan tahrikli dingile binen yüktür.",
+   "Bu araçta ikinci arka dingil tahrikli değildir."
+  ],
+  "image_id": "c-gam-007",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Tandemvergleich",
+  "type": "Beurteilung",
+  "difficulty": "Grundwissen",
+  "question": "Ölçüler, römorkların tahriksiz standart çift dingilleri arasındaki mesafelerdir. VRV’nin 67. maddesinin 2. fıkrasındaki tabloya göre A grubunda azami değer nedir?",
+  "options": [
+   "16 t",
+   "11 t",
+   "11,5 t"
+  ],
+  "correct_index": 1,
+  "explanation": "Dingil aralığı 1,00 m’den küçük olan bu römork için tablodaki değer 11 t’dir.",
+  "option_explanations": [
+   "Bu kademe 1,00 m’de başlar.",
+   "Dingil aralığı 1,00 m’den küçük olan bu römork için tablodaki değer 11 t’dir.",
+   "Bu aralıkta söz konusu değer motorlu taşıtlara aittir."
+  ],
+  "image_id": "c-gam-008",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Tandemvergleich",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "VRV’nin 67. maddesinin 2. fıkrasındaki 16 t kademesi, görseldeki hangi römork dingil grubunda tam sınır değerden başlar?",
+  "options": [
+   "C grubunda.",
+   "A grubunda.",
+   "B grubunda."
+  ],
+  "correct_index": 2,
+  "explanation": "1,00 m, 1,00 m’den başlayıp 1,30 m’ye ulaşmadan biten aralığa dahildir.",
+  "option_explanations": [
+   "1,30 m’de bir sonraki kademe başlar.",
+   "0,95 m alt sınırın altındadır.",
+   "1,00 m, 1,00 m’den başlayıp 1,30 m’ye ulaşmadan biten aralığa dahildir."
+  ],
+  "image_id": "c-gam-008",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Tandemvergleich",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Bir sevk görevlisi, yalnızca çift dingil olduğu için C grubunun sınırını 20 t alıyor. Bu dingil aralığında tahriksiz grup için tablodaki değer nedir?",
+  "options": [
+   "16 t",
+   "20 t",
+   "18 t"
+  ],
+  "correct_index": 2,
+  "explanation": "1,30 m, 1,30 m’den başlayıp 1,80 m’ye ulaşmadan biten kademeye girer.",
+  "option_explanations": [
+   "Bu kademe 1,30 m’den önce son bulur.",
+   "Römorkların çift dingillerinde bu değer ancak 1,80 m’den itibaren geçerlidir.",
+   "1,30 m, 1,30 m’den başlayıp 1,80 m’ye ulaşmadan biten kademeye girer."
+  ],
+  "image_id": "c-gam-008",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Dreifachachse",
+  "type": "Beurteilung",
+  "difficulty": "Grundwissen",
+  "question": "Hangi üçlü dingil grubu 21 t kademesinin üst mesafe sınırına tam olarak denk gelir?",
+  "options": [
+   "R",
+   "P",
+   "Q"
+  ],
+  "correct_index": 1,
+  "explanation": "Kademe, 1,30 m dahil olmak üzere bu mesafeye kadar geçerlidir.",
+  "option_explanations": [
+   "1,45 m, iki alt kademenin de üzerindedir.",
+   "Kademe, 1,30 m dahil olmak üzere bu mesafeye kadar geçerlidir.",
+   "1,40 m, 24 t kademesine girer."
+  ],
+  "image_id": "c-gam-009",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Dreifachachse",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Üçlü dingil grubunda tablodaki 24 t değeri hangi düzen için geçerlidir?",
+  "options": [
+   "P",
+   "R",
+   "Q"
+  ],
+  "correct_index": 2,
+  "explanation": "1,30 m’nin üzerindeki ve 1,40 m’yi aşmayan aralık için değer 24 t’dir.",
+  "option_explanations": [
+   "Tam 1,30 m’de değer 21 t’dir.",
+   "1,40 m’nin üzerinde değer 27 t’dir.",
+   "1,30 m’nin üzerindeki ve 1,40 m’yi aşmayan aralık için değer 24 t’dir."
+  ],
+  "image_id": "c-gam-009",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Dreifachachse",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "R grubunun tablodaki değeri P grubununkinden ne kadar yüksektir?",
+  "options": [
+   "3 t",
+   "6 t",
+   "0 t"
+  ],
+  "correct_index": 1,
+  "explanation": "27 − 21 = 6 t.",
+  "option_explanations": [
+   "Bu, birbirini izleyen iki kademe arasındaki farktır.",
+   "27 − 21 = 6 t.",
+   "Dingil sayısı aynı olsa da değerler dingil aralığına göre değişir."
+  ],
+  "image_id": "c-gam-009",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Antriebsachsen",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Bu araç katarında tahrikli dingillere en az ne kadar ağırlık binmelidir?",
+  "options": [
+   "10,0 t",
+   "9,0 t",
+   "7,92 t"
+  ],
+  "correct_index": 1,
+  "explanation": "36 t’nin %25’i 9,0 t’dir.",
+  "option_explanations": [
+   "40 t’nin dörtte biri ancak fiilî ağırlık 40 t olsaydı esas alınırdı.",
+   "36 t’nin %25’i 9,0 t’dir.",
+   "%22, başka bir hız sınıfı için geçerlidir."
+  ],
+  "image_id": "c-gam-010",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Antriebsachsen",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Araç katarının ağırlığı aynı kalacak, yalnızca yük dağılımı düzeltilecektir. Tek tahrikli dingile en az ne kadar ek yük aktarılmalıdır?",
+  "options": [
+   "40 kg",
+   "1 400 kg",
+   "400 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "9,0 − 8,6 = 0,4 t, yani 400 kg.",
+  "option_explanations": [
+   "0,4 t, 400 kg’a eşittir.",
+   "Bu miktar yükü 10 t’ye çıkarır; gereken 9 t’den fazladır.",
+   "9,0 − 8,6 = 0,4 t, yani 400 kg."
+  ],
+  "image_id": "c-gam-010",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Antriebsachsen",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Bir tadilat sonrasında tahrikli dingile binen yük 8,6 t’de kalacaktır. Yalnızca %25 kuralına göre izin verilen azami fiilî ağırlık ne olur?",
+  "options": [
+   "34,4 t",
+   "32,0 t",
+   "36,0 t"
+  ],
+  "correct_index": 0,
+  "explanation": "8,6 ÷ 0,25 = 34,4 t.",
+  "option_explanations": [
+   "8,6 ÷ 0,25 = 34,4 t.",
+   "32 t için 8 t yeterlidir. Mevcut 8,6 t daha fazlasına izin verir.",
+   "Bunun için tahrikli dingillere 9 t binmesi gerekirdi."
+  ],
+  "image_id": "c-gam-010",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-031",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Wechselaufbau",
+  "type": "Beurteilung",
+  "difficulty": "Grundwissen",
+  "question": "Boş değiştirilebilir üstyapı, kayıtlı faydalı yük kapasitesinin ne kadarını kullanır?",
+  "options": [
+   "15 200 kg",
+   "0 kg",
+   "3 200 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "Değiştirilebilir üstyapı, belirtilen boş araç ağırlığına dahil değildir ve kendi ağırlığı 3 200 kg’dır.",
+  "option_explanations": [
+   "Bu, hesaplanan faydalı yük kapasitesinin tamamıdır; üstyapının kendi ağırlığı değildir.",
+   "Değiştirilebilir üstyapının kendi ağırlığı, taşıyıcı aracın boş ağırlığına dahil edilmez.",
+   "Değiştirilebilir üstyapı, belirtilen boş araç ağırlığına dahil değildir ve kendi ağırlığı 3 200 kg’dır."
+  ],
+  "image_id": "c-gam-011",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-032",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Wechselaufbau",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Sürücünün ağırlığı standart değerdedir ve başka yük yoktur. Bu üstyapıyla araç, ağırlık bakımından en fazla kaç kilogram mal alabilir?",
+  "options": [
+   "12 000 kg",
+   "15 200 kg",
+   "11 925 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "26 000 − 10 800 − 3 200 = 12 000 kg.",
+  "option_explanations": [
+   "26 000 − 10 800 − 3 200 = 12 000 kg.",
+   "Bu değere değiştirilebilir üstyapı da dahildir.",
+   "Sürücünün 75 kg’lık ağırlığı boş araç ağırlığına zaten dahildir."
+  ],
+  "image_id": "c-gam-011",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-033",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Wechselaufbau",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Yerine takılacak üstyapı 12 500 kg mal taşıyacak. Diğer koşullar değişmezse bu üstyapı en fazla kaç kilogram olabilir?",
+  "options": [
+   "3 700 kg",
+   "2 700 kg",
+   "3 200 kg"
+  ],
+  "correct_index": 1,
+  "explanation": "26 000 − 10 800 − 12 500 = 2 700 kg.",
+  "option_explanations": [
+   "Daha ağır üstyapı, sınırın daha da aşılmasına yol açar.",
+   "26 000 − 10 800 − 12 500 = 2 700 kg.",
+   "Bu üstyapıyla araç kayıtlı toplam ağırlığı 500 kg aşardı."
+  ],
+  "image_id": "c-gam-011",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-034",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Sattelzug",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Çekicinin kendi yükü değişmiyor. Yarı römork çekicinin beşinci tekerine ne kadar yük aktarır?",
+  "options": [
+   "19,6 t",
+   "16,2 t",
+   "8,4 t"
+  ],
+  "correct_index": 2,
+  "explanation": "16,2 − 7,8 = 8,4 t, beşinci teker bağlantısı üzerinden aktarılır.",
+  "option_explanations": [
+   "Bu, yarı römork dingillerinin yola aktardığı yüktür.",
+   "Bu değer, beşinci teker yükü dahil çekicinin ağırlığıdır.",
+   "16,2 − 7,8 = 8,4 t, beşinci teker bağlantısı üzerinden aktarılır."
+  ],
+  "image_id": "c-gam-012",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-035",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Sattelzug",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Çekicinin taşıdığı kısım dahil, yüklü yarı römorkun tek başına kütlesi nedir?",
+  "options": [
+   "35,8 t",
+   "28,0 t",
+   "19,6 t"
+  ],
+  "correct_index": 1,
+  "explanation": "Dingillere binen 19,6 t ile beşinci tekere aktarılan 8,4 t’nin toplamı 28,0 t’dir.",
+  "option_explanations": [
+   "Bu değere çekicinin kendi ağırlığı da dahildir.",
+   "Dingillere binen 19,6 t ile beşinci tekere aktarılan 8,4 t’nin toplamı 28,0 t’dir.",
+   "Bu ölçüm, beşinci tekerin taşıdığı yükü içermez."
+  ],
+  "image_id": "c-gam-012",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-036",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Sattelzug",
+  "type": "Beurteilung",
+  "difficulty": "Prüfungstraining",
+  "question": "Ölçüm değerlerinden tüm araç kombinasyonunun fiilî ağırlığını, hiçbir yükü iki kez saymadan nasıl bulursunuz?",
+  "options": [
+   "7,8 t ile 19,6 t’yi toplarım.",
+   "16,2 t ile 19,6 t’yi toplarım.",
+   "16,2 t ile 28,0 t’yi toplarım."
+  ],
+  "correct_index": 1,
+  "explanation": "Birbirine bağlı araçların tüm dingil yükleri toplamı 35,8 t’dir.",
+  "option_explanations": [
+   "Beşinci tekere aktarılan 8,4 t hesaba katılmamış olur.",
+   "Birbirine bağlı araçların tüm dingil yükleri toplamı 35,8 t’dir.",
+   "Beşinci tekere aktarılan yük iki kez sayılmış olur."
+  ],
+  "image_id": "c-gam-012",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-037",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Mehrgewicht des Antriebs",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Ruhsat, yasal ağırlık artışının tamamına izin veriyor. Buna göre kamyonun ağırlık üst sınırı nedir?",
+  "options": [
+   "19,0 t",
+   "19,3 t",
+   "20,0 t"
+  ],
+  "correct_index": 1,
+  "explanation": "18,0 + 1,3 = 19,3 t. Belgelenen ek ağırlık 2 t’nin altındadır.",
+  "option_explanations": [
+   "Sıfır emisyonlu araçlar için ağırlık artışı 1 t ile sınırlı değildir.",
+   "18,0 + 1,3 = 19,3 t. Belgelenen ek ağırlık 2 t’nin altındadır.",
+   "2 t’lik üst sınırın tamamını kullanmak için buna karşılık gelen miktarda ek ağırlık gerekir."
+  ],
+  "image_id": "c-gam-013",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-038",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Mehrgewicht des Antriebs",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Bu iki dingilli aracın ruhsatta kayıtlı toplam ağırlığı gerçekte yalnızca 19,0 t’dir. Araç 18,8 t geliyor. Kullanılabilecek ağırlık kapasitesi ne kadardır?",
+  "options": [
+   "500 kg",
+   "1 200 kg",
+   "200 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "19,0 − 18,8 = 0,2 t. Bu seferde ruhsattaki daha düşük değer sınırı belirler.",
+  "option_explanations": [
+   "Bu sonuç, hesaplanan daha yüksek 19,3 t’lik değerin esas alınmasını gerektirir.",
+   "20 t ne ruhsatta yazılıdır ne de ek ağırlıkla gerekçelendirilmiştir.",
+   "19,0 − 18,8 = 0,2 t. Bu seferde ruhsattaki daha düşük değer sınırı belirler."
+  ],
+  "image_id": "c-gam-013",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-039",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Mehrgewicht des Antriebs",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "İkinci bir iki dingilli aracın tahrik sisteminden kaynaklanan ek ağırlığı aynı, ancak onaylı alternatif tahrik sistemi sıfır emisyonlu değildir. En fazla ne kadar ağırlık artışı uygulanabilir?",
+  "options": [
+   "2,0 t",
+   "1,3 t",
+   "1,0 t"
+  ],
+  "correct_index": 2,
+  "explanation": "Ek ağırlık 1,3 t olsa da bu tahrik sisteminde artış 1 t ile sınırlıdır.",
+  "option_explanations": [
+   "Bu azami artış, sıfır emisyonlu tahrik sistemlerine ayrılmıştır.",
+   "Ek ağırlığın tamamını eklemek bu durumda yasal üst sınırı aşar.",
+   "Ek ağırlık 1,3 t olsa da bu tahrik sisteminde artış 1 t ile sınırlıdır."
+  ],
+  "image_id": "c-gam-013",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-040",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Transportbehälter",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Dizel çekici ve yarı römork, konteyneri demiryolu terminalinden alıcıya götürüyor. Ruhsat ve dingil yükleri izin veriyorsa, bu refakatsiz kombine taşımacılık için genel fiilî ağırlık sınırı nedir?",
+  "options": [
+   "42 t",
+   "40 t",
+   "44 t"
+  ],
+  "correct_index": 2,
+  "explanation": "Yük birimi değiştirilmeden yapılan bağlantı seferi, burada 44 t için gereken koşulları karşılar.",
+  "option_explanations": [
+   "Söz konusu araç dizel bir çekici katarıdır. Refakatsiz kombine taşımacılık sınırı 44 t’dir.",
+   "Bu, özel kuralın uygulanmadığı olağan sınırdır.",
+   "Yük birimi değiştirilmeden yapılan bağlantı seferi, burada 44 t için gereken koşulları karşılar."
+  ],
+  "image_id": "c-gam-014",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-041",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Transportbehälter",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki bağlantı seferinde daha yüksek ağırlık sınırını belgelemek için hangi evrak uygundur?",
+  "options": [
+   "Taşınan konteynere ilişkin demiryolu taşıma senedi.",
+   "Yalnızca çekicinin araç ruhsatı.",
+   "Yalnızca malın ağırlığını gösteren sevk irsaliyesi."
+  ],
+  "correct_index": 0,
+  "explanation": "Bu belge, demiryolu etabını ve bağlantı seferiyle ilişkisini kanıtlar.",
+  "option_explanations": [
+   "Bu belge, demiryolu etabını ve bağlantı seferiyle ilişkisini kanıtlar.",
+   "Ruhsat aracı tanımlar, belirli bir demiryolu seferini belgelemez.",
+   "Yalnızca ağırlık bilgisi, taşıma türünün değiştiğini kanıtlamaz."
+  ],
+  "image_id": "c-gam-014",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-042",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Transportbehälter",
+  "type": "Beurteilung",
+  "difficulty": "Prüfungstraining",
+  "question": "Uzatılmış kabini olmayan çekici ve yarı römork, görseldeki yük birimini refakatsiz kombine taşımacılık kapsamında taşıyor. 45 fit kuralına göre azami uzunluk nedir?",
+  "options": [
+   "16,65 m",
+   "18,75 m",
+   "16,50 m"
+  ],
+  "correct_index": 0,
+  "explanation": "16,50 m’ye en fazla 0,15 m eklenirse 16,65 m olur.",
+  "option_explanations": [
+   "16,50 m’ye en fazla 0,15 m eklenirse 16,65 m olur.",
+   "Bu, kamyon ve römorktan oluşan araç katarının temel uzunluk sınırıdır.",
+   "Bu, özel ilave uygulanmadan önceki temel uzunluk sınırıdır."
+  ],
+  "image_id": "c-gam-014",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-65"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-043",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Aufbauvergleich",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "İki üstyapı da standart kamyonlar için tasarlanmıştır. Yalnızca soğutmalı kasa sıcaklık kontrollü yük için özel donanıma sahipse, hangisi genişlik kuralına uyar?",
+  "options": [
+   "Her iki kasa da.",
+   "Yalnızca kuru yük kasası.",
+   "Yalnızca soğutmalı kasa."
+  ],
+  "correct_index": 2,
+  "explanation": "46 mm kalınlığındaki yan duvarlar en az 45 mm şartını karşılıyor. Özel donanımlı soğutmalı kasa 2,60 m’yi aşmıyor.",
+  "option_explanations": [
+   "Kuru yük kasası, olağan 2,55 m sınırını aşar.",
+   "İki genişlikten daha küçük olanı da kuru yük kasası için fazladır.",
+   "46 mm kalınlığındaki yan duvarlar en az 45 mm şartını karşılıyor. Özel donanımlı soğutmalı kasa 2,60 m’yi aşmıyor."
+  ],
+  "image_id": "c-gam-015",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-64"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-044",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Aufbauvergleich",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Kuru yük kasası genel azami genişliği ne kadar aşıyor?",
+  "options": [
+   "20 mm",
+   "2 mm",
+   "50 mm"
+  ],
+  "correct_index": 0,
+  "explanation": "2,57 − 2,55 = 0,02 m, yani 20 mm.",
+  "option_explanations": [
+   "2,57 − 2,55 = 0,02 m, yani 20 mm.",
+   "0,02 m iki santimetredir.",
+   "Bu, iki yasal azami genişlik arasındaki fark olurdu."
+  ],
+  "image_id": "c-gam-015",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-64"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-045",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Aufbauvergleich",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Soğutmalı kasanın yan duvarları, yalıtım dahil 44 mm kalınlığında olacak şekilde yeniden yapılıyor. Özel izin olmadan uyulması gereken azami genişlik nedir?",
+  "options": [
+   "2,55 m",
+   "2,60 m",
+   "2,59 m"
+  ],
+  "correct_index": 0,
+  "explanation": "Duvar kalınlığı 45 mm’nin altındaysa 2,60 m’lik özel genişlik sınırı uygulanmaz.",
+  "option_explanations": [
+   "Duvar kalınlığı 45 mm’nin altındaysa 2,60 m’lik özel genişlik sınırı uygulanmaz.",
+   "Yalnızca soğutma özelliği, koşulları karşılamaya yetmez.",
+   "Tadilat, önceki dış genişliği kendiliğinden yasal hâle getirmez."
+  ],
+  "image_id": "c-gam-015",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-64"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-046",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Maschinenverlad",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Altlık üzerindeki makinenin en yüksek noktayı oluşturduğu yüklü kamyonun yüksekliği nedir?",
+  "options": [
+   "2,86 m",
+   "3,92 m",
+   "4,04 m"
+  ],
+  "correct_index": 2,
+  "explanation": "1,18 + 0,12 + 2,74 = 4,04 m.",
+  "option_explanations": [
+   "Bu hesapta yükleme yüzeyinin yerden yüksekliği eksiktir.",
+   "Bu değerde altlık hesaba katılmamıştır.",
+   "1,18 + 0,12 + 2,74 = 4,04 m."
+  ],
+  "image_id": "c-gam-016",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-66"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-047",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Maschinenverlad",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Teknik olarak uygun başka bir altlık kullanılabiliyor. Yükleme yüzeyi ve makine yüksekliği değişmezse, genel üst sınırı aşmamak için altlık en fazla kaç santimetre kalınlığında olabilir?",
+  "options": [
+   "8 cm",
+   "4 cm",
+   "12 cm"
+  ],
+  "correct_index": 0,
+  "explanation": "4,00 − 1,18 − 2,74 = 0,08 m.",
+  "option_explanations": [
+   "4,00 − 1,18 − 2,74 = 0,08 m.",
+   "Bu, 12 cm’ye göre gereken azaltmadır, azami kalınlık değildir.",
+   "Bu kalınlıkla taşımanın yüksekliği 4,04 m’ye ulaşır."
+  ],
+  "image_id": "c-gam-016",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-66"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-048",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Maschinenverlad",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Altlık değişmeden kalmalıdır. Aynı makineyle toplam yüksekliğin 4,00 m olması için kullanılabilecek en yüksek yükleme yüzeyi kaç metredir?",
+  "options": [
+   "1,14 m",
+   "1,18 m",
+   "1,26 m"
+  ],
+  "correct_index": 0,
+  "explanation": "4,00 − 2,74 − 0,12 = 1,14 m.",
+  "option_explanations": [
+   "4,00 − 2,74 − 0,12 = 1,14 m.",
+   "İlk yükleme yüzeyiyle toplam yükseklik 4,04 m’de kalır.",
+   "Bu değerde altlık hesaba katılmamıştır."
+  ],
+  "image_id": "c-gam-016",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-66"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-049",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Längenaufnahme",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Ölçülen üç bölüm kesintisiz olarak birbirini izliyor. Boş kamyon-römork katarının en önünden en arkasına uzunluğu nedir?",
+  "options": [
+   "18,60 m",
+   "17,65 m",
+   "19,55 m"
+  ],
+  "correct_index": 0,
+  "explanation": "9,80 + 0,95 + 7,85 = 18,60 m.",
+  "option_explanations": [
+   "9,80 + 0,95 + 7,85 = 18,60 m.",
+   "Araç üstyapıları arasındaki boşluk hesaba katılmamıştır.",
+   "Burada aradaki boşluk iki kez sayılmıştır."
+  ],
+  "image_id": "c-gam-017",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-65"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-050",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Längenaufnahme",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Standart dizel kamyon-römork katarı için uzunluk istisnası yoktur. Yalnızca arka uç en fazla ne kadar daha geriye uzatılabilir?",
+  "options": [
+   "95 cm",
+   "15 cm",
+   "25 cm"
+  ],
+  "correct_index": 1,
+  "explanation": "18,75 − 18,60 = 0,15 m.",
+  "option_explanations": [
+   "Araçlar arasındaki boşluk, ölçülen uzunluğa zaten dahildir.",
+   "18,75 − 18,60 = 0,15 m.",
+   "25 cm’lik bir artış toplam uzunluğu 18,85 m’ye çıkarır."
+  ],
+  "image_id": "c-gam-017",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-65"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-051",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Längenaufnahme",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Başka bir motorlu araç 10,10 m uzunluğunda. Arka bölümün uzunluğu aynı kalır ve yalnızca toplam uzunluk sınırlanırsa, araçlar arasındaki boşluk en fazla ne kadar olabilir?",
+  "options": [
+   "1,10 m",
+   "0,80 m",
+   "0,95 m"
+  ],
+  "correct_index": 1,
+  "explanation": "18,75 − 10,10 − 7,85 = 0,80 m.",
+  "option_explanations": [
+   "Bu durumda araç katarı 19,05 m uzunluğunda olurdu.",
+   "18,75 − 10,10 − 7,85 = 0,80 m.",
+   "Daha uzun motorlu araçla toplam uzunluk 18,90 m olurdu."
+  ],
+  "image_id": "c-gam-017",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-65"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-052",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Fahrzeugwahl",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Sayılar standart dizel kamyonların fiilî ağırlıklarıdır. Üç dingilli araç 26 t koşullarını karşılasa bile hangi araç kendi genel üst sınırını aşmaktadır?",
+  "options": [
+   "U",
+   "T",
+   "S"
+  ],
+  "correct_index": 0,
+  "explanation": "32,4 t, dört dingilli araçlar için geçerli olan 32 t sınırını aşar.",
+  "option_explanations": [
+   "32,4 t, dört dingilli araçlar için geçerli olan 32 t sınırını aşar.",
+   "Belirtilen koşul karşılanırsa 26 t’ye kadar izin verilir.",
+   "17,9 t, 18 t’nin altındadır."
+  ],
+  "image_id": "c-gam-018",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-053",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Fahrzeugwahl",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "T aracının yalnızca bir tahrikli dingili vardır. Ruhsatta yeterli ağırlığa izin veriliyorsa bu dingilin hangi donanımı, 26 t’lik daha yüksek sınırı mümkün kılar?",
+  "options": [
+   "İkiz lastikler ve eşdeğer kabul edilmeyen standart yaprak yaylı süspansiyon.",
+   "Tek lastikler ve havalı süspansiyon.",
+   "İkiz lastikler ve havalı süspansiyon."
+  ],
+  "correct_index": 2,
+  "explanation": "Bu kombinasyon donanım koşulunu karşılar. Eşdeğerliği kabul edilmiş süspansiyon da kullanılabilir.",
+  "option_explanations": [
+   "Tek tahrikli dingil varsa yalnızca lastik donanımı yeterli değildir.",
+   "Bu seçenekte gerekli ikiz lastikler yoktur.",
+   "Bu kombinasyon donanım koşulunu karşılar. Eşdeğerliği kabul edilmiş süspansiyon da kullanılabilir."
+  ],
+  "image_id": "c-gam-018",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-054",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Fahrzeugwahl",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "U aracının yasal toplam ağırlık sınırına yalnızca yük indirerek ulaşması gerekiyor. En az ne kadar yük indirilmelidir?",
+  "options": [
+   "400 kg",
+   "0 kg",
+   "2 400 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "32,4 − 32,0 = 0,4 t.",
+  "option_explanations": [
+   "32,4 − 32,0 = 0,4 t.",
+   "Dingil yükü kuralı, araç ağırlığı sınırını artırmaz.",
+   "Burada dört dingilli dizel kamyon için sınır 30 t değil, 32 t’dir."
+  ],
+  "image_id": "c-gam-018",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-055",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Waagplatz",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "İki ayrı tekerlek kantarındaki değerlerden ön dingil yükü ne çıkar?",
+  "options": [
+   "7 300 kg",
+   "7 000 kg",
+   "3 500 kg"
+  ],
+  "correct_index": 1,
+  "explanation": "3 350 + 3 650 = 7 000 kg.",
+  "option_explanations": [
+   "Burada daha fazla yük taşıyan tarafın değeri ikiyle çarpılmıştır.",
+   "3 350 + 3 650 = 7 000 kg.",
+   "Bu, taraf başına ortalama değerdir."
+  ],
+  "image_id": "c-gam-019",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-056",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Waagplatz",
+  "type": "Beurteilung",
+  "difficulty": "Anwendung",
+  "question": "Göstergelerdeki değerlerden iki dingilli aracın fiilî ağırlığını hangi hesap verir?",
+  "options": [
+   "7 000 + 10 250 kg",
+   "7 000 + 20 500 kg",
+   "3 500 + 10 250 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "Önde iki tarafın toplamı 7 000 kg’dır. Arkada zaten dingil yükünün tamamı gösterilmektedir. Toplam 17 250 kg’dır.",
+  "option_explanations": [
+   "Önde iki tarafın toplamı 7 000 kg’dır. Arkada zaten dingil yükünün tamamı gösterilmektedir. Toplam 17 250 kg’dır.",
+   "Burada arka dingil yükü iki kez sayılmıştır.",
+   "Önde yalnızca taraf başına ortalama değer kullanılmıştır."
+  ],
+  "image_id": "c-gam-019",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-057",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Waagplatz",
+  "type": "Beurteilung",
+  "difficulty": "Prüfungstraining",
+  "question": "Basitleştirilmiş modelde iki tarafa eşit yük binmesi için sağ ön tekerlekten sol ön tekerleğe ne kadar yük aktarılmalıdır?",
+  "options": [
+   "150 kg",
+   "300 kg",
+   "75 kg"
+  ],
+  "correct_index": 0,
+  "explanation": "Fark 300 kg’dır. 150 kg aktarılırsa iki tarafta da yük 3 500 kg olur.",
+  "option_explanations": [
+   "Fark 300 kg’dır. 150 kg aktarılırsa iki tarafta da yük 3 500 kg olur.",
+   "Bu durumda iki taraftaki ilk yükler yer değiştirmiş olurdu.",
+   "Bu aktarımdan sonra arada hâlâ 150 kg fark kalırdı."
+  ],
+  "image_id": "c-gam-019",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-058",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Zwei Grenzen",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Ruhsattaki kayıt, araç katarının tamamı için ne kadar boş ağırlık kapasitesi bırakır?",
+  "options": [
+   "5,8 t",
+   "1,2 t",
+   "0,8 t"
+  ],
+  "correct_index": 2,
+  "explanation": "35,0 − 17,4 − 16,8 = 0,8 t.",
+  "option_explanations": [
+   "Bu, daha düşük ruhsat değerini göz ardı ederek 40 t’ye kadar hesaplanan kapasitedir.",
+   "Bu, yalnızca römorkun 18 t’ye kadar kalan kapasitesidir.",
+   "35,0 − 17,4 − 16,8 = 0,8 t."
+  ],
+  "image_id": "c-gam-020",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-059",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Zwei Grenzen",
+  "type": "Beurteilung",
+  "difficulty": "Prüfungstraining",
+  "question": "Motorlu araç 18,0 t’ye kadar çıkabilir. Ek palet 0,7 t ağırlığında. Römorkta ve dingillerinde yeterli kapasite varsa ve çekici araca düşey destek yükü aktarılmıyorsa paleti nereye koyabilirsiniz?",
+  "options": [
+   "Motorlu araca.",
+   "Araçların hiçbirine.",
+   "Römorka."
+  ],
+  "correct_index": 2,
+  "explanation": "Katar 34,9 t’ye ulaşır. Motorlu araç 17,4 t’de kalır.",
+  "option_explanations": [
+   "17,4 + 0,7 = 18,1 t, motorlu aracın sınırını aşar.",
+   "Araç katarı için geçerli toplam ağırlık sınırı, ek palete izin verir.",
+   "Katar 34,9 t’ye ulaşır. Motorlu araç 17,4 t’de kalır."
+  ],
+  "image_id": "c-gam-020",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-060",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Zwei Grenzen",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Çeken aracın ruhsatında 17,0 t çekilebilir römork ağırlığı kayıtlıdır. Çeken aracın mevcut yükü değişmez, dingiller ve römorkun kendisi daha fazlasına izin verirse, römorka ek yük koymayı ilk olarak hangi sınır engeller?",
+  "options": [
+   "0,2 t ek yükten sonra çekilebilir römork ağırlığı sınırı.",
+   "0,8 t ek yükten sonra araç katarının toplam ağırlık sınırı.",
+   "5,8 t ek yükten sonra araç katarına uygulanan genel sınır."
+  ],
+  "correct_index": 0,
+  "explanation": "17,0 − 16,8 = 0,2 t.",
+  "option_explanations": [
+   "17,0 − 16,8 = 0,2 t.",
+   "Çekilebilir römork ağırlığı sınırına daha önce ulaşılır.",
+   "Hem katarın ruhsattaki ağırlık sınırı hem de çekilebilir römork ağırlığı sınırı daha düşüktür."
+  ],
+  "image_id": "c-gam-020",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-061",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Leergewicht und Fahrer",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Sürücü 95 kg ağırlığındadır. Kamyonun yakıt seviyesi, üstyapısı ve donanımı, boş ağırlık hesabındaki kabullerle aynıdır. Yalnızca sürücünün gerçek ağırlığı, boş ağırlık değerine ne kadar ekler?",
+  "options": [
+   "95 kg",
+   "75 kg",
+   "20 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "Boş ağırlığa zaten 75 kg dahil edilmiştir. 95 − 75 = 20 kg.",
+  "option_explanations": [
+   "Bu durumda zaten hesaba katılmış 75 kg ikinci kez sayılırdı.",
+   "Bu standart ağırlıktır, gerçek ağırlıkla arasındaki fark değildir.",
+   "Boş ağırlığa zaten 75 kg dahil edilmiştir. 95 − 75 = 20 kg."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-062",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Treibstoff im Leergewicht",
+  "type": "Anwendung",
+  "difficulty": "Grundwissen",
+  "question": "Yüksüz bir dizel kamyon yarım depoyla tartılıyor. Boş ağırlığın belirlenmesi hakkında hangi ifade doğrudur?",
+  "options": [
+   "Hesapta yakıt deposu en az %90 dolu kabul edilmelidir.",
+   "Yakıtın tamamı tartım değerinden çıkarılmalıdır.",
+   "Sürücü araçtaysa tartım değeri yeterlidir."
+  ],
+  "correct_index": 0,
+  "explanation": "Yarım depoyla yapılan tartım, bu koşulu karşılamaz.",
+  "option_explanations": [
+   "Yarım depoyla yapılan tartım, bu koşulu karşılamaz.",
+   "Boş ağırlık yakıtı da içerir.",
+   "Sürücünün yanı sıra öngörülen yakıt doluluk düzeyi de dikkate alınmalıdır."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-7"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-063",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Stützlast",
+  "type": "Anwendung",
+  "difficulty": "Grundwissen",
+  "question": "Merkez dingilli bir römork araca bağlıdır. Römork ağırlığının çeki oku üzerinden çeken araca binen bölümü hangisidir?",
+  "options": [
+   "Beşinci teker yükü.",
+   "Römorkun dingil yükü.",
+   "Düşey destek yükü."
+  ],
+  "correct_index": 2,
+  "explanation": "Bu yük, çeki oku üzerinden römork bağlantısına aktarılır.",
+  "option_explanations": [
+   "Bu terim, çekiciye bağlı bir yarı römork için kullanılır.",
+   "Bu yük, römorkun tekerlekleri üzerinden taşıt yoluna aktarılır.",
+   "Bu yük, çeki oku üzerinden römork bağlantısına aktarılır."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VTS-8"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-064",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Einzelachslasten",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Standart bir kamyonun tek tahrikli arka dingili vardır. VRV’nin 67. maddesinin 2. fıkrasındaki tablonun azami değerleri, önce tahriksiz tek dingil, sonra bu tahrikli dingil için hangi seçenekte doğru sıralanmıştır?",
+  "options": [
+   "10 t ve 11,5 t",
+   "10 t ve 10 t",
+   "11,5 t ve 10 t"
+  ],
+  "correct_index": 0,
+  "explanation": "Kamyonun tahrikli tek dingili için tabloda daha yüksek değer geçerlidir.",
+  "option_explanations": [
+   "Kamyonun tahrikli tek dingili için tabloda daha yüksek değer geçerlidir.",
+   "Tahrikli tek dingil için ayrı bir kademe vardır.",
+   "Değerlerin sırası ters verilmiştir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-065",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Bedingter Achslastzuschlag",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "İzin verilen dingil yükü 10 t’dir. Aracın ve araç kombinasyonunun fiilî ağırlığı ilgili tüm sınırlar içindedir. VRV’nin 67. maddesinin 8. fıkrasına göre bu dingil yükü en fazla ne kadar olabilir?",
+  "options": [
+   "10,2 t",
+   "10,02 t",
+   "10,5 t"
+  ],
+  "correct_index": 0,
+  "explanation": "10 t × 1,02 = 10,2 t. Belirtilen koşullarda hüküm dingil yükü için geçerlidir.",
+  "option_explanations": [
+   "10 t × 1,02 = 10,2 t. Belirtilen koşullarda hüküm dingil yükü için geçerlidir.",
+   "Bu, yalnızca %0,2’lik bir artış olurdu.",
+   "Burada %5 artış öngörülmemiştir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-066",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Grenze des Betriebsgewichts",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Ruhsatta toplam ağırlığı 18 t olan iki dingilli araç 18,1 t geliyor. Dingil yükleri tablodaki sınırları aşmıyor. Yalnızca yüzde iki kuralına dayanarak sefere çıkılabilir mi?",
+  "options": [
+   "Evet, iki dingil eşit yük taşıyorsa.",
+   "Hayır, toplam ağırlık sınırına uyulmalıdır.",
+   "Evet, toplam ağırlık 18,36 t’ye kadar çıkabilir."
+  ],
+  "correct_index": 1,
+  "explanation": "Kural dingil yükleriyle ilgilidir ve ilgili fiilî ağırlık sınırlarına uyulmasını şart koşar.",
+  "option_explanations": [
+   "Yükün dağılımı, toplam ağırlıktaki aşımı ortadan kaldırmaz.",
+   "Kural dingil yükleriyle ilgilidir ve ilgili fiilî ağırlık sınırlarına uyulmasını şart koşar.",
+   "Hesaplanan %2’lik artış, toplam ağırlığa uygulanamaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-067",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Fünfachser",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Geleneksel beş dingilli bir dizel kamyon, refakatsiz kombine taşımacılık dışında çalışıyor. Ruhsattaki değer yeterliyse fiilî ağırlık için hangi genel üst sınır geçerlidir?",
+  "options": [
+   "32 t",
+   "40 t",
+   "44 t"
+  ],
+  "correct_index": 1,
+  "explanation": "Dörtten fazla dingili olan motorlu taşıt bu durumda 40 t sınıfına girer.",
+  "option_explanations": [
+   "Bu kademe dört dingilli bir motorlu taşıt için geçerlidir.",
+   "Dörtten fazla dingili olan motorlu taşıt bu durumda 40 t sınıfına girer.",
+   "Belirtilen kullanımda refakatsiz kombine taşımacılık kuralı uygulanmaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-068",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Anhängergewicht",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Standart üç dingilli, döner tablalı bir römork kamyonun arkasından çekiliyor. Daha düşük ruhsat veya dingil sınırları dikkate alınmadan önce, bu römorkun kendi yasal fiilî ağırlık sınırı nedir?",
+  "options": [
+   "25 t",
+   "32 t",
+   "24 t"
+  ],
+  "correct_index": 2,
+  "explanation": "Bu tip üç dingilli bir römork için 24 t öngörülür.",
+  "option_explanations": [
+   "Bu, üç dingilli motorlu taşıtlar için olağan değerdir.",
+   "32 t’lik römork kademesi üçten fazla dingil gerektirir.",
+   "Bu tip üç dingilli bir römork için 24 t öngörülür."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-069",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Verkehrsträgerwechsel",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Bir yük treni dökme çakılı terminale getiriyor. Çakıl burada standart dizel kamyon-römork katarının damperli kasasına aktarılıyor. Bu karayolu katarı için hangi genel ağırlık sınırı geçerlidir?",
+  "options": [
+   "32 t",
+   "40 t",
+   "44 t"
+  ],
+  "correct_index": 1,
+  "explanation": "Çakılın taşıma kabı değişiyor. Bu nedenle 44 t kuralının koşullarından biri karşılanmıyor.",
+  "option_explanations": [
+   "Dört dingilli motorlu aracın sınırı, kamyon-römork katarı için geçerli genel sınır değildir.",
+   "Çakılın taşıma kabı değişiyor. Bu nedenle 44 t kuralının koşullarından biri karşılanmıyor.",
+   "Malın daha önce demiryoluyla taşınmış olması tek başına yeterli değildir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-070",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Signalisierte Breite",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Bir yolda azami genişlik tabelası 2,30 m gösteriyor. VRV’nin 64. maddesinin 2. fıkrasındaki araç türüne bağlı istisnaya göre, 2,50 m genişliğindeki üç araçtan hangisi bu yolu kullanabilir?",
+  "options": [
+   "Hayvan taşıma aracı.",
+   "Azami hızı 80 km/sa olan standart mobilya taşıma kamyonu.",
+   "Azami hızı 80 km/sa olan standart paket taşıma kamyonu."
+  ],
+  "correct_index": 0,
+  "explanation": "Bu araç türü için orada 2,55 m’ye kadar genişliğe izin verilir.",
+  "option_explanations": [
+   "Bu araç türü için orada 2,55 m’ye kadar genişliğe izin verilir.",
+   "Mobilya taşıma aracının bu yapıda olması, onu istisna kapsamına sokmaz.",
+   "Paket taşımak istisna gerekçesi değildir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-64"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-071",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Grundlänge",
+  "type": "Anwendung",
+  "difficulty": "Grundwissen",
+  "question": "Uzunluk istisnası bulunmayan standart bir römorksuz kamyon yüksüz olarak ölçülüyor. Genel azami uzunluğu nedir?",
+  "options": [
+   "16,50 m",
+   "12,00 m",
+   "18,75 m"
+  ],
+  "correct_index": 1,
+  "explanation": "Bu tek motorlu taşıt için 12,00 m sınırı geçerlidir.",
+  "option_explanations": [
+   "Bu değer çekici ve yarı römorktan oluşan araçlar için geçerlidir.",
+   "Bu tek motorlu taşıt için 12,00 m sınırı geçerlidir.",
+   "Bu değer, diğer araçların yanı sıra kamyon-römork katarları için geçerlidir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-65"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-072",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Verlängerte Führerkabine",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Üretici, ağır bir kamyonun aerodinamik sürücü kabinini uzatıyor. Bunun sonucunda temel uzunluk sınırının aşılabilmesi için VRV hangi iki koşulu arar?",
+  "options": [
+   "Daha düşük hava direnci ve değişmeyen araç genişliği.",
+   "Değişmeyen toplam ağırlık ve dingil sayısı.",
+   "Yük kapasitesinin artmaması ve dairesel dönüş şartlarının karşılanması."
+  ],
+  "correct_index": 2,
+  "explanation": "Her iki koşul da karşılanmalıdır.",
+  "option_explanations": [
+   "Daha iyi aerodinamik tek başına ek uzunluğa izin vermez.",
+   "Bu iki bilgi, aranan koşulların yerine geçmez.",
+   "Her iki koşul da karşılanmalıdır."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-65"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-073",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Kreisring",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Standart bir kamyonun dönüş testi halkasının dış çapı 25,00 m, iç çapı 10,60 m’dir. Araç geçişine ayrılmış halkanın radyal genişliği nedir?",
+  "options": [
+   "14,40 m",
+   "5,30 m",
+   "7,20 m"
+  ],
+  "correct_index": 2,
+  "explanation": "Yarıçaplar 12,50 ve 5,30 m’dir. Aralarındaki fark 7,20 m’dir.",
+  "option_explanations": [
+   "Bu, çaplar arasındaki fark ve dolayısıyla halkanın genişliğinin iki katıdır.",
+   "Bu, iç yarıçaptır.",
+   "Yarıçaplar 12,50 ve 5,30 m’dir. Aralarındaki fark 7,20 m’dir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-65A"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-074",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Dachausrüstung",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Araç verilerine göre kapalı kasalı bir kamyonun yüksekliği 3,72 m’dir. Tavana sabitlenen bir donanım, önceki tavan seviyesinin 32 cm üzerinde yeni en yüksek noktayı oluşturuyor. Normal kullanım için yapılan yükseklik kontrolünün sonucu nedir?",
+  "options": [
+   "28 cm boşluk kalır.",
+   "Sınıra tam olarak ulaşılır.",
+   "Yükseklik sınırı 4 cm aşılır."
+  ],
+  "correct_index": 2,
+  "explanation": "3,72 + 0,32 = 4,04 m; bu, 4,00 m’den 0,04 m fazladır.",
+  "option_explanations": [
+   "Bu, tavan donanımı yokken kalan paydır.",
+   "4,00 m’ye kadar yalnızca 28 cm vardır.",
+   "3,72 + 0,32 = 4,04 m; bu, 4,00 m’den 0,04 m fazladır."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-66"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-075",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Zwei Antriebsachsen",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Üç dingilli dizel bir kamyonun arkada ikiz lastikli iki tahrik dingili vardır, ancak havalı süspansiyonu veya eşdeğer kabul edilen bir süspansiyonu yoktur. 26 t kuralının özel 9,50 t şartını hangi yük dağılımı karşılar?",
+  "options": [
+   "Önde 7,0 t, arkada 9,8 ve 9,2 t.",
+   "Önde 7,0 t, arkada 9,5 ve 9,5 t.",
+   "Önde 7,0 t, arkada 9,4 ve 9,6 t."
+  ],
+  "correct_index": 1,
+  "explanation": "Arkadaki iki tahrik dingilinin her birinde yük en fazla 9,5 t’dir. Toplam 26 t’dir.",
+  "option_explanations": [
+   "İlk tahrik dingilinin yükü 9,5 t’nin üzerindedir. Ortalama değerin uygun olması yeterli değildir.",
+   "Arkadaki iki tahrik dingilinin her birinde yük en fazla 9,5 t’dir. Toplam 26 t’dir.",
+   "Toplam 26 t olsa da ikinci tahrik dingilinin yükü 9,5 t’nin üzerindedir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "GAM-VRV-67"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "locale": "tr"
+ },
+ {
+  "id": "C-GAM-076",
+  "category": "C",
+  "category_code": "2.5",
+  "category_path": "questions/C/gewichte-und-abmessungen",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Yükün öne taşması",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Bir kiriş yükleme yüzeyinden öne taşıyor. Yalnızca yükün öne taşmasına ilişkin sınır dikkate alınırsa, planda kiriş öne doğru ne kadar daha uzayabilir?",
+  "options": [
+   "0,80 m.",
+   "0,20 m.",
+   "1,20 m."
+  ],
+  "correct_index": 1,
+  "explanation": "Yönlendirme tertibatının merkezinden itibaren en fazla 3,00 m’ye izin verilir. 3,00 − 2,80 = 0,20 m.",
+  "option_explanations": [
+   "0,80 m aracın arkasındaki bir ölçüdür; önde kalan pay değildir.",
+   "Yönlendirme tertibatının merkezinden itibaren en fazla 3,00 m’ye izin verilir. 3,00 − 2,80 = 0,20 m.",
+   "1,20 m uzatma, yönlendirme tertibatından itibaren önde 4,00 m’ye ulaşır."
+  ],
+  "image_id": "c-res-holz",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "RES-V73"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Vorderer Ladungsüberhang"
+  ]
+ },
+ {
+  "id": "C-GAM-077",
+  "category": "C",
+  "category_code": "2.5",
+  "category_path": "questions/C/gewichte-und-abmessungen",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Arka dingil merkezinden arkaya taşma",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Görseldeki iki dingilli araçta kiriş daha uzun bir kirişle değiştiriliyor. Yeni arka uç, aracın arkasından 1,50 m öteye uzanıyor. Bu düzen arkaya taşma sınırına göre ne durumdadır?",
+  "options": [
+   "Sınırın 0,30 m altında kalır.",
+   "Sınırın 3,50 m altında kalır.",
+   "Sınırı 0,30 m aşar."
+  ],
+  "correct_index": 2,
+  "explanation": "Arka dingilin merkezinden yeni uca kadar 3,80 + 1,50 = 5,30 m vardır. İzin verilen mesafe 5,00 m’dir.",
+  "option_explanations": [
+   "Toplam 5,00 m’nin altında değil, üstündedir.",
+   "5,00 m ölçümü aracın arkasından değil, arka dingilin merkezinden başlar.",
+   "Arka dingilin merkezinden yeni uca kadar 3,80 + 1,50 = 5,30 m vardır. İzin verilen mesafe 5,00 m’dir."
+  ],
+  "image_id": "c-res-holz",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "RES-V73"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Hinterer Überhang ab Achsmitte"
+  ]
+ },
+ {
+  "id": "C-GAM-078",
+  "category": "C",
+  "category_code": "2.5",
+  "category_path": "questions/C/gewichte-und-abmessungen",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.5",
+  "topic": "Yönlendirme dingiline binen asgari yük",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Görseldeki iki dingilli aracın yalnızca ön dingili yönlendirmeyi sağlıyor. Ölçülen bu fiilî ağırlığa göre yüzde 20 kuralı uyarınca ön dingil en az kaç ton taşımalıdır?",
+  "options": [
+   "3,44 t.",
+   "3,60 t.",
+   "4,30 t."
+  ],
+  "correct_index": 0,
+  "explanation": "Araç 6,4 + 10,8 = 17,2 t ağırlığındadır. Bunun yüzde 20’si 0,20 × 17,2 = 3,44 t’dir.",
+  "option_explanations": [
+   "Araç 6,4 + 10,8 = 17,2 t ağırlığındadır. Bunun yüzde 20’si 0,20 × 17,2 = 3,44 t’dir.",
+   "3,60 t, izin verilen 18 t toplam ağırlığın yüzde 20’sidir. Esas alınan değer fiilî ağırlıktır.",
+   "4,30 t yüzde 25’e karşılık gelir. Burada yönlendirme dingili kuralı inceleniyor."
+  ],
+  "image_id": "c-gam-005",
+  "source_refs": [
+   "VZV-AN11-II-2.5",
+   "GAM-ASA-1.5",
+   "RES-V73"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Mindestbelastung der Lenkachse"
+  ]
+ }
+]

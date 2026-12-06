@@ -1,0 +1,23 @@
+{
+ "c-gam-001": "Të dhënat e mjetit të shpërndarjes. Pesha totale e lejuar 16 000 kg, pesha bosh 9 200 kg, pesha e garantuar nga prodhuesi 18 000 kg.",
+ "c-gam-002": "Fletë peshimi për materiale ndërtimi. Para ngarkimit 11 350 kg, pas ngarkimit 17 650 kg. Pesha totale e lejuar 18 000 kg.",
+ "c-gam-003": "Ndalesa e parë e shpërndarjes. Pesha në nisje 15 800 kg. Te klienti shkarkohen 2 400 kg. Ambalazhet bosh të marra mbrapsht peshojnë 480 kg.",
+ "c-gam-004": "Porosi me paleta. Rezerva e peshës 3 100 kg. Malli për paletë 475 kg; paleta bosh 25 kg.",
+ "c-gam-005": "Peshimi i akseve të mjetit me dy akse. Aksi i përparmë 6,4 t, aksi i pasmë 10,8 t. Pesha totale e lejuar 18,0 t.",
+ "c-gam-006": "Shpërndarja e ngarkesës në dy pika mbështetjeje. Largësia ndërmjet akseve 4,0 m. Kutia 2,0 t. Largësia nga aksi i përparmë 3,0 m.",
+ "c-gam-007": "Procesverbali i peshimit të mjetit me tri akse. Aksi i përparmë 7,6 t, aksi i pasmë 1: 8,1 t, aksi i pasmë 2: 8,3 t.",
+ "c-gam-008": "Krahasim i grupeve me dy akse të rimorkios. Grupi A 0,95 m, grupi B 1,00 m, grupi C 1,30 m.",
+ "c-gam-009": "Grup me tri akse, tri variante. P: të dyja largësitë 1,30 m; Q: të dyja 1,40 m; R: të dyja 1,45 m.",
+ "c-gam-010": "Akset lëvizëse në qarkullim rrugor. Pesha faktike e kombinimit 36 t. Aksi lëvizës 8,6 t. Shpejtësia maksimale sipas konstruksionit 80 km/h.",
+ "c-gam-011": "Të dhënat e mjetit me superstrukturë të këmbyeshme. Pesha totale e lejuar 26 000 kg, pesha bosh pa superstrukturën 10 800 kg, superstruktura bosh 3 200 kg.",
+ "c-gam-012": "Peshimi i kombinimit me gjysmërimorkio. Tërheqësi i shkëputur 7,8 t, i lidhur 16,2 t. Akset e gjysmërimorkios gjithsej 19,6 t.",
+ "c-gam-013": "Pesha shtesë e sistemit të lëvizjes. Baza: mjet me dy akse 18,0 t. Sistem lëvizjeje pa emetime; pesha shtesë e sistemit 1,3 t.",
+ "c-gam-014": "Udhëtimi lidhës me kontejner. Transferimi në një terminal hekurudhor zviceran. Kontejner 45 këmbë; malli mbetet në kontejner.",
+ "c-gam-015": "Krahasimi i gjerësisë së dy karrocerive. Karroceria për mallra të thata 2,57 m; karroceria frigoriferike 2,59 m. Muri anësor i karrocerisë frigoriferike 46 mm.",
+ "c-gam-016": "Pamje anësore e ngarkimit të makinerisë. Platforma 1,18 m mbi tokë, mbështetësja 0,12 m, makineria 2,74 m.",
+ "c-gam-017": "Matja e gjatësisë së kamionit me rimorkio. Mjeti motorik 9,80 m, hapësira e lirë 0,95 m, rimorkioja nga pjesa e përparme e karrocerisë deri prapa 7,85 m.",
+ "c-gam-018": "Zgjedhja e kamionit pa rimorkio. S, dy akse, 17,9 t. T, tri akse, 25,6 t. U, katër akse, 32,4 t.",
+ "c-gam-019": "Peshore për rrotat individuale. Përpara majtas 3 350 kg, përpara djathtas 3 650 kg, aksi i pasmë gjithsej 10 250 kg.",
+ "c-gam-020": "Dy kufij për kamionin me rimorkio. Mjeti motorik peshon 17,4 t; rimorkioja me grup të përparmë aksesh mbi pllakë rrotulluese peshon 16,8 t. Pesha totale e lejuar e kombinimit në lejen e qarkullimit 35,0 t.",
+ "c-res-holz": "Nga qendra e mekanizmit të drejtimit deri në skajin e përparmë të trarit 2,80 m. Nga qendra e aksit të pasmë deri në fundin e mjetit 3,80 m. Nga fundi i mjetit deri në skajin e pasmë të trarit 0,80 m."
+}

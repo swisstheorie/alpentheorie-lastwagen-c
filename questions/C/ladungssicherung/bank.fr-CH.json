@@ -1,0 +1,2128 @@
+[
+ {
+  "id": "C-LS14-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Répartition de la charge",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Les deux caisses ont le même poids. Quelle disposition favorise une charge uniforme à gauche et à droite ?",
+  "options": [
+   "B.",
+   "C.",
+   "A."
+  ],
+  "correct_index": 2,
+  "explanation": "Les caisses sont disposées symétriquement par rapport à l’axe longitudinal du véhicule.",
+  "option_explanations": [
+   "Les deux caisses se trouvent du même côté du véhicule.",
+   "Le décalage dans le sens longitudinal ne compense pas le décalage latéral.",
+   "Les caisses sont disposées symétriquement par rapport à l’axe longitudinal du véhicule."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Répartition de la charge",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "On décharge la caisse gauche de A. Que contrôlez-vous pour la caisse restante avant de reprendre la route ?",
+  "options": [
+   "Uniquement la répartition de la charge.",
+   "La répartition de la charge et l’arrimage.",
+   "Uniquement l’arrimage."
+  ],
+  "correct_index": 1,
+  "explanation": "Avec une seule caisse, la répartition change, et l’appui fourni éventuellement par la caisse voisine disparaît.",
+  "option_explanations": [
+   "L’arrimage doit également être efficace pour la charge restante seule.",
+   "Avec une seule caisse, la répartition change, et l’appui fourni éventuellement par la caisse voisine disparaît.",
+   "Même bien arrimée, la charge restante peut être mal répartie."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Répartition de la charge",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Quelle ligne sert de repère pour détecter un décalage latéral du chargement ?",
+  "options": [
+   "Le bord avant de la surface de charge.",
+   "Le bord arrière de la surface de charge.",
+   "La ligne en pointillé dans le sens de la marche."
+  ],
+  "correct_index": 2,
+  "explanation": "La ligne représente l’axe longitudinal du véhicule. Le décalage latéral se mesure perpendiculairement à cet axe.",
+  "option_explanations": [
+   "Le bord avant sert de repère pour la position longitudinale.",
+   "La distance à l’arrière renseigne sur la position longitudinale.",
+   "La ligne représente l’axe longitudinal du véhicule. Le décalage latéral se mesure perpendiculairement à cet axe."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Répartition de la charge",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Dans C, il faut réduire le décalage latéral. Quelle modification conserve la position longitudinale ?",
+  "options": [
+   "Rapprocher les caisses l’une derrière l’autre du même côté.",
+   "Déplacer les caisses transversalement vers le milieu du véhicule.",
+   "Déplacer les caisses dans le sens de la marche."
+  ],
+  "correct_index": 1,
+  "explanation": "La distance à l’axe longitudinal est ainsi réduite.",
+  "option_explanations": [
+   "Un écart longitudinal plus faible ne rapproche pas le chargement du milieu dans le sens latéral.",
+   "La distance à l’axe longitudinal est ainsi réduite.",
+   "Cela ne modifie que leur position longitudinale."
+  ],
+  "image_id": "ls14-01",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-VERTEIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Centre de gravité et stabilité au basculement",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Les charges ont la même masse et la même surface d’appui. Laquelle a le centre de gravité le plus bas ?",
+  "options": [
+   "Charge B.",
+   "Charge A.",
+   "Les deux à la même hauteur."
+  ],
+  "correct_index": 1,
+  "explanation": "Le centre de gravité indiqué de A est plus proche de la surface d’appui.",
+  "option_explanations": [
+   "Le centre de gravité de B est plus haut.",
+   "Le centre de gravité indiqué de A est plus proche de la surface d’appui.",
+   "À masse et surface d’appui égales, le centre de gravité ne se trouve pas nécessairement à la même hauteur."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Centre de gravité et stabilité au basculement",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Les deux charges non arrimées reposent sur la même surface plane. Laquelle est la plus susceptible de basculer à accélération latérale égale ?",
+  "options": [
+   "Charge B.",
+   "Les deux autant.",
+   "Charge A."
+  ],
+  "correct_index": 0,
+  "explanation": "À force latérale égale, un centre de gravité plus haut augmente le moment de basculement autour du bord d’appui.",
+  "option_explanations": [
+   "À force latérale égale, un centre de gravité plus haut augmente le moment de basculement autour du bord d’appui.",
+   "Malgré une masse identique, les bras de levier de la force latérale sont différents.",
+   "Dans ces conditions, un centre de gravité plus bas réduit le moment de basculement."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Centre de gravité et stabilité au basculement",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Vous pouvez réorganiser les pièces à l’intérieur de la charge B. Quelle disposition abaisse le centre de gravité sans changer la géométrie ?",
+  "options": [
+   "Les pièces lourdes en haut, les légères en bas.",
+   "Les pièces lourdes d’un côté, les légères de l’autre à la même hauteur.",
+   "Les pièces lourdes en bas, les légères en haut."
+  ],
+  "correct_index": 2,
+  "explanation": "Placer les pièces lourdes près du sol abaisse le centre de gravité de l’ensemble.",
+  "option_explanations": [
+   "Le centre de gravité monte dans ce cas.",
+   "Un déplacement uniquement latéral n’abaisse pas le centre de gravité.",
+   "Placer les pièces lourdes près du sol abaisse le centre de gravité de l’ensemble."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Centre de gravité et stabilité au basculement",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "La charge B est efficacement bloquée contre le glissement latéral. Quel mouvement latéral reste-t-il à examiner ?",
+  "options": [
+   "Le basculement autour d’un bord d’appui.",
+   "Le basculement seulement après un glissement latéral.",
+   "Uniquement le glissement latéral sans basculement."
+  ],
+  "correct_index": 0,
+  "explanation": "Une charge bloquée peut pivoter autour d’un bord d’appui.",
+  "option_explanations": [
+   "Une charge bloquée peut pivoter autour d’un bord d’appui.",
+   "La charge peut basculer sans avoir glissé au préalable.",
+   "L’énoncé précise que le glissement latéral est bloqué."
+  ],
+  "image_id": "ls14-02",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-STABIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Dynamique de conduite",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Le camion freine fortement. Dans quelle direction la caisse non arrimée tend-elle d’abord à glisser par rapport à la surface de charge ?",
+  "options": [
+   "A.",
+   "B.",
+   "C."
+  ],
+  "correct_index": 0,
+  "explanation": "Par inertie, la caisse avance par rapport au véhicule.",
+  "option_explanations": [
+   "Par inertie, la caisse avance par rapport au véhicule.",
+   "Un mouvement vers l’arrière se produit plutôt au démarrage.",
+   "Une sollicitation latérale survient notamment dans les virages."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Dynamique de conduite",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Le véhicule accélère en ligne droite à partir de l’arrêt. Quelle flèche montre le déplacement possible de la caisse sur la plate-forme de chargement ?",
+  "options": [
+   "C.",
+   "A.",
+   "B."
+  ],
+  "correct_index": 2,
+  "explanation": "Par inertie, la caisse recule par rapport au véhicule qui accélère.",
+  "option_explanations": [
+   "Un départ en ligne droite n’entraîne pas d’accélération latérale.",
+   "Un déplacement vers la paroi avant est typique d’un freinage brusque.",
+   "Par inertie, la caisse recule par rapport au véhicule qui accélère."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Dynamique de conduite",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Le camion prend un virage à gauche à vitesse constante. Dans quel sens la caisse peut-elle glisser par rapport au véhicule ?",
+  "options": [
+   "Vers la gauche, à l’intérieur du virage.",
+   "Vers la droite, à l’extérieur du virage.",
+   "Vers l’arrière, à l’opposé du sens de la marche."
+  ],
+  "correct_index": 1,
+  "explanation": "L’extérieur d’un virage à gauche est du côté droit.",
+  "option_explanations": [
+   "Dans le référentiel du véhicule, la sollicitation latérale agit vers l’extérieur.",
+   "L’extérieur d’un virage à gauche est du côté droit.",
+   "À vitesse constante, c’est ici la sollicitation latérale qui compte."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Dynamique de conduite",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Le chargement n’est efficacement calé que dans le sens A. Pourquoi est-ce insuffisant pour rouler ?",
+  "options": [
+   "Seul un arrimage latéral supplémentaire est nécessaire.",
+   "Seul un arrimage supplémentaire vers l’arrière est nécessaire.",
+   "Le chargement doit aussi être arrimé transversalement et vers l’arrière."
+  ],
+  "correct_index": 2,
+  "explanation": "Les virages et les départs sollicitent la charge autrement qu’un freinage.",
+  "option_explanations": [
+   "L’arrimage vers l’arrière resterait insuffisant.",
+   "L’arrimage latéral resterait insuffisant.",
+   "Les virages et les départs sollicitent la charge autrement qu’un freinage."
+  ],
+  "image_id": "ls14-03",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-DYNAMIK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Forces d’arrimage",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Pour la charge A sur un camion de plus de 3,5 t, quelle force horizontale d’arrimage vers l’avant faut-il retenir avant de tenir compte du frottement ?",
+  "options": [
+   "960 daN.",
+   "600 daN.",
+   "1200 daN."
+  ],
+  "correct_index": 0,
+  "explanation": "Vers l’avant, on applique ici 0,8 × 1200 daN = 960 daN.",
+  "option_explanations": [
+   "Vers l’avant, on applique ici 0,8 × 1200 daN = 960 daN.",
+   "Cette valeur correspond au sens latéral ou arrière, avec le coefficient 0,5.",
+   "C’est le poids exprimé en force, sans application du coefficient vers l’avant."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Forces d’arrimage",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "A et B forment une unité sur un camion de plus de 3,5 t. Quelle force d’arrimage faut-il retenir vers l’arrière avant de tenir compte du frottement ?",
+  "options": [
+   "1440 daN.",
+   "900 daN.",
+   "600 daN."
+  ],
+  "correct_index": 1,
+  "explanation": "1200 + 600 = 1800 daN. Vers l’arrière, il faut en retenir 50 %.",
+  "option_explanations": [
+   "Cette valeur s’applique à l’unité dans le sens avant, avec le coefficient 0,8.",
+   "1200 + 600 = 1800 daN. Vers l’arrière, il faut en retenir 50 %.",
+   "Cela ne représente que 50 % de A."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Forces d’arrimage",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "A est déchargée du camion de plus de 3,5 t. De combien l’exigence d’arrimage latéral contre le glissement diminue-t-elle avant prise en compte du frottement ?",
+  "options": [
+   "300 daN.",
+   "960 daN.",
+   "600 daN."
+  ],
+  "correct_index": 2,
+  "explanation": "Pour A, l’exigence latérale supprimée est de 0,5 × 1200 daN = 600 daN.",
+  "option_explanations": [
+   "C’est l’exigence latérale pour la charge B qui reste.",
+   "C’est la valeur applicable à A vers l’avant.",
+   "Pour A, l’exigence latérale supprimée est de 0,5 × 1200 daN = 600 daN."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Forces d’arrimage",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "La charge B a un poids de 600 daN. Que vaut le poids de A par rapport à celui de B ?",
+  "options": [
+   "Il est deux fois moindre.",
+   "Il est égal.",
+   "Il est deux fois plus élevé."
+  ],
+  "correct_index": 2,
+  "explanation": "1200 daN divisés par 600 daN donnent 2.",
+  "option_explanations": [
+   "La moitié correspond à la comparaison de B avec A.",
+   "Les deux flèches portent des valeurs différentes.",
+   "1200 daN divisés par 600 daN donnent 2."
+  ],
+  "image_id": "ls14-04",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Frottement",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Pour A, dans le modèle simplifié sans précontrainte supplémentaire : force de frottement = coefficient de frottement × poids. Quelle force de frottement peut-on prendre en compte ?",
+  "options": [
+   "480 daN.",
+   "240 daN.",
+   "560 daN."
+  ],
+  "correct_index": 1,
+  "explanation": "0,30 × 800 daN = 240 daN.",
+  "option_explanations": [
+   "480 daN est le résultat obtenu avec le coefficient de frottement de B.",
+   "0,30 × 800 daN = 240 daN.",
+   "560 daN est la différence entre le poids et la force de frottement."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Frottement",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Pour B, il faut retenir vers l’avant 0,8 × le poids. Le frottement s’y oppose avec 0,60 × le poids. Quelle force reste à assurer par l’arrimage dans ce modèle simplifié ?",
+  "options": [
+   "640 daN.",
+   "480 daN.",
+   "160 daN."
+  ],
+  "correct_index": 2,
+  "explanation": "La différence est de (0,80 − 0,60) × 800 daN = 160 daN.",
+  "option_explanations": [
+   "C’est la force exigée avant déduction du frottement.",
+   "C’est la contribution du frottement, pas la force restante.",
+   "La différence est de (0,80 − 0,60) × 800 daN = 160 daN."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB",
+   "LS14-ASTAG-KRAFT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Frottement",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Une partie de la caisse B repose directement sur le plancher, à côté du tapis antidérapant. Peut-on retenir le coefficient de frottement de 0,60 pour l’ensemble de la caisse ?",
+  "options": [
+   "Non, il faut tenir compte des surfaces d’appui effectivement en contact.",
+   "Oui, si au moins un coin de la caisse repose sur le tapis.",
+   "Oui, si le poids de la caisse est toujours de 800 daN."
+  ],
+  "correct_index": 0,
+  "explanation": "La valeur supérieure ne s’applique qu’aux surfaces de contact appropriées qui supportent réellement une charge.",
+  "option_explanations": [
+   "La valeur supérieure ne s’applique qu’aux surfaces de contact appropriées qui supportent réellement une charge.",
+   "Un seul coin ne permet pas de conclure que toute la surface d’appui bénéficie de cet effet.",
+   "Un poids identique ne dispense pas de vérifier les surfaces de contact."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Frottement",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "À la prochaine utilisation, le plancher sous A est huileux. Que faites-vous avant l’arrimage ?",
+  "options": [
+   "Nettoyer les surfaces de contact et vérifier le coefficient de frottement applicable.",
+   "Garder le même arrimage si le poids de la caisse est inchangé.",
+   "Conserver la valeur précédente et ne sécher que la caisse."
+  ],
+  "correct_index": 0,
+  "explanation": "L’huile modifie les conditions de frottement. La valeur illustrée vaut pour des surfaces propres et sèches.",
+  "option_explanations": [
+   "L’huile modifie les conditions de frottement. La valeur illustrée vaut pour des surfaces propres et sèches.",
+   "Un poids identique ne rétablit pas la force de frottement initiale.",
+   "L’état de la surface de charge détermine aussi le coefficient de frottement."
+  ],
+  "image_id": "ls14-05",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-REIB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Calage par obstacle",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "La paroi avant est dimensionnée pour les forces en présence. Sur quel schéma la caisse est-elle déjà en appui contre la paroi avant ?",
+  "options": [
+   "B.",
+   "A.",
+   "C."
+  ],
+  "correct_index": 1,
+  "explanation": "La caisse est déjà directement en appui contre la paroi avant.",
+  "option_explanations": [
+   "L’écart laisse la caisse avancer.",
+   "La caisse est déjà directement en appui contre la paroi avant.",
+   "L’appui latéral ne remplace pas l’appui à l’avant."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Calage par obstacle",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Dans B, la répartition de la charge ne permet pas d’avancer la caisse. Quelle solution permet de combler le vide par un calage efficace ?",
+  "options": [
+   "Placer librement un madrier en travers devant la caisse.",
+   "Poser un tapis antidérapant dans l’espace libre devant la caisse.",
+   "Insérer entre la caisse et la paroi avant un élément de calage adapté et solidement fixé."
+  ],
+  "correct_index": 2,
+  "explanation": "L’élément de calage approprié transmet les forces à la paroi avant résistante, sans laisser de course libre.",
+  "option_explanations": [
+   "Un madrier libre sans appui adapté peut se déplacer avec le chargement.",
+   "Un tapis agit sur la surface d’appui ; il ne forme pas un appui résistant à la compression dans l’espace libre.",
+   "L’élément de calage approprié transmet les forces à la paroi avant résistante, sans laisser de course libre."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Calage par obstacle",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Dans C, la paroi latérale doit servir d’appui. À quelle condition la superstructure doit-elle répondre ?",
+  "options": [
+   "La paroi latérale doit être suffisamment résistante dans cette direction.",
+   "La paroi latérale doit simplement dépasser la mi-hauteur de la caisse.",
+   "La paroi latérale doit simplement être bien fermée."
+  ],
+  "correct_index": 0,
+  "explanation": "La paroi doit pouvoir reprendre les forces qui s’exercent.",
+  "option_explanations": [
+   "La paroi doit pouvoir reprendre les forces qui s’exercent.",
+   "La hauteur seule ne prouve pas sa résistance.",
+   "Une paroi fermée n’est pas automatiquement un appui adapté au chargement."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Calage par obstacle",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Dans A, la caisse est calée contre la paroi avant. Le frottement ne suffit pas à la retenir vers l’arrière. Quelle affirmation est correcte ?",
+  "options": [
+   "La résistance de la même paroi avant assure la retenue vers l’arrière.",
+   "Le calage à l’avant retient aussi la caisse vers l’arrière au démarrage.",
+   "Il faut un arrimage supplémentaire efficace dans ce sens."
+  ],
+  "correct_index": 2,
+  "explanation": "La paroi avant limite le déplacement vers l’avant.",
+  "option_explanations": [
+   "La résistance ne change pas le sens dans lequel le calage agit.",
+   "La caisse peut s’éloigner de la paroi avant.",
+   "La paroi avant limite le déplacement vers l’avant."
+  ],
+  "image_id": "ls14-06",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Méthodes d’arrimage",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Quel schéma montre un arrimage par plaquage ?",
+  "options": [
+   "B.",
+   "Les deux.",
+   "A."
+  ],
+  "correct_index": 2,
+  "explanation": "La sangle passe au-dessus de la charge et la plaque sur la surface de charge.",
+  "option_explanations": [
+   "La sangle qui relie le point d’ancrage de la charge au véhicule réalise un arrimage direct.",
+   "Les deux méthodes ont des effets différents.",
+   "La sangle passe au-dessus de la charge et la plaque sur la surface de charge."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Méthodes d’arrimage",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Comment la sangle dans A augmente-t-elle la résistance au glissement horizontal ?",
+  "options": [
+   "Elle remplace l’adhérence par un arrêt rigide.",
+   "Elle augmente la pression sur la surface d’appui et donc la force de frottement.",
+   "Elle augmente le coefficient de frottement du plancher."
+  ],
+  "correct_index": 1,
+  "explanation": "Dans l’arrimage par plaquage, le frottement supplémentaire s’oppose au glissement.",
+  "option_explanations": [
+   "La sangle passant sur la charge ne constitue pas un appui rigide.",
+   "Dans l’arrimage par plaquage, le frottement supplémentaire s’oppose au glissement.",
+   "Le coefficient de frottement entre les surfaces de contact ne change pas."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Méthodes d’arrimage",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "La sangle d’arrimage direct illustrée en B est tendue. Quel déplacement latéral de la charge augmente sa tension ?",
+  "options": [
+   "Un déplacement vers la gauche.",
+   "Les deux déplacements de la même façon.",
+   "Un déplacement vers la droite."
+  ],
+  "correct_index": 2,
+  "explanation": "La charge s’éloigne du point d’arrimage gauche sur le véhicule et la sangle s’oppose à ce déplacement.",
+  "option_explanations": [
+   "La charge se rapproche du point d’arrimage gauche. La sangle ne se tend pas davantage.",
+   "La sangle seule n’agit qu’en traction, dans sa direction.",
+   "La charge s’éloigne du point d’arrimage gauche sur le véhicule et la sangle s’oppose à ce déplacement."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Méthodes d’arrimage",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Quels deux points doivent être adaptés à l’effort de traction illustré en B ?",
+  "options": [
+   "Le point d’ancrage sur la charge et la ridelle.",
+   "Le point d’arrimage sur le véhicule et la surface d’appui de la caisse.",
+   "Le point d’ancrage sur la charge et le point d’arrimage sur le véhicule."
+  ],
+  "correct_index": 2,
+  "explanation": "Ces deux points reprennent l’effort exercé par la sangle.",
+  "option_explanations": [
+   "Une ridelle non approuvée ne remplace pas un point d’arrimage sur le véhicule.",
+   "La surface d’appui ne remplace pas un point d’ancrage suffisamment résistant sur la charge.",
+   "Ces deux points reprennent l’effort exercé par la sangle."
+  ],
+  "image_id": "ls14-07",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-METHOD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Sangle d’arrimage et accessoire de levage",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Vous voulez soulever une caisse depuis le sol jusqu’à la plate-forme de chargement avec la sangle d’arrimage illustrée. Quel matériel choisissez-vous ?",
+  "options": [
+   "La sangle d’arrimage si la caisse pèse moins que la valeur indiquée en kg.",
+   "Un accessoire de levage approuvé pour soulever cette charge.",
+   "La sangle d’arrimage, si vous faites deux tours autour de la caisse."
+  ],
+  "correct_index": 1,
+  "explanation": "Une sangle d’arrimage sert à retenir le chargement. Pour soulever la caisse, il faut un accessoire de levage adapté.",
+  "option_explanations": [
+   "Une force d’arrimage n’est pas une indication de capacité de levage.",
+   "Une sangle d’arrimage sert à retenir le chargement. Pour soulever la caisse, il faut un accessoire de levage adapté.",
+   "Même doublée, une sangle d’arrimage ne devient pas approuvée pour le levage."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Protection des arêtes",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "La sangle illustrée doit retenir une caisse munie d’une arête métallique vive. Où faites-vous passer la sangle sous tension ?",
+  "options": [
+   "Directement sur l’arête, si l’étiquette est bien lisible.",
+   "Sur une protection d’arête adaptée à la sangle et à l’arête métallique.",
+   "Directement sur l’arête, si le tendeur à cliquet se trouve de l’autre côté."
+  ],
+  "correct_index": 1,
+  "explanation": "Une protection adaptée empêche le contact direct de la sangle tendue avec l’arête vive.",
+  "option_explanations": [
+   "L’étiquette ne protège pas le tissu contre l’effet coupant de l’arête.",
+   "Une protection adaptée empêche le contact direct de la sangle tendue avec l’arête vive.",
+   "L’emplacement du tendeur ne modifie pas la sollicitation au niveau de l’arête."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-031",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Extrémité libre de la sangle",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "La sangle illustrée est plus longue que nécessaire. Le chargement est correctement arrimé. Que faites-vous de l’extrémité libre avant le départ ?",
+  "options": [
+   "L’enrouler et la fixer pour qu’elle ne puisse pas se détacher en route.",
+   "La laisser pendre librement au bord de la plate-forme de chargement.",
+   "Faire descendre l’extrémité libre à côté de la roue arrière."
+  ],
+  "correct_index": 0,
+  "explanation": "Une extrémité bien fixée ne peut ni fouetter l’air ni se prendre dans des pièces en mouvement.",
+  "option_explanations": [
+   "Une extrémité bien fixée ne peut ni fouetter l’air ni se prendre dans des pièces en mouvement.",
+   "Le vent relatif peut projeter l’extrémité libre contre d’autres usagers de la route.",
+   "À proximité d’une roue, la sangle peut être happée et entraînée."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-032",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Caractéristiques des dispositifs d’arrimage",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "La sangle doit tirer en ligne droite. Le point d’arrimage du véhicule est approuvé jusqu’à 1500 daN dans ce sens. Quelle est la limite pour un seul brin si les autres composants admettent au moins 2500 daN ?",
+  "options": [
+   "1000 daN.",
+   "1500 daN.",
+   "2500 daN."
+  ],
+  "correct_index": 1,
+  "explanation": "Le point d’arrimage le moins résistant limite le brin à 1500 daN.",
+  "option_explanations": [
+   "La différence entre les deux limites ne correspond à aucune capacité de charge.",
+   "Le point d’arrimage le moins résistant limite le brin à 1500 daN.",
+   "La LC de la sangle n’autorise pas à dépasser la limite du point d’arrimage."
+  ],
+  "image_id": "ls14-08",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-ETIKETT",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-033",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Angle d’arrimage et précontrainte",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Entre quelles lignes mesure-t-on l’angle illustré pour l’arrimage par plaquage ?",
+  "options": [
+   "Entre le brin de sangle et la surface de charge.",
+   "Entre le brin de sangle et la paroi verticale de la caisse.",
+   "Entre les deux brins latéraux de la sangle."
+  ],
+  "correct_index": 0,
+  "explanation": "La surface de charge horizontale sert de référence.",
+  "option_explanations": [
+   "La surface de charge horizontale sert de référence.",
+   "On mesurerait ainsi l’angle complémentaire, par rapport à la verticale.",
+   "La comparaison des deux brins donne un autre angle."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-034",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Angle d’arrimage et précontrainte",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "La force de traction est la même dans chaque brin de sangle. Quel angle produit la plus grande composante de force dirigée vers le bas ?",
+  "options": [
+   "75°.",
+   "Les deux angles produisent la même force.",
+   "30°."
+  ],
+  "correct_index": 0,
+  "explanation": "À traction égale, le brin le plus incliné produit la plus grande composante verticale.",
+  "option_explanations": [
+   "À traction égale, le brin le plus incliné produit la plus grande composante verticale.",
+   "À angles différents, une même traction produit des composantes verticales différentes.",
+   "Pour le brin plus proche de l’horizontale, une plus grande part de la force agit parallèlement à la surface de charge."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-035",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Choix du point d’arrimage",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Pour faire passer la sangle comme illustré, il faudrait accrocher le crochet à une équerre en tôle sans marquage. On ne sait pas si elle convient. Que faites-vous ?",
+  "options": [
+   "Utiliser l’équerre si la sangle est peu inclinée.",
+   "Choisir un point d’arrimage adapté et réévaluer le cheminement de la sangle.",
+   "Utiliser l’équerre si la sangle est fortement inclinée."
+  ],
+  "correct_index": 1,
+  "explanation": "L’arrimage exige un point de fixation résistant. Après avoir déplacé le crochet, il faut vérifier le nouveau sens de traction.",
+  "option_explanations": [
+   "Une faible inclinaison ne prouve pas la résistance de la fixation.",
+   "L’arrimage exige un point de fixation résistant. Après avoir déplacé le crochet, il faut vérifier le nouveau sens de traction.",
+   "Même avec une forte inclinaison, le point de fixation doit reprendre les forces qui s’exercent."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "GURT-PRAXIS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 2,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-036",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Angle d’arrimage et précontrainte",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Sans modifier la géométrie de l’arrimage, il faut augmenter la précontrainte. Quelle mesure est appropriée ?",
+  "options": [
+   "Choisir un dispositif d’arrimage adapté avec une STF indiquée plus élevée.",
+   "Choisir une sangle uniquement parce que sa LC est plus élevée.",
+   "Rallonger le levier du tendeur à cliquet avec un tube."
+  ],
+  "correct_index": 0,
+  "explanation": "Un dispositif approprié fournit la précontrainte normalisée supérieure lorsqu’il est utilisé conformément à sa destination.",
+  "option_explanations": [
+   "Un dispositif approprié fournit la précontrainte normalisée supérieure lorsqu’il est utilisé conformément à sa destination.",
+   "Une LC supérieure ne garantit pas une STF supérieure.",
+   "Une rallonge improvisée peut soumettre le tendeur à une charge inadmissible."
+  ],
+  "image_id": "ls14-09",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-WINKEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-037",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Contrôle des dispositifs d’arrimage",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "En A, la sangle porteuse présente une entaille nette. Que faites-vous ?",
+  "options": [
+   "Mettre la sangle au rebut et la remplacer par une sangle adaptée et intacte.",
+   "Couvrir l’entaille avec une protection d’arête et continuer à utiliser la sangle.",
+   "Placer l’entaille ailleurs qu’au niveau de l’arête vive et continuer à utiliser la sangle."
+  ],
+  "correct_index": 0,
+  "explanation": "Une entaille nette réduit la résistance de la sangle.",
+  "option_explanations": [
+   "Une entaille nette réduit la résistance de la sangle.",
+   "Une protection d’arête ne rétablit pas la capacité de charge.",
+   "La partie endommagée reste soumise à la traction."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-038",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Contrôle des dispositifs d’arrimage",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "En B, la capacité de charge admissible ne peut pas être déterminée de façon fiable. Que faites-vous ?",
+  "options": [
+   "Utiliser la valeur d’une sangle de la même couleur.",
+   "Utiliser une sangle portant un marquage lisible.",
+   "Utiliser la valeur d’une sangle de même largeur."
+  ],
+  "correct_index": 1,
+  "explanation": "Le marquage doit permettre de vérifier l’utilisation admissible.",
+  "option_explanations": [
+   "La couleur de la sangle ne remplace pas le marquage.",
+   "Le marquage doit permettre de vérifier l’utilisation admissible.",
+   "Une largeur identique ne prouve pas une capacité de charge identique."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-039",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Contrôle des dispositifs d’arrimage",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "En C, la sangle est vrillée avant la mise sous tension. Comment la disposez-vous ?",
+  "options": [
+   "Faire glisser la torsion jusqu’à l’arête.",
+   "Supprimer la torsion et faire passer la sangle à plat.",
+   "Serrer davantage la partie vrillée au niveau du tendeur à cliquet."
+  ],
+  "correct_index": 1,
+  "explanation": "Une sangle placée à plat porte régulièrement et peut être tendue correctement.",
+  "option_explanations": [
+   "La partie vrillée peut subir des contraintes supplémentaires au niveau de l’arête.",
+   "Une sangle placée à plat porte régulièrement et peut être tendue correctement.",
+   "Une précontrainte plus élevée ne corrige pas le passage de la sangle vrillée."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-040",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Contrôle des dispositifs d’arrimage",
+  "type": "Anwendung",
+  "difficulty": "Grundlagen",
+  "question": "Vous remplacez la sangle entaillée. Outre la sangle elle-même, quelles pièces du nouveau dispositif d’arrimage vérifiez-vous ?",
+  "options": [
+   "Le tendeur à cliquet et les pièces de raccordement aux extrémités.",
+   "Les extrémités de la sangle uniquement, sans le tendeur à cliquet.",
+   "L’étiquette de la sangle uniquement."
+  ],
+  "correct_index": 0,
+  "explanation": "Les pièces de mise sous tension et de raccordement doivent elles aussi être intactes et fonctionnelles.",
+  "option_explanations": [
+   "Les pièces de mise sous tension et de raccordement doivent elles aussi être intactes et fonctionnelles.",
+   "Le tendeur doit également fonctionner.",
+   "L’étiquette ne prouve pas que les pièces de raccordement fonctionnent."
+  ],
+  "image_id": "ls14-10",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-041",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Arrimage de charges de formes différentes",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "L’axe du rouleau A est perpendiculaire au sens de la marche. Où placer des cales adaptées et bien fixées pour empêcher le roulement dans le sens longitudinal ?",
+  "options": [
+   "Devant et derrière le rouleau.",
+   "À gauche et à droite contre les faces d’extrémité du rouleau.",
+   "Uniquement devant le rouleau."
+  ],
+  "correct_index": 0,
+  "explanation": "Le rouleau peut rouler vers l’avant ou l’arrière autour de son axe transversal. Il faut donc le bloquer dans ces deux directions.",
+  "option_explanations": [
+   "Le rouleau peut rouler vers l’avant ou l’arrière autour de son axe transversal. Il faut donc le bloquer dans ces deux directions.",
+   "Cela peut limiter un déplacement le long de son propre axe, mais le rouleau pourrait encore rouler.",
+   "Le rouleau pourrait encore rouler vers l’arrière."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-042",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Arrimage de charges de formes différentes",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "A est bloqué contre le roulement. Quelle autre fonction de l’arrimage faut-il vérifier ?",
+  "options": [
+   "La résistance de la surface du rouleau uniquement.",
+   "La retenue contre les déplacements latéraux et les autres mouvements.",
+   "Uniquement le blocage contre le roulement vers l’avant."
+  ],
+  "correct_index": 1,
+  "explanation": "Des cales qui agissent seulement dans le sens longitudinal du véhicule ne couvrent pas les autres directions de déplacement.",
+  "option_explanations": [
+   "Une surface intacte n’empêche pas un déplacement latéral.",
+   "Des cales qui agissent seulement dans le sens longitudinal du véhicule ne couvrent pas les autres directions de déplacement.",
+   "D’après l’énoncé, ce déplacement est déjà bloqué."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-043",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Arrimage de charges de formes différentes",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "B a une arête supérieure vive. Un arrimage par plaquage prévu à cet effet fait passer la sangle sur cette arête. Qu’est-ce qui protège la sangle au niveau de l’arête ?",
+  "options": [
+   "Un tapis antidérapant sous la caisse uniquement.",
+   "Une sangle à LC supérieure, sans protection d’arête.",
+   "Une protection d’arête appropriée au point de contact."
+  ],
+  "correct_index": 2,
+  "explanation": "La protection sépare la sangle sous tension de l’arête vive.",
+  "option_explanations": [
+   "Le tapis augmente le frottement sur le plancher, mais ne protège pas la sangle à l’arête supérieure.",
+   "Même une sangle plus résistante peut être endommagée par une arête vive.",
+   "La protection sépare la sangle sous tension de l’arête vive."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-044",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Arrimage de charges de formes différentes",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "L’emballage de B est sensible à la pression. Quelle méthode convient ?",
+  "options": [
+   "Choisir une méthode efficace qui ne dépasse pas la charge admissible de l’emballage.",
+   "Utiliser une bâche non fixée et la compter comme seul moyen d’arrimage.",
+   "Augmenter la précontrainte jusqu’à ce que l’emballage s’affaisse visiblement."
+  ],
+  "correct_index": 0,
+  "explanation": "Une surcharge de l’emballage peut nuire à la stabilité et à l’efficacité de l’arrimage.",
+  "option_explanations": [
+   "Une surcharge de l’emballage peut nuire à la stabilité et à l’efficacité de l’arrimage.",
+   "Une bâche non fixée ne maintient pas efficacement la caisse en place.",
+   "Un emballage déformé peut entraîner une perte de précontrainte."
+  ],
+  "image_id": "ls14-11",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-FORM",
+   "LS14-ASTAG-METHOD",
+   "LS14-ASTAG-MITTEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-045",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Contrôles après déchargement partiel",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Les palettes 1 et 2 étaient calées sans jeu entre deux barres transversales suffisamment résistantes. Vous avez déchargé la palette 2. Qu’est-ce qui change pour la palette 1 ?",
+  "options": [
+   "Le calage vers l’avant est perdu.",
+   "Le calage est maintenu, puisque les deux barres sont toujours sur le véhicule.",
+   "Le vide interrompt le calage vers l’arrière."
+  ],
+  "correct_index": 2,
+  "explanation": "La barre arrière n’est plus directement en appui contre la palette restante.",
+  "option_explanations": [
+   "L’appui à l’avant subsiste sur le schéma.",
+   "Sans appui à l’arrière, la palette 1 peut se déplacer dans l’espace libre.",
+   "La barre arrière n’est plus directement en appui contre la palette restante."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-046",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Contrôles après déchargement partiel",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Après le déchargement partiel, la répartition de la charge est admissible. Comment rétablissez-vous le calage vers l’arrière ?",
+  "options": [
+   "Fixer solidement une barre transversale adaptée immédiatement derrière la palette 1.",
+   "Fixer une barre transversale adaptée immédiatement devant la palette 1.",
+   "Laisser la barre arrière à son emplacement initial et simplement la verrouiller."
+  ],
+  "correct_index": 0,
+  "explanation": "La barre comble l’espace libre et peut reprendre l’effort de la charge vers l’arrière.",
+  "option_explanations": [
+   "La barre comble l’espace libre et peut reprendre l’effort de la charge vers l’arrière.",
+   "L’espace libre vers l’arrière reste inchangé.",
+   "Le verrouillage ne comble pas l’espace entre la barre et la palette."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-047",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Contrôles après déchargement partiel",
+  "type": "Anwendung",
+  "difficulty": "Anwendung",
+  "question": "Après le déchargement partiel, vous utilisez un arrimage recalculé. Que faut-il vérifier avant de repartir ?",
+  "options": [
+   "Que les points d’arrimage sont les mêmes qu’avant.",
+   "Que seul l’effort maximal prévu vers l’avant est pris en compte.",
+   "Que la charge restante est suffisamment arrimée dans toutes les directions pertinentes."
+  ],
+  "correct_index": 2,
+  "explanation": "L’arrimage doit être adapté à la charge restante et à sa position réelle.",
+  "option_explanations": [
+   "L’adéquation et la disposition des points comptent, même si vous en utilisez d’autres.",
+   "Les autres directions doivent aussi être évaluées pour la charge restante.",
+   "L’arrimage doit être adapté à la charge restante et à sa position réelle."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-048",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Contrôles après déchargement partiel",
+  "type": "Anwendung",
+  "difficulty": "Prüfungstraining",
+  "question": "Après le déchargement partiel, vous déplacez latéralement la palette 1 hors du centre, puis la réarrimez. Quel contrôle supplémentaire faut-il faire ?",
+  "options": [
+   "Vérifier la répartition de la charge dans la nouvelle position.",
+   "Vérifier uniquement que la palette reste droite.",
+   "Relire uniquement le poids total initial."
+  ],
+  "correct_index": 0,
+  "explanation": "La solidité de l’arrimage et l’équilibre de la charge sur le véhicule s’évaluent séparément.",
+  "option_explanations": [
+   "La solidité de l’arrimage et l’équilibre de la charge sur le véhicule s’évaluent séparément.",
+   "Une palette droite ne prouve pas que la charge est bien répartie.",
+   "La répartition peut changer même si le poids total reste identique."
+  ],
+  "image_id": "ls14-12",
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-FORM",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-049",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Obligations et sécurité routière",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "L’équipe du dépôt a chargé le camion. Qui doit s’assurer de la conformité du chargement avant le départ ?",
+  "options": [
+   "Uniquement l’équipe du dépôt responsable.",
+   "La personne qui conduit le camion.",
+   "Uniquement la personne qui a planifié le transport."
+  ],
+  "correct_index": 1,
+  "explanation": "Cela reste vrai si d’autres personnes ont chargé le véhicule.",
+  "option_explanations": [
+   "L’équipe du dépôt ne remplace pas le contrôle de la personne au volant.",
+   "Cela reste vrai si d’autres personnes ont chargé le véhicule.",
+   "La planification ne remplace pas le contrôle prescrit avant le départ."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-050",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Obligations et sécurité routière",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Une pièce bien arrimée masque un feu arrière. Quelle règle s’applique au départ ?",
+  "options": [
+   "Le départ est autorisé si l’autre feu arrière est visible.",
+   "Il est permis de partir de jour avec le feu arrière masqué.",
+   "L’éclairage doit être de nouveau visible avant le départ."
+  ],
+  "correct_index": 2,
+  "explanation": "Le chargement ne doit pas masquer les dispositifs d’éclairage.",
+  "option_explanations": [
+   "Un feu arrière visible ne dispense pas du respect de l’exigence pour l’autre.",
+   "L’interdiction s’applique aussi en plein jour.",
+   "Le chargement ne doit pas masquer les dispositifs d’éclairage."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-051",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Obligations et sécurité routière",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sur un chargement de base solidement arrimé se trouvent des pièces légères non fixées que le vent relatif pourrait emporter. Qu’exige l’arrimage du chargement ?",
+  "options": [
+   "Fixer uniquement les pièces légères qui dépassent le haut de la ridelle.",
+   "Continuer à arrimer uniquement le chargement de base contre le glissement.",
+   "Empêcher aussi la perte des pièces légères."
+  ],
+  "correct_index": 2,
+  "explanation": "Le chargement doit être disposé de manière à ce qu’aucune pièce ne puisse tomber.",
+  "option_explanations": [
+   "Même des pièces placées plus bas peuvent être emportées par le vent relatif.",
+   "L’arrimage du chargement de base n’empêche pas de perdre des pièces libres.",
+   "Le chargement doit être disposé de manière à ce qu’aucune pièce ne puisse tomber."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-052",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Obligations et sécurité routière",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "À un endroit sûr pour s’arrêter, vous constatez qu’une caisse a glissé et n’est plus suffisamment arrimée. Que faites-vous ?",
+  "options": [
+   "Arrimer efficacement le chargement avant de reprendre la route.",
+   "Informer le service de planification et poursuivre en surveillant la caisse.",
+   "Rouler plus lentement jusqu’au prochain point de livraison."
+  ],
+  "correct_index": 0,
+  "explanation": "Un arrimage suffisant est indispensable pour circuler.",
+  "option_explanations": [
+   "Un arrimage suffisant est indispensable pour circuler.",
+   "Un signalement et une surveillance n’arriment pas le chargement.",
+   "Rouler moins vite ne remplace pas l’arrimage manquant."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-SVG-30",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-053",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Équipements et superstructure",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Une bâche latérale ordinaire, qui n’est pas déclarée apte à servir d’arrimage, est fermée. Peut-elle servir d’appui latéral à des caisses lourdes ?",
+  "options": [
+   "Oui, si toutes les fermetures de la bâche sont tendues.",
+   "Non, il faut un dispositif d’arrimage dimensionné pour ces efforts.",
+   "Oui, si les caisses touchent la bâche."
+  ],
+  "correct_index": 1,
+  "explanation": "La résistance doit être démontrée pour cette superstructure et cet usage.",
+  "option_explanations": [
+   "Des fermetures bloquées ne prouvent pas que la superstructure résiste suffisamment.",
+   "La résistance doit être démontrée pour cette superstructure et cet usage.",
+   "Le simple contact ne transforme pas une bâche en appui résistant."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-054",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Équipements et superstructure",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sur une plate-forme ouverte, un filet adapté couvre des pièces légères. Une caisse lourde est sous le même filet. Comment arrimez-vous la caisse ?",
+  "options": [
+   "Mettre la caisse en appui contre les pièces libres et tendre uniquement le filet.",
+   "Arrimer efficacement la caisse indépendamment du filet.",
+   "Laisser la caisse sous le filet à condition que celui-ci soit fixé sur les bords."
+  ],
+  "correct_index": 1,
+  "explanation": "Le filet qui empêche la perte de pièces légères ne remplace pas un arrimage dimensionné pour la caisse.",
+  "option_explanations": [
+   "Des pièces libres ne forment pas un appui résistant pour une charge lourde.",
+   "Le filet qui empêche la perte de pièces légères ne remplace pas un arrimage dimensionné pour la caisse.",
+   "La fixation du filet ne prouve pas qu’il retient suffisamment la caisse."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-055",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Équipements et superstructure",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Sur une machine, un anneau n’est marqué que pour le levage. Que faites-vous avant de l’utiliser pour un arrimage direct ?",
+  "options": [
+   "Reprendre sans modification la capacité de levage comme LC.",
+   "Utiliser l’anneau si le crochet s’y engage sans jeu.",
+   "Vérifier qu’il convient comme point d’ancrage dans le sens de traction prévu."
+  ],
+  "correct_index": 2,
+  "explanation": "Une approbation pour le levage ne prouve pas automatiquement l’aptitude à l’effort d’arrimage prévu.",
+  "option_explanations": [
+   "Les valeurs concernent des efforts et des utilisations distincts.",
+   "Le simple fait que les pièces s’ajustent ne prouve pas leur résistance dans le sens de traction.",
+   "Une approbation pour le levage ne prouve pas automatiquement l’aptitude à l’effort d’arrimage prévu."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-056",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Équipements et superstructure",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Deux sangles indépendantes doivent être accrochées au même point d’arrimage. Que faut-il vérifier ?",
+  "options": [
+   "Que le type de raccordement et l’effort combiné sur le point d’arrimage sont admissibles.",
+   "Que les deux sangles ont la même LC.",
+   "Que la charge de chaque sangle prise séparément est inférieure à la limite du point."
+  ],
+  "correct_index": 0,
+  "explanation": "Les deux sangles peuvent solliciter simultanément le point d’arrimage.",
+  "option_explanations": [
+   "Les deux sangles peuvent solliciter simultanément le point d’arrimage.",
+   "Des caractéristiques de sangle identiques ne prouvent pas la résistance du point d’arrimage.",
+   "Les valeurs individuelles ne suffisent pas à évaluer l’effort combiné."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-MITTEL",
+   "LS14-ASTAG-FORM",
+   "LS14-SVG-30",
+   "LS14-ASTAG-ETIKETT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-057",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Contrôle au départ et en cours de route",
+  "type": "Situation",
+  "difficulty": "Grundlagen",
+  "question": "Pourquoi un nouveau contrôle peut-il être nécessaire après les premiers kilomètres ?",
+  "options": [
+   "La LC de la sangle diminue automatiquement après quelques kilomètres.",
+   "Le coefficient de frottement augmente généralement après quelques kilomètres.",
+   "Le chargement peut se tasser et la précontrainte peut diminuer."
+  ],
+  "correct_index": 2,
+  "explanation": "Le tassement ou la compaction peut réduire la tension de la sangle.",
+  "option_explanations": [
+   "La LC indiquée ne change pas après quelques kilomètres d’utilisation conforme.",
+   "La seule distance parcourue ne garantit pas une augmentation du frottement.",
+   "Le tassement ou la compaction peut réduire la tension de la sangle."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-058",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Contrôle au départ et en cours de route",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Lors d’un nouveau contrôle, vous constatez que le crochet d’arrimage ne porte que sur sa pointe au lieu de porter dans le fond du crochet, prévu à cet effet. Que faites-vous ?",
+  "options": [
+   "Relâcher la tension de la sangle et replacer le crochet dans la position prévue.",
+   "Laisser le crochet ainsi, si le tendeur à cliquet est verrouillé.",
+   "Immobiliser le crochet dans cette position en tendant davantage la sangle."
+  ],
+  "correct_index": 0,
+  "explanation": "Dans ce cas, la charge sur la pointe ne correspond pas à la manière prévue de reprendre l’effort.",
+  "option_explanations": [
+   "Dans ce cas, la charge sur la pointe ne correspond pas à la manière prévue de reprendre l’effort.",
+   "Le verrouillage ne corrige pas le mauvais appui du crochet.",
+   "Une tension accrue ne corrige pas la mauvaise sollicitation du crochet."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57",
+   "LS14-SPANSET-GURT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-059",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Contrôle au départ et en cours de route",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Vous avez freiné fortement en route. Que contrôlez-vous à la prochaine occasion sûre avant de repartir ?",
+  "options": [
+   "Uniquement la position visible du chargement.",
+   "La position du chargement et l’état de son arrimage.",
+   "Uniquement la position de la barre transversale arrière."
+  ],
+  "correct_index": 1,
+  "explanation": "Un freinage brusque peut déplacer le chargement et solliciter les éléments d’arrimage.",
+  "option_explanations": [
+   "Même si la position paraît inchangée, des éléments d’arrimage peuvent avoir été sollicités ou s’être desserrés.",
+   "Un freinage brusque peut déplacer le chargement et solliciter les éléments d’arrimage.",
+   "Un freinage brusque sollicite aussi d’autres parties de l’arrimage."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-060",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Contrôle au départ et en cours de route",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Un emballage arrimé est enfoncé. La précontrainte de la sangle diminue de nouveau. Quelle mesure est correcte ?",
+  "options": [
+   "Desserrer la sangle concernée et laisser les autres sans changement.",
+   "S’arrêter dans un endroit sûr et remettre en état l’emballage et l’arrimage, ou revoir leur configuration.",
+   "Retendre la sangle et conserver la même configuration."
+  ],
+  "correct_index": 1,
+  "explanation": "Une perte de tension répétée montre que la configuration en place ne conserve pas son efficacité de manière fiable.",
+  "option_explanations": [
+   "Sans réévaluation, on ne peut pas établir que les dispositifs restants suffisent.",
+   "Une perte de tension répétée montre que la configuration en place ne conserve pas son efficacité de manière fiable.",
+   "Tant que l’emballage s’affaisse, la précontrainte peut de nouveau diminuer."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "LS14-VZV",
+   "LS14-ASTAG-UNTERWEGS",
+   "LS14-ASTAG-MITTEL",
+   "LS14-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "locale": "fr-CH"
+ },
+ {
+  "id": "C-LS14-061",
+  "category": "C",
+  "category_code": "2.14",
+  "category_path": "questions/C/ladungssicherung",
+  "locale": "fr-CH",
+  "objective_id": "VZV-AN11-II-2.14",
+  "topic": "Centre de gravité d’une remorque à essieu central",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Les croix indiquent le centre de gravité commun de la remorque et du chargement pour trois dispositions. Laquelle satisfait à la prescription concernant les remorques à essieu central ? Toutes les autres limites de charge doivent être vérifiées séparément.",
+  "options": [
+   "II.",
+   "I.",
+   "III."
+  ],
+  "correct_index": 1,
+  "explanation": "I est du côté du timon, devant l’essieu.",
+  "option_explanations": [
+   "II est exactement au-dessus de l’essieu. Le centre de gravité doit être devant l’essieu.",
+   "I est du côté du timon, devant l’essieu.",
+   "III est derrière l’essieu et peut réduire la charge sur le timon."
+  ],
+  "image_id": "c-res-achse",
+  "source_refs": [
+   "LS14-VZV",
+   "TRV-ASA-15",
+   "LS14-ASA-ABGRENZUNG",
+   "RES-V73"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_fr-CH": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Schwerpunkt am Zentralachsanhänger"
+  ]
+ }
+]

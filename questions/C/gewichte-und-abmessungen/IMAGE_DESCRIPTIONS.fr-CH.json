@@ -1,0 +1,23 @@
+{
+ "c-gam-001": "Données du véhicule de livraison. Poids total 16 000 kg ; poids à vide 9 200 kg ; poids garanti 18 000 kg.",
+ "c-gam-002": "Bulletin de pesage, matériaux de construction. Avant chargement 11 350 kg ; après chargement 17 650 kg ; poids total 18 000 kg.",
+ "c-gam-003": "Tournée de livraison, premier arrêt. Pesée au départ : 15 800 kg ; déchargement chez le client : 2 400 kg ; reprise d’emballages vides : 480 kg.",
+ "c-gam-004": "Lot de palettes. Marge de poids 3 100 kg ; marchandise par palette 475 kg ; palette vide 25 kg.",
+ "c-gam-005": "Pesée par essieu, véhicule à deux essieux. Essieu avant 6,4 t ; essieu arrière 10,8 t ; poids total 18,0 t.",
+ "c-gam-006": "Répartition de la charge entre deux appuis. Empattement 4,0 m ; caisse 2,0 t ; distance depuis l’essieu avant 3,0 m.",
+ "c-gam-007": "Relevé de pesage, véhicule à trois essieux. Essieu avant 7,6 t ; essieu arrière 1 : 8,1 t ; essieu arrière 2 : 8,3 t.",
+ "c-gam-008": "Comparaison de tandems de remorque. Groupe A 0,95 m ; groupe B 1,00 m ; groupe C 1,30 m.",
+ "c-gam-009": "Groupe de trois essieux, trois versions. P : les deux entraxes de 1,30 m ; Q : 1,40 m ; R : 1,45 m.",
+ "c-gam-010": "Essieux moteurs, circulation sur route. Poids effectif de l’ensemble 36 t ; essieu moteur 8,6 t ; vitesse maximale par construction 80 km/h.",
+ "c-gam-011": "Caisse mobile, données du véhicule. Poids total 26 000 kg ; poids à vide sans caisse 10 800 kg ; caisse vide 3 200 kg.",
+ "c-gam-012": "Véhicule articulé, pesée. Tracteur désaccouplé 7,8 t ; tracteur attelé 16,2 t ; ensemble des essieux de la semi-remorque 19,6 t.",
+ "c-gam-013": "Surpoids de la propulsion. Base : véhicule à deux essieux, 18,0 t. Propulsion sans émissions : surpoids de 1,3 t dû à la propulsion.",
+ "c-gam-014": "Conteneur, trajet de correspondance. Transbordement dans un terminal ferroviaire suisse ; conteneur de 45 pieds ; la marchandise reste dans le conteneur.",
+ "c-gam-015": "Comparaison des largeurs de caisses. Caisse pour marchandises sèches 2,57 m ; caisse frigorifique 2,59 m ; paroi latérale de la caisse frigorifique 46 mm.",
+ "c-gam-016": "Chargement d’une machine, vue latérale. Plateforme à 1,18 m au-dessus du sol ; support 0,12 m ; machine 2,74 m.",
+ "c-gam-017": "Mesure de longueur d’un train routier. Véhicule automobile 9,80 m ; espace libre 0,95 m ; remorque de l’avant de la carrosserie à l’arrière 7,85 m.",
+ "c-gam-018": "Choix d’un camion sans remorque. S : deux essieux, 17,9 t ; T : trois essieux, 25,6 t ; U : quatre essieux, 32,4 t.",
+ "c-gam-019": "Aire de pesage, balances par roue. Avant gauche 3 350 kg ; avant droite 3 650 kg ; essieu arrière au total 10 250 kg.",
+ "c-gam-020": "Deux limites, train routier. Véhicule automobile pesé à 17,4 t ; remorque à avant-train pivotant pesée à 16,8 t ; poids de l’ensemble selon le permis de circulation 35,0 t.",
+ "c-res-holz": "Du centre du dispositif de direction à l’avant de la poutre : 2,80 m. Du centre de l’essieu arrière à l’arrière du véhicule : 3,80 m. De l’arrière du véhicule à l’arrière de la poutre : 0,80 m."
+}

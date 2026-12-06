@@ -1,0 +1,2632 @@
+[
+ {
+  "id": "C-BRA-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Luftversorgung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "In quale tratto il lavoro meccanico di azionamento viene utilizzato per generare pressione dell’aria?",
+  "options": [
+   "In B.",
+   "In A.",
+   "In C."
+  ],
+  "correct_index": 1,
+  "explanation": "Il compressore comprime l’aria aspirata.",
+  "option_explanations": [
+   "L’essiccatore sottrae umidità all’aria.",
+   "Il compressore comprime l’aria aspirata.",
+   "Il serbatoio accumula aria già compressa."
+  ],
+  "image_id": "c-bra-s01",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Luftversorgung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Quale problema deve ridurre il componente B soprattutto in caso di gelo?",
+  "options": [
+   "La formazione di ghiaccio nelle valvole pneumatiche.",
+   "La diminuzione dell’attrito sui dischi caldi.",
+   "Il bloccaggio di una ruota poco caricata."
+  ],
+  "correct_index": 0,
+  "explanation": "Meno umidità significa meno condensa che può gelare.",
+  "option_explanations": [
+   "Meno umidità significa meno condensa che può gelare.",
+   "L’essiccatore non influisce sulla temperatura dei freni alle ruote.",
+   "A questo provvede la regolazione dello slittamento."
+  ],
+  "image_id": "c-bra-s01",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Luftversorgung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Perché una singola frenata di servizio può essere alimentata direttamente da C anche quando il compressore non sta erogando aria?",
+  "options": [
+   "L’essiccatore continua a mandare aria durante la frenata.",
+   "A ogni corsa, il pedale del freno comprime l’aria necessaria.",
+   "L’aria compressa è disponibile come energia accumulata."
+  ],
+  "correct_index": 2,
+  "explanation": "Il serbatoio copre il fabbisogno momentaneo d’aria del freno.",
+  "option_explanations": [
+   "L’essiccazione non sostituisce la compressione.",
+   "Il pedale dosa l’apporto d’aria dalla riserva.",
+   "Il serbatoio copre il fabbisogno momentaneo d’aria del freno."
+  ],
+  "image_id": "c-bra-s01",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Förderregelung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Il compressore ha cessato l’erogazione a 10,0 bar. La pressione scende a 9,0 bar. Che cosa ci si attende con il comando a due soglie raffigurato?",
+  "options": [
+   "L’erogazione riprende a 9,0 bar.",
+   "Il regolatore svuota il serbatoio fino a 8,0 bar.",
+   "Per il momento l’erogazione rimane interrotta."
+  ],
+  "correct_index": 2,
+  "explanation": "Mentre la pressione scende, l’erogazione riprende solo alla soglia inferiore di commutazione.",
+  "option_explanations": [
+   "Il valore intermedio non è un punto di commutazione.",
+   "Il regolatore controlla l’erogazione e non impone una simile riduzione di pressione.",
+   "Mentre la pressione scende, l’erogazione riprende solo alla soglia inferiore di commutazione."
+  ],
+  "image_id": "c-bra-s02",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Förderregelung",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Quanto vale la differenza tra le soglie di commutazione nell’esempio raffigurato?",
+  "options": [
+   "8,0 bar",
+   "2,0 bar",
+   "9,0 bar"
+  ],
+  "correct_index": 1,
+  "explanation": "10,0 − 8,0 = 2,0 bar.",
+  "option_explanations": [
+   "È la pressione di inserimento, non la differenza tra le soglie di commutazione.",
+   "10,0 − 8,0 = 2,0 bar.",
+   "È il valore intermedio tra le due soglie."
+  ],
+  "image_id": "c-bra-s02",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Förderregelung",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Durante il riempimento la pressione sale fino a 8,5 bar partendo da un valore inferiore. Il conducente si aspetta che il compressore interrompa già l’erogazione. Quale indicazione è determinante qui?",
+  "options": [
+   "L’ultimo valore misurato di 8,5 bar.",
+   "La soglia superiore di 10,0 bar.",
+   "La soglia inferiore di 8,0 bar."
+  ],
+  "correct_index": 1,
+  "explanation": "Durante il riempimento è determinante la soglia di interruzione.",
+  "option_explanations": [
+   "Un valore intermedio non provoca la commutazione in questo sistema.",
+   "Durante il riempimento è determinante la soglia di interruzione.",
+   "La soglia inferiore determina la ripresa dell’erogazione quando la pressione scende."
+  ],
+  "image_id": "c-bra-s02",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Zwei Vorratskreise",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Perché le due riserve d’aria nello schema sono protette l’una rispetto all’altra?",
+  "options": [
+   "Il secondo circuito deve alimentare esclusivamente il freno di stazionamento.",
+   "In caso di perdita, entrambi i serbatoi devono svuotarsi alla stessa velocità.",
+   "Una perdita di pressione in un circuito non deve svuotare completamente l’altro."
+  ],
+  "correct_index": 2,
+  "explanation": "La separazione conserva una riserva d’aria per la funzione frenante residua.",
+  "option_explanations": [
+   "Qui sono rappresentati due circuiti del freno di servizio.",
+   "La funzione di protezione ha proprio lo scopo di limitare questa perdita di pressione comune.",
+   "La separazione conserva una riserva d’aria per la funzione frenante residua."
+  ],
+  "image_id": "c-bra-s03",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Zwei Vorratskreise",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Durante la marcia il circuito I perde pressione, mentre il circuito II rimane carico. Qual è la conseguenza per l’effetto frenante?",
+  "options": [
+   "Già al primo calo di pressione cessa qualsiasi effetto del freno di servizio.",
+   "Può rimanere un effetto frenante residuo, ma non è garantita la piena efficacia.",
+   "In ogni caso viene mantenuta tutta la potenza frenante."
+  ],
+  "correct_index": 1,
+  "explanation": "Il circuito rimasto attivo agisce soltanto sui freni a esso collegati.",
+  "option_explanations": [
+   "La seconda riserva protetta può ancora consentire di frenare.",
+   "Il circuito rimasto attivo agisce soltanto sui freni a esso collegati.",
+   "Un circuito integro non sostituisce completamente i freni che non funzionano."
+  ],
+  "image_id": "c-bra-s03",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Zwei Vorratskreise",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Quale indicazione, nel confronto delle due riserve, nasconderebbe lo stato del circuito I?",
+  "options": [
+   "Un valore di pressione separato per il circuito I.",
+   "Due valori di pressione distinti con l’indicazione del circuito.",
+   "Un’indicazione della pressione del solo circuito II."
+  ],
+  "correct_index": 2,
+  "explanation": "Il circuito integro può continuare a indicare una pressione normale.",
+  "option_explanations": [
+   "Mostra direttamente lo stato della riserva interessata.",
+   "Si può così vedere la differenza tra i circuiti.",
+   "Il circuito integro può continuare a indicare una pressione normale."
+  ],
+  "image_id": "c-bra-s03",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anzeige vor der Abfahrt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Il controllo di pressione prescritto viene eseguito con il veicolo immobilizzato in sicurezza. Quale decisione si ricava dalle due indicazioni?",
+  "options": [
+   "Partire perché la media è esattamente 7,0 bar.",
+   "Partire perché il circuito I supera il valore prescritto.",
+   "Rimanere fermi con il veicolo immobilizzato finché anche il circuito II raggiunge il valore prescritto."
+  ],
+  "correct_index": 2,
+  "explanation": "La prescrizione vale per ciascun circuito separatamente.",
+  "option_explanations": [
+   "Una media non sostituisce la verifica che entrambi i circuiti siano pronti.",
+   "La riserva del circuito I non compensa la pressione troppo bassa del II.",
+   "La prescrizione vale per ciascun circuito separatamente."
+  ],
+  "image_id": "c-bra-s04",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anzeige vor der Abfahrt",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Quanta pressione manca al circuito con il valore più basso per raggiungere la soglia di partenza specifica del veicolo?",
+  "options": [
+   "0,4 bar",
+   "1,2 bar",
+   "0,6 bar"
+  ],
+  "correct_index": 2,
+  "explanation": "7,0 − 6,4 = 0,6 bar.",
+  "option_explanations": [
+   "Con altri 0,4 bar si arriverebbe solo a 6,8 bar.",
+   "È la differenza tra le due indicazioni.",
+   "7,0 − 6,4 = 0,6 bar."
+  ],
+  "image_id": "c-bra-s04",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anzeige vor der Abfahrt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "La pressione del circuito II sale a 7,2 bar. La spia rossa dei freni resta accesa dopo l’autotest previsto. Come decidete?",
+  "options": [
+   "Lasciare il veicolo immobilizzato e accertare il motivo dell’avviso seguendo le istruzioni.",
+   "Partire perché entrambi i valori sono ormai sopra la soglia di partenza.",
+   "Ricalcolare la media e partire se supera 7 bar."
+  ],
+  "correct_index": 0,
+  "explanation": "Una pressione di riserva sufficiente da sola non spiega perché la spia dei freni rimanga accesa.",
+  "option_explanations": [
+   "Una pressione di riserva sufficiente da sola non spiega perché la spia dei freni rimanga accesa.",
+   "I valori non annullano l’avviso che resta attivo.",
+   "La media non fornisce informazioni sulla causa dell’avviso."
+  ],
+  "image_id": "c-bra-s04",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Betriebsbremsung",
+  "type": "Situation",
+  "difficulty": "Grundwissen",
+  "question": "Il conducente mantiene il pedale in una posizione intermedia. Quale funzione ha la parte 2 nell’impianto convenzionale?",
+  "options": [
+   "Trasmettere tutta la pressione della riserva a ogni azionamento.",
+   "Ricaricare il serbatoio premendo il pedale.",
+   "Regolare la pressione di frenatura in base a quanto viene premuto il pedale."
+  ],
+  "correct_index": 2,
+  "explanation": "La valvola dosa il collegamento tra la riserva e il lato di lavoro.",
+  "option_explanations": [
+   "Per modulare la frenatura di servizio servono vari livelli di pressione.",
+   "A questo provvede l’alimentazione di aria.",
+   "La valvola dosa il collegamento tra la riserva e il lato di lavoro."
+  ],
+  "image_id": "c-bra-s05",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Betriebsbremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Quale conversione di energia avviene nella parte 3?",
+  "options": [
+   "La rotazione della ruota genera corrente elettrica di comando.",
+   "La pressione dell’aria genera una forza meccanica di azionamento.",
+   "La forza sul pedale genera la pressione nel serbatoio di riserva."
+  ],
+  "correct_index": 1,
+  "explanation": "La pressione agisce sulla membrana e muove l’asta di spinta.",
+  "option_explanations": [
+   "Un cilindro a membrana non è un sensore del regime di rotazione della ruota.",
+   "La pressione agisce sulla membrana e muove l’asta di spinta.",
+   "Il cilindro è alimentato dalla riserva d’aria."
+  ],
+  "image_id": "c-bra-s05",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Betriebsbremsung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Il conducente rilascia completamente il pedale. Che cosa succede all’aria sul lato di lavoro della parte 3 in questo freno di servizio?",
+  "options": [
+   "Ritorna al serbatoio di riserva a una pressione maggiore.",
+   "Rimane in pressione di frenatura sulla membrana.",
+   "Fuoriesce dalle valvole previste."
+  ],
+  "correct_index": 2,
+  "explanation": "La diminuzione della pressione consente lo sblocco del freno alla ruota.",
+  "option_explanations": [
+   "In questo sistema l’aria di lavoro viene scaricata.",
+   "In tal caso il freno resterebbe azionato.",
+   "La diminuzione della pressione consente lo sblocco del freno alla ruota."
+  ],
+  "image_id": "c-bra-s05",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Relaisventil · Hinterachse",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Durante la frenatura, attraverso quale raccordo entra nella valvola relè l’aria per il cilindro del freno posteriore?",
+  "options": [
+   "Attraverso S.",
+   "Attraverso Z.",
+   "Attraverso P."
+  ],
+  "correct_index": 2,
+  "explanation": "Il serbatoio vicino fornisce l’aria di lavoro.",
+  "option_explanations": [
+   "Questa condotta trasmette la richiesta pneumatica.",
+   "Z porta l’aria di lavoro dalla valvola al cilindro.",
+   "Il serbatoio vicino fornisce l’aria di lavoro."
+  ],
+  "image_id": "c-bra-s06",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV",
+   "BRA-WAB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Relaisventil · Hinterachse",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Quale vantaggio offre la configurazione illustrata quando la distanza dal posto di guida è notevole?",
+  "options": [
+   "Il percorso lungo è destinato al comando, mentre la portata d’aria maggiore percorre una via breve.",
+   "La pressione del cilindro è sempre ugualmente elevata, indipendentemente dal pedale.",
+   "Sull’asse posteriore non occorre più una pressione di riserva."
+  ],
+  "correct_index": 0,
+  "explanation": "Così la pressione del cilindro del freno sull’asse posteriore può aumentare più rapidamente.",
+  "option_explanations": [
+   "Così la pressione del cilindro del freno sull’asse posteriore può aumentare più rapidamente.",
+   "Il dosaggio segue comunque la richiesta di frenatura.",
+   "La valvola relè sfrutta proprio la riserva locale."
+  ],
+  "image_id": "c-bra-s06",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV",
+   "BRA-WAB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Relaisventil · Hinterachse",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Con il pedale premuto, al raccordo S è presente un segnale di comando. Che cosa si può dedurre soltanto da questo dato?",
+  "options": [
+   "La riserva locale è completamente carica.",
+   "La richiesta di frenatura arriva alla valvola relè.",
+   "Il cilindro del freno ha raggiunto la forza massima."
+  ],
+  "correct_index": 1,
+  "explanation": "Per un’effettiva frenatura devono funzionare anche l’alimentazione, l’uscita e il freno alla ruota.",
+  "option_explanations": [
+   "La pressione di comando non misura lo stato di carica del serbatoio di riserva.",
+   "Per un’effettiva frenatura devono funzionare anche l’alimentazione, l’uscita e il freno alla ruota.",
+   "Un segnale non dimostra né la pressione in uscita né l’effetto meccanico."
+  ],
+  "image_id": "c-bra-s06",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV",
+   "BRA-WAB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Federspeicher · Parkteil",
+  "type": "Situation",
+  "difficulty": "Grundwissen",
+  "question": "Con il freno ad accumulo a molla integro, che cosa mantiene fermo il veicolo nella posizione P?",
+  "options": [
+   "La pressione dell’aria nella camera di rilascio.",
+   "Una pressione del freno di servizio applicata in permanenza.",
+   "La forza meccanica della molla."
+  ],
+  "correct_index": 2,
+  "explanation": "Scaricando l’aria, la molla può azionare il freno alla ruota.",
+  "option_explanations": [
+   "In posizione P la camera è scarica.",
+   "La sezione di stazionamento non richiede la pressione del freno di servizio per bloccare meccanicamente il veicolo.",
+   "Scaricando l’aria, la molla può azionare il freno alla ruota."
+  ],
+  "image_id": "c-bra-s07",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Federspeicher · Parkteil",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Perché, senza pressione di rilascio, il freno ad accumulo a molla non si può portare normalmente nella posizione F?",
+  "options": [
+   "Prima del rilascio, la molla va riempita premendo il pedale del freno.",
+   "La camera scarica mantiene già compressa la molla.",
+   "Manca la forza pneumatica necessaria per comprimere la molla dell’accumulatore."
+  ],
+  "correct_index": 2,
+  "explanation": "Solo una pressione di rilascio sufficientemente elevata contrasta la molla.",
+  "option_explanations": [
+   "Una molla immagazzina energia meccanica e non viene riempita d’aria.",
+   "È proprio la pressione di rilascio a mantenere la molla in questa posizione.",
+   "Solo una pressione di rilascio sufficientemente elevata contrasta la molla."
+  ],
+  "image_id": "c-bra-s07",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Federspeicher · Parkteil",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Sul veicolo immobilizzato in sicurezza si commuta la sezione di stazionamento da P a F. Che cosa è determinante per impedire al veicolo di muoversi?",
+  "options": [
+   "L’immobilizzazione deve restare efficace anche rilasciando il freno di stazionamento.",
+   "La posizione di folle del cambio tiene fermo l’autocarro.",
+   "La pressione di rilascio raggiunta basta a impedire il movimento."
+  ],
+  "correct_index": 0,
+  "explanation": "Con la pressione di rilascio viene meno la forza che trattiene il veicolo mediante la sezione di stazionamento.",
+  "option_explanations": [
+   "Con la pressione di rilascio viene meno la forza che trattiene il veicolo mediante la sezione di stazionamento.",
+   "La folle non genera una forza di tenuta alle ruote.",
+   "Questa pressione annulla l’azione della molla dell’accumulatore."
+  ],
+  "image_id": "c-bra-s07",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Scheibenbremse · Querschnitt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Dove si produce l’attrito utilizzato per rallentare?",
+  "options": [
+   "Tra X e Y.",
+   "Tra X e il mozzo della ruota.",
+   "Tra Z e il suo fissaggio."
+  ],
+  "correct_index": 0,
+  "explanation": "Le pastiglie premute agiscono su entrambe le facce del disco in rotazione.",
+  "option_explanations": [
+   "Le pastiglie premute agiscono su entrambe le facce del disco in rotazione.",
+   "Il disco ruota insieme al mozzo.",
+   "Il fissaggio serve a trasmettere la forza e non è previsto come superficie d’attrito."
+  ],
+  "image_id": "c-bra-s08",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Scheibenbremse · Querschnitt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Quale affermazione descrive il movimento dei componenti durante una frenata normale?",
+  "options": [
+   "X ruota con la ruota; Y viene premuto contro X.",
+   "X e Y ruotano insieme alla stessa velocità.",
+   "Y ruota con la ruota; X rimane fermo."
+  ],
+  "correct_index": 0,
+  "explanation": "Si genera così una coppia contraria alla rotazione della ruota.",
+  "option_explanations": [
+   "Si genera così una coppia contraria alla rotazione della ruota.",
+   "Senza moto relativo, durante la decelerazione non vi sarebbe l’attrito di scorrimento necessario.",
+   "Qui sono scambiati l’elemento rotante e l’elemento vincolato al supporto."
+  ],
+  "image_id": "c-bra-s08",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Scheibenbremse · Querschnitt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "La forza di azionamento su Y aumenta, mentre il coefficiente d’attrito rimane invariato. Quale grandezza aumenta direttamente sul disco?",
+  "options": [
+   "La coppia d’attrito.",
+   "Il diametro efficace del disco.",
+   "La pressione di riserva nel serbatoio."
+  ],
+  "correct_index": 0,
+  "explanation": "A parità di raggio efficace e di coefficiente d’attrito, una forza di serraggio maggiore determina una coppia frenante maggiore.",
+  "option_explanations": [
+   "A parità di raggio efficace e di coefficiente d’attrito, una forza di serraggio maggiore determina una coppia frenante maggiore.",
+   "È stabilito dalla geometria del freno.",
+   "Una forza di serraggio maggiore non ricarica il serbatoio."
+  ],
+  "image_id": "c-bra-s08",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Trommelbremse · S-Nocken",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Quando si aziona il freno, quale movimento trasmette A all’albero a camme?",
+  "options": [
+   "La corsa dell’asta di spinta viene convertita in una rotazione.",
+   "L’asta di spinta fa ruotare il tamburo del freno contro il senso di marcia.",
+   "L’asta di spinta tira le ganasce radialmente verso l’interno."
+  ],
+  "correct_index": 0,
+  "explanation": "La leva fa ruotare l’albero collegato alla camma.",
+  "option_explanations": [
+   "La leva fa ruotare l’albero collegato alla camma.",
+   "Il tamburo è solidale alla ruota.",
+   "Per frenare, le ganasce devono aderire alla superficie interna del tamburo."
+  ],
+  "image_id": "c-bra-s09",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Trommelbremse · S-Nocken",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Come agisce B sulle ganasce C del freno?",
+  "options": [
+   "Allarga le ganasce verso il tamburo.",
+   "Preme due pastiglie dall’esterno contro un disco.",
+   "Comprime con aria la molla della sezione di stazionamento."
+  ],
+  "correct_index": 0,
+  "explanation": "La forma della camma trasforma la rotazione in un movimento di allargamento.",
+  "option_explanations": [
+   "La forma della camma trasforma la rotazione in un movimento di allargamento.",
+   "È la descrizione di un freno a disco.",
+   "La camma a S fa parte del comando meccanico del freno alla ruota."
+  ],
+  "image_id": "c-bra-s09",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Trommelbremse · S-Nocken",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Che conseguenza ha un gioco eccessivo fra C e il tamburo sulla corsa utile del cilindro?",
+  "options": [
+   "La corsa necessaria rimane uguale se la pressione di riserva è corretta.",
+   "Dopo il contatto rimane più corsa per sviluppare la forza frenante.",
+   "Si consuma una parte maggiore della corsa prima che i rivestimenti tocchino il tamburo."
+  ],
+  "correct_index": 2,
+  "explanation": "Rimane così meno corsa utile per l’azionamento del freno.",
+  "option_explanations": [
+   "La pressione di riserva non elimina il gioco meccanico.",
+   "La maggiore corsa a vuoto consuma proprio questa riserva.",
+   "Rimane così meno corsa utile per l’azionamento del freno."
+  ],
+  "image_id": "c-bra-s09",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Lastabhängige Bremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Perché nella condizione di carico parziale illustrata in L il regolatore meccanico ALB applica meno pressione di frenatura all’asse posteriore?",
+  "options": [
+   "Quando il cassone è vuoto, l’asse anteriore è automaticamente privo di frenatura.",
+   "Le ruote poco caricate possono trasmettere alla carreggiata una forza frenante minore.",
+   "Quando il cassone è vuoto, il serbatoio di riserva contiene generalmente meno aria."
+  ],
+  "correct_index": 1,
+  "explanation": "Adattare la pressione riduce la tendenza delle ruote a bloccarsi.",
+  "option_explanations": [
+   "La regolazione all’asse posteriore non disattiva il freno dell’asse anteriore.",
+   "Adattare la pressione riduce la tendenza delle ruote a bloccarsi.",
+   "L’ALB tiene conto del carico sull’asse e non della quantità d’aria nel serbatoio."
+  ],
+  "image_id": "c-bra-s10",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-ALB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Lastabhängige Bremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Su un autocarro con sospensioni a balestra, quale segnale è adatto per rilevare meccanicamente la condizione di carico?",
+  "options": [
+   "La posizione dell’asse rispetto al telaio, che varia con il carico.",
+   "La posizione del pedale dell’acceleratore.",
+   "La pressione nel serbatoio di riserva."
+  ],
+  "correct_index": 0,
+  "explanation": "La compressione della sospensione può essere trasmessa al regolatore da una tiranteria.",
+  "option_explanations": [
+   "La compressione della sospensione può essere trasmessa al regolatore da una tiranteria.",
+   "Indica la richiesta di trazione, non il carico sull’asse.",
+   "La pressione deve restare abbastanza elevata anche con il pianale scarico."
+  ],
+  "image_id": "c-bra-s10",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-ALB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Lastabhängige Bremsung",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Che cosa distingue l’adattamento dell’ALB in L e S da un intervento dell’ABS?",
+  "options": [
+   "L’ALB regola la velocità di marcia a un valore fisso.",
+   "Per intervenire, l’ALB richiede che uno pneumatico sia bloccato completamente.",
+   "L’ALB tiene conto del carico anche senza rischio imminente di bloccaggio."
+  ],
+  "correct_index": 2,
+  "explanation": "Adatta la ripartizione della forza frenante al carico sull’asse.",
+  "option_explanations": [
+   "Un regolatore della forza frenante non è un limitatore di velocità.",
+   "La ripartizione in funzione del carico agisce già prima.",
+   "Adatta la ripartizione della forza frenante al carico sull’asse."
+  ],
+  "image_id": "c-bra-s10",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-ALB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-031",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "ABS · Bremsung auf nasser Fahrbahn",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "In II, l’ABS rileva il rischio imminente di bloccaggio a sinistra. Quale variazione di pressione può far riprendere a girare la ruota?",
+  "options": [
+   "Scaricare la pressione di riserva in tutto il veicolo.",
+   "Ridurre la pressione di frenatura alla ruota interessata.",
+   "Aumentare la pressione di frenatura alla ruota interessata."
+  ],
+  "correct_index": 1,
+  "explanation": "Riducendo la coppia frenante la ruota può tornare a girare a una velocità coerente con quella di marcia.",
+  "option_explanations": [
+   "La regolazione interviene in modo mirato sulle ruote o sui canali controllati.",
+   "Riducendo la coppia frenante la ruota può tornare a girare a una velocità coerente con quella di marcia.",
+   "Una coppia frenante maggiore accentua la tendenza al bloccaggio."
+  ],
+  "image_id": "c-bra-s11",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-032",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "ABS · Bremsung auf nasser Fahrbahn",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Di quale informazione ha bisogno l’ABS per rilevare la variazione illustrata nell’immagine?",
+  "options": [
+   "Solo della marcia inserita.",
+   "Dell’andamento nel tempo del regime di rotazione delle ruote.",
+   "Solo dello stato di carica di entrambi i serbatoi dell’aria dei freni."
+  ],
+  "correct_index": 1,
+  "explanation": "I sensori forniscono i dati necessari per rilevare la tendenza al bloccaggio.",
+  "option_explanations": [
+   "La marcia non mostra il comportamento delle singole ruote.",
+   "I sensori forniscono i dati necessari per rilevare la tendenza al bloccaggio.",
+   "Lo stato di carica descrive la riserva di energia, non la rotazione della ruota."
+  ],
+  "image_id": "c-bra-s11",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-033",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "ABS · Bremsung auf nasser Fahrbahn",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "In questa situazione, quale vantaggio offre per la dinamica di guida il fatto che la ruota anteriore torni a rotolare?",
+  "options": [
+   "Lo pneumatico ha più aderenza che su strada asciutta, indipendentemente dal bagnato.",
+   "Può nuovamente sviluppare una migliore forza laterale per sterzare.",
+   "Il veicolo mantiene la direzione iniziale indipendentemente dall’angolo di sterzata."
+  ],
+  "correct_index": 1,
+  "explanation": "Una ruota bloccata perde gran parte della capacità di generare forza laterale.",
+  "option_explanations": [
+   "L’ABS regola la frenata entro l’aderenza disponibile.",
+   "Una ruota bloccata perde gran parte della capacità di generare forza laterale.",
+   "La direzione di marcia dipende sempre dalla sterzata e dalla forza laterale."
+  ],
+  "image_id": "c-bra-s11",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-034",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "EBS · Signal und Energie",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Il comando elettrico di frenatura arriva al modulatore dell’asse. Al modulatore manca l’alimentazione di aria compressa. Perché nel cilindro del freno raffigurato non si forma pressione?",
+  "options": [
+   "Il comando di frenatura controlla il modulatore. L’aria di lavoro deve provenire dalla riserva.",
+   "Il trasmettitore del pedale alimenta direttamente il cilindro con aria di lavoro.",
+   "Il sensore del regime della ruota genera la pressione di riserva mancante."
+  ],
+  "correct_index": 0,
+  "explanation": "Il segnale elettrico trasmette la richiesta. L’energia per l’azionamento pneumatico proviene dalla riserva di aria compressa.",
+  "option_explanations": [
+   "Il segnale elettrico trasmette la richiesta. L’energia per l’azionamento pneumatico proviene dalla riserva di aria compressa.",
+   "Il trasmettitore comunica ciò che richiede il conducente. Non fornisce aria compressa al cilindro.",
+   "Il sensore rileva il movimento della ruota e non comprime aria."
+  ],
+  "image_id": "c-bra-s12",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-035",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "EBS · Signal und Energie",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Quale funzione svolge il modulatore dell’asse nel punto d’incontro tra i due percorsi superiori?",
+  "options": [
+   "Riempie il serbatoio di riserva mediante compressione meccanica.",
+   "Traduce il valore di riferimento richiesto in una pressione di frenatura regolata.",
+   "Trasforma in energia elettrica tutto il moto del veicolo."
+  ],
+  "correct_index": 1,
+  "explanation": "Per farlo controlla l’immissione e lo scarico dell’aria sul lato di lavoro.",
+  "option_explanations": [
+   "A questo provvede il compressore.",
+   "Per farlo controlla l’immissione e lo scarico dell’aria sul lato di lavoro.",
+   "Il modulatore raffigurato non è un generatore."
+  ],
+  "image_id": "c-bra-s12",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-036",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "EBS · Signal und Energie",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Il percorso del segnale elettrico è rapido. Perché questo EBS richiede comunque una pressione di riserva sufficiente?",
+  "options": [
+   "La riserva serve solo in caso di intervento dell’ABS.",
+   "I cilindri dei freni alle ruote sono ancora azionati pneumaticamente.",
+   "La riserva memorizza per l’elettronica i segnali del regime delle ruote."
+  ],
+  "correct_index": 1,
+  "explanation": "Un comando elettrico, da solo, non genera la forza di serraggio in questi cilindri.",
+  "option_explanations": [
+   "Anche una normale frenata di servizio richiede aria di lavoro.",
+   "Un comando elettrico, da solo, non genera la forza di serraggio in questi cilindri.",
+   "Il serbatoio accumula aria compressa."
+  ],
+  "image_id": "c-bra-s12",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-037",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anhänger · Zweileitungsbremse",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Quale collegamento riempie H sul rimorchio agganciato con freni convenzionali?",
+  "options": [
+   "G",
+   "Il connettore elettrico ABS",
+   "R"
+  ],
+  "correct_index": 2,
+  "explanation": "La condotta di alimentazione fornisce aria compressa all’impianto.",
+  "option_explanations": [
+   "La condotta del freno trasmette la richiesta di frenatura modulata.",
+   "Questo collegamento non convoglia aria compressa.",
+   "La condotta di alimentazione fornisce aria compressa all’impianto."
+  ],
+  "image_id": "c-bra-s13",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TRL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-038",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anhänger · Zweileitungsbremse",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Il veicolo trattore frena in modo modulato. Con un comando unicamente pneumatico, quale variazione ci si attende in G?",
+  "options": [
+   "La pressione rimane sempre al livello della riserva, indipendentemente dal pedale.",
+   "La pressione scende a zero a ogni frenata normale.",
+   "La pressione di comando aumenta in funzione della richiesta."
+  ],
+  "correct_index": 2,
+  "explanation": "La valvola del freno del rimorchio usa questo segnale per modulare la frenata.",
+  "option_explanations": [
+   "In tal caso non sarebbe possibile modulare la frenatura attraverso G.",
+   "Una diminuzione di pressione nella condotta di alimentazione non è il normale comando di frenatura in G.",
+   "La valvola del freno del rimorchio usa questo segnale per modulare la frenata."
+  ],
+  "image_id": "c-bra-s13",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TRL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-039",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anhänger · Zweileitungsbremse",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Perché H si trova vicino ai freni del rimorchio?",
+  "options": [
+   "L’aria di lavoro per la frenata del rimorchio è pronta localmente.",
+   "Il rimorchio può quindi fare a meno di ogni comando di frenatura.",
+   "Il rimorchio acquisisce così una produzione d’aria indipendente da quella del veicolo trattore."
+  ],
+  "correct_index": 0,
+  "explanation": "Il comando di frenatura può liberare localmente una quantità d’aria maggiore.",
+  "option_explanations": [
+   "Il comando di frenatura può liberare localmente una quantità d’aria maggiore.",
+   "Per una frenata modulata rimane necessaria una richiesta di frenatura.",
+   "Un serbatoio non comprime l’aria."
+  ],
+  "image_id": "c-bra-s13",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TRL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-040",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Gefällstrecke",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "A pieno carico, dove preparate la marcia e la velocità d’ingresso per la discesa?",
+  "options": [
+   "Solo all’ingresso della curva R.",
+   "Solo a metà di Q.",
+   "In P."
+  ],
+  "correct_index": 2,
+  "explanation": "Prima della pendenza si possono stabilire le condizioni iniziali adatte alla discesa.",
+  "option_explanations": [
+   "In quel punto, velocità e marcia devono già essere adatte alla curva.",
+   "Fino a quel punto la velocità può già essere aumentata inutilmente.",
+   "Prima della pendenza si possono stabilire le condizioni iniziali adatte alla discesa."
+  ],
+  "image_id": "c-bra-s14",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-041",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Gefällstrecke",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "In Q il freno continuo da solo non riesce più a mantenere la velocità scelta. Come reagite su una carreggiata con buona aderenza?",
+  "options": [
+   "Lasciare accelerare l’autocarro fino a quando si avvicina la curva successiva.",
+   "Rallentare in modo controllato con il freno di servizio e proseguire la discesa a una velocità più adatta.",
+   "Mettere il cambio in folle e continuare per inerzia."
+  ],
+  "correct_index": 1,
+  "explanation": "La velocità deve rimanere controllabile senza sovraccaricare continuamente i freni ad attrito.",
+  "option_explanations": [
+   "In questo modo aumenta l’energia cinetica che occorrerà dissipare più avanti.",
+   "La velocità deve rimanere controllabile senza sovraccaricare continuamente i freni ad attrito.",
+   "In particolare si può perdere l’effetto del freno motore."
+  ],
+  "image_id": "c-bra-s14",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-042",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Gefällstrecke",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Prima di R l’autocarro deve rallentare sensibilmente. Quando eliminate la maggior parte dell’eccesso di velocità?",
+  "options": [
+   "Solo con il massimo angolo di sterzata.",
+   "Sul tratto più rettilineo prima della curva.",
+   "Solo dopo il punto di corda."
+  ],
+  "correct_index": 1,
+  "explanation": "Iniziando a sterzare, gli pneumatici devono sviluppare anche forza laterale.",
+  "option_explanations": [
+   "In quel momento gli pneumatici devono trasmettere contemporaneamente forze longitudinali e laterali elevate.",
+   "Iniziando a sterzare, gli pneumatici devono sviluppare anche forza laterale.",
+   "La velocità di ingresso in curva sarebbe già troppo elevata."
+  ],
+  "image_id": "c-bra-s14",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-043",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Hydrodynamischer Retarder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Quale interazione genera qui una coppia frenante sull’albero?",
+  "options": [
+   "W genera un campo magnetico nello statore.",
+   "S preme due pastiglie a secco contro R.",
+   "R accelera W e S devia il flusso."
+  ],
+  "correct_index": 2,
+  "explanation": "Lo scambio di quantità di moto del liquido si oppone alla rotazione del rotore.",
+  "option_explanations": [
+   "Un principio di funzionamento magnetico è proprio del freno a correnti parassite.",
+   "L’effetto idrodinamico si basa sul flusso e non sull’attrito delle pastiglie.",
+   "Lo scambio di quantità di moto del liquido si oppone alla rotazione del rotore."
+  ],
+  "image_id": "c-bra-s15",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-HYD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-044",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Hydrodynamischer Retarder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "In questo rallentatore il calore passa al circuito di raffreddamento attraverso uno scambiatore. Perché la potenza continua può essere limitata su una lunga discesa?",
+  "options": [
+   "I serbatoi dell’aria dei freni devono assorbire tutta l’energia della discesa.",
+   "Il calore prodotto deve essere dissipato in modo continuo.",
+   "Per ogni frenata lo statore richiede nuove pastiglie d’attrito."
+  ],
+  "correct_index": 1,
+  "explanation": "La dissipazione del calore limita la potenza frenante utilizzabile in modo continuativo.",
+  "option_explanations": [
+   "In questo caso l’energia confluisce nel bilancio termico del rallentatore.",
+   "La dissipazione del calore limita la potenza frenante utilizzabile in modo continuativo.",
+   "Rotore e statore lavorano idrodinamicamente, senza tali pastiglie."
+  ],
+  "image_id": "c-bra-s15",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-HYD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-045",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Hydrodynamischer Retarder",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Che cosa succede all’effetto frenante idrodinamico se l’autocarro procede per inerzia fino a fermarsi e R è immobile?",
+  "options": [
+   "Cessa quando il rotore smette di muoversi.",
+   "Si trasforma in un effetto di stazionamento meccanico.",
+   "Raggiunge il massimo quando il rotore è fermo."
+  ],
+  "correct_index": 0,
+  "explanation": "Senza movimento relativo non si genera il flusso di lavoro del liquido.",
+  "option_explanations": [
+   "Senza movimento relativo non si genera il flusso di lavoro del liquido.",
+   "Il rallentatore non blocca l’albero.",
+   "Senza la rotazione del rotore non viene fornita energia al flusso."
+  ],
+  "image_id": "c-bra-s15",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-HYD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-046",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Elektrischer Retarder",
+  "type": "Situation",
+  "difficulty": "Grundwissen",
+  "question": "Che cosa si genera nel componente 2 quando le bobine sono attive e l’albero ruota?",
+  "options": [
+   "Pressione idraulica di lavoro.",
+   "Pressione pneumatica di comando.",
+   "Correnti parassite."
+  ],
+  "correct_index": 2,
+  "explanation": "Il movimento nel campo magnetico induce correnti nel rotore conduttore.",
+  "option_explanations": [
+   "Il rallentatore illustrato funziona senza camera idrodinamica di lavoro.",
+   "I dischi del rotore non contengono alcun circuito di comando pneumatico.",
+   "Il movimento nel campo magnetico induce correnti nel rotore conduttore."
+  ],
+  "image_id": "c-bra-s16",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-047",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Elektrischer Retarder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Perché durante la frenata non serve un contatto di strisciamento attraverso l’interstizio 3?",
+  "options": [
+   "Il campo magnetico agisce attraverso il traferro.",
+   "Le bobine avvicinano i dischi fino a creare contatto per attrito.",
+   "I dischi immagazzinano l’energia di frenata unicamente come aria compressa."
+  ],
+  "correct_index": 0,
+  "explanation": "Le correnti indotte generano la coppia opposta alla rotazione.",
+  "option_explanations": [
+   "Le correnti indotte generano la coppia opposta alla rotazione.",
+   "Nel funzionamento previsto il traferro deve rimanere.",
+   "Il rallentatore trasforma l’energia soprattutto in calore."
+  ],
+  "image_id": "c-bra-s16",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-048",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Elektrischer Retarder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "In questo rallentatore a correnti parassite, dove finisce una parte sostanziale dell’energia cinetica dissipata?",
+  "options": [
+   "Sotto forma di calore nei rotori e da lì nell’ambiente.",
+   "Sotto forma di carica elettrica direttamente nella batteria di avviamento.",
+   "Sotto forma di tensione immagazzinata negli accumulatori a molla."
+  ],
+  "correct_index": 0,
+  "explanation": "Le correnti indotte riscaldano il materiale conduttore.",
+  "option_explanations": [
+   "Le correnti indotte riscaldano il materiale conduttore.",
+   "Un rallentatore a correnti parassite non è un freno rigenerativo.",
+   "Gli accumulatori a molla sono separati da questo percorso dell’energia."
+  ],
+  "image_id": "c-bra-s16",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-049",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremsarbeit · Vergleich auf ebener Strecke",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Qual è il rapporto tra l’energia cinetica di B e quella di A?",
+  "options": [
+   "1 : 1",
+   "4 : 1",
+   "2 : 1"
+  ],
+  "correct_index": 2,
+  "explanation": "A velocità uguale, raddoppiare la massa raddoppia l’energia.",
+  "option_explanations": [
+   "La diversa massa modifica l’energia.",
+   "È la velocità a comparire al quadrato, non la massa.",
+   "A velocità uguale, raddoppiare la massa raddoppia l’energia."
+  ],
+  "image_id": "c-bra-s17",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-050",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremsarbeit · Vergleich auf ebener Strecke",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Quale viaggio richiede di dissipare più energia per frenare fino all’arresto? Non si considerano le altre resistenze al moto.",
+  "options": [
+   "Viaggio B.",
+   "Viaggio A.",
+   "Viaggio C."
+  ],
+  "correct_index": 2,
+  "explanation": "Rispetto ad A, C ha quattro volte l’energia e B il doppio.",
+  "option_explanations": [
+   "La massa doppia comporta un aumento di energia minore rispetto alla velocità doppia di C.",
+   "A ha meno energia sia di B sia di C.",
+   "Rispetto ad A, C ha quattro volte l’energia e B il doppio."
+  ],
+  "image_id": "c-bra-s17",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-051",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremsarbeit · Vergleich auf ebener Strecke",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Inizialmente il veicolo del viaggio C viene rallentato fino alla velocità di A. Quale frazione dell’energia cinetica iniziale di C è stata dissipata a quel punto?",
+  "options": [
+   "25 %",
+   "50 %",
+   "75 %"
+  ],
+  "correct_index": 2,
+  "explanation": "Dimezzando la velocità rimane un quarto dell’energia. Sono stati dissipati tre quarti.",
+  "option_explanations": [
+   "Questa è la frazione residua, non quella dissipata.",
+   "L’energia varia con il quadrato della velocità e non in modo proporzionale a essa.",
+   "Dimezzando la velocità rimane un quarto dell’energia. Sono stati dissipati tre quarti."
+  ],
+  "image_id": "c-bra-s17",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-052",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremswegmodell · ebene Fahrbahn",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Quanto dura la sola fase di frenata in questo modello semplificato?",
+  "options": [
+   "6 s",
+   "5 s",
+   "4 s"
+  ],
+  "correct_index": 1,
+  "explanation": "20 m/s divisi per 4 m/s² danno 5 s.",
+  "option_explanations": [
+   "Questo sarebbe il tempo comprensivo della reazione.",
+   "20 m/s divisi per 4 m/s² danno 5 s.",
+   "Dopo 4 s resterebbe una velocità di 4 m/s."
+  ],
+  "image_id": "c-bra-s18",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-053",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremswegmodell · ebene Fahrbahn",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Quale distanza percorre il veicolo dall’inizio della decelerazione costante fino all’arresto?",
+  "options": [
+   "50 m",
+   "100 m",
+   "70 m"
+  ],
+  "correct_index": 0,
+  "explanation": "La velocità media è di 10 m/s. In 5 s si percorrono 50 m.",
+  "option_explanations": [
+   "La velocità media è di 10 m/s. In 5 s si percorrono 50 m.",
+   "Questo valore presuppone che la velocità rimanga invariata durante tutta la frenata.",
+   "Questa distanza comprende anche lo spazio di reazione."
+  ],
+  "image_id": "c-bra-s18",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-054",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremswegmodell · ebene Fahrbahn",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Il conducente reagisce dopo 1,5 s anziché dopo il tempo indicato. A parità di frenata, di quanto aumenta lo spazio di arresto complessivo?",
+  "options": [
+   "50 m",
+   "10 m",
+   "30 m"
+  ],
+  "correct_index": 1,
+  "explanation": "Gli altri 0,5 s a 20 m/s corrispondono a 10 m.",
+  "option_explanations": [
+   "È lo spazio di frenata, che rimane invariato.",
+   "Gli altri 0,5 s a 20 m/s corrispondono a 10 m.",
+   "È l’intero nuovo spazio di reazione."
+  ],
+  "image_id": "c-bra-s18",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-055",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Dichtheitskontrolle · Prüfblatt",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Quale perdita di pressione si misura nelle condizioni stabilite dalla scheda di controllo?",
+  "options": [
+   "0,3 bar",
+   "0,5 bar",
+   "0,2 bar"
+  ],
+  "correct_index": 1,
+  "explanation": "8,2 − 7,7 = 0,5 bar.",
+  "option_explanations": [
+   "È la tolleranza dell’esempio, non la perdita misurata.",
+   "8,2 − 7,7 = 0,5 bar.",
+   "È di quanto la perdita supera la tolleranza."
+  ],
+  "image_id": "c-bra-s19",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-056",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Dichtheitskontrolle · Prüfblatt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Quale decisione si ricava dalla misurazione con il compressore fermo e il comando del freno invariato?",
+  "options": [
+   "Iniziare il viaggio perché alla fine rimangono 7,7 bar.",
+   "Lasciare il veicolo immobilizzato e far controllare l’impianto da personale qualificato.",
+   "Ripristinare la pressione e registrare soltanto il nuovo valore finale."
+  ],
+  "correct_index": 1,
+  "explanation": "La perdita di 0,5 bar supera il valore previsto nell’esempio.",
+  "option_explanations": [
+   "Una pressione residua elevata non sostituisce il superamento della prova di tenuta.",
+   "La perdita di 0,5 bar supera il valore previsto nell’esempio.",
+   "Ripristinare la pressione nasconde la perdita avvenuta durante la misurazione."
+  ],
+  "image_id": "c-bra-s19",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-057",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Dichtheitskontrolle · Prüfblatt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Perché nella procedura illustrata il cronometraggio inizia soltanto dopo che la pressione si è stabilizzata?",
+  "options": [
+   "La spia deve obbligatoriamente accendersi prima di ogni prova.",
+   "Durante la misurazione il compressore deve compensare interamente la perdita.",
+   "Il riempimento iniziale delle camere di lavoro non deve essere conteggiato come perdita."
+  ],
+  "correct_index": 2,
+  "explanation": "Il confronto richiede un comando costante e uno stato iniziale definito.",
+  "option_explanations": [
+   "Una spia di pressione bassa accesa non è una condizione per iniziare.",
+   "Ciò falserebbe la perdita di pressione misurata.",
+   "Il confronto richiede un comando costante e uno stato iniziale definito."
+  ],
+  "image_id": "c-bra-s19",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-058",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Geschwindigkeitsbegrenzer · N3",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Il limitatore raffigurato è impostato a 90 km/h. Su quale grandezza interviene un limitatore che regola la velocità tramite il comando del motore?",
+  "options": [
+   "Sulla pressione degli pneumatici dell’asse motore.",
+   "Sulla potenza motrice erogata dal motore.",
+   "Sul rapporto del differenziale dell’asse."
+  ],
+  "correct_index": 1,
+  "explanation": "Se necessario, il limitatore riduce la potenza motrice. Il conducente deve comunque rispettare limiti di velocità più bassi.",
+  "option_explanations": [
+   "La pressione degli pneumatici non fa parte della regolazione della velocità tramite il motore.",
+   "Se necessario, il limitatore riduce la potenza motrice. Il conducente deve comunque rispettare limiti di velocità più bassi.",
+   "Il rapporto finale fisso dell’asse non cambia quando interviene la centralina del motore."
+  ],
+  "image_id": "c-bra-s20",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-LIM",
+   "BRA-VRV5"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-059",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Geschwindigkeitsbegrenzer · N3",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Su un tratto di cantiere la velocità massima segnalata scende a 60 km/h. Che cosa significa per il limitatore a taratura fissa illustrato?",
+  "options": [
+   "Il segnale consente di viaggiare a 90 km/h fino alla fine del cantiere.",
+   "Il conducente deve rispettare personalmente il limite inferiore.",
+   "Bastano 80 km/h, perché questo è il limite per il veicolo."
+  ],
+  "correct_index": 1,
+  "explanation": "L’impostazione a 90 km/h non controlla questo limite locale.",
+  "option_explanations": [
+   "La taratura del dispositivo non prevale sul limite segnalato.",
+   "L’impostazione a 90 km/h non controlla questo limite locale.",
+   "Il limite inferiore segnalato è vincolante."
+  ],
+  "image_id": "c-bra-s20",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-LIM",
+   "BRA-VRV5"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-060",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Geschwindigkeitsbegrenzer · N3",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Oltre alla velocità impostata, quali altri dati minimi deve riportare la targhetta?",
+  "options": [
+   "Marchio di approvazione del tipo e data dell’ultima taratura.",
+   "Dimensione degli pneumatici e data dell’ultima sostituzione di una ruota.",
+   "Numero di telaio e prossima scadenza del controllo dei freni."
+  ],
+  "correct_index": 0,
+  "explanation": "L’art. 99 cpv. 4 OETV richiede questi dati sulla targhetta.",
+  "option_explanations": [
+   "L’art. 99 cpv. 4 OETV richiede questi dati sulla targhetta.",
+   "Queste non sono le informazioni minime del limitatore.",
+   "Questi dati non sostituiscono le indicazioni prescritte."
+  ],
+  "image_id": "c-bra-s20",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-LIM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-061",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Hilfsbremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Quale funzione svolge il freno ausiliario quando l’impianto del freno di servizio è guasto?",
+  "options": [
+   "Mantenere la velocità durante una lunga discesa senza provocare molta usura.",
+   "Arrestare il veicolo in movimento sfruttando l’effetto frenante residuo.",
+   "Mantenere immobilizzato a lungo il veicolo parcheggiato."
+  ],
+  "correct_index": 1,
+  "explanation": "La frenatura ausiliaria serve a rallentare il veicolo quando la normale frenatura di servizio viene meno.",
+  "option_explanations": [
+   "È la funzione tipica del freno continuo.",
+   "La frenatura ausiliaria serve a rallentare il veicolo quando la normale frenatura di servizio viene meno.",
+   "È la funzione del freno di stazionamento."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-062",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Gangwahl",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Prima di una lunga discesa il conducente può scegliere tra due marce. Quale criterio è determinante se usa il freno motore?",
+  "options": [
+   "La marcia più alta possibile è corretta a prescindere dalla pendenza.",
+   "La marcia più bassa è corretta a qualsiasi velocità d’ingresso.",
+   "Alla velocità adeguata il motore deve rimanere nel campo di giri ammesso ed efficace."
+  ],
+  "correct_index": 2,
+  "explanation": "Con la trasmissione innestata, la marcia e la velocità determinano il regime motore e quindi l’effetto frenante utilizzabile.",
+  "option_explanations": [
+   "Un regime molto basso può limitare l’effetto frenante del motore.",
+   "Una marcia troppo bassa può portare il motore oltre il regime ammesso.",
+   "Con la trasmissione innestata, la marcia e la velocità determinano il regime motore e quindi l’effetto frenante utilizzabile."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-063",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Kraftschluss",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Con il freno motore in azione, il conducente preme a fondo il pedale della frizione. Perché la decelerazione tramite il motore diminuisce?",
+  "options": [
+   "Si scarica la pressione di riserva del freno di servizio.",
+   "Si interrompe la trasmissione della coppia tra ruote motrici e motore.",
+   "Il freno di servizio passa automaticamente in modalità di stazionamento."
+  ],
+  "correct_index": 1,
+  "explanation": "La coppia resistente del motore non raggiunge più le ruote come prima.",
+  "option_explanations": [
+   "La frizione non scarica l’aria dai circuiti del freno di servizio.",
+   "La coppia resistente del motore non raggiunge più le ruote come prima.",
+   "Questa non è una conseguenza del disinnesto della frizione."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-064",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Glatte Fahrbahn",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "All’inizio di una discesa c’è un tratto ghiacciato. Perché un elevato livello di intervento del rallentatore sulla trasmissione può creare problemi?",
+  "options": [
+   "La coppia frenante può superare la scarsa aderenza disponibile alle ruote motrici.",
+   "Sul ghiaccio il rallentatore agisce esclusivamente sulle ruote anteriori sterzanti.",
+   "L’aderenza degli pneumatici aumenta a ogni stadio supplementare del rallentatore."
+  ],
+  "correct_index": 0,
+  "explanation": "Sul ghiaccio la forza longitudinale disponibile è esigua. L’uso e l’intensità devono essere adeguati alla carreggiata e alle istruzioni.",
+  "option_explanations": [
+   "Sul ghiaccio la forza longitudinale disponibile è esigua. L’uso e l’intensità devono essere adeguati alla carreggiata e alle istruzioni.",
+   "La coppia frenante agisce tramite la relativa trasmissione.",
+   "Una coppia maggiore non aumenta l’aderenza disponibile."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-065",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Fading",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Dopo un uso prolungato, a parità di velocità il conducente deve azionare il freno molto più intensamente per ottenere la stessa decelerazione. I freni ad attrito sono molto caldi. Che cosa descrive il fading?",
+  "options": [
+   "L’effetto frenante diminuisce a causa del riscaldamento.",
+   "Quando c’è rischio di bloccaggio, l’ABS riduce brevemente la pressione.",
+   "Il regolatore di pressione interrompe l’erogazione del compressore quando la riserva è piena."
+  ],
+  "correct_index": 0,
+  "explanation": "A temperatura elevata il freno ad attrito può fornire meno coppia frenante pur essendo azionato.",
+  "option_explanations": [
+   "A temperatura elevata il freno ad attrito può fornire meno coppia frenante pur essendo azionato.",
+   "È una regolazione dello slittamento e non spiega il fading termico.",
+   "È un processo normale dell’alimentazione d’aria."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-066",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremsprobe",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Durante la prova di frenatura prevista su un’area libera e piana, l’autocarro tira nettamente da un lato. Che cosa ne consegue per la partenza?",
+  "options": [
+   "Partire soltanto a velocità più bassa e attendere la prossima frenata a fondo.",
+   "Rinviare la partenza e far accertare la causa della frenatura irregolare.",
+   "Partire se entrambe le indicazioni della pressione di riserva sono uguali."
+  ],
+  "correct_index": 1,
+  "explanation": "Una netta deviazione durante la prova è rilevante per la sicurezza.",
+  "option_explanations": [
+   "Un difetto noto va chiarito prima di partire.",
+   "Una netta deviazione durante la prova è rilevante per la sicurezza.",
+   "La stessa pressione di riserva non dimostra una frenatura uniforme alle ruote."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-067",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Niederdruckwarnung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Durante la marcia si sente il segnale di pressione bassa. Che cosa ha la priorità?",
+  "options": [
+   "Usare la riserva frenante disponibile per fermarsi in modo controllato in un punto sicuro.",
+   "Aumentare la pressione di riserva pompando ripetutamente il pedale.",
+   "Continuare fino alla prossima pausa prevista finché il motore gira."
+  ],
+  "correct_index": 0,
+  "explanation": "Un’ulteriore perdita di pressione può compromettere l’effetto frenante disponibile.",
+  "option_explanations": [
+   "Un’ulteriore perdita di pressione può compromettere l’effetto frenante disponibile.",
+   "Premendo ripetutamente il pedale di un freno pneumatico si consuma aria.",
+   "Un motore acceso non garantisce che si sviluppi una pressione sufficiente."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-068",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Kombizylinder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Un cilindro combinato del freno comprende una sezione a membrana e una sezione ad accumulo a molla. Come possono entrambe agire sullo stesso freno alla ruota?",
+  "options": [
+   "Entrambi gli azionamenti trasmettono forza allo stesso freno meccanico alla ruota.",
+   "Entrambe le camere devono essere scaricate completamente a ogni frenata di servizio.",
+   "Entrambe le camere devono rimanere costantemente in pressione per tenere fermo il veicolo parcheggiato."
+  ],
+  "correct_index": 0,
+  "explanation": "La pressione del freno di servizio e la molla dell’accumulatore agiscono tramite elementi di azionamento diversi.",
+  "option_explanations": [
+   "La pressione del freno di servizio e la molla dell’accumulatore agiscono tramite elementi di azionamento diversi.",
+   "La sezione del freno di servizio genera la propria forza mediante pressione.",
+   "La forza di tenuta della sezione di stazionamento è generata meccanicamente."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-069",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "EBS-Rückfallebene",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Su un EBS con ridondanza pneumatica si guasta il comando elettronico dei freni. Quale affermazione sul funzionamento di riserva è corretta?",
+  "options": [
+   "Un percorso pneumatico può trasmettere la richiesta di frenatura; alcune funzioni elettroniche di regolazione possono non essere disponibili.",
+   "Il percorso pneumatico ripristina tutte le funzioni elettroniche di comfort e regolazione.",
+   "Il funzionamento di riserva genera energia di frenatura senza aria compressa."
+  ],
+  "correct_index": 0,
+  "explanation": "Conservare un effetto frenante non significa disporre di tutte le funzioni dell’EBS.",
+  "option_explanations": [
+   "Conservare un effetto frenante non significa disporre di tutte le funzioni dell’EBS.",
+   "Queste funzioni richiedono un’elaborazione elettronica.",
+   "Anche il percorso ridondante ha bisogno di un’alimentazione pneumatica."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-070",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Notbremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Occorre una frenata d’emergenza. Come azionate il pedale del freno se l’ABS funziona, secondo le normali istruzioni d’uso?",
+  "options": [
+   "Frenare subito con decisione e mantenere la forza necessaria sul pedale.",
+   "Passare al freno di stazionamento al primo intervento della regolazione.",
+   "Rilasciare e premere di nuovo il pedale in rapida successione."
+  ],
+  "correct_index": 0,
+  "explanation": "In caso di rischio di bloccaggio, l’ABS esegue rapidamente le regolazioni necessarie.",
+  "option_explanations": [
+   "In caso di rischio di bloccaggio, l’ABS esegue rapidamente le regolazioni necessarie.",
+   "Questo non sostituisce correttamente la frenatura di servizio regolata.",
+   "Pompare il pedale interrompe l’effetto frenante richiesto."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ABS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-071",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Haftungsgrenze",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Perché sulla carreggiata bagnata serve una distanza sufficiente anche se l’ABS funziona?",
+  "options": [
+   "La regolazione interviene solo quando tutte le ruote sono completamente bloccate.",
+   "L’ABS produce lo stesso spazio di arresto a ogni frenata.",
+   "L’aderenza disponibile e lo spazio di reazione continuano a condizionare l’arresto."
+  ],
+  "correct_index": 2,
+  "explanation": "L’ABS non impedisce una reazione tardiva e non può creare aderenza dove manca.",
+  "option_explanations": [
+   "L’ABS reagisce già quando rileva una tendenza al bloccaggio.",
+   "Lo spazio di arresto dipende fra l’altro da velocità, reazione e fondo stradale.",
+   "L’ABS non impedisce una reazione tardiva e non può creare aderenza dove manca."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ABS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-072",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Vorrats- und Arbeitsdruck",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Un conducente confonde la pressione di riserva con quella del cilindro del freno. Quale osservazione è normale a freno di servizio rilasciato?",
+  "options": [
+   "Un cilindro del freno di servizio scarico significa che entrambi i circuiti di riserva sono vuoti.",
+   "La riserva è carica, mentre il cilindro che serve unicamente il freno di servizio è scarico.",
+   "Una riserva carica significa avere pressione piena in ogni cilindro del freno di servizio."
+  ],
+  "correct_index": 1,
+  "explanation": "Solo la richiesta di frenatura immette pressione di lavoro nel cilindro.",
+  "option_explanations": [
+   "Le valvole separano il lato di lavoro dalla riserva.",
+   "Solo la richiesta di frenatura immette pressione di lavoro nel cilindro.",
+   "In quel caso i freni di servizio sarebbero permanentemente azionati."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-073",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Luftverlust",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Dopo aver parcheggiato si sente un sibilo continuo presso una condotta del freno. In che cosa si distingue dal breve rumore di scarico dell’aria al rilascio del freno?",
+  "options": [
+   "Il rumore continuo può indicare una perdita d’aria persistente e richiede un controllo.",
+   "Il breve rumore al rilascio è sempre più pericoloso di un sibilo continuo.",
+   "Entrambi i rumori provano che la pressione di riserva è sufficiente."
+  ],
+  "correct_index": 0,
+  "explanation": "Lo scarico normale dell’aria dalla camera di lavoro è limitato nel tempo.",
+  "option_explanations": [
+   "Lo scarico normale dell’aria dalla camera di lavoro è limitato nel tempo.",
+   "Il rilascio normale richiede una diminuzione di pressione.",
+   "Un rumore non consente una misurazione affidabile della pressione."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-074",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Plombierung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Al controllo visivo risulta mancante un sigillo obbligatorio sul limitatore di velocità dell’autocarro. Come trattate il difetto?",
+  "options": [
+   "Segnalare il difetto e farlo rimediare da un’officina autorizzata.",
+   "Limitarsi a verificare se il dispositivo indica ancora 90 km/h e ignorare il difetto.",
+   "Sostituire il sigillo con un proprio contrassegno."
+  ],
+  "correct_index": 0,
+  "explanation": "L’art. 99 cpv. 4 OETV prescrive i sigilli necessari a cura di un’officina autorizzata.",
+  "option_explanations": [
+   "L’art. 99 cpv. 4 OETV prescrive i sigilli necessari a cura di un’officina autorizzata.",
+   "L’indicazione non sostituisce la sigillatura prescritta.",
+   "Un contrassegno del genere non soddisfa la prescrizione."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-LIM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-BRA-075",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Zielbremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Prima di un semaforo rosso c’è spazio sufficiente per un arresto normale. Come adattate la frenata a un carico delicato?",
+  "options": [
+   "Avanzare per inerzia il più a lungo possibile e frenare forte solo poco prima della linea.",
+   "Mantenere fino all’arresto la stessa forza elevata sul pedale di una frenata d’emergenza.",
+   "Rallentare presto e in modo modulato, riducendo opportunamente la pressione frenante prima dell’arresto."
+  ],
+  "correct_index": 2,
+  "explanation": "Si raggiunge così il punto d’arresto previsto senza strappi inutili.",
+  "option_explanations": [
+   "Ciò richiede una decelerazione maggiore e sollecita di più il carico.",
+   "Una simile intensità non serve in una frenata pianificabile verso un punto d’arresto.",
+   "Si raggiunge così il punto d’arresto previsto senza strappi inutili."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ }
+]

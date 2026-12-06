@@ -1,0 +1,1077 @@
+[
+ {
+  "id": "C-FZW-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Ölstand",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Janë matur tre nivele të vajit sipas manualit të përdorimit. Intervali i lejuar është midis dy shenjave tërthore. Cila shufër matëse tregon një nivel vaji brenda intervalit?",
+  "options": [
+   "Shufra matëse B",
+   "Shufra matëse A",
+   "Shufra matëse C"
+  ],
+  "correct_index": 0,
+  "explanation": "Te B, gjurma e vajit përfundon midis shenjës së poshtme dhe asaj të sipërme.",
+  "option_explanations": [
+   "Gjurma e vajit është midis të dyja shenjave.",
+   "Gjurma e vajit përfundon nën shenjën e poshtme.",
+   "Gjurma e vajit kalon shenjën e sipërme."
+  ],
+  "image_id": "c-fzw-oil",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Ölstand",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Kamioni tregon nivelin C të vajit. Matja është përsëritur sipas kushteve të përcaktuara. Si veproni para nisjes?",
+  "options": [
+   "Regjistroni nivelin e vajit dhe kërkoni ta korrigjoni vetëm në servisin e radhës.",
+   "Ndizni motorin dhe kontrolloni vetëm nëse shuhet paralajmërimi për presionin e vajit.",
+   "Shtyni nisjen dhe kërkoni të korrigjohet niveli sipas udhëzimeve të prodhuesit."
+  ],
+  "correct_index": 2,
+  "explanation": "Niveli i vajit është mbi shenjën e sipërme. Presioni normal nuk e shfuqizon kufirin e përcaktuar për nivelin e vajit.",
+  "option_explanations": [
+   "Afati i servisit të radhës nuk justifikon shpërfilljen e një niveli tashmë të konstatuar jashtë kufijve.",
+   "Treguesi i presionit nuk zëvendëson kontrollin e nivelit të vajit.",
+   "Niveli i konfirmuar jashtë intervalit duhet korrigjuar përpara nisjes."
+  ],
+  "image_id": "c-fzw-oil",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-OEL",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Kühlflüssigkeit",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Tri figurat tregojnë të njëjtën enë zgjerimi në tri mëngjese, me motor të ftohtë dhe në terren të rrafshët. Në cilin kontroll niveli është nën shenjën e poshtme?",
+  "options": [
+   "Në kontrollin 1",
+   "Në kontrollin 2",
+   "Në kontrollin 3"
+  ],
+  "correct_index": 2,
+  "explanation": "Vetëm në kontrollin 3 sipërfaqja e lëngut është nën shenjën e poshtme.",
+  "option_explanations": [
+   "Sipërfaqja e lëngut është mes shenjave.",
+   "Sipërfaqja e lëngut është ende mbi shenjën e poshtme.",
+   "Sipërfaqja e lëngut është nën shenjën e poshtme."
+  ],
+  "image_id": "c-fzw-cool",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-KUEHL",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Kühlflüssigkeit",
+  "type": "Verlauf beurteilen",
+  "difficulty": "Prüfungstraining",
+  "question": "Niveli në kontrollin 2 ende është brenda intervalit. Çfarë shënoni pasi e krahasoni me kontrollin 1?",
+  "options": [
+   "Niveli ka rënë. Dokumentoni ecurinë dhe vazhdoni kontrollet sipas udhëzimeve.",
+   "Niveli nuk ka ndryshuar, sepse të dyja matjet janë mes shenjave.",
+   "Është e sigurt se qarku i ftohjes rrjedh dhe vendi i saktë i rrjedhjes dihet tashmë."
+  ],
+  "correct_index": 0,
+  "explanation": "Rënia e nivelit mund të dallohet ndërsa ai është ende brenda kufijve. Vetëm seria e matjeve nuk tregon as shkakun, as vendin e një rrjedhjeje të mundshme.",
+  "option_explanations": [
+   "Ndryshimi konstatohet pa qenë nevoja të nxirret një diagnozë e nxituar.",
+   "Dy nivele brenda kufijve mund të jenë të ndryshme.",
+   "Dy matje të nivelit nuk tregojnë ku është rrjedhja."
+  ],
+  "image_id": "c-fzw-cool",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-KUEHL",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Beleuchtung und Rückstrahler",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Të tre kapakët shpërndarës i përkasin dritave të cilave u është provuar funksionimi. Cila duhet pastruar së pari, që më pas të vlerësohet dalja e dritës?",
+  "options": [
+   "Drita B",
+   "Drita A",
+   "Drita C"
+  ],
+  "correct_index": 1,
+  "explanation": "Njollat e baltës mbulojnë një pjesë të kapakut të dritës A. Vetëm prova e funksionimit nuk e bën të panevojshëm pastrimin.",
+  "option_explanations": [
+   "Çarja e dukshme është dëmtim, jo papastërti.",
+   "Balta mbulon një pjesë të kapakut shpërndarës.",
+   "Kapaku shpërndarës është i pastër dhe pa dëmtime të dukshme."
+  ],
+  "image_id": "c-fzw-light",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Beleuchtung und Rückstrahler",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Të tria dritat paraqiten pas së njëjtës provë funksionimi. Cilin konstatim pamor raportoni për kontroll edhe nëse drita ende ndizet?",
+  "options": [
+   "Papastërtinë te drita A si provë të thyerjes së kasës.",
+   "Kapakun njëtrajtësisht të kthjellët të dritës C si dëmtim nga thyerja.",
+   "Çarjen te drita B."
+  ],
+  "correct_index": 2,
+  "explanation": "Çarja është dëmtim i dukshëm edhe nëse llamba ende ndizet. Pastrimi nuk e heq të çarën.",
+  "option_explanations": [
+   "Balta nuk provon se kasa është thyer; së pari pastrojeni dhe kontrollojeni përsëri.",
+   "Kapaku i paprekur që shihet nuk jep shenjë thyerjeje.",
+   "Çarja duhet sqaruar edhe kur drita ka kaluar provën e funksionimit."
+  ],
+  "image_id": "c-fzw-light",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-SVG-29",
+   "FZW-DVSA-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Wischer und Waschanlage",
+  "type": "Bildinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Pas pastrimit provoni fshirësen nga ana e drejtuesit mbi xhamin e lagur. Cila figurë tregon pamje të qartë pa vija që mbeten në zonën e shënuar të fshirjes?",
+  "options": [
+   "Figura A",
+   "Figura B",
+   "Figura C"
+  ],
+  "correct_index": 1,
+  "explanation": "Në figurën B zona e shënuar e fshirjes është e pastër. Në A dhe C në atë zonë mbeten shirita uji.",
+  "option_explanations": [
+   "Në zonën e fshirjes ka shirita të gjerë uji.",
+   "Pas fshirjes, zona është e pastër.",
+   "Në zonë mbeten vija të ngushta që përsëriten."
+  ],
+  "image_id": "c-fzw-wiper",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-VOLVO-KONTROLLE",
+   "FZW-ASA-3.1"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Wischer und Waschanlage",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Figura C tregon rezultatin pas pastrimit të xhamit dhe të fshirëses. Gjatë kontrollit gjeni edhe buzën e gomës së fshirëses të çarë. Çfarë duhet të bëni para nisjes?",
+  "options": [
+   "Përdorni vetëm më shumë lëng larës dhe vëzhgoni vijat gjatë udhëtimit.",
+   "Kërkoni zëvendësimin e fshirëses së dëmtuar sipas udhëzimeve dhe provoni përsëri efektin e fshirjes.",
+   "Ndizni fshirëset më shpesh, pa e zëvendësuar fshirësen para nisjes."
+  ],
+  "correct_index": 1,
+  "explanation": "Buza e çarë nuk e kryen funksionin me siguri. Një provë pas zëvendësimit tregon nëse zona e fshirjes pastrohet sërish.",
+  "option_explanations": [
+   "Më shumë lëng nuk e riparon buzën e çarë.",
+   "Në këtë mënyrë hiqet dëmtimi i dukshëm dhe kontrollohet efekti i fshirjes.",
+   "Fshirja më e shpeshtë nuk e ndreq dëmtimin e fshirëses."
+  ],
+  "image_id": "c-fzw-wiper",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-VOLVO-KONTROLLE",
+   "FZW-DVSA-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Serviceplanung",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Karta 1 tregon kilometrazhin e sotëm, karta 2 kufijtë e servisit dhe karta 3 udhëtimin e planifikuar. Servisi duhet bërë jo më vonë se kur të arrihet kufiri i parë. Më 14.10., sa kilometra mbeten nga vlera e shënuar deri te kufiri i kilometrazhit?",
+  "options": [
+   "400 km",
+   "450 km",
+   "600 km"
+  ],
+  "correct_index": 0,
+  "explanation": "287 000 km minus 286 600 km japin 400 km deri në kufirin e kilometrazhit.",
+  "option_explanations": [
+   "Diferenca e dy vlerave të kilometrazhit është 400 km.",
+   "450 km është gjatësia e udhëtimit të planifikuar, jo kilometrazhi i mbetur.",
+   "Tri shifrat e fundit të kilometrazhit të tanishëm nuk japin diferencën deri te kufiri."
+  ],
+  "image_id": "c-fzw-service",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Serviceplanung",
+  "type": "Entscheidung",
+  "difficulty": "Prüfungstraining",
+  "question": "Për këtë kamion vlen kufiri i servisit që arrihet i pari: data ose kilometrazhi. Doni të bëni udhëtimin 450 km të shënuar në figurë më 14.10., pa ndalesë ndërmjetëse. Çfarë duhet ndryshuar?",
+  "options": [
+   "Mbajeni servisin të planifikuar për 16.10., sepse udhëtimi nis para kësaj date.",
+   "Planifikoni servisin para udhëtimit ose caktojini udhëtimin një mjeti tjetër të përshtatshëm.",
+   "Planifikoni servisin pas udhëtimit 450 km, sepse ka rëndësi vetëm kilometrazhi në nisje."
+  ],
+  "correct_index": 1,
+  "explanation": "Me 450 km, kamioni do të arrinte 287 050 km, pra 50 km mbi kufirin e servisit prej 287 000 km. Afati kalendarik nuk e shtyn kufirin e kilometrazhit.",
+  "option_explanations": [
+   "Kufiri i kilometrazhit do të arrihej gjatë udhëtimit, përpara datës së servisit.",
+   "Në këtë mënyrë udhëtimi kryhet pa e tejkaluar kufirin që arrihet i pari.",
+   "Plani i mirëmbajtjes vlen edhe për kilometrat e përshkuar gjatë udhëtimit."
+  ],
+  "image_id": "c-fzw-service",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Mängel dokumentieren",
+  "type": "Dokument lesen",
+  "difficulty": "Anwendung",
+  "question": "Fleta e kontrollit të ndërmarrjes tregon nga e majta numrin e mjetit, problemin e regjistruar, riparimin dhe rikontrollin. Shenja e kontrollit konfirmon hapin përkatës. Cilit kamion i mungon rikontrolli, ndonëse riparimi është dokumentuar?",
+  "options": [
+   "Kamionit 24",
+   "Kamionit 25",
+   "Kamionit 26"
+  ],
+  "correct_index": 1,
+  "explanation": "Te 25 riparimi është konfirmuar, por kutia e rikontrollit është bosh. Te 24 riparimi mbetet për t’u bërë, ndërsa te 26 rikontrolli është konfirmuar.",
+  "option_explanations": [
+   "Këtu mungon që në fillim konfirmimi i riparimit.",
+   "Riparimi është regjistruar, por jo kontrolli pas tij.",
+   "Rikontrolli është konfirmuar tashmë."
+  ],
+  "image_id": "c-fzw-log",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Mängel dokumentieren",
+  "type": "Entscheidung",
+  "difficulty": "Prüfungstraining",
+  "question": "Te kamioni 24 i listuar më sipër është konstatuar një veshje e liruar që ka rëndësi për sigurinë. Cili njoftim për njësinë e planifikimit të mjeteve përputhet me figurën?",
+  "options": [
+   "Përdorni kamionin 24, sepse problemi i regjistruar në fletë konsiderohet i zgjidhur.",
+   "Mbajeni kamionin 24 jashtë qarkullimit dhe raportoni problemin e hapur bashkë me numrin e mjetit dhe vendin.",
+   "Shënoni kamionin 24 si të rikontrolluar, sepse kamioni 26 është rikontrolluar."
+  ],
+  "correct_index": 1,
+  "explanation": "Te 24 nuk janë konfirmuar as riparimi, as rikontrolli. Një problem i pazgjidhur që cenon sigurinë duhet sqaruar dhe ndrequr para përdorimit.",
+  "option_explanations": [
+   "Vetëm regjistrimi nuk provon se problemi është zgjidhur.",
+   "Raporti ia lidh saktë problemin e pazgjidhur mjetit përkatës.",
+   "Miratimi për një kamion tjetër nuk vlen për kamionin 24."
+  ],
+  "image_id": "c-fzw-log",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Arbeitssicherheit",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Doni të parkoni kamionin për një kontroll të planifikuar nga jashtë. Cili vend ka sipërfaqe të rrafshët e të fortë dhe ndodhet larg trafikut kalimtar?",
+  "options": [
+   "Vendi A",
+   "Vendi C",
+   "Vendi B"
+  ],
+  "correct_index": 2,
+  "explanation": "Vendi B është i rrafshët dhe i ndarë nga trafiku. A ndodhet në pjerrësi; te C trafiku kalon ngjitur me zonën e punës.",
+  "option_explanations": [
+   "Pjerrësia e dukshme e vështirëson parkimin e sigurt.",
+   "Mjetet që kalojnë e rrezikojnë kontrollin nga jashtë.",
+   "Terreni është i rrafshët dhe kontrolli kryhet larg trafikut."
+  ],
+  "image_id": "c-fzw-site",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SUVA-SICHERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Arbeitssicherheit",
+  "type": "Verfahren",
+  "difficulty": "Anwendung",
+  "question": "Kamioni qëndron në vendin B. Me motor të fikur duhet të kontrolloni një pjesë të arritshme nga jashtë. Çfarë përgatitjeje nevojitet?",
+  "options": [
+   "Sigurohuni vetëm se kamioni është në terren të rrafshët; lëreni motorin gati për ndezje në çdo kohë.",
+   "Lëreni një person tjetër në ulësen e drejtuesit dhe mos përdorni sigurimin e kërkuar.",
+   "Siguroni kamionin kundër lëvizjes dhe parandaloni ndezjen e paqëllimshme të motorit sipas udhëzimeve të ndërmarrjes."
+  ],
+  "correct_index": 2,
+  "explanation": "Edhe në një vend të përshtatshëm, përgatitja përfshin sigurimin kundër lëvizjes dhe masat për të parandaluar ndezjen e paqëllimshme.",
+  "option_explanations": [
+   "Terreni i rrafshët nuk e zëvendëson sigurimin.",
+   "Prania e një personi tjetër nuk i zëvendëson masat e kërkuara mbrojtëse.",
+   "Përveç vendit të përshtatshëm zbatohen edhe masat e kërkuara të sigurimit."
+  ],
+  "image_id": "c-fzw-site",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SUVA-SICHERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Rundumkontrolle",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Gjatë kontrollit përreth kamionit vëreni se ndriçimi i targës së pasme pulson. Në cilën pikë kontrolloni dritën dhe fiksimin e saj?",
+  "options": [
+   "Përpara, te pika 1.",
+   "Prapa, te pika 3.",
+   "Në anën e majtë të mjetit, te pika 2."
+  ],
+  "correct_index": 1,
+  "explanation": "Te pika 3 arrini te targa e pasme dhe te ndriçimi i saj.",
+  "option_explanations": [
+   "Përpara ndodhen dritat e përparme.",
+   "Te pika 3 arrini te targa e pasme dhe te ndriçimi i saj.",
+   "Nga ana e majtë nuk mund të kontrollohet plotësisht drita në pjesën e pasme."
+  ],
+  "image_id": "c-fzw-round",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-ASA-3.1",
+   "FZW-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Rundumkontrolle",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Gjatë këtij kontrolli duhet të shihni drejtpërdrejt si mbajtësen e targës së pasme, ashtu edhe njësitë e ndriçimit përpara. Cilat dy pika janë në anët e duhura?",
+  "options": [
+   "Pikat 2 dhe 3.",
+   "Pikat 1 dhe 4.",
+   "Pikat 1 dhe 3."
+  ],
+  "correct_index": 2,
+  "explanation": "Pika 1 ndodhet përpara kabinës dhe pika 3 prapa mjetit. Pikat anësore nuk e zëvendësojnë kontrollin pamor të dy skajeve.",
+  "option_explanations": [
+   "Pika 2 është anash dhe nuk e zëvendëson pamjen nga përpara.",
+   "Pika 4 është anash dhe nuk e zëvendëson pamjen nga prapa.",
+   "Këto pika ju lejojnë të kontrolloni si pjesën e përparme, ashtu edhe atë të pasme."
+  ],
+  "image_id": "c-fzw-round",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-ASA-3.1",
+   "FZW-VRV-57"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Batterie",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Bateritë mund të kontrollohen me sy nga jashtë. Te cila bateri fiksuesi është i plotë, por mungon mbulesa e parashikuar e polit pozitiv?",
+  "options": [
+   "Te bateria B.",
+   "Te bateria A.",
+   "Te bateria C."
+  ],
+  "correct_index": 0,
+  "explanation": "Te B fiksuesi është i pandërprerë, por nuk ka mbulesë mbi terminalin e shënuar me plus.",
+  "option_explanations": [
+   "Poli pozitiv është i zbuluar, ndonëse fiksuesi është i pandërprerë.",
+   "Poli pozitiv është i mbuluar dhe fiksuesi është i plotë.",
+   "Mbulesa e polit është vendosur, por këtu fiksuesi është i ndërprerë."
+  ],
+  "image_id": "c-fzw-battery",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Batterie",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Te bateria C, fiksuesi është i ndërprerë si në figurë. Mjeti ndizet normalisht. Si veproni?",
+  "options": [
+   "Raportoni fiksimin me mangësi dhe kërkoni të ndreqet sipas udhëzimeve të prodhuesit para nisjes.",
+   "Vëreni kamionin në përdorim dhe kontrolloni fiksimin vetëm kur të shfaqen vështirësi në ndezje.",
+   "Pastrojeni baterinë vetëm nga jashtë dhe lëreni fiksuesin e ndërprerë ashtu siç është."
+  ],
+  "correct_index": 0,
+  "explanation": "Edhe një bateri që e ndez mjetin normalisht mund të mos jetë e fiksuar mirë. Fiksimi duhet vlerësuar veçmas nga funksioni elektrik.",
+  "option_explanations": [
+   "Mangësia mekanike trajtohet para se mjeti të përdoret.",
+   "Ndezja nuk e provon fiksimin mekanik.",
+   "Pastrimi nuk e rikthen fiksimin e sigurt."
+  ],
+  "image_id": "c-fzw-battery",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Luftfilter und Einsatzbedingungen",
+  "type": "Dokument lesen",
+  "difficulty": "Anwendung",
+  "question": "Plani i përcaktuar posaçërisht për këta dy kamionë tregon kontrollin e radhës të filtrit të ajrit. Te cili kamion bëhet më herët kontrolli i filtrit kur kilometrazhi aktual është i njëjtë?",
+  "options": [
+   "Te kamioni 32.",
+   "Te kamioni 31.",
+   "Të dy kamionët janë po aq pranë afatit."
+  ],
+  "correct_index": 1,
+  "explanation": "Te 31 mbeten 2 000 km deri te kontrolli tjetër; te 32 mbeten 10 000 km.",
+  "option_explanations": [
+   "112 000 km minus 102 000 km japin 10 000 km.",
+   "104 000 km minus 102 000 km japin 2 000 km.",
+   "Kilometrazhi i njëjtë nuk nënkupton interval ose afat të njëjtë kontrolli."
+  ],
+  "image_id": "c-fzw-dust",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Luftfilter und Einsatzbedingungen",
+  "type": "Werkstattplanung",
+  "difficulty": "Prüfungstraining",
+  "question": "Deri tani kamioni 31 është përdorur në kantiere me pluhur. Në të ardhmen doni t’ua ndërroni detyrat dy kamionëve. Si veproni me planet ekzistuese të kontrollit të filtrit të ajrit?",
+  "options": [
+   "Raportoni përdorimin e ri te servisi ose administruesi i flotës dhe kërkoni kontroll të planeve përpara ndonjë ndryshimi.",
+   "Thjesht shkëmbeni midis kamionëve kufijtë e ardhshëm të kilometrazhit të shënuar në grafik.",
+   "Mirëmbajini të dy mjetet në të ardhmen sipas kufirit më të gjatë, sepse kanë të njëjtin kilometrazh aktual."
+  ],
+  "correct_index": 0,
+  "explanation": "Kushtet e përdorimit janë bazë për planifikimin e mirëmbajtjes, por rëndësi kanë edhe përdorimi i deritanishëm dhe plani i secilit mjet. Nuk justifikohet zgjatja e intervalit me nismën tuaj.",
+  "option_explanations": [
+   "Kështu merret parasysh përdorimi i ndryshuar, pa shkëmbyer regjistrimet e deritanishme të mirëmbajtjes.",
+   "Ndërrimi nuk transferon përdorimin e kaluar dhe gjendjen aktuale të mirëmbajtjes.",
+   "I njëjti kilometrazh nuk lejon shpërfilljen e një plani me interval më të shkurtër kontrolli."
+  ],
+  "image_id": "c-fzw-dust",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Winterbetrieb der Waschanlage",
+  "type": "Dokument lesen",
+  "difficulty": "Anwendung",
+  "question": "Tri përzierjet e gatshme në figurë janë të përshtatshme për mjetin dhe përdoren pa hollim. Parashikohet temperaturë deri në −12 °C. Cilat dy i plotësojnë kufijtë e nevojshëm të temperaturës sipas etiketës?",
+  "options": [
+   "Përzierjet A dhe B.",
+   "Përzierjet A dhe C.",
+   "Përzierjet B dhe C."
+  ],
+  "correct_index": 2,
+  "explanation": "Kufijtë e përdorimit, −15 °C dhe −25 °C, janë më të ulët se temperatura e pritshme. Përzierja A është e shënuar vetëm deri në −5 °C.",
+  "option_explanations": [
+   "Kufiri i përzierjes A është më i ngrohtë se temperatura që pritet.",
+   "C mjafton, por A jo.",
+   "Të dyja etiketat e mbulojnë temperaturën −12 °C."
+  ],
+  "image_id": "c-fzw-washer",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-ASA-3.1",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Winterbetrieb der Waschanlage",
+  "type": "Verfahren",
+  "difficulty": "Prüfungstraining",
+  "question": "Zgjidhni përzierjen B. Në rezervuarin e larësit të xhamit ka ende një sasi të panjohur lëngu veror. Çfarë tregon etiketa B për mbrojtjen nga ngrirja pasi thjesht të shtoni përzierjen?",
+  "options": [
+   "Vlera vlen për përzierjen B të paholluar; nga ajo nuk përcaktohet kufiri i ngrirjes për përmbajtjen e panjohur të rezervuarit.",
+   "Përmbajtja e re mbrohet deri në vlerën e etiketës B sapo përzierja B të përbëjë pjesën më të madhe.",
+   "Përmbajtja e re merr vetvetiu kufirin e ngrirjes së lëngut që duron më shumë të ftohtin."
+  ],
+  "correct_index": 0,
+  "explanation": "Etiketa B i referohet produktit. Pa e ditur përbërjen e lëngjeve të përziera në rezervuar, nga etiketa nuk nxirret kufiri i tij i ngrirjes.",
+  "option_explanations": [
+   "Dallohet saktë përzierja e gatshme nga një përbërje e panjohur pas përzierjes.",
+   "Vetëm përqindja më e madhe nuk vërteton kufirin e temperaturës.",
+   "Pas përzierjes nuk vlen automatikisht vlera më e ulët e dy kufijve të temperaturës."
+  ],
+  "image_id": "c-fzw-washer",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-ASA-3.1",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Aufbau und Verschlüsse",
+  "type": "Bildinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Grafikët paraqesin të njëjtën mbyllëse të ndarjes anësore për vegla. Sipas manualit, shuli duhet të kapet plotësisht pas mbajtëses. Në cilën mbyllëse shuli e prek mbajtësen, por nuk kapet pas saj?",
+  "options": [
+   "Te mbyllësja B.",
+   "Te mbyllësja A.",
+   "Te mbyllësja C."
+  ],
+  "correct_index": 1,
+  "explanation": "Te A shuli ndalet në skajin e përparmë të mbajtëses. Te B kapet plotësisht pas saj; te C shuli është dukshëm i hapur.",
+  "option_explanations": [
+   "Këtu shuli kapet plotësisht pas mbajtëses.",
+   "Shuli prek mbajtësen, por nuk e kap.",
+   "Këtu shuli ende nuk e prek fare mbajtësen."
+  ],
+  "image_id": "c-fzw-latch",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Aufbau und Verschlüsse",
+  "type": "Entscheidung",
+  "difficulty": "Prüfungstraining",
+  "question": "Pas servisit, ndarja me mbyllësen A mbetet në pozitën e ilustruar edhe pas përpjekjes për ta mbyllur. Çfarë duhet bërë para nisjes?",
+  "options": [
+   "Konsiderojeni të mbyllur nëse kapaku rri rrafsh me sipërfaqen kur e shtypni lehtë.",
+   "Hiqni veglat dhe përdoreni mjetin pa e kontrolluar kapakun e pasiguruar.",
+   "Mos e përdorni mjetin deri në fiksim të sigurt dhe kërkoni që të kontrollohet mbyllësja."
+  ],
+  "correct_index": 2,
+  "explanation": "Shuli që vetëm prek mbajtësen nuk e garanton kyçjen. Edhe një ndarje bosh duhet mbyllur në mënyrë që kapaku të mos hapet nga ana e trafikut.",
+  "option_explanations": [
+   "Kapaku që rri rrafsh nuk provon se shuli është kapur.",
+   "Heqja e ngarkesës nuk e siguron kapakun.",
+   "Shkaku sqarohet përpara përdorimit dhe sigurohet mbyllja e duhur."
+  ],
+  "image_id": "c-fzw-latch",
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-DVSA-KONTROLLE",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Öl nachfüllen",
+  "type": "Verfahren",
+  "difficulty": "Anwendung",
+  "question": "Pas kontrollit të kërkuar të nivelit duhet të shtoni vetëm llojin e vajit të miratuar në manual. Bidoni që keni shënon të njëjtën klasë viskoziteti, por nuk përmend miratimin e kërkuar nga prodhuesi. Si veproni?",
+  "options": [
+   "Përdorni bidonin, sepse klasa e njëjtë e viskozitetit e zëvendëson miratimin e prodhuesit.",
+   "Përdorni pak vaj motori të çfarëdoshëm, sepse miratimi kërkohet vetëm kur ndërrohet i gjithë vaji.",
+   "Verifikoni miratimin ose kërkoni të sigurohet vaji i përshtatshëm; mos u mbështetni vetëm te klasa e viskozitetit."
+  ],
+  "correct_index": 2,
+  "explanation": "Klasa e viskozitetit nuk përshkruan të gjitha kërkesat e prodhuesit. Miratimi duhet respektuar edhe kur vetëm shtoni vaj.",
+  "option_explanations": [
+   "Vetëm viskoziteti nuk dëshmon se vaji është miratuar.",
+   "Sasia më e vogël nuk e shfuqizon kërkesën e prodhuesit.",
+   "Përshtatshmëria vlerësohet sipas kërkesës konkrete të prodhuesit."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Kühlflüssigkeit und Winterservice",
+  "type": "Verfahren",
+  "difficulty": "Grundlagen",
+  "question": "Gjatë servisit dimëror, niveli i lëngut ftohës është midis shenjave. Plani i mirëmbajtjes kërkon edhe kontrollin e mbrojtjes nga ngrirja. Si veproni?",
+  "options": [
+   "Kërkoni që mbrojtja nga ngrirja të kontrollohet veçmas sipas udhëzimeve të prodhuesit.",
+   "Shënoni kontrollin e mbrojtjes nga ngrirja si të kryer, sepse niveli është në rregull.",
+   "Zëvendësoni kontrollin duke parë temperaturën e lëngut ftohës pasi motori të ngrohet."
+  ],
+  "correct_index": 0,
+  "explanation": "Shenjat tregojnë sasinë në rezervuar, jo përbërjen. Prandaj niveli i duhur nuk provon se mbrojtja nga ngrirja është e mjaftueshme.",
+  "option_explanations": [
+   "Kontrolli veçmas përcakton veçorinë që kërkon plani i mirëmbajtjes.",
+   "Niveli brenda kufijve tregon vetëm se sasia është në rregull.",
+   "Treguesi i temperaturës nuk mat mbrojtjen nga ngrirja të përzierjes."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-KUEHL",
+   "FZW-SCANIA-PLAN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Wartungsplan und Abfahrtskontrolle",
+  "type": "Abgrenzung",
+  "difficulty": "Grundlagen",
+  "question": "Kamioni u kthye dje nga servisi i rregullt. Sot e merrni për udhëtimin e parë të turnit tuaj. Si veproni me kontrollin e parashikuar para nisjes?",
+  "options": [
+   "Shtyjeni kontrollin deri në fund të turnit; servisi e mbulon përdorimin e parë.",
+   "Kryeni kontrollin e parashikuar para nisjes; servisi nuk e zëvendëson.",
+   "Shihni vetëm librin e servisit dhe bëjeni kontrollin e mjetit vetëm nëse shfaqet paralajmërim."
+  ],
+  "correct_index": 1,
+  "explanation": "Servisi dhe kontrolli para nisjes kanë qëllime të ndryshme. Kontrolli vlerëson gjendjen aktuale të mjetit menjëherë para përdorimit.",
+  "option_explanations": [
+   "Koha pas udhëtimit nuk zëvendëson kontrollin para udhëtimit.",
+   "Në këtë mënyrë dalloni edhe ndryshimet që mund të kenë ndodhur që nga servisi.",
+   "Vetëm dokumentet dhe treguesit nuk zbulojnë të gjitha problemet e dukshme."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-ASA-3.1",
+   "FZW-SCANIA-PLAN",
+   "FZW-VOLVO-KONTROLLE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Sichere Kontrollen",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Për kontrollin parandalues, duhet të shihni nga sipër një vend të kabinës që arrihet me vështirësi. Ndërmarrja ka siguruar një platformë të përshtatshme pune. Si veproni?",
+  "options": [
+   "Përdoreni platformën e siguruar për këtë qëllim sipas udhëzimeve.",
+   "Hipni mbi faqen anësore të gomës, sepse kamioni qëndron në tokë.",
+   "Hipni mbi mbrojtësen anësore kundër futjes nën mjet, nëse ajo nuk lëshon kur i ngarkoni fillimisht peshën."
+  ],
+  "correct_index": 0,
+  "explanation": "Platforma e parashikuar e punës siguron një vend të përshtatshëm për të qëndruar. Gomat dhe mbrojtësja kundër futjes nën mjet nuk janë pika të parashikuara e të sigurta ngjitjeje për këtë punë.",
+  "option_explanations": [
+   "Për këtë punë është siguruar mjeti i përshtatshëm.",
+   "Faqja anësore e gomës nuk është vend i parashikuar e i sigurt pune.",
+   "Fakti që një pjesë nuk lëshon nuk do të thotë se mund të përdoret për t’u ngjitur në mënyrë të sigurt."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SUVA-SICHERN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Reparatur und Termin",
+  "type": "Entscheidung",
+  "difficulty": "Prüfungstraining",
+  "question": "Një takim i përshpejtuar në servis lidhet me një problem tashmë të konstatuar që rrezikon sigurinë e kamionit tuaj. Afati i zakonshëm i mirëmbajtjes është vetëm pas tri javësh. Cili vendim është i drejtë?",
+  "options": [
+   "Vazhdoni ta përdorni deri në servisin e zakonshëm, sepse plani i udhëtimeve është përgatitur tashmë.",
+   "Mbani afatin e rregullt dhe kufizoni përdorimin vetëm në udhëtime të shkurtra.",
+   "Kërkoni të ndreqet problemi përpara përdorimit të mëtejshëm, pavarësisht afatit të rregullt të mirëmbajtjes."
+  ],
+  "correct_index": 2,
+  "explanation": "Afati i mëvonshëm i mirëmbajtjes parandaluese nuk e shtyn trajtimin e një problemi të njohur që cenon sigurinë. Edhe një udhëtim i shkurtër mund të jetë i rrezikshëm.",
+  "option_explanations": [
+   "Plani i përdorimit nuk ka përparësi ndaj sigurisë së mjetit.",
+   "Rruga më e shkurtër nuk e bën problemin të padëmshëm.",
+   "Urgjenca e problemit përcakton kohën e ndreqjes."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-SCANIA-PLAN",
+   "FZW-SVG-29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-FZW-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.10",
+  "topic": "Saubere Kennzeichnung",
+  "type": "Entscheidung",
+  "difficulty": "Anwendung",
+  "question": "Pas larjes dimërore, në targën e pasme dhe në dy reflektorë kanë mbetur shtresa akulli. Dritat e pasme funksionojnë. Çfarë duhet bërë ende para nisjes?",
+  "options": [
+   "Pastrojeni targën që të lexohet dhe zbuloni të dy reflektorët.",
+   "Pastroni vetëm targën, sepse dritat e pasme i zëvendësojnë reflektorët.",
+   "Zbuloni vetëm reflektorët, sepse targa reflekton që nga fabrika."
+  ],
+  "correct_index": 0,
+  "explanation": "Identifikimi i kërkuar duhet të jetë i lexueshëm. Reflektorët e pastër duhen përveç dritave funksionale.",
+  "option_explanations": [
+   "Kështu përmbushen të dyja kërkesat e veçanta.",
+   "Dritat e pasme funksionale nuk i zëvendësojnë reflektorët e papastër.",
+   "Ndërtimi i targës nuk garanton lexueshmëri nëse ajo mbulohet me akull."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "FZW-VZV-2.10",
+   "FZW-ASA-2.2",
+   "FZW-VRV-57",
+   "FZW-ASA-3.1"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ }
+]

@@ -1,0 +1,23 @@
+{
+ "c-gam-001": "Dağıtım aracı verileri. İzin verilen toplam ağırlık 16 000 kg, boş ağırlık 9 200 kg, üreticinin izin verdiği azami teknik ağırlık 18 000 kg.",
+ "c-gam-002": "Yapı malzemeleri tartı fişi. Yüklemeden önce 11 350 kg, sonra 17 650 kg. İzin verilen toplam ağırlık 18 000 kg.",
+ "c-gam-003": "Teslimat seferinin ilk durağı. Hareket öncesi tartı 15 800 kg. Müşteride boşaltılan 2 400 kg. Geri alınan boş ambalaj 480 kg.",
+ "c-gam-004": "Palet siparişi. Kalan taşıma payı 3 100 kg. Palet başına mal 475 kg; boş palet 25 kg.",
+ "c-gam-005": "İki dingilli aracın dingil tartımı. Ön dingil 6,4 t, arka dingil 10,8 t. İzin verilen toplam ağırlık 18,0 t.",
+ "c-gam-006": "İki destek noktasında yük dağılımı. Dingil mesafesi 4,0 m. Kasa 2,0 t. Ön dingilden uzaklık 3,0 m.",
+ "c-gam-007": "Üç dingilli araç tartı tutanağı. Ön dingil 7,6 t, arka dingil 1: 8,1 t, arka dingil 2: 8,3 t.",
+ "c-gam-008": "Römorklarda çift dingil karşılaştırması. A grubu 0,95 m, B grubu 1,00 m, C grubu 1,30 m.",
+ "c-gam-009": "Üçlü dingil grubu, üç düzen. P: iki aralık da 1,30 m; Q: iki aralık da 1,40 m; R: iki aralık da 1,45 m.",
+ "c-gam-010": "Karayolu sürüşünde tahrik dingilleri. Katarın fiilî ağırlığı 36 t. Tahrik dingilindeki ağırlık 8,6 t. Tasarıma bağlı azami hız 80 km/sa.",
+ "c-gam-011": "Değiştirilebilir üstyapılı araç verileri. İzin verilen toplam ağırlık 26 000 kg, üstyapı olmadan boş ağırlık 10 800 kg, boş üstyapı 3 200 kg.",
+ "c-gam-012": "Çekici-yarı römork katarının tartımı. Çekici bağlantısız 7,8 t, yarı römorka bağlı 16,2 t. Yarı römorkun dingilleri toplam 19,6 t.",
+ "c-gam-013": "Tahrikten kaynaklanan ek ağırlık. Esas iki dingilli araç 18,0 t. Emisyonsuz tahrik; tahrik sisteminin ek ağırlığı 1,3 t.",
+ "c-gam-014": "Taşıma kabıyla bağlantılı sefer. İsviçre’deki demiryolu terminalinde aktarma. Kap 45 fitlik konteyner; yük konteynerde kalıyor.",
+ "c-gam-015": "İki üstyapının genişlik karşılaştırması. Kuru yük kasası 2,57 m; soğutmalı kasa 2,59 m. Soğutmalı kasanın yan duvarı 46 mm.",
+ "c-gam-016": "Makine yüklemesinin yandan görünüşü. Yükleme yüzeyi yerden 1,18 m, altlık 0,12 m, makine 2,74 m.",
+ "c-gam-017": "Kamyon-römork katarının uzunluk ölçümü. Motorlu taşıt 9,80 m, boş ara 0,95 m, römorkun üstyapı önünden arkasına kadar 7,85 m.",
+ "c-gam-018": "Römorksuz kamyon seçimi. S, iki dingil, 17,9 t. T, üç dingil, 25,6 t. U, dört dingil, 32,4 t.",
+ "c-gam-019": "Tartı alanında tek tekerlek tartıları. Ön sol 3 350 kg, ön sağ 3 650 kg, arka dingil toplam 10 250 kg.",
+ "c-gam-020": "Kamyon-römork katarında iki sınır. Motorlu taşıt tartıda 17,4 t, ön aks grubu döner tablalı römork tartıda 16,8 t. Ruhsatta izin verilen katar ağırlığı 35,0 t.",
+ "c-res-holz": "Direksiyon düzeninin merkezi ile kirişin ön ucu arası 2,80 m. Arka dingil merkezi ile aracın arkası arası 3,80 m. Aracın arkası ile kirişin arka ucu arası 0,80 m."
+}

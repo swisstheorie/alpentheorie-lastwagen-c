@@ -1,0 +1,22 @@
+{
+ "c-bra-s01": "Alimentazione d’aria. A: aria aspirata → compressore. B: essiccatore d’aria. C: serbatoio d’aria.",
+ "c-bra-s02": "Regolazione della mandata. Esempio: inserimento a 8,0 bar, disinserimento a 10,0 bar. La pressione del serbatoio cala a partire da 10,0 bar.",
+ "c-bra-s03": "Due circuiti di riserva. Alimentazione d’aria comune. Uscite protette I e II. Un serbatoio per circuito.",
+ "c-bra-s04": "Indicazione prima della partenza. Soglia secondo le istruzioni: 7,0 bar per circuito. Circuito I: 7,6 bar; circuito II: 6,4 bar.",
+ "c-bra-s05": "Frenatura di servizio. 1: riserva d’aria. 2: valvola del pedale del freno. 3: cilindro a membrana.",
+ "c-bra-s06": "Valvola relè, asse posteriore. P: tubazione corta dal serbatoio locale; S: condotta di comando dalla valvola del pedale; Z: condotta verso il cilindro del freno.",
+ "c-bra-s07": "Accumulatore a molla, sezione di stazionamento. Posizione P: camera di rilascio scaricata all’atmosfera. Posizione F: camera sotto pressione di rilascio. Riserva di forza: molla precaricata.",
+ "c-bra-s08": "Freno a disco in sezione. X: disco rotante; Y: due pastiglie contrapposte; Z: pinza del freno.",
+ "c-bra-s09": "Freno a tamburo, camma a S. A: asta di spinta e leva; B: camma a S girevole; C: ganasce nel tamburo.",
+ "c-bra-s10": "Frenatura in funzione del carico, stesso comando al pedale. Veicolo L: asse posteriore poco carico; veicolo S: asse posteriore molto carico.",
+ "c-bra-s11": "ABS, frenata su carreggiata bagnata. Istante I: entrambe le ruote girano. II: la ruota sinistra rallenta rapidamente. Il veicolo continua ad avanzare.",
+ "c-bra-s12": "Tre blocchi collegati: sensore, centralina e modulatore. Sotto, un percorso indipendente dell’aria compressa dal serbatoio al cilindro.",
+ "c-bra-s13": "Rimorchio, freno a due condotte. R: condotta di alimentazione. G: condotta pneumatica del freno. H: serbatoio sul rimorchio.",
+ "c-bra-s14": "Percorso in pendenza. P: prima del dosso; Q: lunga discesa; R: curva stretta alla fine.",
+ "c-bra-s15": "Rallentatore idrodinamico. R: rotore sull’albero; S: statore fisso alla scatola; W: fluido di lavoro.",
+ "c-bra-s16": "Rallentatore elettrico. 1: bobine magnetiche fisse; 2: dischi metallici rotanti; 3: traferro.",
+ "c-bra-s17": "Lavoro di frenatura, confronto in piano. Tragitto A: 12 t a 40 km/h; tragitto B: 24 t a 40 km/h; tragitto C: 12 t a 80 km/h.",
+ "c-bra-s18": "Modello dello spazio di frenata, carreggiata in piano. Velocità prima della frenata: 20 m/s. Decelerazione costante: 4 m/s². Tempo di reazione prima della frenata: 1,0 s.",
+ "c-bra-s19": "Scheda di prova di tenuta. Veicolo immobilizzato, prova prescritta: 60 s. Calo ammesso secondo la scheda: 0,3 bar. Misura dopo la stabilizzazione: 8,2 → 7,7 bar.",
+ "c-bra-s20": "Limitatore di velocità, N3. Autocarro diesel ordinario, di nuova immatricolazione. Targhetta del limitatore: 90 km/h. Autostrada svizzera, limite segnalato: 100 km/h."
+}

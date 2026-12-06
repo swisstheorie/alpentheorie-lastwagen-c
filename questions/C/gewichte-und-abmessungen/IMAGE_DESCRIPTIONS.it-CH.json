@@ -1,0 +1,23 @@
+{
+ "c-gam-001": "Dati del veicolo di distribuzione. Peso totale 16 000 kg; peso a vuoto 9 200 kg; peso garantito 18 000 kg.",
+ "c-gam-002": "Scontrino di pesatura, materiali da costruzione. Prima del carico 11 350 kg; dopo il carico 17 650 kg; peso totale 18 000 kg.",
+ "c-gam-003": "Giro di consegne, prima fermata. Peso alla partenza 15 800 kg; scarico presso il cliente 2 400 kg; ritiro di imballaggi vuoti 480 kg.",
+ "c-gam-004": "Ordine su pallet. Margine di peso 3 100 kg; merce per pallet 475 kg; pallet vuoto 25 kg.",
+ "c-gam-005": "Pesatura per asse, veicolo a due assi. Asse anteriore 6,4 t; asse posteriore 10,8 t; peso totale 18,0 t.",
+ "c-gam-006": "Ripartizione del carico su due appoggi. Passo 4,0 m; cassa 2,0 t; distanza dall’asse anteriore 3,0 m.",
+ "c-gam-007": "Verbale di pesatura, veicolo a tre assi. Asse anteriore 7,6 t; asse posteriore 1: 8,1 t; asse posteriore 2: 8,3 t.",
+ "c-gam-008": "Confronto tra gruppi di due assi di rimorchio. Gruppo A 0,95 m; gruppo B 1,00 m; gruppo C 1,30 m.",
+ "c-gam-009": "Gruppo di tre assi, tre versioni. P: entrambe le distanze di 1,30 m; Q: 1,40 m; R: 1,45 m.",
+ "c-gam-010": "Assi motori, marcia su strada. Peso effettivo del convoglio 36 t; asse motore 8,6 t; velocità massima per costruzione 80 km/h.",
+ "c-gam-011": "Carrozzeria amovibile, dati del veicolo. Peso totale 26 000 kg; peso a vuoto senza carrozzeria 10 800 kg; carrozzeria vuota 3 200 kg.",
+ "c-gam-012": "Autoarticolato, pesatura. Trattore sganciato 7,8 t; trattore agganciato 16,2 t; complesso degli assi del semirimorchio 19,6 t.",
+ "c-gam-013": "Peso supplementare della propulsione. Base: veicolo a due assi, 18,0 t. Propulsione a emissioni zero: peso supplementare dovuto alla propulsione 1,3 t.",
+ "c-gam-014": "Contenitore, tratta di collegamento. Trasbordo in un terminal ferroviario svizzero; container da 45 piedi; la merce rimane nel container.",
+ "c-gam-015": "Confronto fra le larghezze delle carrozzerie. Per merci secche 2,57 m; frigorifera 2,59 m; parete laterale della carrozzeria frigorifera 46 mm.",
+ "c-gam-016": "Caricamento di una macchina, vista laterale. Piano di carico a 1,18 m da terra; supporto 0,12 m; macchina 2,74 m.",
+ "c-gam-017": "Misura della lunghezza di un autotreno. Autoveicolo 9,80 m; spazio libero 0,95 m; rimorchio dal fronte della carrozzeria alla coda 7,85 m.",
+ "c-gam-018": "Scelta di un autocarro senza rimorchio. S: due assi, 17,9 t; T: tre assi, 25,6 t; U: quattro assi, 32,4 t.",
+ "c-gam-019": "Area di pesatura, bilance per singola ruota. Anteriore sinistra 3 350 kg; anteriore destra 3 650 kg; asse posteriore in totale 10 250 kg.",
+ "c-gam-020": "Due limiti, autotreno. Autoveicolo pesato a 17,4 t; rimorchio con carrello anteriore girevole pesato a 16,8 t; peso del convoglio secondo la licenza 35,0 t.",
+ "c-res-holz": "Dal centro del dispositivo di sterzo all’estremità anteriore della trave: 2,80 m. Dal centro dell’asse posteriore alla coda del veicolo: 3,80 m. Dalla coda all’estremità posteriore della trave: 0,80 m."
+}

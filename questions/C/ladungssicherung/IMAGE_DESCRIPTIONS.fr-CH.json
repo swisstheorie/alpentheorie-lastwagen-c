@@ -1,0 +1,15 @@
+{
+ "ls14-01": "Vue de dessus de trois dispositions de caisses identiques. A symétrique, B à droite et C à gauche de l’axe longitudinal en pointillé.",
+ "ls14-02": "Deux caisses de même hauteur sur la même ligne de base. Le point se trouve à environ un tiers de la hauteur en A et aux trois quarts en B.",
+ "ls14-03": "Vue de dessus, cabine à l’avant. A pointe dans le sens de la marche, B vers l’arrière et C vers la droite.",
+ "ls14-04": "Deux flèches verticales dirigées vers le bas. A porte la valeur 1200 daN, B la valeur 600 daN.",
+ "ls14-05": "Deux appuis avec une force de poids de 800 daN chacun. A : μ 0,30 ; B : μ 0,60. Les deux surfaces de contact sont propres et sèches.",
+ "ls14-06": "Vue de dessus, cabine en haut. En A, le bord supérieur de la caisse coïncide avec le bord supérieur de la plateforme. En B et C, une partie libre de la plateforme est visible entre les deux bords.",
+ "ls14-07": "Coupe A : sangle passant par-dessus la caisse. Coupe B : un seul brin d’arrimage direct à gauche. Vues partielles, pas des plans d’arrimage complets.",
+ "ls14-08": "Extrait schématique d’une étiquette : LC 2500 daN, STF 350 daN et SHF 50 daN.",
+ "ls14-09": "Un brin de sangle dans chaque cas. A forme 30 degrés et B 75 degrés avec la plateforme horizontale.",
+ "ls14-10": "Trois états de la sangle. A : sangle entaillée ; B : étiquette manquante ; C : sangle vrillée.",
+ "ls14-11": "Vues latérales schématiques d’un rouleau à axe transversal et d’une caisse dont l’arête supérieure vive est repérée. Sens de la marche vers la droite.",
+ "ls14-12": "Palettes entre deux barrières transversales. En haut, les deux palettes ; en bas, après le déchargement de la palette 2, un vide derrière la palette 1.",
+ "c-res-achse": "Trois variantes avec le centre de gravité devant, au-dessus ou derrière le même essieu."
+}

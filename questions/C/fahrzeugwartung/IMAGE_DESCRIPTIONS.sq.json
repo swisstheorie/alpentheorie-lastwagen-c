@@ -1,0 +1,14 @@
+{
+ "c-fzw-oil": "Nga maja e shufrës lart: te A kufiri i gjurmës së vajit dhe dy vijat; te B vija e parë, kufiri i gjurmës dhe vija e dytë; te C të dyja vijat dhe kufiri i gjurmës.",
+ "c-fzw-cool": "Tri pamje të nivelit me të njëjtat dy vija të ndërprera. Nga fundi lart te 1 dhe 2: vija e poshtme, sipërfaqja e lëngut, vija e sipërme. Te 3: sipërfaqja, vija e poshtme, vija e sipërme.",
+ "c-fzw-light": "Tre xhama shpërndarës drite me të njëjtën formë: A me njolla balte; B i pastër me një çarje të dukshme e të degëzuar; C i pastër dhe i padëmtuar.",
+ "c-fzw-wiper": "Tri prova fshirësesh në zona të shënuara njësoj. A ka gjurmë të gjera uji, B një zonë pa gjurmë, C disa vija të holla. Pikat jashtë zonës së fshirjes janë të njëjta në të gjitha figurat.",
+ "c-fzw-service": "Plani i mirëmbajtjes së mjetit: karta 1 me simbolin e shpejtësimatësit tregon 286 600 km më 14.10; karta 2 me simbolin e veglës tregon afatin e servisit në 287 000 km ose më 16.10; karta 3 me simbolin e itinerarit tregon udhëtimin e planifikuar prej 450 km më 14.10.",
+ "c-fzw-log": "Fletë kontrolli e ndërmarrjes me kolonat mjeti, shënimi i defektit, riparimi dhe rikontrolli. Te 24 është shënuar vetëm defekti; te 25 është shënuar defekti dhe konfirmuar riparimi; te 26 është bërë edhe rikontrolli. Shenja miratimi dhe fusha bosh, pa etiketa me tekst.",
+ "c-fzw-site": "Tre vende parkimi: A me pjerrësi të dukshme, B sipërfaqe e sheshtë dhe e shtruar e ndërmarrjes, larg trafikut, C sipërfaqe e sheshtë pranë pjesës së rrugës ku qarkullojnë mjetet. Pamje anësore origjinale të thjeshtuara.",
+ "c-fzw-round": "Pamje nga lart e kamionit, me kabinën djathtas dhe pjesën e pasme majtas. Numri 1 përpara, 2 në anën e majtë të mjetit, 3 prapa, 4 në anën e djathtë. Dritat e përparme dhe të pasme ndihmojnë në orientim.",
+ "c-fzw-battery": "Tri skica të thjeshtuara të baterive. A ka mbulesë në polin pozitiv dhe mbajtëse të pandërprerë; B polin pozitiv të zbuluar dhe mbajtëse të pandërprerë; C mbulesë në polin pozitiv dhe mbajtëse me ndërprerje të dukshme.",
+ "c-fzw-dust": "Dy plane të veçanta kontrolli për filtrin e ajrit: mjeti 31 ka simbolin e pluhurit në 102 000 km, me kontrollin e radhës në 104 000 km; mjeti 32 në 102 000 km, me kontrollin e radhës në 112 000 km. Vlerat janë shembuj të trilluar, jo udhëzime të përgjithshme të prodhuesit.",
+ "c-fzw-washer": "Tre enë të paraqitura njësoj me përzierje të gatshme për larjen e xhamit. Kufijtë e përdorimit: A −5 °C, B −15 °C, C −25 °C. Pa marka produktesh ose etiketa shpjeguese me tekst.",
+ "c-fzw-latch": "Shul skematik në të njëjtën ndarje veglash, në tri gjendje: A mbaron te skaji i përparmë i mbajtëses, B kalon përmes saj dhe kapet nga pas, C qëndron i pjerrët dhe i hapur. Ngjyrat dhe kornizat janë neutrale dhe identike."
+}
