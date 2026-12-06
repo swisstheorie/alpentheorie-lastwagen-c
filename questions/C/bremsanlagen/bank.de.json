@@ -1,0 +1,2482 @@
+[
+  {
+    "id": "C-BRA-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Luftversorgung",
+    "type": "Funktionsverständnis",
+    "difficulty": "Grundwissen",
+    "question": "In welchem Abschnitt wird mechanische Antriebsarbeit in den Aufbau von Luftdruck umgesetzt?",
+    "options": [
+      "Bei B.",
+      "Bei A.",
+      "Bei C."
+    ],
+    "correct_index": 1,
+    "explanation": "Der Kompressor verdichtet angesaugte Luft.",
+    "option_explanations": [
+      "Der Trockner entzieht der Luft Feuchtigkeit.",
+      "Der Kompressor verdichtet angesaugte Luft.",
+      "Der Behälter speichert bereits verdichtete Luft."
+    ],
+    "image_id": "c-bra-s01",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SUP"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Luftversorgung",
+    "type": "Funktionsverständnis",
+    "difficulty": "Grundwissen",
+    "question": "Welches Problem soll das Bauteil B besonders bei Frost vermindern?",
+    "options": [
+      "Eisbildung in pneumatischen Ventilen.",
+      "Nachlassen der Reibwirkung an heissen Scheiben.",
+      "Blockieren eines entlasteten Rads."
+    ],
+    "correct_index": 0,
+    "explanation": "Weniger Feuchtigkeit bedeutet weniger Kondensat, das gefrieren kann.",
+    "option_explanations": [
+      "Weniger Feuchtigkeit bedeutet weniger Kondensat, das gefrieren kann.",
+      "Der Trockner beeinflusst die Temperatur der Radbremsen nicht.",
+      "Dafür ist die Schlupfregelung zuständig."
+    ],
+    "image_id": "c-bra-s01",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SUP"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Luftversorgung",
+    "type": "Funktionsverständnis",
+    "difficulty": "Grundwissen",
+    "question": "Weshalb kann eine einzelne Betriebsbremsung unmittelbar aus C versorgt werden, auch wenn der Kompressor gerade nicht fördert?",
+    "options": [
+      "Der Lufttrockner fördert während der Bremsung weiter.",
+      "Das Bremspedal verdichtet bei jedem Hub die benötigte Luft.",
+      "Verdichtete Luft steht als gespeicherte Energie bereit."
+    ],
+    "correct_index": 2,
+    "explanation": "Der Behälter puffert den momentanen Luftbedarf der Bremse.",
+    "option_explanations": [
+      "Trocknen ersetzt die Verdichtung nicht.",
+      "Das Pedal dosiert die Zufuhr aus dem Vorrat.",
+      "Der Behälter puffert den momentanen Luftbedarf der Bremse."
+    ],
+    "image_id": "c-bra-s01",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SUP"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Förderregelung",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Der Kompressor hat bei 10,0 bar abgeschaltet. Der Druck sinkt auf 9,0 bar. Was erwartet man bei der dargestellten Zweipunktregelung?",
+    "options": [
+      "Die Förderung setzt bei 9,0 bar wieder ein.",
+      "Der Regler entleert den Behälter bis 8,0 bar.",
+      "Die Förderung bleibt vorerst unterbrochen."
+    ],
+    "correct_index": 2,
+    "explanation": "Beim Absinken setzt sie erst an der unteren Schaltschwelle wieder ein.",
+    "option_explanations": [
+      "Der Mittelwert ist kein Schaltpunkt.",
+      "Er steuert die Förderung und erzwingt keinen solchen Druckabbau.",
+      "Beim Absinken setzt sie erst an der unteren Schaltschwelle wieder ein."
+    ],
+    "image_id": "c-bra-s02",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SUP"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Förderregelung",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Wie gross ist die Schaltspanne im gezeigten Fahrzeugbeispiel?",
+    "options": [
+      "8,0 bar",
+      "2,0 bar",
+      "9,0 bar"
+    ],
+    "correct_index": 1,
+    "explanation": "10,0 − 8,0 = 2,0 bar.",
+    "option_explanations": [
+      "Das ist der Einschaltdruck, nicht der Abstand der Schaltpunkte.",
+      "10,0 − 8,0 = 2,0 bar.",
+      "Das ist die Mitte zwischen den beiden Schwellen."
+    ],
+    "image_id": "c-bra-s02",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SUP"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Förderregelung",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Beim Füllen steigt der Druck von unten auf 8,5 bar. Der Fahrer erwartet bereits das Abschalten. Welche Angabe entscheidet hier?",
+    "options": [
+      "Der letzte Messwert von 8,5 bar.",
+      "Die obere Schwelle von 10,0 bar.",
+      "Die untere Schwelle von 8,0 bar."
+    ],
+    "correct_index": 1,
+    "explanation": "Während des Füllens ist der Abschaltwert massgebend.",
+    "option_explanations": [
+      "Ein Zwischenwert löst bei dieser Regelung keine Umschaltung aus.",
+      "Während des Füllens ist der Abschaltwert massgebend.",
+      "Sie bestimmt das Wiedereinsetzen der Förderung bei sinkendem Druck."
+    ],
+    "image_id": "c-bra-s02",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SUP"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Zwei Vorratskreise",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Warum sind die beiden Vorräte im Schema gegeneinander geschützt?",
+    "options": [
+      "Der zweite Kreis soll ausschliesslich die Feststellbremse bedienen.",
+      "Beide Behälter sollen sich bei einem Leck gleich schnell entleeren.",
+      "Ein Druckverlust in einem Kreis soll den anderen nicht vollständig entleeren."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Trennung erhält einen Luftvorrat für die verbleibende Bremsfunktion.",
+    "option_explanations": [
+      "Hier sind zwei Betriebsbremskreise dargestellt.",
+      "Gerade diesen gemeinsamen Druckverlust soll die Schutzfunktion begrenzen.",
+      "Die Trennung erhält einen Luftvorrat für die verbleibende Bremsfunktion."
+    ],
+    "image_id": "c-bra-s03",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SUP"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Zwei Vorratskreise",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Kreis I verliert während der Fahrt Druck, Kreis II bleibt gefüllt. Was folgt für die Bremswirkung?",
+    "options": [
+      "Mit dem ersten Druckabfall ist jede Betriebsbremswirkung aufgehoben.",
+      "Eine Restbremswirkung kann bleiben, die volle Wirkung ist nicht gesichert.",
+      "Die Bremsleistung bleibt in jedem Fall vollständig erhalten."
+    ],
+    "correct_index": 1,
+    "explanation": "Der verbleibende Kreis wirkt nur über die ihm zugeordneten Bremsen.",
+    "option_explanations": [
+      "Der geschützte zweite Vorrat kann noch Bremsungen ermöglichen.",
+      "Der verbleibende Kreis wirkt nur über die ihm zugeordneten Bremsen.",
+      "Ein intakter Kreis ersetzt die ausgefallenen Bremsen nicht vollständig."
+    ],
+    "image_id": "c-bra-s03",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SUP"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Zwei Vorratskreise",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Welche Anzeige würde beim Vergleich der beiden Vorräte den Zustand von Kreis I verdecken?",
+    "options": [
+      "Ein eigener Druckwert für Kreis I.",
+      "Zwei getrennte Druckwerte mit Kreisbezeichnung.",
+      "Eine Anzeige nur für den Druck in Kreis II."
+    ],
+    "correct_index": 2,
+    "explanation": "Der intakte Kreis kann weiter normalen Druck anzeigen.",
+    "option_explanations": [
+      "Er zeigt unmittelbar den betroffenen Vorrat.",
+      "Damit ist der Unterschied zwischen den Kreisen sichtbar.",
+      "Der intakte Kreis kann weiter normalen Druck anzeigen."
+    ],
+    "image_id": "c-bra-s03",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SUP"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Anzeige vor der Abfahrt",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Die vorgeschriebene Druckkontrolle erfolgt am gesicherten Fahrzeug. Welche Entscheidung ergibt sich aus beiden Anzeigen?",
+    "options": [
+      "Abfahren, weil der Mittelwert genau 7,0 bar beträgt.",
+      "Abfahren, weil Kreis I mehr als die Vorgabe aufweist.",
+      "Gesichert stehen bleiben, bis auch Kreis II den vorgeschriebenen Wert erreicht."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Vorgabe gilt für jeden Kreis einzeln.",
+    "option_explanations": [
+      "Ein Mittelwert ersetzt die Freigabe beider Kreise nicht.",
+      "Die Reserve in I hebt den zu niedrigen Druck in II nicht auf.",
+      "Die Vorgabe gilt für jeden Kreis einzeln."
+    ],
+    "image_id": "c-bra-s04",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.2",
+      "BRA-SUP"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Anzeige vor der Abfahrt",
+    "type": "Berechnung",
+    "difficulty": "Grundwissen",
+    "question": "Wie viel Druck fehlt dem schwächeren Kreis bis zum fahrzeugspezifischen Freigabewert?",
+    "options": [
+      "0,4 bar",
+      "1,2 bar",
+      "0,6 bar"
+    ],
+    "correct_index": 2,
+    "explanation": "7,0 − 6,4 = 0,6 bar.",
+    "option_explanations": [
+      "Bei weiteren 0,4 bar wären erst 6,8 bar erreicht.",
+      "Das ist die Differenz zwischen den beiden Anzeigen.",
+      "7,0 − 6,4 = 0,6 bar."
+    ],
+    "image_id": "c-bra-s04",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.2",
+      "BRA-SUP"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Anzeige vor der Abfahrt",
+    "type": "Funktionsverständnis",
+    "difficulty": "Prüfungstraining",
+    "question": "Kreis II steigt auf 7,2 bar. Die rote Bremswarnung bleibt nach dem vorgesehenen Selbsttest aktiv. Wie entscheiden Sie?",
+    "options": [
+      "Fahrzeug gesichert lassen und die Warnung nach Anleitung klären.",
+      "Losfahren, weil beide Zahlen jetzt über der Freigabeschwelle liegen.",
+      "Den Mittelwert erneut berechnen und bei über 7 bar starten."
+    ],
+    "correct_index": 0,
+    "explanation": "Ausreichender Vorratsdruck allein erklärt eine weiterhin aktive Bremswarnung nicht.",
+    "option_explanations": [
+      "Ausreichender Vorratsdruck allein erklärt eine weiterhin aktive Bremswarnung nicht.",
+      "Die Zahlen entkräften die verbleibende Warnung nicht.",
+      "Der Mittelwert liefert keine Aussage über die Ursache der Warnung."
+    ],
+    "image_id": "c-bra-s04",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.2",
+      "BRA-SUP"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Betriebsbremsung",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "Der Fahrer hält das Pedal in einer mittleren Stellung. Welche Aufgabe hat Station 2 bei der konventionellen Anlage?",
+    "options": [
+      "Bei jeder Betätigung den vollen Vorratsdruck weiterleiten.",
+      "Den Vorratsbehälter auf Pedaldruck nachfüllen.",
+      "Einen der Betätigung entsprechenden Bremsdruck einsteuern."
+    ],
+    "correct_index": 2,
+    "explanation": "Das Ventil dosiert die Verbindung zwischen Vorrat und Arbeitsseite.",
+    "option_explanations": [
+      "Eine dosierbare Betriebsbremsung benötigt abgestufte Drücke.",
+      "Dafür ist die Luftversorgung zuständig.",
+      "Das Ventil dosiert die Verbindung zwischen Vorrat und Arbeitsseite."
+    ],
+    "image_id": "c-bra-s05",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SERV"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Betriebsbremsung",
+    "type": "Funktionsverständnis",
+    "difficulty": "Grundwissen",
+    "question": "Welche Energieumwandlung findet bei Station 3 statt?",
+    "options": [
+      "Raddrehung erzeugt elektrischen Steuerstrom.",
+      "Luftdruck erzeugt mechanische Betätigungskraft.",
+      "Pedalkraft erzeugt den Druck im Vorratsbehälter."
+    ],
+    "correct_index": 1,
+    "explanation": "Der Druck wirkt auf die Membran und bewegt die Druckstange.",
+    "option_explanations": [
+      "Ein Membranzylinder ist kein Raddrehzahlsensor.",
+      "Der Druck wirkt auf die Membran und bewegt die Druckstange.",
+      "Der Zylinder wird aus dem Vorrat beaufschlagt."
+    ],
+    "image_id": "c-bra-s05",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SERV"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Betriebsbremsung",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Der Fahrer löst das Pedal vollständig. Was geschieht mit der Luft auf der Arbeitsseite von 3 bei dieser Betriebsbremse?",
+    "options": [
+      "Sie fliesst unter höherem Druck in den Vorratsbehälter zurück.",
+      "Sie verbleibt unter Bremsdruck an der Membran.",
+      "Sie entweicht über die dafür vorgesehenen Ventile."
+    ],
+    "correct_index": 2,
+    "explanation": "Der Druckabbau erlaubt die Rückstellung der Radbremse.",
+    "option_explanations": [
+      "Die Arbeitsluft wird bei diesem System entlüftet.",
+      "Damit bliebe die Bremse angelegt.",
+      "Der Druckabbau erlaubt die Rückstellung der Radbremse."
+    ],
+    "image_id": "c-bra-s05",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SERV"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-016",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Relaisventil · Hinterachse",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Über welchen Anschluss gelangt beim Bremsen die Luftmenge für den hinteren Bremszylinder in das Relaisventil?",
+    "options": [
+      "Über S.",
+      "Über Z.",
+      "Über P."
+    ],
+    "correct_index": 2,
+    "explanation": "Der nahe Behälter liefert die Arbeitsluft.",
+    "option_explanations": [
+      "Diese Leitung übermittelt die pneumatische Anforderung.",
+      "Z führt die Arbeitsluft vom Ventil zum Zylinder.",
+      "Der nahe Behälter liefert die Arbeitsluft."
+    ],
+    "image_id": "c-bra-s06",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SERV",
+      "BRA-WAB"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-017",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Relaisventil · Hinterachse",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Welchen Vorteil hat die dargestellte Anordnung bei grossem Abstand zum Fahrerplatz?",
+    "options": [
+      "Der lange Weg dient der Steuerung, der grosse Luftstrom hat einen kurzen Weg.",
+      "Der Zylinderdruck wird unabhängig vom Pedal immer gleich hoch.",
+      "Der Fahrer braucht an der Hinterachse keinen Vorratsdruck mehr."
+    ],
+    "correct_index": 0,
+    "explanation": "So kann sich der Bremszylinderdruck an der Hinterachse rascher aufbauen.",
+    "option_explanations": [
+      "So kann sich der Bremszylinderdruck an der Hinterachse rascher aufbauen.",
+      "Die Dosierung folgt weiterhin der Anforderung.",
+      "Das Relaisventil nutzt gerade den örtlichen Vorrat."
+    ],
+    "image_id": "c-bra-s06",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SERV",
+      "BRA-WAB"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-018",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Relaisventil · Hinterachse",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Am Anschluss S liegt bei betätigtem Pedal ein Steuersignal an. Was lässt sich daraus allein ableiten?",
+    "options": [
+      "Der örtliche Vorrat ist vollständig gefüllt.",
+      "Die Bremsanforderung erreicht das Relaisventil.",
+      "Der Bremszylinder hat seine volle Kraft erreicht."
+    ],
+    "correct_index": 1,
+    "explanation": "Für die tatsächliche Wirkung müssen auch Versorgung, Ausgang und Radbremse funktionieren.",
+    "option_explanations": [
+      "Der Steuerdruck misst nicht den Inhalt des Vorratsbehälters.",
+      "Für die tatsächliche Wirkung müssen auch Versorgung, Ausgang und Radbremse funktionieren.",
+      "Ein Signal belegt weder den Ausgangsdruck noch die mechanische Wirkung."
+    ],
+    "image_id": "c-bra-s06",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SERV",
+      "BRA-WAB"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-019",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Federspeicher · Parkteil",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "Was hält das Fahrzeug in Stellung P bei intakter Federspeicherbremse fest?",
+    "options": [
+      "Der Luftdruck in der Lösekammer.",
+      "Ein dauernd anliegender Betriebsbremsdruck.",
+      "Die mechanische Federkraft."
+    ],
+    "correct_index": 2,
+    "explanation": "Beim Entlüften kann die Speicherfeder die Radbremse betätigen.",
+    "option_explanations": [
+      "Diese Kammer ist in Stellung P entlüftet.",
+      "Zum mechanischen Festhalten braucht der Parkteil keinen Betriebsbremsdruck.",
+      "Beim Entlüften kann die Speicherfeder die Radbremse betätigen."
+    ],
+    "image_id": "c-bra-s07",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SPR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-020",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Federspeicher · Parkteil",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Weshalb lässt sich die Federspeicherbremse bei fehlendem Lösedruck nicht normal in Stellung F bringen?",
+    "options": [
+      "Die Feder muss vor dem Lösen durch das Bremspedal gefüllt werden.",
+      "Die entlüftete Kammer hält die Feder bereits zusammengedrückt.",
+      "Zum Zurückdrücken der Speicherfeder fehlt die pneumatische Kraft."
+    ],
+    "correct_index": 2,
+    "explanation": "Erst ausreichend hoher Lösedruck wirkt der Feder entgegen.",
+    "option_explanations": [
+      "Eine Feder speichert mechanische Energie und wird nicht mit Luft gefüllt.",
+      "Gerade der Lösedruck hält die Feder in dieser Lage.",
+      "Erst ausreichend hoher Lösedruck wirkt der Feder entgegen."
+    ],
+    "image_id": "c-bra-s07",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SPR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-021",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Federspeicher · Parkteil",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Am gesicherten Fahrzeug wird der Parkteil von P nach F geschaltet. Was ist für den Schutz vor Wegrollen entscheidend?",
+    "options": [
+      "Die Sicherung muss auch beim Lösen der Parkbremse wirksam bleiben.",
+      "Die Neutralstellung des Getriebes hält den Lastwagen fest.",
+      "Der aufgebaute Lösedruck genügt als Wegrollsicherung."
+    ],
+    "correct_index": 0,
+    "explanation": "Mit dem Lösedruck entfällt die Haltekraft des Parkteils.",
+    "option_explanations": [
+      "Mit dem Lösedruck entfällt die Haltekraft des Parkteils.",
+      "Neutralstellung erzeugt keine Haltekraft an den Rädern.",
+      "Dieser Druck hebt die Wirkung der Speicherfeder auf."
+    ],
+    "image_id": "c-bra-s07",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SPR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-022",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Scheibenbremse · Querschnitt",
+    "type": "Funktionsverständnis",
+    "difficulty": "Grundwissen",
+    "question": "Wo entsteht die zum Verzögern genutzte Reibung?",
+    "options": [
+      "Zwischen X und Y.",
+      "Zwischen X und der Radnabe.",
+      "Zwischen Z und seiner Befestigung."
+    ],
+    "correct_index": 0,
+    "explanation": "Die angepressten Beläge wirken auf beide Seiten der drehenden Scheibe.",
+    "option_explanations": [
+      "Die angepressten Beläge wirken auf beide Seiten der drehenden Scheibe.",
+      "Die Scheibe dreht sich zusammen mit der Nabe.",
+      "Die Befestigung dient der Kraftübertragung und ist keine vorgesehene Reibfläche."
+    ],
+    "image_id": "c-bra-s08",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-RAD"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-023",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Scheibenbremse · Querschnitt",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Welche Aussage beschreibt die Bewegung der Bauteile während einer normalen Bremsung?",
+    "options": [
+      "X dreht mit dem Rad, Y wird an X gedrückt.",
+      "X und Y drehen gleich schnell miteinander.",
+      "Y dreht mit dem Rad, X steht fest."
+    ],
+    "correct_index": 0,
+    "explanation": "So entsteht ein der Raddrehung entgegenwirkendes Moment.",
+    "option_explanations": [
+      "So entsteht ein der Raddrehung entgegenwirkendes Moment.",
+      "Ohne Relativbewegung gäbe es während der Verzögerung nicht die erforderliche Gleitreibung.",
+      "Hier sind drehendes und abgestütztes Bauteil vertauscht."
+    ],
+    "image_id": "c-bra-s08",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-RAD"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-024",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Scheibenbremse · Querschnitt",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Die Betätigungskraft auf Y steigt bei unverändertem Reibwert. Welche Grösse nimmt an der Scheibe unmittelbar zu?",
+    "options": [
+      "Das Reibmoment.",
+      "Der wirksame Scheibendurchmesser.",
+      "Der Vorratsdruck im Behälter."
+    ],
+    "correct_index": 0,
+    "explanation": "Mehr Anpresskraft ergibt bei gleichem wirksamem Radius und Reibwert mehr Bremsmoment.",
+    "option_explanations": [
+      "Mehr Anpresskraft ergibt bei gleichem wirksamem Radius und Reibwert mehr Bremsmoment.",
+      "Er wird durch die Geometrie der Bremse bestimmt.",
+      "Eine erhöhte Anpresskraft lädt den Behälter nicht auf."
+    ],
+    "image_id": "c-bra-s08",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-RAD"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-025",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Trommelbremse · S-Nocken",
+    "type": "Funktionsverständnis",
+    "difficulty": "Grundwissen",
+    "question": "Welche Bewegung überträgt A bei einer Bremsbetätigung auf die Nockenwelle?",
+    "options": [
+      "Der Hub der Druckstange wird in eine Drehbewegung umgesetzt.",
+      "Die Druckstange dreht die Bremstrommel gegen die Fahrtrichtung.",
+      "Die Druckstange zieht die Backen radial nach innen."
+    ],
+    "correct_index": 0,
+    "explanation": "Der Hebel dreht die mit dem Nocken verbundene Welle.",
+    "option_explanations": [
+      "Der Hebel dreht die mit dem Nocken verbundene Welle.",
+      "Die Trommel ist mit dem Rad verbunden.",
+      "Zum Bremsen müssen die Backen an der Innenseite der Trommel anliegen."
+    ],
+    "image_id": "c-bra-s09",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-RAD"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-026",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Trommelbremse · S-Nocken",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Wie wirkt B auf die Bremsbacken C?",
+    "options": [
+      "Er spreizt die Backen zur Trommel hin.",
+      "Er presst zwei Beläge von aussen gegen eine Scheibe.",
+      "Er spannt die Feder im Parkteil mit Druckluft."
+    ],
+    "correct_index": 0,
+    "explanation": "Die Nockenform setzt die Drehung in eine Spreizbewegung um.",
+    "option_explanations": [
+      "Die Nockenform setzt die Drehung in eine Spreizbewegung um.",
+      "Das beschreibt eine Scheibenbremse.",
+      "Der S-Nocken gehört zur mechanischen Betätigung an der Radbremse."
+    ],
+    "image_id": "c-bra-s09",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-RAD"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-027",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Trommelbremse · S-Nocken",
+    "type": "Funktionsverständnis",
+    "difficulty": "Prüfungstraining",
+    "question": "Welche Folge hat übermässiges Spiel zwischen C und Trommel für den nutzbaren Zylinderhub?",
+    "options": [
+      "Der benötigte Hub bleibt gleich, solange der Vorratsdruck stimmt.",
+      "Mehr Hub steht für den Kraftaufbau nach dem Anliegen bereit.",
+      "Ein grösserer Hubanteil wird bis zum Anliegen der Beläge verbraucht."
+    ],
+    "correct_index": 2,
+    "explanation": "Damit sinkt die verbleibende Hubreserve für die Bremsbetätigung.",
+    "option_explanations": [
+      "Der Vorratsdruck beseitigt kein mechanisches Spiel.",
+      "Der zusätzliche Leerweg verbraucht gerade diese Reserve.",
+      "Damit sinkt die verbleibende Hubreserve für die Bremsbetätigung."
+    ],
+    "image_id": "c-bra-s09",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-RAD"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-028",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Lastabhängige Bremsung",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Warum steuert ein mechanischer ALB-Regler im dargestellten Teillastbereich bei L weniger Bremsdruck zur Hinterachse ein?",
+    "options": [
+      "Die Vorderachse ist bei leerem Aufbau automatisch ungebremst.",
+      "Die leicht belasteten Räder können weniger Bremskraft auf die Fahrbahn übertragen.",
+      "Der Vorratsbehälter enthält bei leerem Aufbau grundsätzlich weniger Luft."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Anpassung vermindert ihre Blockierneigung.",
+    "option_explanations": [
+      "Die Hinterachsregelung schaltet die Vorderachsbremse nicht ab.",
+      "Die Anpassung vermindert ihre Blockierneigung.",
+      "Die ALB berücksichtigt die Achslast und nicht den Tankinhalt der Luftversorgung."
+    ],
+    "image_id": "c-bra-s10",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-ALB"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-029",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Lastabhängige Bremsung",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Welches Signal eignet sich bei einem blattgefederten Lastwagen für die mechanische Erfassung des Lastzustands?",
+    "options": [
+      "Die lastabhängige Lage der Achse zum Rahmen.",
+      "Die Stellung des Gaspedals.",
+      "Der Druck im Vorratsbehälter."
+    ],
+    "correct_index": 0,
+    "explanation": "Die Einfederung kann über ein Gestänge auf den Regler übertragen werden.",
+    "option_explanations": [
+      "Die Einfederung kann über ein Gestänge auf den Regler übertragen werden.",
+      "Sie beschreibt den Antriebswunsch, nicht die Achslast.",
+      "Er soll auch bei leerer Ladefläche ausreichend hoch sein."
+    ],
+    "image_id": "c-bra-s10",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-ALB"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-030",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Lastabhängige Bremsung",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Was unterscheidet die ALB-Anpassung bei L und S von einem ABS-Eingriff?",
+    "options": [
+      "Die ALB regelt die Fahrgeschwindigkeit auf einen festen Wert.",
+      "Die ALB benötigt als Auslöser einen vollständig blockierten Reifen.",
+      "Die ALB berücksichtigt die Belastung schon ohne drohendes Blockieren."
+    ],
+    "correct_index": 2,
+    "explanation": "Sie passt die Bremskraftverteilung an die Achslast an.",
+    "option_explanations": [
+      "Ein Bremskraftregler ist kein Geschwindigkeitsbegrenzer.",
+      "Die lastabhängige Verteilung arbeitet bereits vorher.",
+      "Sie passt die Bremskraftverteilung an die Achslast an."
+    ],
+    "image_id": "c-bra-s10",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-ALB"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-031",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "ABS · Bremsung auf nasser Fahrbahn",
+    "type": "Funktionsverständnis",
+    "difficulty": "Grundwissen",
+    "question": "Bei II erkennt das ABS links drohendes Blockieren. Welche Druckänderung kann das Rad wieder anlaufen lassen?",
+    "options": [
+      "Vorratsdruck im gesamten Fahrzeug ablassen.",
+      "Bremsdruck am betroffenen Rad vermindern.",
+      "Bremsdruck am betroffenen Rad erhöhen."
+    ],
+    "correct_index": 1,
+    "explanation": "Weniger Bremsmoment lässt das Rad wieder zur Fahrgeschwindigkeit aufschliessen.",
+    "option_explanations": [
+      "Die Regelung erfolgt gezielt an den geregelten Rädern oder Kanälen.",
+      "Weniger Bremsmoment lässt das Rad wieder zur Fahrgeschwindigkeit aufschliessen.",
+      "Mehr Bremsmoment verstärkt die Blockierneigung."
+    ],
+    "image_id": "c-bra-s11",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-EBS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-032",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "ABS · Bremsung auf nasser Fahrbahn",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Welche Information benötigt das ABS, um die im Bild beschriebene Änderung zu erkennen?",
+    "options": [
+      "Nur die eingeschaltete Getriebestufe.",
+      "Den zeitlichen Verlauf der Raddrehzahlen.",
+      "Nur den Füllstand beider Bremsluftbehälter."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Sensoren liefern die Grundlage zum Erkennen der Blockierneigung.",
+    "option_explanations": [
+      "Sie zeigt das Verhalten der einzelnen Räder nicht.",
+      "Die Sensoren liefern die Grundlage zum Erkennen der Blockierneigung.",
+      "Er beschreibt die Energiereserve und nicht den Radlauf."
+    ],
+    "image_id": "c-bra-s11",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-EBS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-033",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "ABS · Bremsung auf nasser Fahrbahn",
+    "type": "Funktionsverständnis",
+    "difficulty": "Prüfungstraining",
+    "question": "Welchen fahrdynamischen Vorteil bringt es in dieser Situation, wenn das Vorderrad wieder rollt?",
+    "options": [
+      "Der Reifen bekommt unabhängig von der Nässe mehr Haftung als auf trockener Strasse.",
+      "Es kann wieder besser Seitenführung zum Lenken aufbauen.",
+      "Das Fahrzeug hält unabhängig vom Lenkeinschlag seine ursprüngliche Richtung."
+    ],
+    "correct_index": 1,
+    "explanation": "Ein blockierendes Rad verliert einen grossen Teil seiner Seitenführung.",
+    "option_explanations": [
+      "ABS regelt innerhalb der verfügbaren Haftung.",
+      "Ein blockierendes Rad verliert einen grossen Teil seiner Seitenführung.",
+      "Die Fahrtrichtung hängt weiterhin von Lenkung und Seitenführung ab."
+    ],
+    "image_id": "c-bra-s11",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-EBS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-034",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "EBS · Signal und Energie",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Welcher Weg im Schema dient der schnellen Übermittlung des Fahrerwunsches?",
+    "options": [
+      "Vom Pedalgeber über die Elektronik zum Achsmodulator.",
+      "Vom Raddrehzahlsensor zur Elektronik.",
+      "Vom Vorrat über den Modulator zum Zylinder."
+    ],
+    "correct_index": 0,
+    "explanation": "Hier wird der Bremswunsch elektrisch übertragen.",
+    "option_explanations": [
+      "Hier wird der Bremswunsch elektrisch übertragen.",
+      "Dieser Weg meldet die Radbewegung zurück.",
+      "Das ist der Weg der pneumatischen Arbeitsenergie."
+    ],
+    "image_id": "c-bra-s12",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-EBS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-035",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "EBS · Signal und Energie",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Welche Aufgabe übernimmt der Achsmodulator an der Schnittstelle der beiden oberen Wege?",
+    "options": [
+      "Er füllt durch mechanische Verdichtung den Vorratsbehälter.",
+      "Er setzt den vorgegebenen Sollwert in geregelten Bremsdruck um.",
+      "Er wandelt die gesamte Fahrzeugbewegung in elektrische Energie um."
+    ],
+    "correct_index": 1,
+    "explanation": "Dazu steuert er die Be- und Entlüftung der Arbeitsseite.",
+    "option_explanations": [
+      "Dafür ist der Kompressor zuständig.",
+      "Dazu steuert er die Be- und Entlüftung der Arbeitsseite.",
+      "Der dargestellte Modulator ist kein Generator."
+    ],
+    "image_id": "c-bra-s12",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-EBS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-036",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "EBS · Signal und Energie",
+    "type": "Funktionsverständnis",
+    "difficulty": "Prüfungstraining",
+    "question": "Der elektrische Signalweg ist schnell. Warum braucht dieses EBS trotzdem ausreichend Druck im Vorrat?",
+    "options": [
+      "Der Vorrat wird nur für den Fall eines ABS-Eingriffs gebraucht.",
+      "Die Radbremszylinder werden weiterhin pneumatisch betätigt.",
+      "Der Vorrat speichert die Raddrehzahlsignale für die Elektronik."
+    ],
+    "correct_index": 1,
+    "explanation": "Ein elektrischer Sollwert allein erzeugt dort keine Anpresskraft.",
+    "option_explanations": [
+      "Auch eine normale Betriebsbremsung benötigt Arbeitsluft.",
+      "Ein elektrischer Sollwert allein erzeugt dort keine Anpresskraft.",
+      "Der Behälter speichert Druckluft."
+    ],
+    "image_id": "c-bra-s12",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-EBS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-037",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Anhänger · Zweileitungsbremse",
+    "type": "Funktionsverständnis",
+    "difficulty": "Grundwissen",
+    "question": "Welche Verbindung füllt H am angekuppelten, konventionell gebremsten Anhänger?",
+    "options": [
+      "G",
+      "Der elektrische ABS-Anschluss",
+      "R"
+    ],
+    "correct_index": 2,
+    "explanation": "Die Vorratsleitung versorgt die Anlage mit Druckluft.",
+    "option_explanations": [
+      "Die Bremsleitung übermittelt die dosierte Bremsanforderung.",
+      "Dieser Anschluss führt keine Druckluft.",
+      "Die Vorratsleitung versorgt die Anlage mit Druckluft."
+    ],
+    "image_id": "c-bra-s13",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-TRL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-038",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Anhänger · Zweileitungsbremse",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Das Zugfahrzeug bremst dosiert. Welche Änderung erwartet man an G bei rein pneumatischer Steuerung?",
+    "options": [
+      "Der Druck bleibt unabhängig vom Pedal immer auf Vorratsniveau.",
+      "Der Druck fällt bei jeder normalen Bremsung auf null.",
+      "Der Steuerdruck steigt entsprechend der Anforderung."
+    ],
+    "correct_index": 2,
+    "explanation": "Das Anhängerbremsventil nutzt dieses Signal zur Bremsdosierung.",
+    "option_explanations": [
+      "Dann wäre über G keine Dosierung möglich.",
+      "Druckabbau in der Vorratsleitung ist nicht der normale Bremsbefehl an G.",
+      "Das Anhängerbremsventil nutzt dieses Signal zur Bremsdosierung."
+    ],
+    "image_id": "c-bra-s13",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-TRL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-039",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Anhänger · Zweileitungsbremse",
+    "type": "Funktionsverständnis",
+    "difficulty": "Prüfungstraining",
+    "question": "Warum ist H nahe bei den Anhängerbremsen angeordnet?",
+    "options": [
+      "Die Arbeitsluft für die Anhängerbremsung steht vor Ort bereit.",
+      "Der Anhänger kann deshalb auf jede Bremssteuerung verzichten.",
+      "Der Anhänger erhält dadurch eine vom Zugfahrzeug unabhängige Luftproduktion."
+    ],
+    "correct_index": 0,
+    "explanation": "Der Bremsbefehl kann vor Ort eine grössere Luftmenge freigeben.",
+    "option_explanations": [
+      "Der Bremsbefehl kann vor Ort eine grössere Luftmenge freigeben.",
+      "Eine dosierte Bremsung benötigt weiterhin eine Anforderung.",
+      "Ein Behälter verdichtet selbst keine Luft."
+    ],
+    "image_id": "c-bra-s13",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-TRL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-040",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Gefällstrecke",
+    "type": "Funktionsverständnis",
+    "difficulty": "Grundwissen",
+    "question": "Wo planen Sie bei voller Beladung Gang und Einfahrgeschwindigkeit für den Abstieg?",
+    "options": [
+      "Erst am Kurveneingang R.",
+      "Erst in der Mitte von Q.",
+      "Bei P."
+    ],
+    "correct_index": 2,
+    "explanation": "Vor dem Gefälle lässt sich eine für den Abstieg geeignete Ausgangslage herstellen.",
+    "option_explanations": [
+      "Dort müssen Geschwindigkeit und Gang schon zur Kurve passen.",
+      "Bis dahin kann bereits unnötig viel Geschwindigkeit aufgebaut sein.",
+      "Vor dem Gefälle lässt sich eine für den Abstieg geeignete Ausgangslage herstellen."
+    ],
+    "image_id": "c-bra-s14",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-DOWN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-041",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Gefällstrecke",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "In Q hält die Dauerbremse das gewählte Tempo allein nicht mehr. Wie reagieren Sie bei griffiger Fahrbahn?",
+    "options": [
+      "Den Lastwagen beschleunigen lassen, bis die nächste Kurve näherkommt.",
+      "Mit der Betriebsbremse kontrolliert verlangsamen und die Gefällfahrt mit geeigneterem Tempo fortsetzen.",
+      "Das Getriebe auf Neutral schalten und weiterrollen."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Geschwindigkeit muss beherrschbar bleiben, ohne die Reibbremsen dauernd zu überlasten.",
+    "option_explanations": [
+      "Dadurch steigt die später abzubauende Bewegungsenergie.",
+      "Die Geschwindigkeit muss beherrschbar bleiben, ohne die Reibbremsen dauernd zu überlasten.",
+      "Damit kann insbesondere die Motorbremswirkung entfallen."
+    ],
+    "image_id": "c-bra-s14",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-DOWN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-042",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Gefällstrecke",
+    "type": "Funktionsverständnis",
+    "difficulty": "Prüfungstraining",
+    "question": "Vor R muss der Lastwagen deutlich langsamer werden. Wann bauen Sie den wesentlichen Geschwindigkeitsüberschuss ab?",
+    "options": [
+      "Erst bei grösstem Lenkeinschlag.",
+      "Noch auf dem geraderen Abschnitt vor der Kurve.",
+      "Erst nach dem Kurvenscheitel."
+    ],
+    "correct_index": 1,
+    "explanation": "Beim Einlenken wird zusätzlich Seitenführung benötigt.",
+    "option_explanations": [
+      "Dann müssen die Reifen zugleich hohe Längs- und Seitenkräfte übertragen.",
+      "Beim Einlenken wird zusätzlich Seitenführung benötigt.",
+      "Die Einfahrgeschwindigkeit wäre bereits zu hoch."
+    ],
+    "image_id": "c-bra-s14",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-DOWN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-043",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Hydrodynamischer Retarder",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Welche Wechselwirkung erzeugt hier ein Bremsmoment an der Welle?",
+    "options": [
+      "W erzeugt ein Magnetfeld im Stator.",
+      "S drückt zwei trockene Beläge auf R.",
+      "R beschleunigt W, S lenkt die Strömung um."
+    ],
+    "correct_index": 2,
+    "explanation": "Der Impulsaustausch der Flüssigkeit wirkt der Rotordrehung entgegen.",
+    "option_explanations": [
+      "Ein magnetischer Wirkmechanismus gehört zur Wirbelstrombremse.",
+      "Die hydrodynamische Wirkung beruht auf Strömung statt auf Belagreibung.",
+      "Der Impulsaustausch der Flüssigkeit wirkt der Rotordrehung entgegen."
+    ],
+    "image_id": "c-bra-s15",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-HYD"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-044",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Hydrodynamischer Retarder",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Bei diesem Retarder wird die Wärme über einen Wärmetauscher an den Kühlkreislauf abgegeben. Warum kann die Dauerleistung auf langem Gefälle begrenzt sein?",
+    "options": [
+      "Die Bremsluftbehälter müssen die gesamte Gefälleenergie aufnehmen.",
+      "Die entstehende Wärme muss fortlaufend abgeführt werden.",
+      "Der Stator benötigt für jede Bremsung neue Reibbeläge."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Wärmeabfuhr begrenzt die dauerhaft nutzbare Bremsleistung.",
+    "option_explanations": [
+      "Diese Energie gelangt hier in den Wärmehaushalt des Retarders.",
+      "Die Wärmeabfuhr begrenzt die dauerhaft nutzbare Bremsleistung.",
+      "Rotor und Stator arbeiten hydrodynamisch ohne solche Beläge."
+    ],
+    "image_id": "c-bra-s15",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-HYD"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-045",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Hydrodynamischer Retarder",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Was geschieht mit der hydrodynamischen Bremswirkung, wenn der Lastwagen bis zum Stillstand ausrollt und R stillsteht?",
+    "options": [
+      "Sie fällt mit ausbleibender Rotorbewegung weg.",
+      "Sie geht in eine mechanische Feststellwirkung über.",
+      "Sie erreicht bei stillstehendem Rotor ihren höchsten Wert."
+    ],
+    "correct_index": 0,
+    "explanation": "Ohne Relativbewegung entsteht kein entsprechender Arbeitsstrom der Flüssigkeit.",
+    "option_explanations": [
+      "Ohne Relativbewegung entsteht kein entsprechender Arbeitsstrom der Flüssigkeit.",
+      "Der Retarder verriegelt die Welle nicht.",
+      "Ohne Rotordrehung fehlt der Energieeintrag in die Strömung."
+    ],
+    "image_id": "c-bra-s15",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-HYD"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-046",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Elektrischer Retarder",
+    "type": "Situation",
+    "difficulty": "Grundwissen",
+    "question": "Was entsteht in Bauteil 2, wenn die Spulen eingeschaltet sind und sich die Welle dreht?",
+    "options": [
+      "Hydraulischer Arbeitsdruck.",
+      "Pneumatischer Steuerdruck.",
+      "Wirbelströme."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Bewegung im Magnetfeld induziert Ströme im leitenden Rotor.",
+    "option_explanations": [
+      "Der gezeigte Retarder arbeitet ohne hydrodynamischen Arbeitsraum.",
+      "Die Rotorscheiben enthalten keine pneumatische Steuerschaltung.",
+      "Die Bewegung im Magnetfeld induziert Ströme im leitenden Rotor."
+    ],
+    "image_id": "c-bra-s16",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-TEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-047",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Elektrischer Retarder",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Warum ist beim Bremsen kein Schleifkontakt über den Spalt 3 erforderlich?",
+    "options": [
+      "Das Magnetfeld wirkt über den Luftspalt.",
+      "Die Spulen ziehen die Scheiben bis zum Reibschluss zusammen.",
+      "Die Scheiben speichern die Bremsenergie ausschliesslich als Druckluft."
+    ],
+    "correct_index": 0,
+    "explanation": "Induzierte Ströme erzeugen das entgegenwirkende Drehmoment.",
+    "option_explanations": [
+      "Induzierte Ströme erzeugen das entgegenwirkende Drehmoment.",
+      "Der Luftspalt soll bei bestimmungsgemässer Funktion bestehen bleiben.",
+      "Der Retarder wandelt die Energie vor allem in Wärme um."
+    ],
+    "image_id": "c-bra-s16",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-TEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-048",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Elektrischer Retarder",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Wohin gelangt ein wesentlicher Teil der abgebauten Bewegungsenergie bei diesem Wirbelstromretarder?",
+    "options": [
+      "Als Wärme in die Rotoren und von dort an die Umgebung.",
+      "Als elektrische Ladung direkt in die Starterbatterie.",
+      "Als gespeicherte Spannung in die Federspeicher."
+    ],
+    "correct_index": 0,
+    "explanation": "Die induzierten Ströme erwärmen das leitende Material.",
+    "option_explanations": [
+      "Die induzierten Ströme erwärmen das leitende Material.",
+      "Ein Wirbelstromretarder ist keine Rekuperationsbremse.",
+      "Die Federspeicher sind von diesem Energiepfad getrennt."
+    ],
+    "image_id": "c-bra-s16",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-TEL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-049",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Bremsarbeit · Vergleich auf ebener Strecke",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Welches Verhältnis der Bewegungsenergien ergibt sich für B gegenüber A?",
+    "options": [
+      "1 : 1",
+      "4 : 1",
+      "2 : 1"
+    ],
+    "correct_index": 2,
+    "explanation": "Bei gleicher Geschwindigkeit verdoppelt die doppelte Masse die Energie.",
+    "option_explanations": [
+      "Die unterschiedliche Masse verändert die Energie.",
+      "Quadratisch geht die Geschwindigkeit ein, nicht die Masse.",
+      "Bei gleicher Geschwindigkeit verdoppelt die doppelte Masse die Energie."
+    ],
+    "image_id": "c-bra-s17",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-ENER"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-050",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Bremsarbeit · Vergleich auf ebener Strecke",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Welche Fahrt erfordert beim Abbremsen bis zum Stillstand die grösste Energieabgabe? Andere Fahrwiderstände bleiben unberücksichtigt.",
+    "options": [
+      "Fahrt B.",
+      "Fahrt A.",
+      "Fahrt C."
+    ],
+    "correct_index": 2,
+    "explanation": "Gegenüber A hat C die vierfache Energie, B die doppelte.",
+    "option_explanations": [
+      "Die doppelte Masse ergibt weniger Energie als bei C die doppelte Geschwindigkeit.",
+      "A hat sowohl gegenüber B als auch gegenüber C weniger Energie.",
+      "Gegenüber A hat C die vierfache Energie, B die doppelte."
+    ],
+    "image_id": "c-bra-s17",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-ENER"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-051",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Bremsarbeit · Vergleich auf ebener Strecke",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Fahrt C wird zunächst auf die Geschwindigkeit von A abgebremst. Welcher Anteil ihrer anfänglichen Bewegungsenergie ist dann abgebaut?",
+    "options": [
+      "25 %",
+      "50 %",
+      "75 %"
+    ],
+    "correct_index": 2,
+    "explanation": "Bei halber Geschwindigkeit verbleibt ein Viertel. Drei Viertel wurden abgebaut.",
+    "option_explanations": [
+      "Das ist der verbleibende Anteil, nicht der abgebaute.",
+      "Die Energie sinkt quadratisch und nicht proportional zur Geschwindigkeit.",
+      "Bei halber Geschwindigkeit verbleibt ein Viertel. Drei Viertel wurden abgebaut."
+    ],
+    "image_id": "c-bra-s17",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-ENER"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-052",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Bremswegmodell · ebene Fahrbahn",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Wie lange dauert die reine Bremsphase in diesem vereinfachten Modell?",
+    "options": [
+      "6 s",
+      "5 s",
+      "4 s"
+    ],
+    "correct_index": 1,
+    "explanation": "20 m/s geteilt durch 4 m/s² ergibt 5 s.",
+    "option_explanations": [
+      "Das wäre die Zeit einschliesslich der Reaktion.",
+      "20 m/s geteilt durch 4 m/s² ergibt 5 s.",
+      "Nach 4 s wären noch 4 m/s übrig."
+    ],
+    "image_id": "c-bra-s18",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-ENER"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-053",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Bremswegmodell · ebene Fahrbahn",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Wie weit rollt das Fahrzeug ab Beginn der konstanten Verzögerung bis zum Stillstand?",
+    "options": [
+      "50 m",
+      "100 m",
+      "70 m"
+    ],
+    "correct_index": 0,
+    "explanation": "Die mittlere Geschwindigkeit ist 10 m/s. In 5 s ergeben sich 50 m.",
+    "option_explanations": [
+      "Die mittlere Geschwindigkeit ist 10 m/s. In 5 s ergeben sich 50 m.",
+      "Dieser Wert setzt während der gesamten Bremszeit unverminderte Geschwindigkeit voraus.",
+      "Dieser Weg schliesst die Reaktionsstrecke mit ein."
+    ],
+    "image_id": "c-bra-s18",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-ENER"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-054",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Bremswegmodell · ebene Fahrbahn",
+    "type": "Berechnung",
+    "difficulty": "Prüfungstraining",
+    "question": "Der Fahrer reagiert erst nach 1,5 s statt nach der gezeigten Zeit. Um wie viel verlängert sich bei identischer Bremsung der gesamte Anhalteweg?",
+    "options": [
+      "50 m",
+      "10 m",
+      "30 m"
+    ],
+    "correct_index": 1,
+    "explanation": "Die zusätzlichen 0,5 s bei 20 m/s ergeben 10 m.",
+    "option_explanations": [
+      "Das ist die unveränderte reine Bremsstrecke.",
+      "Die zusätzlichen 0,5 s bei 20 m/s ergeben 10 m.",
+      "Das ist die gesamte neue Reaktionsstrecke."
+    ],
+    "image_id": "c-bra-s18",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-ENER"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-055",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Dichtheitskontrolle · Prüfblatt",
+    "type": "Berechnung",
+    "difficulty": "Anwendung",
+    "question": "Welchen Druckverlust zeigt die Messung unter den im Prüfblatt festgelegten Bedingungen?",
+    "options": [
+      "0,3 bar",
+      "0,5 bar",
+      "0,2 bar"
+    ],
+    "correct_index": 1,
+    "explanation": "8,2 − 7,7 = 0,5 bar.",
+    "option_explanations": [
+      "Das ist die Toleranz des Beispiels, nicht der gemessene Verlust.",
+      "8,2 − 7,7 = 0,5 bar.",
+      "Das ist die Überschreitung der Toleranz."
+    ],
+    "image_id": "c-bra-s19",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.2",
+      "BRA-TEST"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-056",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Dichtheitskontrolle · Prüfblatt",
+    "type": "Funktionsverständnis",
+    "difficulty": "Prüfungstraining",
+    "question": "Welche Entscheidung folgt aus der Messung bei abgestelltem Kompressor und unveränderter Bremsbetätigung?",
+    "options": [
+      "Fahrt beginnen, weil am Ende noch 7,7 bar vorhanden sind.",
+      "Fahrzeug gesichert lassen und die Anlage fachgerecht prüfen lassen.",
+      "Den Druck nachfüllen und allein den neuen Endwert protokollieren."
+    ],
+    "correct_index": 1,
+    "explanation": "Der Verlust von 0,5 bar überschreitet den vorgegebenen Wert für das Beispiel.",
+    "option_explanations": [
+      "Ein hoher Restdruck ersetzt die bestandene Dichtheitskontrolle nicht.",
+      "Der Verlust von 0,5 bar überschreitet den vorgegebenen Wert für das Beispiel.",
+      "Nachfüllen verdeckt den Verlust während der Messzeit."
+    ],
+    "image_id": "c-bra-s19",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.2",
+      "BRA-TEST"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-057",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Dichtheitskontrolle · Prüfblatt",
+    "type": "Funktionsverständnis",
+    "difficulty": "Prüfungstraining",
+    "question": "Warum beginnt die Zeitmessung beim gezeigten Verfahren erst nach Stabilisierung des Drucks?",
+    "options": [
+      "Die Warnlampe soll vor jedem Test zwingend aufleuchten.",
+      "Der Kompressor soll während der Messung den Verlust vollständig ausgleichen.",
+      "Die anfängliche Füllung der Arbeitskammern soll nicht als Leckverlust mitzählen."
+    ],
+    "correct_index": 2,
+    "explanation": "Der Vergleich erfordert gleichbleibende Betätigung und einen definierten Anfangszustand.",
+    "option_explanations": [
+      "Eine aktive Niederdruckwarnung ist hier keine Startbedingung.",
+      "Dies würde den Druckverlust verfälschen.",
+      "Der Vergleich erfordert gleichbleibende Betätigung und einen definierten Anfangszustand."
+    ],
+    "image_id": "c-bra-s19",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.2",
+      "BRA-TEST"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-058",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Geschwindigkeitsbegrenzer · N3",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Welche Höchstgeschwindigkeit gilt hier für diesen Lastwagen bei günstigen Verhältnissen?",
+    "options": [
+      "90 km/h",
+      "80 km/h",
+      "100 km/h"
+    ],
+    "correct_index": 1,
+    "explanation": "Die tiefere fahrzeugartbedingte Grenze für schwere Lastwagen bleibt massgebend.",
+    "option_explanations": [
+      "Die eingestellte Regelgeschwindigkeit ist keine verkehrsrechtliche Freigabe.",
+      "Die tiefere fahrzeugartbedingte Grenze für schwere Lastwagen bleibt massgebend.",
+      "Die Signalisation hebt die tiefere Fahrzeuggrenze nicht auf."
+    ],
+    "image_id": "c-bra-s20",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-LIM",
+      "BRA-VRV5"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-059",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Geschwindigkeitsbegrenzer · N3",
+    "type": "Situation",
+    "difficulty": "Prüfungstraining",
+    "question": "Auf einer Baustellenstrecke sinkt die signalisierte Höchstgeschwindigkeit auf 60 km/h. Was bedeutet das für den gezeigten fest eingestellten Begrenzer?",
+    "options": [
+      "Die Schildangabe erlaubt die Fahrt mit 90 km/h bis zum Ende der Baustelle.",
+      "Der Fahrer muss die tiefere Grenze selbst einhalten.",
+      "Es genügen 80 km/h, weil dies die Fahrzeuggrenze ist."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Einstellung auf 90 km/h überwacht diese örtliche Grenze nicht.",
+    "option_explanations": [
+      "Eine Geräteeinstellung geht der signalisierten Grenze nicht vor.",
+      "Die Einstellung auf 90 km/h überwacht diese örtliche Grenze nicht.",
+      "Die tiefere signalisierte Grenze ist verbindlich."
+    ],
+    "image_id": "c-bra-s20",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-LIM",
+      "BRA-VRV5"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-060",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Geschwindigkeitsbegrenzer · N3",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Neben der eingestellten Geschwindigkeit muss das Hinweisschild welche Angaben mindestens enthalten?",
+    "options": [
+      "Typengenehmigungszeichen und Datum der letzten Kalibrierung.",
+      "Reifengrösse und Datum des letzten Radwechsels.",
+      "Fahrgestellnummer und nächsten Termin der Bremsprüfung."
+    ],
+    "correct_index": 0,
+    "explanation": "Diese Angaben verlangt Art. 99 Abs. 4 VTS für das Schild.",
+    "option_explanations": [
+      "Diese Angaben verlangt Art. 99 Abs. 4 VTS für das Schild.",
+      "Das sind nicht die Mindestangaben zum Begrenzer.",
+      "Diese Angaben ersetzen die verlangten Kennzeichnungen nicht."
+    ],
+    "image_id": "c-bra-s20",
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-LIM"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-061",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Hilfsbremsung",
+    "type": "Funktionsverständnis",
+    "difficulty": "Grundwissen",
+    "question": "Welche Aufgabe hat die Hilfsbremsfunktion, wenn die Betriebsbremsanlage gestört ist?",
+    "options": [
+      "Die Geschwindigkeit über ein langes Gefälle verschleissarm halten.",
+      "Das fahrende Fahrzeug mit verbleibender Bremswirkung zum Stillstand bringen.",
+      "Das abgestellte Fahrzeug über längere Zeit festhalten."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Hilfsbremsfunktion dient der Verzögerung bei Ausfall der normalen Betriebsbremsfunktion.",
+    "option_explanations": [
+      "Das ist die typische Aufgabe der Dauerbremse.",
+      "Die Hilfsbremsfunktion dient der Verzögerung bei Ausfall der normalen Betriebsbremsfunktion.",
+      "Das ist die Aufgabe der Feststellbremse."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SPR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-062",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Gangwahl",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Vor einer langen Talfahrt kann der Fahrer zwischen zwei Gängen wählen. Welches Kriterium ist bei Nutzung der Motorbremse entscheidend?",
+    "options": [
+      "Der höchstmögliche Gang ist unabhängig vom Gefälle richtig.",
+      "Der niedrigste Gang ist bei jeder Einfahrgeschwindigkeit richtig.",
+      "Bei passendem Tempo muss der Motor im zulässigen, wirksamen Drehzahlbereich bleiben."
+    ],
+    "correct_index": 2,
+    "explanation": "Gang und Geschwindigkeit bestimmen bei Kraftschluss die Motordrehzahl und damit die nutzbare Bremswirkung.",
+    "option_explanations": [
+      "Eine sehr niedrige Motordrehzahl kann die Motorbremswirkung begrenzen.",
+      "Ein zu tiefer Gang kann den zulässigen Drehzahlbereich überschreiten.",
+      "Gang und Geschwindigkeit bestimmen bei Kraftschluss die Motordrehzahl und damit die nutzbare Bremswirkung."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-DOWN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-063",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Kraftschluss",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Der Fahrer tritt bei wirkender Motorbremse die Kupplung ganz durch. Weshalb lässt die Verzögerung über den Motor nach?",
+    "options": [
+      "Der Vorratsdruck der Betriebsbremse wird abgebaut.",
+      "Der Kraftfluss zwischen Antriebsrädern und Motor ist unterbrochen.",
+      "Die Betriebsbremse schaltet automatisch auf Parkbetrieb."
+    ],
+    "correct_index": 1,
+    "explanation": "Das Schleppmoment des Motors erreicht die Räder nicht mehr wie zuvor.",
+    "option_explanations": [
+      "Die Kupplung entlüftet die Betriebsbremskreise nicht.",
+      "Das Schleppmoment des Motors erreicht die Räder nicht mehr wie zuvor.",
+      "Das ist keine Folge des Auskuppelns."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-DOWN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-064",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Glatte Fahrbahn",
+    "type": "Funktionsverständnis",
+    "difficulty": "Prüfungstraining",
+    "question": "Eine vereiste Stelle liegt vor einer Abfahrt. Weshalb kann ein stark zugeschalteter Antriebsstrangretarder dort problematisch sein?",
+    "options": [
+      "Das Bremsmoment kann die geringe Haftung der Antriebsräder überfordern.",
+      "Der Retarder wirkt auf Eis ausschliesslich auf die gelenkten Vorderräder.",
+      "Die Reifenhaftung steigt mit jeder zusätzlichen Retarderstufe."
+    ],
+    "correct_index": 0,
+    "explanation": "Die verfügbare Längskraft ist auf Eis klein. Einsatz und Stufe müssen zur Fahrbahn und zur Anleitung passen.",
+    "option_explanations": [
+      "Die verfügbare Längskraft ist auf Eis klein. Einsatz und Stufe müssen zur Fahrbahn und zur Anleitung passen.",
+      "Sein Bremsmoment wirkt über den jeweiligen Antriebsstrang.",
+      "Ein höheres Moment erhöht die verfügbare Haftung nicht."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-DOWN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-065",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Fading",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Nach langer Beanspruchung braucht der Fahrer bei gleichem Tempo deutlich mehr Betätigung für dieselbe Verzögerung. Die Reibbremsen sind stark erhitzt. Was beschreibt Fading?",
+    "options": [
+      "Die Bremswirkung lässt infolge der Erwärmung nach.",
+      "Die ABS-Regelung vermindert bei drohendem Blockieren kurz den Druck.",
+      "Die Druckregelung schaltet den Kompressor bei vollem Vorrat ab."
+    ],
+    "correct_index": 0,
+    "explanation": "Die Reibungsbremse kann bei hoher Temperatur trotz Betätigung weniger Bremsmoment liefern.",
+    "option_explanations": [
+      "Die Reibungsbremse kann bei hoher Temperatur trotz Betätigung weniger Bremsmoment liefern.",
+      "Das ist eine Schlupfregelung und erklärt kein thermisches Fading.",
+      "Das ist ein normaler Vorgang der Luftversorgung."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-ENER"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-066",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Bremsprobe",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Bei der vorgesehenen Bremsprobe auf freier, ebener Fläche zieht der Lastwagen deutlich zu einer Seite. Was folgt für die Abfahrt?",
+    "options": [
+      "Nur mit geringerer Geschwindigkeit starten und die nächste Vollbremsung abwarten.",
+      "Die Fahrt zurückstellen und die ungleiche Wirkung abklären lassen.",
+      "Abfahren, falls beide Vorratsanzeigen gleich hoch sind."
+    ],
+    "correct_index": 1,
+    "explanation": "Ein deutliches Ziehen bei der Probe ist sicherheitsrelevant.",
+    "option_explanations": [
+      "Ein bekannter Mangel gehört vor der Fahrt geklärt.",
+      "Ein deutliches Ziehen bei der Probe ist sicherheitsrelevant.",
+      "Gleicher Vorratsdruck beweist keine gleichmässige Wirkung an den Rädern."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.2",
+      "BRA-TEST"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-067",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Niederdruckwarnung",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Während der Fahrt ertönt die Niederdruckwarnung. Was hat Vorrang?",
+    "options": [
+      "Die vorhandene Bremsreserve für ein kontrolliertes Anhalten an sicherer Stelle nutzen.",
+      "Durch wiederholtes Pumpen des Pedals Vorratsdruck aufbauen.",
+      "Bis zur nächsten planmässigen Pause weiterfahren, solange der Motor läuft."
+    ],
+    "correct_index": 0,
+    "explanation": "Weiterer Druckverlust kann die verfügbare Bremswirkung beeinträchtigen.",
+    "option_explanations": [
+      "Weiterer Druckverlust kann die verfügbare Bremswirkung beeinträchtigen.",
+      "Wiederholtes Betätigen verbraucht bei der Druckluftbremse Luft.",
+      "Ein laufender Motor garantiert keinen ausreichenden Druckaufbau."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SUP"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-068",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Kombizylinder",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Ein Kombibremszylinder besitzt einen Membranteil und einen Federspeicherteil. Wie können beide auf dieselbe Radbremse wirken?",
+    "options": [
+      "Beide Betätigungen leiten Kraft in die gemeinsame mechanische Radbremse ein.",
+      "Beide Kammern müssen für jede Betriebsbremsung vollständig entlüftet werden.",
+      "Beide Kammern benötigen ständig Druck, um das abgestellte Fahrzeug zu halten."
+    ],
+    "correct_index": 0,
+    "explanation": "Betriebsbremsdruck und Speicherfeder wirken über unterschiedliche Betätigungsteile.",
+    "option_explanations": [
+      "Betriebsbremsdruck und Speicherfeder wirken über unterschiedliche Betätigungsteile.",
+      "Der Betriebsbremsteil baut seine Kraft mit Druck auf.",
+      "Die Haltekraft des Parkteils entsteht mechanisch."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SPR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-069",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "EBS-Rückfallebene",
+    "type": "Funktionsverständnis",
+    "difficulty": "Prüfungstraining",
+    "question": "Bei einem EBS mit pneumatischer Redundanz fällt die elektronische Bremssteuerung aus. Welche Aussage zum Rückfallbetrieb trifft zu?",
+    "options": [
+      "Ein pneumatischer Pfad kann die Bremsanforderung weitergeben, elektronische Regelfunktionen können fehlen.",
+      "Der pneumatische Pfad stellt sämtliche elektronischen Komfort- und Regelfunktionen wieder her.",
+      "Der Rückfallbetrieb erzeugt Bremsenergie ohne Druckluft."
+    ],
+    "correct_index": 0,
+    "explanation": "Erhaltene Bremswirkung bedeutet keine uneingeschränkte Funktion des EBS.",
+    "option_explanations": [
+      "Erhaltene Bremswirkung bedeutet keine uneingeschränkte Funktion des EBS.",
+      "Diese Funktionen benötigen elektronische Verarbeitung.",
+      "Auch der redundante Pfad benötigt eine pneumatische Versorgung."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-EBS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-070",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Notbremsung",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Eine Notbremsung ist nötig. Wie betätigen Sie bei funktionierendem ABS das Bremspedal gemäss üblicher Betriebsanleitung?",
+    "options": [
+      "Rasch kräftig bremsen und die erforderliche Pedalkraft halten.",
+      "Beim ersten Regeleingriff auf die Feststellbremse wechseln.",
+      "Das Pedal in rascher Folge lösen und erneut drücken."
+    ],
+    "correct_index": 0,
+    "explanation": "Das ABS übernimmt die schnelle Anpassung bei Blockierneigung.",
+    "option_explanations": [
+      "Das ABS übernimmt die schnelle Anpassung bei Blockierneigung.",
+      "Damit ersetzt man die geregelte Betriebsbremsung nicht sachgerecht.",
+      "Manuelles Pumpen unterbricht die angeforderte Bremswirkung."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-ABS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-071",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Haftungsgrenze",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Warum ist trotz funktionierendem ABS auf nasser Fahrbahn genügend Abstand nötig?",
+    "options": [
+      "Die Regelung wirkt erst, wenn alle Räder vollständig blockiert sind.",
+      "ABS bewirkt bei jeder Bremsung denselben Anhalteweg.",
+      "Die verfügbare Haftung und die Reaktionsstrecke begrenzen das Anhalten weiterhin."
+    ],
+    "correct_index": 2,
+    "explanation": "ABS verhindert keine verspätete Reaktion und kann fehlende Haftung nicht erzeugen.",
+    "option_explanations": [
+      "ABS reagiert bereits auf erkannte Blockierneigung.",
+      "Der Anhalteweg hängt unter anderem von Tempo, Reaktion und Untergrund ab.",
+      "ABS verhindert keine verspätete Reaktion und kann fehlende Haftung nicht erzeugen."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-ABS"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-072",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Vorrats- und Arbeitsdruck",
+    "type": "Situation",
+    "difficulty": "Anwendung",
+    "question": "Ein Fahrer verwechselt Vorratsdruck und Bremszylinderdruck. Welche Beobachtung ist bei gelöster Betriebsbremse normal?",
+    "options": [
+      "Ein entlüfteter Betriebsbremszylinder bedeutet, dass beide Vorratskreise leer sind.",
+      "Der Vorrat ist gefüllt, während der reine Betriebsbremszylinder entlüftet ist.",
+      "Ein voller Vorrat bedeutet vollen Druck an jedem Betriebsbremszylinder."
+    ],
+    "correct_index": 1,
+    "explanation": "Erst die Bremsanforderung steuert Arbeitsdruck in den Zylinder.",
+    "option_explanations": [
+      "Die Ventile trennen Arbeitsseite und Vorrat.",
+      "Erst die Bremsanforderung steuert Arbeitsdruck in den Zylinder.",
+      "Dann wären die Betriebsbremsen dauernd betätigt."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-SERV"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-073",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Luftverlust",
+    "type": "Funktionsverständnis",
+    "difficulty": "Prüfungstraining",
+    "question": "Nach dem Abstellen ist an einer Bremsleitung ein anhaltendes Zischen hörbar. Wodurch unterscheidet es sich vom kurzen Entlüftungsgeräusch beim Lösen?",
+    "options": [
+      "Das anhaltende Geräusch kann auf laufenden Luftverlust hinweisen und verlangt Abklärung.",
+      "Das kurze Geräusch beim Lösen ist stets gefährlicher als ein dauerndes Zischen.",
+      "Beide Geräusche beweisen einen ausreichenden Vorratsdruck."
+    ],
+    "correct_index": 0,
+    "explanation": "Die normale Entlüftung der Arbeitskammer ist ein zeitlich begrenzter Vorgang.",
+    "option_explanations": [
+      "Die normale Entlüftung der Arbeitskammer ist ein zeitlich begrenzter Vorgang.",
+      "Das normale Lösen benötigt einen Druckabbau.",
+      "Ein Geräusch erlaubt keine zuverlässige Druckmessung."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.2",
+      "BRA-TEST"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-074",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Plombierung",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Bei der Sichtkontrolle fehlt eine erforderliche Plombe am Geschwindigkeitsbegrenzer des Lastwagens. Wie behandeln Sie den Befund?",
+    "options": [
+      "Den Mangel melden und durch eine bewilligte Werkstätte beheben lassen.",
+      "Nur prüfen, ob das Gerät noch 90 km/h anzeigt, und den Befund verwerfen.",
+      "Die Plombe durch eine eigene Markierung ersetzen."
+    ],
+    "correct_index": 0,
+    "explanation": "Art. 99 Abs. 4 VTS verlangt die erforderlichen Plomben einer bewilligten Werkstätte.",
+    "option_explanations": [
+      "Art. 99 Abs. 4 VTS verlangt die erforderlichen Plomben einer bewilligten Werkstätte.",
+      "Die Anzeige ersetzt die vorgeschriebene Plombierung nicht.",
+      "Eine solche Markierung erfüllt die Vorgabe nicht."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-2.1",
+      "BRA-LIM"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-BRA-075",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.12",
+    "topic": "Zielbremsung",
+    "type": "Funktionsverständnis",
+    "difficulty": "Anwendung",
+    "question": "Vor einer roten Ampel ist genug Platz zum normalen Anhalten. Wie stimmen Sie die Bremsung mit einer empfindlichen Ladung ab?",
+    "options": [
+      "Möglichst lange rollen und erst kurz vor der Linie kräftig bremsen.",
+      "Bis zum Stillstand dieselbe hohe Pedalkraft wie bei einer Notbremsung halten.",
+      "Früh und dosiert verzögern und den Bremsdruck vor dem Stillstand passend zurücknehmen."
+    ],
+    "correct_index": 2,
+    "explanation": "So lässt sich der vorgesehene Haltepunkt ohne unnötigen Ruck erreichen.",
+    "option_explanations": [
+      "Das verlangt eine höhere Verzögerung und belastet die Ladung stärker.",
+      "Bei einer planbaren Zielbremsung ist diese Anforderung unnötig.",
+      "So lässt sich der vorgesehene Haltepunkt ohne unnötigen Ruck erreichen."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VZV-AN11-II-2.12",
+      "BRA-ASA-3.7",
+      "BRA-DOWN"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]
