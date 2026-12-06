@@ -1,0 +1,1175 @@
+[
+ {
+  "id": "C-STO-001",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Yağ basıncı ve yağ seviyesi",
+  "type": "Anzeigenvergleich",
+  "difficulty": "Grundlagen",
+  "question": "Motor çalışırken I numaralı alanda kırmızı yağ basıncı uyarısı yanıyor. Diğer iki alandan hangisi, uyarının geçersiz olduğunu göstermeden normal yağ seviyesini gösterebilir?",
+  "options": [
+   "Alan III: Yakıt göstergesi.",
+   "Alan II: Yağ seviyesi göstergesi.",
+   "Hiçbiri. Yağ basıncı uyarısı varsa yağ seviyesi mutlaka düşüktür."
+  ],
+  "correct_index": 1,
+  "explanation": "Alan II yağ seviyesini gösterir. Yağ miktarı yeterliyken de yağ basıncı düşük olabilir.",
+  "option_explanations": [
+   "Yakıt miktarı motor yağı hakkında bilgi vermez.",
+   "Alan II yağ seviyesini gösterir. Yağ miktarı yeterliyken de yağ basıncı düşük olabilir.",
+   "Yağ basıncı ile yağ seviyesi farklı büyüklüklerdir."
+  ],
+  "image_id": "c-sto-001",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Öldruck und Ölstand"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-002",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Yağ basıncı ve yağ seviyesi",
+  "type": "Handlungsentscheid",
+  "difficulty": "Anwendung",
+  "question": "Sürüş sırasında I numaralı uyarı beliriyor. İlk olarak ne yaparsınız?",
+  "options": [
+   "Aracı durdurur ve uyarı sönene kadar motoru rölantide çalıştırırım.",
+   "Alan II normal seviyeyi göstermeye devam ediyorsa servise kadar sürerim.",
+   "Trafik güvenliği elverir elvermez durur, motoru kapatır ve nedenini kontrol ettiririm."
+  ],
+  "correct_index": 2,
+  "explanation": "Motor çalışırken kırmızı basınç uyarısı yanarsa güvenli bir yerde durup motoru kapatmak gerekir.",
+  "option_explanations": [
+   "Yağlama yetersizse rölantide çalıştırmak da motoru korumaz.",
+   "Yağ seviyesinin normal olması, yağ basıncı kaybını dışlamaz.",
+   "Motor çalışırken kırmızı basınç uyarısı yanarsa güvenli bir yerde durup motoru kapatmak gerekir."
+  ],
+  "image_id": "c-sto-001",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FL",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Öldruck und Ölstand"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-STO-003",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Soğutma sistemi",
+  "type": "Befundauswertung",
+  "difficulty": "Anwendung",
+  "question": "Kamyon hareket etmeyecek şekilde emniyete alınmış ve motor soğumuş. Gözle kontrolde görselde işaretli izleri buluyorsunuz. Sıvı izinin başlangıç noktası en olası neresidir?",
+  "options": [
+   "Radyatörün kuru alt kenarının üzerindeki I numaralı yüzey.",
+   "Gözle görülür iz bulunmayan III numaralı gövde.",
+   "Üst soğutma sıvısı hortumundaki II numaralı bağlantı."
+  ],
+  "correct_index": 2,
+  "explanation": "İz II numaralı bağlantıdan başlayıp aşağı doğru uzanıyor. Bu bulgu inceleme bölgesini daraltır ancak arızalı parçayı tek başına belirlemez.",
+  "option_explanations": [
+   "İzin radyatörün kendisinden başladığı görülmüyor.",
+   "III numaralı noktada izin buradan başladığını destekleyen bir bulgu yok.",
+   "İz II numaralı bağlantıdan başlayıp aşağı doğru uzanıyor. Bu bulgu inceleme bölgesini daraltır ancak arızalı parçayı tek başına belirlemez."
+  ],
+  "image_id": "c-sto-002",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-COOL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlsystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-004",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Soğutma sistemi",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Anwendung",
+  "question": "Soğutma sistemine ilişkin görseldeki uyarı çıkınca güvenli bir yerde duruyorsunuz. Sistem sıcakken D ile işaretli kapak için ne yapılmalıdır?",
+  "options": [
+   "D kapağını kapalı bırakıp sistemin kullanım kılavuzuna göre soğumasını beklemek.",
+   "D kapağını açıp hemen soğuk su eklemek.",
+   "Basıncın dışarı çıkıp çıkmadığını anlamak için D kapağını bir bezle yavaşça açmak."
+  ],
+  "correct_index": 0,
+  "explanation": "Sıcak soğutma sistemi basınç altında olabilir. Kapak açılırsa haşlanma tehlikesi vardır.",
+  "option_explanations": [
+   "Sıcak soğutma sistemi basınç altında olabilir. Kapak açılırsa haşlanma tehlikesi vardır.",
+   "Sıcak sistem, sıvı eklemek için açılmamalıdır.",
+   "Bez kullanmak, dışarı çıkan buhar ve sıcak sıvının oluşturduğu tehlikeyi ortadan kaldırmaz."
+  ],
+  "image_id": "c-sto-002",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-COOL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlsystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-005",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Aydınlatma",
+  "type": "Signalvergleich",
+  "difficulty": "Grundlagen",
+  "question": "I. satırda yalnızca arka konum lambaları açık. II. satırda fren lambaları ayrı olarak deneniyor. Test hangi bulguyu gösteriyor?",
+  "options": [
+   "Sol arka konum lambası yanmıyor.",
+   "İki arka konum lambası da yanmıyor.",
+   "Sol arkadaki iki işlev de çalışmıyor."
+  ],
+  "correct_index": 0,
+  "explanation": "Sağdaki lamba yanıyor; bu testte sorun yalnız sol tarafta görülüyor.",
+  "option_explanations": [
+   "Sağdaki lamba yanıyor; bu testte sorun yalnız sol tarafta görülüyor.",
+   "Sağdaki lamba açıkça yanıyor. İkisinin de çalışmaması gözlemle uyuşmaz.",
+   "Alt satırda sol taraftaki lamba yanıyor."
+  ],
+  "image_id": "c-sto-003",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Beleuchtung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-STO-006",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Aydınlatma",
+  "type": "Befundmeldung",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki testte sol arka konum lambası yanmıyor. Uygun ampul takıldıktan sonra da sorun sürüyor. Hangi kontrol nedeni daha iyi belirlemeye yardımcı olur?",
+  "options": [
+   "Sağa yeni ampul takıp yeniden karşılaştırmak.",
+   "Başka bir kontrol yapmadan sol lamba grubunun tamamını değiştirmek.",
+   "Sorunlu bağlantıda elektrik beslemesini ve şasi bağlantısını kontrol ettirmek."
+  ],
+  "correct_index": 2,
+  "explanation": "Elektrik kontrolü, akım yolundaki bir arıza ile ampul ya da duyu kaynaklı bir arızayı ayırt etmeye yardımcı olur.",
+  "option_explanations": [
+   "Sağ arka konum lambası zaten çalışıyor.",
+   "Sorun besleme kablosunda veya bağlantıda da olabilir.",
+   "Elektrik kontrolü, akım yolundaki bir arıza ile ampul ya da duyu kaynaklı bir arızayı ayırt etmeye yardımcı olur."
+  ],
+  "image_id": "c-sto-003",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29",
+   "HELLA-MASSE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Beleuchtung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-STO-007",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Cam yıkama sistemi",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Cam yıkama sıvısı deposu dolu. Sistem çalıştırılınca soldan su çıkıyor, ancak çizimde gösterilen sağdaki su püskürmüyor. Yerel bir sorun olup olmadığını ilk nerede araştırırsınız?",
+  "options": [
+   "Ayrım noktasından önceki ortak sıvı hattında.",
+   "Pompanın ortak elektrik besleme hattında.",
+   "Ayrım noktasından sonraki sağ kolda."
+  ],
+  "correct_index": 2,
+  "explanation": "Soldan su geldiğine göre ilk olarak sağ kol incelenmelidir. Sorun püskürtme memesinden veya hattan kaynaklanabilir.",
+  "option_explanations": [
+   "Ortak hat tamamen kesilmiş olsaydı soldan da su püskürmezdi.",
+   "Soldan su gelmesi, bu denemede pompanın suyu ilettiğini gösterir.",
+   "Soldan su geldiğine göre ilk olarak sağ kol incelenmelidir. Sorun püskürtme memesinden veya hattan kaynaklanabilir."
+  ],
+  "image_id": "c-sto-004",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-008",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Cam yıkama sistemi",
+  "type": "Befundauswertung",
+  "difficulty": "Anwendung",
+  "question": "İkinci kontrolde iki taraftan da su çıkmıyor. Depo hâlâ dolu ve pompanın sesi duyuluyor. Bu kez önce hangi bölüme bakılmalıdır?",
+  "options": [
+   "Sıvı yolundan bağımsız olarak yalnız silecek motoruna.",
+   "Sıvının ayrım noktasına kadar izlediği ortak yola.",
+   "Yalnız sağ püskürtme memesine; solda da neden aynı olmalıdır."
+  ],
+  "correct_index": 1,
+  "explanation": "Ortak sıvı yolundaki bir sorun iki tarafın da püskürtmemesini açıklayabilir. Pompanın sesinin duyulması tek başına sıvıyı ilettiğini göstermez.",
+  "option_explanations": [
+   "Görseldeki sistemde silecek hareketi ile sıvı yolu ayrı işlevlerdir.",
+   "Ortak sıvı yolundaki bir sorun iki tarafın da püskürtmemesini açıklayabilir. Pompanın sesinin duyulması tek başına sıvıyı ilettiğini göstermez.",
+   "İki memede ayrı ayrı sorun olabilir ancak yalnız sağ memedeki arıza sol taraftaki sorunu açıklamaz."
+  ],
+  "image_id": "c-sto-004",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-009",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Havalı süspansiyon",
+  "type": "Bildvergleich",
+  "difficulty": "Anwendung",
+  "question": "Emniyete alınmış yüksüz araç, düz zeminde aynı konumda duruyor. Hangi gözlem II. anı I. andan ayırır?",
+  "options": [
+   "Aracın sol tarafı dingile göre çökmüş.",
+   "İki taraf da dingile göre aynı miktarda çökmüş.",
+   "Aracın sağ tarafı dingile göre çökmüş."
+  ],
+  "correct_index": 0,
+  "explanation": "Üstyapı ile dingil arasındaki açıklık solda azalıyor, sağda değişmiyor.",
+  "option_explanations": [
+   "Üstyapı ile dingil arasındaki açıklık solda azalıyor, sağda değişmiyor.",
+   "Sağdaki açıklık değişmiyor.",
+   "Değişiklik çizimin sol tarafında görülüyor."
+  ],
+  "image_id": "c-sto-005",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "STO-AIR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Luftfederung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-010",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Havalı süspansiyon",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Vertiefung",
+  "question": "II numaralı görünümdeki eğime ek olarak sol taraftan sürekli bir tıslama duyuyorsunuz. Kendinizi tehlikeye atmadan sorunu nasıl daraltırsınız?",
+  "options": [
+   "Anormal bölgeyi güvenli bir konumdan belirleyip bulguyu bildiririm; aracın altına girmem.",
+   "Bir kişi aracın altında sızıntı noktasını ararken sürüş yüksekliğini birkaç kez değiştiririm.",
+   "Park freni çekiliyken çökmüş üstyapının altına girerim."
+  ],
+  "correct_index": 0,
+  "explanation": "Eğim ve tıslama şüpheli bölgeyi daraltır. Üstyapı daha fazla alçalabilir; uzman kontrolü gerekir.",
+  "option_explanations": [
+   "Eğim ve tıslama şüpheli bölgeyi daraltır. Üstyapı daha fazla alçalabilir; uzman kontrolü gerekir.",
+   "Yüksekliği değiştirmek aracın altındaki kişi için hareketten kaynaklanan tehlikeyi artırır.",
+   "Park freni üstyapının alçalmasını önlemez."
+  ],
+  "image_id": "c-sto-005",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "STO-AIR",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Luftfederung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-011",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Marş sistemi",
+  "type": "Mustervergleich",
+  "difficulty": "Anwendung",
+  "question": "I numaralı alandaki göstergeler, marş komutunun hemen ardından neler olduğunu gösteriyor. İlk incelemede hangi bölgeye öncelik verilmelidir?",
+  "options": [
+   "Motorun sonrasındaki egzoz son işlem sistemine.",
+   "Arka dingil diferansiyel kilidinin kumandasına.",
+   "Elektrikli marş sistemine ve elektrik beslemesine."
+  ],
+  "correct_index": 2,
+  "explanation": "Araç elektrik beslemesinin zayıflaması ve marş motorunun dönmemesi, öncelikle elektrikli marş devresine işaret eder. Akü, bağlantılar ve marş motoru olası nedenlerdir.",
+  "option_explanations": [
+   "Belirti motor henüz dönmeden ortaya çıkıyor; bundan egzoz son işlem sistemiyle ilgili bir sonuç çıkarılamaz.",
+   "Diferansiyel kilidi, gözlenen elektriksel belirtileri açıklamaz.",
+   "Araç elektrik beslemesinin zayıflaması ve marş motorunun dönmemesi, öncelikle elektrikli marş devresine işaret eder. Akü, bağlantılar ve marş motoru olası nedenlerdir."
+  ],
+  "image_id": "c-sto-006",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Startanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-012",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Marş sistemi",
+  "type": "Befundgrenzen",
+  "difficulty": "Vertiefung",
+  "question": "Alan II ikinci marş denemesinin nasıl ilerlediğini gösteriyor. Marş düğmesi bırakılınca motor kendi kendine çalışmıyor. Hangi sonuç çıkarılabilir?",
+  "options": [
+   "Marş motoru tepki vermediği için marş sinyali yoktur.",
+   "Motor çalışmadığı için akünün arızalı olduğu kanıtlanmıştır.",
+   "Marş motoru motoru döndürüyor; bu gözlem tek başına diğer nedenleri kesin olarak belirlemeye yetmez."
+  ],
+  "correct_index": 2,
+  "explanation": "Marş motorunun dönmesi, bu durumu marş işleminin hiç başlamadığı bir durumdan ayırır. Başka nedenler için ek bulgu gerekir.",
+  "option_explanations": [
+   "Marş komutuna tepki verildiği görülüyor.",
+   "Marş motorunun gözlenen dönüşü akü arızasını kanıtlamaz.",
+   "Marş motorunun dönmesi, bu durumu marş işleminin hiç başlamadığı bir durumdan ayırır. Başka nedenler için ek bulgu gerekir."
+  ],
+  "image_id": "c-sto-006",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Startanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-013",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Kamera görüntüsü",
+  "type": "Bildvergleich",
+  "difficulty": "Grundlagen",
+  "question": "Sol ekrandaki görüntü bulanık. Dış kameralar ile ekranların görseldeki karşılaştırmasına göre önce neresi kontrol edilmelidir?",
+  "options": [
+   "Kamera I’in optik yüzeyi.",
+   "İki kameranın ortak besleme hattı.",
+   "Kamera II’nin optik yüzeyi."
+  ],
+  "correct_index": 0,
+  "explanation": "Bölgesel kir birikintisi, yalnız bir kameranın görüntüsünün bozulmasıyla uyuşuyor.",
+  "option_explanations": [
+   "Bölgesel kir birikintisi, yalnız bir kameranın görüntüsünün bozulmasıyla uyuşuyor.",
+   "Ortak bağlantı tamamen arızalı olsaydı ikinci kamera da net görüntü vermezdi.",
+   "Kamera II net görüntü verdiği için ilk kontrol noktası değildir."
+  ],
+  "image_id": "c-sto-007",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-CAM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kameraanzeige"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-014",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Kamera görüntüsü",
+  "type": "Handlungsentscheid",
+  "difficulty": "Anwendung",
+  "question": "İzin verilen temizliğin ardından I numaralı kameranın görüntüsü hâlâ kullanılamıyor. Bu kamera o tarafta zorunlu dolaylı görüşü sağlıyor. Ne yaparsınız?",
+  "options": [
+   "Ekran görünümünü değiştirerek bozuk görüntüyü gizleyebiliyorsam sürmeye devam ederim.",
+   "Yola devam etmez ve arızalı görüş sistemini kontrol ettiririm.",
+   "Kamera II kendi tarafında net görüntü verdiği için sürmeye devam ederim."
+  ],
+  "correct_index": 1,
+  "explanation": "Temizliğe rağmen ilgili tarafta gerekli görüş sağlanamıyor; sistemin işlevi kontrol edilmelidir.",
+  "option_explanations": [
+   "Görüntüyü gizlemek zorunlu görüş alanını geri getirmez.",
+   "Temizliğe rağmen ilgili tarafta gerekli görüş sağlanamıyor; sistemin işlevi kontrol edilmelidir.",
+   "Öbür taraftaki sağlam görüntü, görüşün eksik olduğu alanı kapsamaz."
+  ],
+  "image_id": "c-sto-007",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-CAM",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kameraanzeige"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-015",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Güç aktarımı",
+  "type": "Verlaufsvergleich",
+  "difficulty": "Vertiefung",
+  "question": "Alan I bir deneme sürüşünün kaydedilmiş verilerini gösteriyor: Debriyaj pedalı tamamen bırakılmış, vites değişmemiş ve tahrik tekerlekleri patinaj yapmıyor. Bu seyirle en iyi hangi anormallik uyuşuyor?",
+  "options": [
+   "Daha düşük bir vitese geçilmesi nedeniyle motor devrinin aniden yükselmesi.",
+   "Sürtünmeli debriyajın kaydırması.",
+   "Tahrik tekerleklerinin yolda patinaj yapması."
+  ],
+  "correct_index": 1,
+  "explanation": "Motor devri yükseliyor ancak araç hızı buna uygun biçimde artmıyor. Belirtilen koşullarda debriyaj kayması olasıdır; neden serviste doğrulanmalıdır.",
+  "option_explanations": [
+   "Kaydedilen bölümde vites değiştirilmedi.",
+   "Motor devri yükseliyor ancak araç hızı buna uygun biçimde artmıyor. Belirtilen koşullarda debriyaj kayması olasıdır; neden serviste doğrulanmalıdır.",
+   "Tahrik tekerleklerinin patinaj yapması, verilen koşullarda açıkça dışlanıyor."
+  ],
+  "image_id": "c-sto-008",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "ASA24",
+   "ZF-CLUTCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kraftübertragung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-016",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Güç aktarımı",
+  "type": "Mustervergleich",
+  "difficulty": "Vertiefung",
+  "question": "II numaralı sürüş kaydı, aynı sürüşün vites değişiminden önceki ve sonraki durumunu gösteriyor. Motor devrini, araç hızını ve sesin ritmini karşılaştırınca öncelikle hangi olasılık değerlendirilmelidir?",
+  "options": [
+   "Aktarma sisteminin tekerlek tarafında, sesin araç hızına bağlı olup olmadığını kontrol ettirmek.",
+   "Ses hemen kesilmediği için tek neden olarak vites değişimini bildirmek.",
+   "Motor devri değiştiği için motor tarafının kesin arızalı olduğunu bildirmek."
+  ],
+  "correct_index": 0,
+  "explanation": "Araç hızı ve sesin ritmi aynı kalırken motor devri değişiyorsa, bulgu araç hızına bağlı bölgeye işaret eder; belirli bir parçanın arızasını kanıtlamaz.",
+  "option_explanations": [
+   "Araç hızı ve sesin ritmi aynı kalırken motor devri değişiyorsa, bulgu araç hızına bağlı bölgeye işaret eder; belirli bir parçanın arızasını kanıtlamaz.",
+   "Ses vites değiştirmeden önce de vardı ve değişim boyunca sürdü.",
+   "Neden yalnızca motor devrine bağlı olsaydı sesin ritminin değişmesi beklenirdi."
+  ],
+  "image_id": "c-sto-008",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "ASA24"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kraftübertragung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-017",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Elektrik devresi",
+  "type": "Dokumentauswertung",
+  "difficulty": "Grundlagen",
+  "question": "II numaralı koldaki erişilebilir sigorta atmış. Görseldeki bilgiler bu araca özel kılavuzdan alınmış. Bu kolun nominal akımı kaçtır?",
+  "options": [
+   "15 A.",
+   "10 A.",
+   "20 A."
+  ],
+  "correct_index": 0,
+  "explanation": "Şemada II numaralı kol için 15 A yazıyor. İlgili devreye ilişkin üretici bilgisi esas alınır.",
+  "option_explanations": [
+   "Şemada II numaralı kol için 15 A yazıyor. İlgili devreye ilişkin üretici bilgisi esas alınır.",
+   "Örnekte 10 A, I numaralı kola aittir.",
+   "20 A, III numaralı kola aittir ve II için fazla yüksektir."
+  ],
+  "image_id": "c-sto-009",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FUSE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Elektrischer Stromkreis"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-018",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Elektrik devresi",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Anwendung",
+  "question": "Kılavuza uygun olarak II için belirtilen nominal akımdaki sigorta takılıyor, ancak yeniden atıyor. Ne yapmalısınız?",
+  "options": [
+   "Tüketicinin çalışmasını kontrol etmek için sigortayı kısa süreliğine köprülemek.",
+   "Kolu yeniden devreye almamak ve tekrarlanan arızayı servise bildirmek.",
+   "Sorunun devam edip etmediğini görmek için III numaralı alandaki bir üst değerdeki sigortayı takmak."
+  ],
+  "correct_index": 1,
+  "explanation": "Sigortanın yeniden atması, arızanın sürdüğüne işaret eder. Daha yüksek değerli sigorta ya da köprüleme devreyi tasarlandığı gibi korumaz.",
+  "option_explanations": [
+   "Sigortayı köprülemek korumayı devre dışı bırakır ve kabloların aşırı ısınmasına yol açabilir.",
+   "Sigortanın yeniden atması, arızanın sürdüğüne işaret eder. Daha yüksek değerli sigorta ya da köprüleme devreyi tasarlandığı gibi korumaz.",
+   "Nominal akımı fazla yüksek sigorta, zorunlu aşırı yük korumasını işlevsiz bırakabilir."
+  ],
+  "image_id": "c-sto-009",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FUSE",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Elektrischer Stromkreis"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-019",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Aydınlatma izleme sistemi",
+  "type": "Befundvergleich",
+  "difficulty": "Anwendung",
+  "question": "I. satırda araç arıza bildiriyor. Gözle kontrolde ise dış lamba çalışıyor. Bulguyu nasıl ifade edersiniz?",
+  "options": [
+   "Bildirim gözlemden daha önemli olduğu için lambanın devresi kesinlikle kesiktir.",
+   "Bildirim ile gözlenen çalışma durumu uyuşmuyor; aralıklı bir arıza veya izleme sisteminde sorun olup olmadığı henüz kontrol edilmelidir.",
+   "Lamba şu anda çalıştığı için arıza belleği kesinlikle boştur."
+  ],
+  "correct_index": 1,
+  "explanation": "Her iki gözlem de bildirilmelidir. Tek seferlik gözle kontrol, araçtaki izleme sisteminin ne algıladığını açıklamaz.",
+  "option_explanations": [
+   "O anda yanan bir lambanın devresinde sürekli bir kesinti yoktur.",
+   "Her iki gözlem de bildirilmelidir. Tek seferlik gözle kontrol, araçtaki izleme sisteminin ne algıladığını açıklamaz.",
+   "Gözle kontrol, belleğe kaydedilen bildirimler hakkında bilgi vermez."
+  ],
+  "image_id": "c-sto-010",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Beleuchtungsüberwachung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-020",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Aydınlatma izleme sistemi",
+  "type": "Befundvergleich",
+  "difficulty": "Anwendung",
+  "question": "II. satırda ekranda bildirim çıkmıyor. İşlev kontrolünde lamba yanmıyor. Hangi ifade doğrudur?",
+  "options": [
+   "Bildirim olmaması ekranda arıza olduğunu kanıtlar.",
+   "Bildirim çıkmadığı sürece lamba çalışır kabul edilir.",
+   "Bildirim çıkmasa da gözlenen işlev arızasının nedeni kontrol edilmelidir."
+  ],
+  "correct_index": 2,
+  "explanation": "Doğrudan işlev kontrolü arızayı gösterir; ekran bildirimi bu kontrolün yerini tutmaz.",
+  "option_explanations": [
+   "Bu işlevin söz konusu araçta izlenip izlenmediği belirtilmemiştir.",
+   "Lamba test için çalıştırıldığında yanmıyor.",
+   "Doğrudan işlev kontrolü arızayı gösterir; ekran bildirimi bu kontrolün yerini tutmaz."
+  ],
+  "image_id": "c-sto-010",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Beleuchtungsüberwachung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-021",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Egzoz son işlem sistemi",
+  "type": "Anzeigenvergleich",
+  "difficulty": "Anwendung",
+  "question": "Bu kamyonun kullanım kılavuzunda filtre göstergesindeki servis simgesi, bakım uyarısıyla eşleştirilmiş. İki kayıttan hangisinde bu simge var?",
+  "options": [
+   "Otomatik rejenerasyon işaretinin bulunduğu I numaralı kayıtta.",
+   "Aynı filtre simgesi göründüğü için iki kayıtta da.",
+   "Servis işaretinin bulunduğu II numaralı kayıtta."
+  ],
+  "correct_index": 2,
+  "explanation": "II’deki ek işaret, yapılması gereken işlemi I’de gösterilenden ayırır.",
+  "option_explanations": [
+   "I numaralı kayıtta başka bir durum gösteriliyor; II için verilen bilgi I’e uygulanamaz.",
+   "Aynı temel simge, bütün ek göstergelerde aynı işlemin yapılacağı anlamına gelmez.",
+   "II’deki ek işaret, yapılması gereken işlemi I’de gösterilenden ayırır."
+  ],
+  "image_id": "c-sto-011",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasnachbehandlung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-022",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Egzoz son işlem sistemi",
+  "type": "Befundgrenzen",
+  "difficulty": "Vertiefung",
+  "question": "Servis, II numaralı kaydı soruyor. Bir neden ileri sürmeden görselden hangi bilgiyi kesin olarak aktarabilirsiniz?",
+  "options": [
+   "Sensörün arızalı ve filtrenin açık olduğunu.",
+   "Hangi bildirimin çıktığını ve aracın bu durum için servis istediğini.",
+   "Filtrenin içinde mekanik hasar olduğunu."
+  ],
+  "correct_index": 1,
+  "explanation": "Bildirim, algılanan durumu ve yapılması istenen işlemi gösterir, belirli bir parçanın arızasını değil.",
+  "option_explanations": [
+   "Ek kontrol olmadan sensör arızası da kanıtlanmış değildir.",
+   "Bildirim, algılanan durumu ve yapılması istenen işlemi gösterir, belirli bir parçanın arızasını değil.",
+   "Birleşik göstergeden mekanik hasar sonucu çıkarılamaz."
+  ],
+  "image_id": "c-sto-011",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasnachbehandlung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-023",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Aralıklı arıza",
+  "type": "Protokollauswertung",
+  "difficulty": "Anwendung",
+  "question": "Emniyete alınarak park edilmiş kamyonun kaydında iki testte de aynı araç uyarısı görülüyor. Arıza iki kez ortaya çıktığında hangi özellik tekrarlanıyor?",
+  "options": [
+   "Uyarı her seferinde herhangi bir tüketici açılmadan önce çıkıyor.",
+   "Uyarı yalnızca ikinci testte çıkıyor.",
+   "Uyarı her seferinde II numaralı tüketici açıldığında çıkıyor."
+  ],
+  "correct_index": 2,
+  "explanation": "Her iki zaman kaydında da uyarı işareti, II açıldıktan sonra beliriyor. Bu, arızanın ortaya çıktığı koşulu daraltır ancak nedenini kanıtlamaz.",
+  "option_explanations": [
+   "İki sırada da tüketici açılmadan önce uyarı görünmüyor.",
+   "Uyarı işareti iki sırada da var.",
+   "Her iki zaman kaydında da uyarı işareti, II açıldıktan sonra beliriyor. Bu, arızanın ortaya çıktığı koşulu daraltır ancak nedenini kanıtlamaz."
+  ],
+  "image_id": "c-sto-012",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sporadische Störung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-024",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Aralıklı arıza",
+  "type": "Protokollauswertung",
+  "difficulty": "Vertiefung",
+  "question": "Arızanın tekrarlanmasıyla ilgili olarak, görseldeki işlem sırasıyla birlikte servise ne bildirilmelidir?",
+  "options": [
+   "Anahtarlama durumu nedeni daraltmaya yardımcı olmadığından yalnızca son saat.",
+   "Hangi tüketicinin açıldığı, bildirimin tam içeriği ve arızanın her seferinde ortadan kalkıp kalkmadığı.",
+   "Yalnızca II numaralı tüketicinin bir parçasının değişmesi gerektiği."
+  ],
+  "correct_index": 1,
+  "explanation": "Ortaya çıkma koşulu, uyarı ve sonrasındaki davranış, önceden teşhis koymadan arızanın nedenini araştırmaya yardımcı olur.",
+  "option_explanations": [
+   "Saat tek başına uyarıdan önce ne olduğunu açıklamaz.",
+   "Ortaya çıkma koşulu, uyarı ve sonrasındaki davranış, önceden teşhis koymadan arızanın nedenini araştırmaya yardımcı olur.",
+   "Zamansal ilişki, hangi parçanın değiştirilmesi gerektiğini göstermez."
+  ],
+  "image_id": "c-sto-012",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sporadische Störung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-025",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Sıvı izi",
+  "type": "Befundgrenzen",
+  "difficulty": "Anwendung",
+  "question": "Park edilmiş kamyonun yanında yeni bir yağ lekesi var. Yandan bakınca bir kaplama boyunca sıvının arkaya doğru aktığını görüyorsunuz. Hangi sonuç çıkarılabilir?",
+  "options": [
+   "Lekenin tam üzerindeki parçanın sızdırdığı kesin olarak anlaşılmıştır.",
+   "Damlanın düştüğü yer inceleme bölgesini daraltır ancak gerçek sızıntı noktasının arkasında olabilir.",
+   "Leke arkada olduğu için daha önde bir sızıntı olması mümkün değildir."
+  ],
+  "correct_index": 1,
+  "explanation": "Sıvı kaplama veya hatlar boyunca akabilir. Bulunduğu yeri ve görünen akış yolunu ayrı ayrı bildirin.",
+  "option_explanations": [
+   "Damlanın düştüğü yer sıvının çıkış noktası olmak zorunda değildir.",
+   "Sıvı kaplama veya hatlar boyunca akabilir. Bulunduğu yeri ve görünen akış yolunu ayrı ayrı bildirin.",
+   "Görünen akış yolu, sıvının daha ileriden gelebileceğini gösteriyor."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Flüssigkeitsspur"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-026",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Marşa izin koşulu",
+  "type": "Anzeigenvergleich",
+  "difficulty": "Grundlagen",
+  "question": "Marş denemesinde marş motorundan ses gelmiyor. Bu otomatikleştirilmiş manuel şanzımanda ekran boş vites istiyor ancak bir sürüş vitesi gösteriliyor. Araç hareket etmeyecek şekilde emniyetteyken ilk neyi kontrol edersiniz?",
+  "options": [
+   "Marş sırasında araç hareket edebilsin diye servis freninin bırakılıp bırakılamayacağını.",
+   "Marş rölesini köprüleyince motorun sürüş vitesinde de çalışıp çalışmadığını.",
+   "Kılavuza göre gerekli boş vitesin seçilip seçilemediğini ve ekranda onaylanıp onaylanmadığını."
+  ],
+  "correct_index": 2,
+  "explanation": "Gösterge, marş için gerekli bir koşulun sağlanmadığını gösterir. Koşul sağlanamıyorsa durum kontrol edilmelidir.",
+  "option_explanations": [
+   "Freni bırakmak aracın hareket etmesini önleyen emniyeti kaldırabilir ve marş koşulunu sağlamaz.",
+   "Köprüleme emniyet sistemini devre dışı bırakır ve aracın istem dışı hareket etmesine neden olabilir.",
+   "Gösterge, marş için gerekli bir koşulun sağlanmadığını gösterir. Koşul sağlanamıyorsa durum kontrol edilmelidir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Startfreigabe"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-027",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Yakıt sistemi",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Anwendung",
+  "question": "Güvenli şekilde park edilmiş kamyonda bir hattın yakınından sürekli yakıt çıktığını görüyorsunuz. Ne bildirir, ne yaparsınız?",
+  "options": [
+   "Sızıntının görüldüğü yeri bildirir, motoru yeniden çalıştırmaz ve yardım çağırırım.",
+   "Sızıntı artarsa servis hattı daha kolay bulur diye motoru çalıştırırım.",
+   "Yakıt basıncı uyarısı çıkmadığı sürece servise kadar sürerim."
+  ],
+  "correct_index": 0,
+  "explanation": "Sürekli yakıt sızıntısı güvenlikle ilgili bir bulgudur. Sürücü arızayı tetiklemeden de servis bildirilen bölgeyi inceleyebilir.",
+  "option_explanations": [
+   "Sürekli yakıt sızıntısı güvenlikle ilgili bir bulgudur. Sürücü arızayı tetiklemeden de servis bildirilen bölgeyi inceleyebilir.",
+   "Motoru çalıştırmayı denemek sızıntıyı artırabilir ve ek tehlike yaratır.",
+   "Uyarı çıkmaması, gözlenen sızıntıyı ortadan kaldırmaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffsystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-028",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Yüksek gerilimli araç",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Anwendung",
+  "question": "Emniyete alınarak park edilmiş bir elektrikli kamyonda turuncu yüksek gerilim kablosunun koruyucusu gözle görülür şekilde hasarlı. Bulguyu nasıl daraltırsınız?",
+  "options": [
+   "Kontağı kapattıktan sonra kablonun sıcak olup olmadığını elle kontrol ederim.",
+   "Yeri güvenli mesafeden tarif edip uzman yardımı isterim; kabloya dokunmam, koruyucuyu açmam.",
+   "Hasarın yerini tam görmek için hasarlı kapağı çekerim."
+  ],
+  "correct_index": 1,
+  "explanation": "İlk bildirim için görünen hasar ve konumu yeterlidir. Uzman kontrolünden önce yüksek gerilim bölgesine dokunulmamalıdır.",
+  "option_explanations": [
+   "Kontağı kapatmak tek başına gerilim olmadığını kanıtlamaz.",
+   "İlk bildirim için görünen hasar ve konumu yeterlidir. Uzman kontrolünden önce yüksek gerilim bölgesine dokunulmamalıdır.",
+   "Kabloyu açığa çıkarmak yüksek gerilim bölgesine tehlikeli bir müdahaledir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-HV",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Hochvolt-Fahrzeug"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-029",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Göstergeler ve uyarılar",
+  "type": "Befundauswertung",
+  "difficulty": "Vertiefung",
+  "question": "Araç teslim edilirken bir uyarı bildirildi. Kontak açıldığında gösterge panelindeki birkaç kontrol lambası kendi kendine test için kısa süre yanıp sönüyor. İlk bildirilen uyarı görünmüyor. Ne not edersiniz?",
+  "options": [
+   "Daha önce hangi bildirimin ne zaman çıktığını, ayrıca lambaların şimdi kendi kendine testten sonra söndüğünü not ederim.",
+   "Bir arıza kaydetmem; normal bir kendi kendine test, aralıklı arızayı dışlar.",
+   "Kısa süre yanan her kontrol lambasını ayrı bir etkin arıza olarak bildiririm."
+  ],
+  "correct_index": 0,
+  "explanation": "Kendi kendine test, sürüş veya işletim sırasında daha önce çıkan uyarıyla aynı değildir. Zaman ve koşullar, aralıklı arızanın araştırılmasına yardımcı olur.",
+  "option_explanations": [
+   "Kendi kendine test, sürüş veya işletim sırasında daha önce çıkan uyarıyla aynı değildir. Zaman ve koşullar, aralıklı arızanın araştırılmasına yardımcı olur.",
+   "Mevcut durum, daha önce oluşmuş bir arızanın olmadığını kanıtlamaz.",
+   "Lambaların öngörülen kendi kendine test sırasında kısa süre yanması kendi başına arıza bildirimi değildir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Anzeigen und Warnungen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-030",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Sürücü kabini kilidi",
+  "type": "Handlungsentscheid",
+  "difficulty": "Grundlagen",
+  "question": "Yatırılabilir sürücü kabininde yapılan çalışmadan sonra kabin kilidi göstergesi etkin kalıyor. Kabin dışarıdan indirilmiş görünüyor. Nasıl karar verirsiniz?",
+  "options": [
+   "Yola çıkmam; kilidi kullanım kılavuzuna göre kontrol ettiririm.",
+   "Birkaç metre ilerler, sonra bildirimin kaybolup kaybolmadığına bakarım.",
+   "Kabinle şasi arasında görünür bir boşluk yoksa yola çıkarım."
+  ],
+  "correct_index": 0,
+  "explanation": "Kabinin indirilmiş olması emniyetli biçimde kilitlendiğini göstermez. Kalkıştan önce açıklanamayan uyarının nedeni kontrol edilmelidir.",
+  "option_explanations": [
+   "Kabinin indirilmiş olması emniyetli biçimde kilitlendiğini göstermez. Kalkıştan önce açıklanamayan uyarının nedeni kontrol edilmelidir.",
+   "Biraz ilerlemek bile kilit doğrulanmadan aracı hareket ettirmek olur.",
+   "Dışarıdan gözle kontrol etmek, mekanizmanın yerine oturduğunu doğrulamaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-CAB",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Fahrerhausverriegelung"
+  ],
+  "version": 1
+ }
+]

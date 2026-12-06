@@ -1,0 +1,1175 @@
+[
+ {
+  "id": "C-STO-001",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Öldruck und Ölstand",
+  "type": "Anzeigenvergleich",
+  "difficulty": "Grundlagen",
+  "question": "A motore acceso, il riquadro I mostra la spia rossa della pressione dell’olio. Quale degli altri due riquadri può indicare un livello dell’olio normale senza escludere la validità dell’avviso?",
+  "options": [
+   "Riquadro III: indicatore del carburante.",
+   "Riquadro II: indicatore del livello dell’olio.",
+   "Nessuno: se compare l’avviso di pressione, il livello dell’olio è necessariamente troppo basso."
+  ],
+  "correct_index": 1,
+  "explanation": "Il riquadro II mostra il livello. Anche con una quantità sufficiente di olio, la pressione può essere insufficiente.",
+  "option_explanations": [
+   "La quantità di carburante non dà informazioni sull’olio motore.",
+   "Il riquadro II mostra il livello. Anche con una quantità sufficiente di olio, la pressione può essere insufficiente.",
+   "La pressione e il livello dell’olio sono grandezze distinte."
+  ],
+  "image_id": "c-sto-001",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Öldruck und Ölstand"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-002",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Öldruck und Ölstand",
+  "type": "Handlungsentscheid",
+  "difficulty": "Anwendung",
+  "question": "Durante la marcia compare il riquadro I. Qual è la prima cosa da fare?",
+  "options": [
+   "Fermarsi e lasciare il motore al minimo finché la spia non si spegne.",
+   "Proseguire fino all’officina se il riquadro II continua a indicare un livello normale.",
+   "Appena è possibile fermarsi in sicurezza, arrestare il veicolo, spegnere il motore e far accertare la causa."
+  ],
+  "correct_index": 2,
+  "explanation": "Se la spia rossa della pressione si accende a motore in funzione, occorre fermarsi in sicurezza e spegnere il motore.",
+  "option_explanations": [
+   "Se la lubrificazione è insufficiente, nemmeno il regime minimo protegge il motore.",
+   "Un livello normale non esclude una pressione dell’olio insufficiente.",
+   "Se la spia rossa della pressione si accende a motore in funzione, occorre fermarsi in sicurezza e spegnere il motore."
+  ],
+  "image_id": "c-sto-001",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FL",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Öldruck und Ölstand"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-STO-003",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Kühlsystem",
+  "type": "Befundauswertung",
+  "difficulty": "Anwendung",
+  "question": "L’autocarro è immobilizzato in sicurezza e il motore si è raffreddato. Durante il controllo visivo si notano le tracce evidenziate nell’immagine. Da quale punto ha più probabilmente origine la traccia di liquido?",
+  "options": [
+   "Superficie del radiatore I, sopra il bordo inferiore asciutto.",
+   "Alloggiamento III, su cui non si vedono tracce.",
+   "Raccordo II sul manicotto superiore del liquido di raffreddamento."
+  ],
+  "correct_index": 2,
+  "explanation": "La traccia parte da II e scende da lì. Ciò circoscrive la zona, ma non dimostra che un determinato componente sia guasto.",
+  "option_explanations": [
+   "Sul radiatore stesso non si vede il punto di origine della traccia.",
+   "In III non si osserva nulla che indichi quel punto come origine.",
+   "La traccia parte da II e scende da lì. Ciò circoscrive la zona, ma non dimostra che un determinato componente sia guasto."
+  ],
+  "image_id": "c-sto-002",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-COOL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlsystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-004",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Kühlsystem",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Anwendung",
+  "question": "In presenza dell’avviso del sistema di raffreddamento mostrato, vi fermate in sicurezza. Come si deve agire con il tappo D indicato finché il sistema è caldo?",
+  "options": [
+   "Lasciare il tappo D chiuso e attendere che il sistema si raffreddi secondo le istruzioni d’uso.",
+   "Aprire il tappo D e rabboccare direttamente con acqua fredda.",
+   "Aprire lentamente il tappo D con un panno per verificare se fuoriesce pressione."
+  ],
+  "correct_index": 0,
+  "explanation": "Nel sistema di raffreddamento caldo può esserci una sovrapressione. Aprendolo si rischiano ustioni.",
+  "option_explanations": [
+   "Nel sistema di raffreddamento caldo può esserci una sovrapressione. Aprendolo si rischiano ustioni.",
+   "Un sistema caldo non va aperto per un rabbocco.",
+   "Il panno non elimina il rischio di fuoriuscita di vapore e liquido bollente."
+  ],
+  "image_id": "c-sto-002",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-COOL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlsystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-005",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Beleuchtung",
+  "type": "Signalvergleich",
+  "difficulty": "Grundlagen",
+  "question": "Nella riga I è accesa solo la luce di posizione posteriore. Nella riga II si controlla separatamente la luce di arresto. Che cosa mostra il test?",
+  "options": [
+   "La luce di posizione posteriore sinistra non si accende.",
+   "Nessuna delle due luci di posizione posteriori si accende.",
+   "Sul lato posteriore sinistro sono guaste entrambe le funzioni."
+  ],
+  "correct_index": 0,
+  "explanation": "A destra la luce si accende: il guasto osservato in questo test riguarda solo il lato sinistro.",
+  "option_explanations": [
+   "A destra la luce si accende: il guasto osservato in questo test riguarda solo il lato sinistro.",
+   "A destra la luce funziona. L’osservazione non è compatibile con un guasto completo su entrambi i lati.",
+   "Nella riga inferiore la luce sinistra si accende."
+  ],
+  "image_id": "c-sto-003",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Beleuchtung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-STO-006",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Beleuchtung",
+  "type": "Befundmeldung",
+  "difficulty": "Anwendung",
+  "question": "Nel test illustrato, la luce di posizione posteriore sinistra non si accende. Il guasto persiste dopo la sostituzione con una lampadina adatta. Quale verifica permette di circoscrivere ulteriormente la causa?",
+  "options": [
+   "Montare una lampadina nuova a destra e ripetere il confronto.",
+   "Sostituire l’intero gruppo ottico sinistro senza altre verifiche.",
+   "Far controllare l’alimentazione e la massa sul connettore interessato."
+  ],
+  "correct_index": 2,
+  "explanation": "La verifica elettrica permette di distinguere un guasto del circuito da un problema della lampadina o del suo portalampada.",
+  "option_explanations": [
+   "La luce di posizione posteriore destra funziona già.",
+   "Il problema può trovarsi anche nel cavo di alimentazione o nel connettore.",
+   "La verifica elettrica permette di distinguere un guasto del circuito da un problema della lampadina o del suo portalampada."
+  ],
+  "image_id": "c-sto-003",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29",
+   "HELLA-MASSE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Beleuchtung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-STO-007",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Scheibenwaschanlage",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Il serbatoio è pieno. Azionando il lavacristallo esce acqua a sinistra; a destra manca il getto evidenziato nello schema. Dove cercate anzitutto un’anomalia localizzata?",
+  "options": [
+   "Nel condotto comune prima della diramazione.",
+   "Nel cablaggio di alimentazione comune della pompa.",
+   "Nel ramo destro a valle della diramazione."
+  ],
+  "correct_index": 2,
+  "explanation": "Poiché l’acqua arriva a sinistra, è logico controllare il ramo destro. Il problema può dipendere dall’ugello o dal condotto.",
+  "option_explanations": [
+   "Un’interruzione totale del condotto comune impedirebbe il getto anche a sinistra.",
+   "Il getto di sinistra dimostra che la pompa ha mandato acqua durante questa prova.",
+   "Poiché l’acqua arriva a sinistra, è logico controllare il ramo destro. Il problema può dipendere dall’ugello o dal condotto."
+  ],
+  "image_id": "c-sto-004",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-008",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Scheibenwaschanlage",
+  "type": "Befundauswertung",
+  "difficulty": "Anwendung",
+  "question": "In una seconda prova mancano entrambi i getti. Il serbatoio è ancora pieno e si sente la pompa. Quale tratto conviene controllare per primo?",
+  "options": [
+   "Solo il motorino del tergicristallo, a prescindere dal percorso del liquido.",
+   "Il percorso comune del liquido fino alla diramazione.",
+   "Solo l’ugello destro: a sinistra dev’esserci la stessa causa."
+  ],
+  "correct_index": 1,
+  "explanation": "Un’anomalia nel percorso comune del liquido può spiegare l’assenza di entrambi i getti. Il rumore della pompa, da solo, non dimostra che il liquido venga erogato.",
+  "option_explanations": [
+   "Nel sistema illustrato il movimento del tergicristallo e il circuito del liquido sono indipendenti.",
+   "Un’anomalia nel percorso comune del liquido può spiegare l’assenza di entrambi i getti. Il rumore della pompa, da solo, non dimostra che il liquido venga erogato.",
+   "Potrebbero esserci due guasti distinti agli ugelli, ma il solo ugello destro non spiega l’assenza del getto a sinistra."
+  ],
+  "image_id": "c-sto-004",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-009",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Luftfederung",
+  "type": "Bildvergleich",
+  "difficulty": "Anwendung",
+  "question": "Il veicolo immobilizzato in sicurezza è scarico e mantiene la stessa posizione su un terreno piano. Che cosa si osserva al momento II rispetto al momento I?",
+  "options": [
+   "Il lato sinistro del veicolo si è abbassato rispetto all’asse.",
+   "Entrambi i lati si sono abbassati nella stessa misura rispetto all’asse.",
+   "Il lato destro del veicolo si è abbassato rispetto all’asse."
+  ],
+  "correct_index": 0,
+  "explanation": "La distanza tra la carrozzeria e l’asse diminuisce a sinistra e rimane invariata a destra.",
+  "option_explanations": [
+   "La distanza tra la carrozzeria e l’asse diminuisce a sinistra e rimane invariata a destra.",
+   "La distanza sul lato destro non cambia.",
+   "La variazione è sul lato sinistro dello schema."
+  ],
+  "image_id": "c-sto-005",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "STO-AIR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Luftfederung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-010",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Luftfederung",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Vertiefung",
+  "question": "Oltre all’inclinazione visibile in II, si sente un sibilo continuo a sinistra. Come circoscrivete il problema senza mettervi in pericolo?",
+  "options": [
+   "Individuare la zona sospetta da un punto sicuro e segnalare quanto osservato, senza infilarsi sotto il veicolo.",
+   "Variare più volte l’altezza di marcia mentre una seconda persona cerca da sotto il punto della perdita.",
+   "Infilarsi sotto la carrozzeria abbassata, purché il freno di stazionamento sia inserito."
+  ],
+  "correct_index": 0,
+  "explanation": "Inclinazione e sibilo circoscrivono la zona. La carrozzeria può abbassarsi ancora: è necessario un controllo specialistico.",
+  "option_explanations": [
+   "Inclinazione e sibilo circoscrivono la zona. La carrozzeria può abbassarsi ancora: è necessario un controllo specialistico.",
+   "Comandare la variazione di altezza aumenta il rischio di movimento per la persona che si trova sotto il veicolo.",
+   "Il freno di stazionamento non impedisce alla carrozzeria di abbassarsi."
+  ],
+  "image_id": "c-sto-005",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "STO-AIR",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Luftfederung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-011",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Startanlage",
+  "type": "Mustervergleich",
+  "difficulty": "Anwendung",
+  "question": "Nel riquadro I gli indicatori mostrano che cosa succede subito dopo il comando di avviamento. Quale area va verificata per prima?",
+  "options": [
+   "Il sistema di post-trattamento dei gas di scarico a valle del motore.",
+   "Il comando di blocco del differenziale dell’asse posteriore.",
+   "Il sistema elettrico di avviamento e la sua alimentazione."
+  ],
+  "correct_index": 2,
+  "explanation": "Un indebolimento dell’alimentazione di bordo, insieme al fatto che il motorino di avviamento non gira, indirizza anzitutto verso il circuito elettrico di avviamento. Batteria, connessioni e motorino restano possibili cause.",
+  "option_explanations": [
+   "L’anomalia si manifesta prima che il motore giri e non indica un problema del post-trattamento dei gas di scarico.",
+   "Il blocco del differenziale non spiega i segnali elettrici osservati.",
+   "Un indebolimento dell’alimentazione di bordo, insieme al fatto che il motorino di avviamento non gira, indirizza anzitutto verso il circuito elettrico di avviamento. Batteria, connessioni e motorino restano possibili cause."
+  ],
+  "image_id": "c-sto-006",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Startanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-012",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Startanlage",
+  "type": "Befundgrenzen",
+  "difficulty": "Vertiefung",
+  "question": "Il riquadro II mostra lo svolgimento del secondo tentativo di avviamento. Al rilascio del comando il motore non si mette in moto autonomamente. Quale conclusione è giustificata?",
+  "options": [
+   "Il segnale di avviamento manca, perché il motorino non reagisce.",
+   "La batteria è certamente guasta perché il motore non parte.",
+   "Il motorino di avviamento fa girare il motore; questo solo dato non consente di stabilire con certezza la causa del mancato avviamento."
+  ],
+  "correct_index": 2,
+  "explanation": "La rotazione del motorino distingue questo caso da quello in cui il processo di avviamento non si avvia affatto. Per individuare altre cause occorrono altri elementi.",
+  "option_explanations": [
+   "Il sistema reagisce effettivamente al comando di avviamento.",
+   "Il fatto che il motorino di avviamento giri non dimostra un guasto della batteria.",
+   "La rotazione del motorino distingue questo caso da quello in cui il processo di avviamento non si avvia affatto. Per individuare altre cause occorrono altri elementi."
+  ],
+  "image_id": "c-sto-006",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Startanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-013",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Kameraanzeige",
+  "type": "Bildvergleich",
+  "difficulty": "Grundlagen",
+  "question": "L’immagine sul monitor sinistro è opaca. In base al confronto illustrato tra telecamere esterne e monitor, quale punto va controllato per primo?",
+  "options": [
+   "La finestra ottica della telecamera I.",
+   "Il cavo di alimentazione comune a entrambe le telecamere.",
+   "La finestra ottica della telecamera II."
+  ],
+  "correct_index": 0,
+  "explanation": "Il deposito localizzato è compatibile con il disturbo di una sola immagine.",
+  "option_explanations": [
+   "Il deposito localizzato è compatibile con il disturbo di una sola immagine.",
+   "Un guasto totale del collegamento comune non è compatibile con la nitidezza della seconda immagine.",
+   "La telecamera II fornisce un’immagine nitida e non va controllata per prima."
+  ],
+  "image_id": "c-sto-007",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-CAM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kameraanzeige"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-014",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Kameraanzeige",
+  "type": "Handlungsentscheid",
+  "difficulty": "Anwendung",
+  "question": "Dopo la pulizia consentita, l’immagine della telecamera I rimane inutilizzabile. La telecamera è necessaria per garantire la visione indiretta prescritta su quel lato. Come procedete?",
+  "options": [
+   "Proseguire, purché si possa nascondere l’immagine inutilizzabile commutando il monitor.",
+   "Non proseguire e far controllare il sistema di visione guasto.",
+   "Proseguire perché la telecamera II fornisce un’immagine nitida sul proprio lato."
+  ],
+  "correct_index": 1,
+  "explanation": "Nonostante la pulizia, sul lato interessato manca la visione necessaria. Occorre far controllare il sistema.",
+  "option_explanations": [
+   "Nascondere l’immagine non ripristina la visione prescritta.",
+   "Nonostante la pulizia, sul lato interessato manca la visione necessaria. Occorre far controllare il sistema.",
+   "L’immagine nitida dell’altro lato non copre il campo visivo mancante."
+  ],
+  "image_id": "c-sto-007",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-CAM",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kameraanzeige"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-015",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Kraftübertragung",
+  "type": "Verlaufsvergleich",
+  "difficulty": "Vertiefung",
+  "question": "Il riquadro I mostra i dati registrati durante una prova su strada: pedale della frizione completamente rilasciato, marcia invariata e ruote motrici che non slittano. Quale anomalia corrisponde meglio a questo andamento?",
+  "options": [
+   "Un brusco aumento del regime dovuto al passaggio a una marcia inferiore.",
+   "Slittamento della frizione ad attrito.",
+   "Slittamento delle ruote motrici sulla carreggiata."
+  ],
+  "correct_index": 1,
+  "explanation": "Il regime del motore aumenta senza un corrispondente incremento della velocità del veicolo. Nelle condizioni indicate, è plausibile che la frizione slitti; la causa va confermata in officina.",
+  "option_explanations": [
+   "Nel tratto registrato non è avvenuto alcun cambio di marcia.",
+   "Il regime del motore aumenta senza un corrispondente incremento della velocità del veicolo. Nelle condizioni indicate, è plausibile che la frizione slitti; la causa va confermata in officina.",
+   "Lo slittamento delle ruote motrici è espressamente escluso nell’osservazione."
+  ],
+  "image_id": "c-sto-008",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "ASA24",
+   "ZF-CLUTCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kraftübertragung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-016",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Kraftübertragung",
+  "type": "Mustervergleich",
+  "difficulty": "Vertiefung",
+  "question": "Il protocollo di marcia II mostra lo stesso tragitto prima e dopo un cambio di marcia. Confrontando regime del motore, velocità di marcia e ritmo del rumore, quale pista è più plausibile in prima battuta?",
+  "options": [
+   "Far verificare se il rumore dipende dalla velocità del veicolo nella parte della trasmissione lato ruote.",
+   "Segnalare il cambio di marcia come unica causa, perché il rumore non scompare subito dopo.",
+   "Segnalare un guasto certo sul lato motore, perché il suo regime varia."
+  ],
+  "correct_index": 0,
+  "explanation": "Un ritmo costante a velocità costante nonostante il regime diverso indirizza verso un elemento legato alla velocità di marcia; non dimostra il guasto di un componente specifico.",
+  "option_explanations": [
+   "Un ritmo costante a velocità costante nonostante il regime diverso indirizza verso un elemento legato alla velocità di marcia; non dimostra il guasto di un componente specifico.",
+   "Il rumore era già presente e persiste durante il cambio di marcia.",
+   "Se la causa dipendesse soltanto dal regime del motore, ci si attenderebbe una variazione del ritmo."
+  ],
+  "image_id": "c-sto-008",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "ASA24"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kraftübertragung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-017",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Elektrischer Stromkreis",
+  "type": "Dokumentauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Sul ramo II il fusibile accessibile è bruciato. I dati mostrati provengono dalle istruzioni per quello specifico veicolo. Quale corrente nominale corrisponde a questo ramo?",
+  "options": [
+   "15 A.",
+   "10 A.",
+   "20 A."
+  ],
+  "correct_index": 0,
+  "explanation": "Nello schema il ramo II è contrassegnato con 15 A. Fa fede l’indicazione del costruttore per il circuito interessato.",
+  "option_explanations": [
+   "Nello schema il ramo II è contrassegnato con 15 A. Fa fede l’indicazione del costruttore per il circuito interessato.",
+   "Nell’esempio, 10 A corrisponde al ramo I.",
+   "20 A corrisponde al ramo III ed è troppo elevato per il II."
+  ],
+  "image_id": "c-sto-009",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FUSE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Elektrischer Stromkreis"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-018",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Elektrischer Stromkreis",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Anwendung",
+  "question": "Un fusibile montato secondo le istruzioni con la corrente nominale indicata per II brucia di nuovo. Come si procede?",
+  "options": [
+   "Ponticellare brevemente il fusibile per verificare il funzionamento dell’utenza.",
+   "Non rimettere in servizio il ramo e segnalare all’officina il guasto ripetuto.",
+   "Montare il fusibile immediatamente superiore del riquadro III per vedere se il problema persiste."
+  ],
+  "correct_index": 1,
+  "explanation": "L’intervento ripetuto del fusibile indica che il guasto persiste. Un fusibile di portata maggiore o un ponticello non proteggono il circuito come previsto.",
+  "option_explanations": [
+   "Il ponticello esclude la protezione e può surriscaldare i cavi.",
+   "L’intervento ripetuto del fusibile indica che il guasto persiste. Un fusibile di portata maggiore o un ponticello non proteggono il circuito come previsto.",
+   "Una corrente nominale troppo elevata può vanificare la protezione prescritta contro il sovraccarico."
+  ],
+  "image_id": "c-sto-009",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FUSE",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Elektrischer Stromkreis"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-019",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Beleuchtungsüberwachung",
+  "type": "Befundvergleich",
+  "difficulty": "Anwendung",
+  "question": "Nella riga I il veicolo segnala un guasto. Il controllo visivo mostra però che la luce esterna funziona. Qual è la constatazione corretta?",
+  "options": [
+   "La luce è certamente interrotta, perché il messaggio prevale sull’osservazione.",
+   "Il messaggio e il funzionamento osservato sono in contrasto; occorre ancora verificare se si tratta di un guasto intermittente o di un problema del sistema di monitoraggio.",
+   "La memoria guasti è certamente vuota, perché in questo momento la luce funziona."
+  ],
+  "correct_index": 1,
+  "explanation": "Entrambi i dati vanno segnalati. Un unico controllo visivo non spiega che cosa abbia rilevato il sistema di monitoraggio del veicolo.",
+  "option_explanations": [
+   "Una lampada accesa in quel momento non può essere permanentemente interrotta.",
+   "Entrambi i dati vanno segnalati. Un unico controllo visivo non spiega che cosa abbia rilevato il sistema di monitoraggio del veicolo.",
+   "Il controllo visivo non dice se siano stati memorizzati messaggi."
+  ],
+  "image_id": "c-sto-010",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Beleuchtungsüberwachung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-020",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Beleuchtungsüberwachung",
+  "type": "Befundvergleich",
+  "difficulty": "Anwendung",
+  "question": "Nella riga II non compare alcun avviso sul display. Alla prova di funzionamento la luce rimane spenta. Quale affermazione è corretta?",
+  "options": [
+   "L’assenza del messaggio dimostra che il display è guasto.",
+   "La luce si considera funzionante finché non compare alcun messaggio.",
+   "Il mancato funzionamento constatato deve essere verificato, indipendentemente dall’assenza di un avviso."
+  ],
+  "correct_index": 2,
+  "explanation": "La prova diretta rivela un guasto. L’indicazione sul display non sostituisce questo controllo.",
+  "option_explanations": [
+   "Non è detto che su questo veicolo la funzione sia monitorata.",
+   "La luce non si accende nonostante sia stata azionata per il controllo.",
+   "La prova diretta rivela un guasto. L’indicazione sul display non sostituisce questo controllo."
+  ],
+  "image_id": "c-sto-010",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Beleuchtungsüberwachung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-021",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Abgasnachbehandlung",
+  "type": "Anzeigenvergleich",
+  "difficulty": "Anwendung",
+  "question": "Le istruzioni d’uso di questo autocarro associano il simbolo dell’officina accanto all’indicazione del filtro a una richiesta di manutenzione. Quale delle due voci contiene tale simbolo?",
+  "options": [
+   "La voce I, con l’indicazione della rigenerazione automatica.",
+   "Entrambe le voci, perché mostrano lo stesso pittogramma del filtro.",
+   "La voce II, con l’indicazione di manutenzione."
+  ],
+  "correct_index": 2,
+  "explanation": "Il simbolo aggiuntivo in II distingue l’azione richiesta da quella di I.",
+  "option_explanations": [
+   "In I è visibile uno stato diverso; l’indicazione per II non vale per I.",
+   "Lo stesso simbolo di base non implica la stessa azione in presenza di indicazioni aggiuntive diverse.",
+   "Il simbolo aggiuntivo in II distingue l’azione richiesta da quella di I."
+  ],
+  "image_id": "c-sto-011",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasnachbehandlung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-022",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Abgasnachbehandlung",
+  "type": "Befundgrenzen",
+  "difficulty": "Vertiefung",
+  "question": "L’officina chiede informazioni sulla voce II. Che cosa si può riferire con certezza in base all’immagine, senza attribuire una causa?",
+  "options": [
+   "Che il sensore è guasto e il filtro resta libero.",
+   "Quale indicazione è comparsa e che il veicolo richiede un intervento di manutenzione.",
+   "Che il filtro è danneggiato meccanicamente all’interno."
+  ],
+  "correct_index": 1,
+  "explanation": "L’indicazione attesta lo stato rilevato e l’azione richiesta, non il guasto di un determinato componente.",
+  "option_explanations": [
+   "Nemmeno un guasto del sensore è dimostrato senza ulteriori verifiche.",
+   "L’indicazione attesta lo stato rilevato e l’azione richiesta, non il guasto di un determinato componente.",
+   "Da un’indicazione combinata non si può dedurre un danno meccanico."
+  ],
+  "image_id": "c-sto-011",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-FL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasnachbehandlung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-023",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Sporadische Störung",
+  "type": "Protokollauswertung",
+  "difficulty": "Anwendung",
+  "question": "Il registro dell’autocarro parcheggiato e immobilizzato in sicurezza mostra lo stesso avviso di bordo in due prove. Che cosa si ripete nelle due manifestazioni del guasto?",
+  "options": [
+   "Compare ogni volta prima dell’accensione di qualsiasi utenza.",
+   "Compare soltanto nella seconda prova.",
+   "Compare ogni volta all’accensione dell’utenza II."
+  ],
+  "correct_index": 2,
+  "explanation": "In entrambe le sequenze temporali l’avviso segue l’accensione di II. Ciò circoscrive la condizione in cui compare, ma non dimostra la causa.",
+  "option_explanations": [
+   "Prima dell’accensione nessuna delle due sequenze mostra un avviso.",
+   "Il simbolo di avvertimento è presente in entrambe le sequenze.",
+   "In entrambe le sequenze temporali l’avviso segue l’accensione di II. Ciò circoscrive la condizione in cui compare, ma non dimostra la causa."
+  ],
+  "image_id": "c-sto-012",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sporadische Störung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-024",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Sporadische Störung",
+  "type": "Protokollauswertung",
+  "difficulty": "Vertiefung",
+  "question": "Che cosa conviene comunicare all’officina, oltre alla sequenza illustrata, sulla ricomparsa del guasto?",
+  "options": [
+   "Solo l’ultimo orario, perché lo stato di attivazione non aiuta a circoscrivere il guasto.",
+   "Quale utenza è stata accesa, i dati precisi del messaggio e se il guasto è scomparso ogni volta.",
+   "Solo che va sostituito un componente dell’utenza II."
+  ],
+  "correct_index": 1,
+  "explanation": "La condizione in cui compare il problema, il messaggio e il seguito aiutano a circoscrivere il guasto senza anticipare una diagnosi.",
+  "option_explanations": [
+   "Il solo orario non descrive ciò che è avvenuto prima del messaggio.",
+   "La condizione in cui compare il problema, il messaggio e il seguito aiutano a circoscrivere il guasto senza anticipare una diagnosi.",
+   "Un nesso temporale non identifica ancora il componente da sostituire."
+  ],
+  "image_id": "c-sto-012",
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Sporadische Störung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-025",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Flüssigkeitsspur",
+  "type": "Befundgrenzen",
+  "difficulty": "Anwendung",
+  "question": "Accanto all’autocarro parcheggiato c’è una macchia d’olio fresca. Dal lato si vede che il liquido scorre verso la parte posteriore lungo un rivestimento. Quale conclusione è giustificata?",
+  "options": [
+   "Il componente esattamente sopra la macchia perde con certezza.",
+   "Il punto di gocciolamento circoscrive la zona, ma può trovarsi più indietro rispetto alla perdita vera e propria.",
+   "Una perdita più avanti è esclusa, perché la macchia è nella parte posteriore."
+  ],
+  "correct_index": 1,
+  "explanation": "Il liquido può scorrere lungo rivestimenti o condotti. Segnalare separatamente dove è stato trovato e il percorso visibile.",
+  "option_explanations": [
+   "Il punto in cui cade la goccia non coincide necessariamente con l’origine.",
+   "Il liquido può scorrere lungo rivestimenti o condotti. Segnalare separatamente dove è stato trovato e il percorso visibile.",
+   "Il percorso visibile mostra proprio che il liquido potrebbe provenire da un punto più avanzato."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Flüssigkeitsspur"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-026",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Startfreigabe",
+  "type": "Anzeigenvergleich",
+  "difficulty": "Grundlagen",
+  "question": "Al tentativo di avviamento il motorino non reagisce. Il display richiede la posizione di folle per questo cambio automatizzato, ma indica che è inserita una marcia. Che cosa controllate per primo, con il veicolo immobilizzato in sicurezza?",
+  "options": [
+   "Se si può rilasciare il freno di servizio per consentire al veicolo di muoversi durante l’avviamento.",
+   "Se ponticellando il relè di avviamento il motore parte anche con una marcia inserita.",
+   "Se si può selezionare la posizione di folle prescritta secondo le istruzioni d’uso e se il display la conferma."
+  ],
+  "correct_index": 2,
+  "explanation": "Il display indica che una condizione per l’avviamento non è soddisfatta. Se non si riesce a soddisfarla, occorre un controllo.",
+  "option_explanations": [
+   "Rilasciare il freno può far venire meno l’immobilizzazione senza soddisfare la condizione di avviamento.",
+   "Il ponticello aggira la protezione e può provocare un movimento involontario.",
+   "Il display indica che una condizione per l’avviamento non è soddisfatta. Se non si riesce a soddisfarla, occorre un controllo."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Startfreigabe"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-027",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Treibstoffsystem",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Anwendung",
+  "question": "Da un autocarro parcheggiato in sicurezza vedete fuoriuscire continuamente carburante in prossimità di un condotto. Che cosa segnalate e come procedete?",
+  "options": [
+   "Segnalare il punto della fuoriuscita osservata, non riavviare il motore e chiedere assistenza.",
+   "Avviare il motore per aumentare la fuoriuscita e facilitare all’officina l’individuazione del condotto.",
+   "Guidare fino all’officina finché non compare un avviso sulla pressione del carburante."
+  ],
+  "correct_index": 0,
+  "explanation": "Una fuoriuscita continua di carburante è un problema di sicurezza. L’officina può controllare la zona segnalata senza che il conducente debba provocare il guasto.",
+  "option_explanations": [
+   "Una fuoriuscita continua di carburante è un problema di sicurezza. L’officina può controllare la zona segnalata senza che il conducente debba provocare il guasto.",
+   "Un tentativo di avviamento può aumentare la perdita e creare altri pericoli.",
+   "L’assenza di un messaggio non annulla la perdita osservata."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffsystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-028",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Hochvolt-Fahrzeug",
+  "type": "Gefährdungsbeurteilung",
+  "difficulty": "Anwendung",
+  "question": "Su un autocarro elettrico parcheggiato e immobilizzato in sicurezza appare danneggiata la protezione arancione di un cavo ad alta tensione. Come circoscrivete quanto rilevato?",
+  "options": [
+   "Dopo aver disinserito l’accensione, toccare il cavo per vedere se è caldo.",
+   "Indicare il punto da una distanza di sicurezza e chiedere assistenza specializzata, senza toccare né aprire nulla sul cavo.",
+   "Tirare il rivestimento danneggiato per scoprire il punto preciso."
+  ],
+  "correct_index": 1,
+  "explanation": "L’osservazione a vista e la posizione bastano per la prima segnalazione. Non toccare la parte ad alta tensione prima di una verifica specialistica.",
+  "option_explanations": [
+   "Il solo spegnimento non dimostra che non vi sia tensione.",
+   "L’osservazione a vista e la posizione bastano per la prima segnalazione. Non toccare la parte ad alta tensione prima di una verifica specialistica.",
+   "Scoprire il cavo è un intervento pericoloso nella zona ad alta tensione."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-HV",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Hochvolt-Fahrzeug"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-029",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Anzeigen und Warnungen",
+  "type": "Befundauswertung",
+  "difficulty": "Vertiefung",
+  "question": "Alla consegna è stato segnalato un avviso. All’accensione, diverse spie del quadro strumenti si illuminano brevemente durante l’autotest e poi si spengono. L’avviso originale non compare. Che cosa annotate?",
+  "options": [
+   "Quale avviso era comparso e quando, annotando separatamente che durante l’autotest attuale le spie si sono spente.",
+   "Nessun guasto, perché un autotest normale esclude un errore intermittente.",
+   "Segnalare ciascuna spia accesasi brevemente come un guasto attivo distinto."
+  ],
+  "correct_index": 0,
+  "explanation": "L’autotest non equivale all’avvertimento precedente comparso durante l’esercizio. Orario e circostanze facilitano l’accertamento di un guasto intermittente.",
+  "option_explanations": [
+   "L’autotest non equivale all’avvertimento precedente comparso durante l’esercizio. Orario e circostanze facilitano l’accertamento di un guasto intermittente.",
+   "Lo stato attuale non smentisce un errore precedente.",
+   "La breve accensione prevista nell’autotest non è di per sé una segnalazione di guasto."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Anzeigen und Warnungen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-STO-030",
+  "category": "C",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.9",
+  "topic": "Fahrerhausverriegelung",
+  "type": "Handlungsentscheid",
+  "difficulty": "Grundlagen",
+  "question": "Dopo lavori sulla cabina ribaltabile, rimane attivo l’avviso relativo al bloccaggio della cabina. Da fuori la cabina sembra abbassata. Come decidete?",
+  "options": [
+   "Non partire e far verificare il bloccaggio secondo le istruzioni d’uso.",
+   "Percorrere qualche metro e controllare solo allora se il messaggio scompare.",
+   "Partire se non si vede alcuno spazio tra cabina e telaio."
+  ],
+  "correct_index": 0,
+  "explanation": "Una cabina abbassata non è necessariamente bloccata in sicurezza. L’avviso va chiarito prima di muoversi.",
+  "option_explanations": [
+   "Una cabina abbassata non è necessariamente bloccata in sicurezza. L’avviso va chiarito prima di muoversi.",
+   "Avanzare anche di poco significa muoversi senza la conferma del bloccaggio.",
+   "Il controllo visivo dall’esterno non conferma che il meccanismo sia scattato in posizione."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "STO-VZV",
+   "ASA22",
+   "VG-CAB",
+   "SVG29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Fahrerhausverriegelung"
+  ],
+  "version": 1
+ }
+]

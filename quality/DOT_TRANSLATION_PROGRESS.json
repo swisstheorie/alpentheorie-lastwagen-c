@@ -1,0 +1,66 @@
+{
+ "german_source": "adce35395385b9ec318b7338ffc587ef5a0c6a38",
+ "expert_review": "pending",
+ "complete": false,
+ "locales": {
+  "fr-CH": {
+   "reused": 0,
+   "new": 30,
+   "changed_text": 0,
+   "questions": 30,
+   "options": 90,
+   "option_explanations": 90,
+   "correct_positions": {
+    "A": 10,
+    "B": 10,
+    "C": 10
+   },
+   "categories": [
+    "stoerungssuche"
+   ]
+  },
+  "it-CH": {
+   "reused": 0,
+   "new": 30,
+   "changed_text": 0,
+   "questions": 30,
+   "options": 90,
+   "option_explanations": 90,
+   "correct_positions": {
+    "A": 10,
+    "B": 10,
+    "C": 10
+   },
+   "categories": [
+    "stoerungssuche"
+   ]
+  },
+  "tr": {
+   "reused": 0,
+   "new": 30,
+   "changed_text": 0,
+   "questions": 30,
+   "options": 90,
+   "option_explanations": 90,
+   "correct_positions": {
+    "A": 10,
+    "B": 10,
+    "C": 10
+   },
+   "categories": [
+    "stoerungssuche"
+   ]
+  },
+  "sq": {
+   "questions": 0,
+   "options": 0,
+   "option_explanations": 0,
+   "correct_positions": {
+    "A": 0,
+    "B": 0,
+    "C": 0
+   },
+   "categories": []
+  }
+ }
+}
