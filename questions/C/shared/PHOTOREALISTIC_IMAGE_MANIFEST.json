@@ -8831,5 +8831,483 @@
       }
     ],
     "sha256": "fdb57acdd32915209f27faa9eba1e9c70f8464a1d7d55a83694f6de7be36e6c2"
+  },
+  "at18-n04-c-rad-003": {
+    "path": "questions/C/shared/images/at18-n04-c-rad-003.webp",
+    "image_id": "at18-n04-c-rad-003",
+    "question_ids": [
+      "C-RAD-003"
+    ],
+    "categories": [
+      "radwechsel"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 55716,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Freiraum am vorgesehenen Ansatzpunkt. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "42d4290efe87b2a7e1757f911b61b75c07629b6fe26aaaa978b7156fbf9cccc3",
+      "batch": "dc580466-393f-4717-a5f5-bed4637650b4",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Boden bis Ansatzpunkt",
+        "value": "170 mm"
+      },
+      {
+        "label": "Heber vollständig eingefahren",
+        "value": "190 mm"
+      }
+    ],
+    "sha256": "0a7702fda23794c3086de6020c222d542aa43f2fa7745381fe6b208c8a0b0caa"
+  },
+  "at18-n04-c-rad-004": {
+    "path": "questions/C/shared/images/at18-n04-c-rad-004.webp",
+    "image_id": "at18-n04-c-rad-004",
+    "question_ids": [
+      "C-RAD-004"
+    ],
+    "categories": [
+      "radwechsel"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 50112,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt",
+    "production_instruction": "Ein Rad ist leicht angehoben. Unterstellbock am Achskörper und Radkeil im Hintergrund des statischen Aufbaus.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "42d4290efe87b2a7e1757f911b61b75c07629b6fe26aaaa978b7156fbf9cccc3",
+      "batch": "dc580466-393f-4717-a5f5-bed4637650b4",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [],
+    "sha256": "6674d7b8dd4a7b975f721e4b788a944c17accaf933c9a8a7dba7edfefc7d6951"
+  },
+  "at18-n12-c-bra-s11": {
+    "path": "questions/C/shared/images/at18-n12-c-bra-s11.webp",
+    "image_id": "at18-n12-c-bra-s11",
+    "question_ids": [
+      "C-BRA-031",
+      "C-BRA-032",
+      "C-BRA-033"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 56390,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Bremsung auf nasser Fahrbahn. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "42d4290efe87b2a7e1757f911b61b75c07629b6fe26aaaa978b7156fbf9cccc3",
+      "batch": "dc580466-393f-4717-a5f5-bed4637650b4",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Zeitpunkt I",
+        "value": "beide Räder rollen"
+      },
+      {
+        "label": "Zeitpunkt II",
+        "value": "Rad links wird rasch langsamer"
+      },
+      {
+        "label": "Fahrzeug",
+        "value": "fährt weiter vorwärts"
+      }
+    ],
+    "sha256": "a04bfc418e8fe531e2c4ce480f3d496ec17ad4ee26f734670871dcd528546d89"
+  },
+  "at18-n12-c-bra-s12": {
+    "path": "questions/C/shared/images/at18-n12-c-bra-s12.webp",
+    "image_id": "at18-n12-c-bra-s12",
+    "question_ids": [
+      "C-BRA-034",
+      "C-BRA-035",
+      "C-BRA-036"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 55810,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "EBS · pneumatische und elektrische Wege. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "42d4290efe87b2a7e1757f911b61b75c07629b6fe26aaaa978b7156fbf9cccc3",
+      "batch": "dc580466-393f-4717-a5f5-bed4637650b4",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Fahrerwunsch",
+        "value": "Pedalgeber → Elektronik"
+      },
+      {
+        "label": "",
+        "value": "Elektronik → Achsmodulator"
+      },
+      {
+        "label": "Druckluft · Vorrat → Achsmodulator",
+        "value": "→ Bremszylinder"
+      },
+      {
+        "label": "Messsignal",
+        "value": "Raddrehzahlsensor → Elektronik"
+      }
+    ],
+    "sha256": "01e83d6ccaaa88fca30073474eb41f8ebeb038f5fabb519d3289ea0cc0b0fe38"
+  },
+  "at18-n11-c-ags-014": {
+    "path": "questions/C/shared/images/at18-n11-c-ags-014.webp",
+    "image_id": "at18-n11-c-ags-014",
+    "question_ids": [
+      "C-AGS-040",
+      "C-AGS-041",
+      "C-AGS-042"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 52318,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Linksbogen · angetriebene Achse. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f566a1fa18ca10b0ac1c3b95c19e89b05a701004974a657d44c27c407037235e",
+      "batch": "4ec31f7b-af63-4e0e-80d5-b92fac9653a3",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Kurvenmitte",
+        "value": "links"
+      },
+      {
+        "label": "Spuren",
+        "value": "zwei konzentrische Bögen"
+      }
+    ],
+    "sha256": "525f690a9cc03f85166fe817658f2eca231a010f8a6ded336d40c56697622f47"
+  },
+  "at18-n15-c-res-holz": {
+    "path": "questions/C/shared/images/at18-n15-c-res-holz.webp",
+    "image_id": "at18-n15-c-res-holz",
+    "question_ids": [
+      "C-GAM-076",
+      "C-GAM-077",
+      "C-TRV-035"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen",
+      "transportvorschriften"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 55060,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Ladungsüberhang · vermessenes Beispiel. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "aeb39f1765419cd6e057858f3823b0e8080c99d92d30e1c9484796daf5384a7f",
+      "batch": "6919df63-077d-49ed-a755-670d11d7ad58",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Lenkvorrichtung → Balken vorn",
+        "value": "2,80 m"
+      },
+      {
+        "label": "Hinterachsmitte → Fahrzeugheck",
+        "value": "3,80 m"
+      },
+      {
+        "label": "Heck → Balkenende hinten",
+        "value": "0,80 m"
+      }
+    ],
+    "sha256": "6123e217da3fb8636232f4983a6cfebaf04bf26e5969c0424fbd7284b6c980ad"
+  },
+  "at18-n08-c-ak-friction": {
+    "path": "questions/C/shared/images/at18-n08-c-ak-friction.webp",
+    "image_id": "at18-n08-c-ak-friction",
+    "question_ids": [
+      "C-AK-019",
+      "C-AK-020"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 48020,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt",
+    "production_instruction": "Fotografisches Schnittmodell einer Stabilisierungskupplung: Zwei gegenüberliegende Reibbeläge haben flächigen Kontakt mit der Kugel.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f566a1fa18ca10b0ac1c3b95c19e89b05a701004974a657d44c27c407037235e",
+      "batch": "4ec31f7b-af63-4e0e-80d5-b92fac9653a3",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [],
+    "sha256": "fd2c027b6bb2e65ec0122fd9500be1f3c6a0aa265eaacadae043c0837e03519d"
+  },
+  "at18-n08-c-ak-height": {
+    "path": "questions/C/shared/images/at18-n08-c-ak-height.webp",
+    "image_id": "at18-n08-c-ak-height",
+    "question_ids": [
+      "C-AK-005"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 57768,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Frontansicht des Fangmauls. Drei Vergleichshöhen für die Mitte der Zugöse, Linie II auf der Mitte der Öffnung.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "a6dd8ec54eaec9f4f7afbf4be4571c038bc3dcd9a88210cd3282d78d0ae5b3d1",
+      "batch": "5944384d-6bdf-43c8-93d0-558185839470",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "oberhalb"
+      },
+      {
+        "label": "II",
+        "value": "Mitte der Fangöffnung"
+      },
+      {
+        "label": "III",
+        "value": "unterhalb"
+      }
+    ],
+    "sha256": "bb1978072b472fae53651b58c18c77e2610c3c75d46a3b441794e7c50c5503a1"
+  },
+  "at18-n06-c-sbh-001": {
+    "path": "questions/C/shared/images/at18-n06-c-sbh-001.webp",
+    "image_id": "at18-n06-c-sbh-001",
+    "question_ids": [
+      "C-SBH-001",
+      "C-SBH-002"
+    ],
+    "categories": [
+      "sichtbehinderungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 45170,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Fahrzeug in Seitenansicht mit unterster Sichtlinie über die Front. I und II zwischen Front und Bodenschnitt, III jenseits des Bodenschnitts.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f566a1fa18ca10b0ac1c3b95c19e89b05a701004974a657d44c27c407037235e",
+      "batch": "4ec31f7b-af63-4e0e-80d5-b92fac9653a3",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Linie",
+        "value": "unterste direkte Sichtlinie"
+      },
+      {
+        "label": "I und II",
+        "value": "vor dem Bodenschnitt"
+      },
+      {
+        "label": "III",
+        "value": "dahinter"
+      }
+    ],
+    "sha256": "470e1363128b94524032aaa089f38b69c217469d021e6cc22f10521ddd63df32"
+  },
+  "at18-n06-c-sbh-012": {
+    "path": "questions/C/shared/images/at18-n06-c-sbh-012.webp",
+    "image_id": "at18-n06-c-sbh-012",
+    "question_ids": [
+      "C-SBH-023",
+      "C-SBH-024"
+    ],
+    "categories": [
+      "sichtbehinderungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 54708,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Seitenansicht mit unterschiedlich hohen Prüfkörpern an einer Prüflinie vor der Kabine. Die Sichtgrenze ist eingezeichnet.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "b6f41c3b149464b6cd087b3dc092deb4e2d23d4e3d05e1439ff7bce4faf60064",
+      "batch": "52162584-e341-45ab-aca9-a7c06c13cc61",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Prüfkörper",
+        "value": "gleicher Abstand zur Front entsprechend Aufgabenbeispiel"
+      },
+      {
+        "label": "Linie",
+        "value": "untere Sichtgrenze"
+      }
+    ],
+    "sha256": "776c69656ba500b4c5b6238286c6e9fa4801aab3454bd52b6c05a9d05e246688"
+  },
+  "at18-n10-c-fzw-battery": {
+    "path": "questions/C/shared/images/at18-n10-c-fzw-battery.webp",
+    "image_id": "at18-n10-c-fzw-battery",
+    "question_ids": [
+      "C-FZW-017",
+      "C-FZW-018"
+    ],
+    "categories": [
+      "fahrzeugwartung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 47580,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Drei Befunde am gleichen Batterieplatz. Haltebügel und Schutzkappen sind genügend gross und direkt sichtbar.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "1cd9a56b665066f8ff0ab17918d535ac915f9c2087149a55f10dc7774d14bf13",
+      "batch": "e97e39f6-1a3e-4900-ae12-1cd5256ce27d",
+      "quadrant": 1,
+      "quadrants": [
+        1,
+        2,
+        3
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "Abdeckung und Halterung intakt"
+      },
+      {
+        "label": "B",
+        "value": "Abdeckung links fehlt"
+      },
+      {
+        "label": "C",
+        "value": "Halterung unterbrochen"
+      }
+    ],
+    "sha256": "c66624c94b6a99a4aeb7a5d6489e34f411bda5c992d59fadb7367c8e0b588b8b"
+  },
+  "at18-n13-c-vs-lieferweg": {
+    "path": "questions/C/shared/images/at18-n13-c-vs-lieferweg.webp",
+    "image_id": "at18-n13-c-vs-lieferweg",
+    "question_ids": [
+      "C-VS-035"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 63080,
+    "quality": 75,
+    "rights": "KI-generierter Fotokontext, amtliche Signalflächen gemäss SSV Anhang 2.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Abzweigung ins Quartier mit amtlichem Signal 2.07 und Zusatztafel. Lieferziel weiter an der Hauptstrasse.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "aeb39f1765419cd6e057858f3823b0e8080c99d92d30e1c9484796daf5384a7f",
+      "batch": "6919df63-077d-49ed-a755-670d11d7ad58",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Nebenroute",
+        "value": "Signal 2.07"
+      },
+      {
+        "label": "Zusatztafel",
+        "value": "Zubringerdienst gestattet"
+      },
+      {
+        "label": "Ziel",
+        "value": "Hauptstrasse hinter dem Dorf"
+      }
+    ],
+    "sha256": "ea6a51e8b539afe52521019949103e7c32a4b9ed33c57d2a6dc96dcecb0f71bc",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB.",
+    "official_marking_source": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=104"
   }
 }

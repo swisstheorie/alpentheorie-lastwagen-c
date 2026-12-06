@@ -3,8 +3,8 @@
   "source_question_total": 600,
   "legacy_illustrated": 487,
   "photorealistic_target_minimum": 480,
-  "photorealistic_mapped": 441,
-  "missing_to_target": 39,
+  "photorealistic_mapped": 465,
+  "missing_to_target": 15,
   "by_category": [
     {
       "category": "arbeits-und-ruhezeit",
@@ -16,7 +16,7 @@
       "category": "transportvorschriften",
       "german_questions": 37,
       "legacy_illustrated": 29,
-      "photo_mapped": 25
+      "photo_mapped": 26
     },
     {
       "category": "unfallverhalten",
@@ -28,19 +28,19 @@
       "category": "radwechsel",
       "german_questions": 15,
       "legacy_illustrated": 12,
-      "photo_mapped": 10
+      "photo_mapped": 12
     },
     {
       "category": "gewichte-und-abmessungen",
       "german_questions": 78,
       "legacy_illustrated": 63,
-      "photo_mapped": 58
+      "photo_mapped": 60
     },
     {
       "category": "sichtbehinderungen",
       "german_questions": 31,
       "legacy_illustrated": 25,
-      "photo_mapped": 17
+      "photo_mapped": 21
     },
     {
       "category": "reifen",
@@ -52,7 +52,7 @@
       "category": "anhaengerkupplungen",
       "german_questions": 30,
       "legacy_illustrated": 24,
-      "photo_mapped": 20
+      "photo_mapped": 23
     },
     {
       "category": "stoerungssuche",
@@ -64,25 +64,25 @@
       "category": "fahrzeugwartung",
       "german_questions": 30,
       "legacy_illustrated": 24,
-      "photo_mapped": 18
+      "photo_mapped": 20
     },
     {
       "category": "aggregate-und-systeme",
       "german_questions": 79,
       "legacy_illustrated": 64,
-      "photo_mapped": 58
+      "photo_mapped": 61
     },
     {
       "category": "bremsanlagen",
       "german_questions": 75,
       "legacy_illustrated": 60,
-      "photo_mapped": 51
+      "photo_mapped": 57
     },
     {
       "category": "verkehrsregeln-und-signale",
       "german_questions": 47,
       "legacy_illustrated": 39,
-      "photo_mapped": 38
+      "photo_mapped": 39
     },
     {
       "category": "ladungssicherung",
@@ -93,22 +93,6 @@
   ],
   "pending_groups": [
     {
-      "category": "radwechsel",
-      "source_task": 4,
-      "original_image_id": "c-rad-003",
-      "question_ids": [
-        "C-RAD-003"
-      ]
-    },
-    {
-      "category": "radwechsel",
-      "source_task": 4,
-      "original_image_id": "c-rad-004",
-      "question_ids": [
-        "C-RAD-004"
-      ]
-    },
-    {
       "category": "gewichte-und-abmessungen",
       "source_task": 5,
       "original_image_id": "c-gam-006",
@@ -116,15 +100,6 @@
         "C-GAM-016",
         "C-GAM-017",
         "C-GAM-018"
-      ]
-    },
-    {
-      "category": "sichtbehinderungen",
-      "source_task": 6,
-      "original_image_id": "c-sbh-001",
-      "question_ids": [
-        "C-SBH-001",
-        "C-SBH-002"
       ]
     },
     {
@@ -146,37 +121,11 @@
       ]
     },
     {
-      "category": "sichtbehinderungen",
-      "source_task": 6,
-      "original_image_id": "c-sbh-012",
-      "question_ids": [
-        "C-SBH-023",
-        "C-SBH-024"
-      ]
-    },
-    {
-      "category": "anhaengerkupplungen",
-      "source_task": 8,
-      "original_image_id": "c-ak-height",
-      "question_ids": [
-        "C-AK-005"
-      ]
-    },
-    {
       "category": "anhaengerkupplungen",
       "source_task": 8,
       "original_image_id": "c-ak-pin",
       "question_ids": [
         "C-AK-007"
-      ]
-    },
-    {
-      "category": "anhaengerkupplungen",
-      "source_task": 8,
-      "original_image_id": "c-ak-friction",
-      "question_ids": [
-        "C-AK-019",
-        "C-AK-020"
       ]
     },
     {
@@ -186,25 +135,6 @@
       "question_ids": [
         "C-FZW-007",
         "C-FZW-008"
-      ]
-    },
-    {
-      "category": "fahrzeugwartung",
-      "source_task": 10,
-      "original_image_id": "c-fzw-battery",
-      "question_ids": [
-        "C-FZW-017",
-        "C-FZW-018"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
-      "original_image_id": "c-ags-014",
-      "question_ids": [
-        "C-AGS-040",
-        "C-AGS-041",
-        "C-AGS-042"
       ]
     },
     {
@@ -228,56 +158,11 @@
       ]
     },
     {
-      "category": "bremsanlagen",
-      "source_task": 12,
-      "original_image_id": "c-bra-s11",
-      "question_ids": [
-        "C-BRA-031",
-        "C-BRA-032",
-        "C-BRA-033"
-      ]
-    },
-    {
-      "category": "bremsanlagen",
-      "source_task": 12,
-      "original_image_id": "c-bra-s12",
-      "question_ids": [
-        "C-BRA-034",
-        "C-BRA-035",
-        "C-BRA-036"
-      ]
-    },
-    {
-      "category": "verkehrsregeln-und-signale",
-      "source_task": 13,
-      "original_image_id": "c-vs-lieferweg",
-      "question_ids": [
-        "C-VS-035"
-      ]
-    },
-    {
       "category": "transportvorschriften",
       "source_task": 15,
       "original_image_id": "c-res-gebiet",
       "question_ids": [
         "C-TRV-032"
-      ]
-    },
-    {
-      "category": "gewichte-und-abmessungen",
-      "source_task": 15,
-      "original_image_id": "c-res-holz",
-      "question_ids": [
-        "C-GAM-076",
-        "C-GAM-077"
-      ]
-    },
-    {
-      "category": "transportvorschriften",
-      "source_task": 15,
-      "original_image_id": "c-res-holz",
-      "question_ids": [
-        "C-TRV-035"
       ]
     },
     {

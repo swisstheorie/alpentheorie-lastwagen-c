@@ -343,6 +343,24 @@
       "source_commit": "3d3bfb5784691a290384a966b6e632113889fa83"
     },
     {
+      "question_id": "C-AGS-040",
+      "original_image_id": "c-ags-014",
+      "new_image_id": "at18-n11-c-ags-014",
+      "source_commit": "3d3bfb5784691a290384a966b6e632113889fa83"
+    },
+    {
+      "question_id": "C-AGS-041",
+      "original_image_id": "c-ags-014",
+      "new_image_id": "at18-n11-c-ags-014",
+      "source_commit": "3d3bfb5784691a290384a966b6e632113889fa83"
+    },
+    {
+      "question_id": "C-AGS-042",
+      "original_image_id": "c-ags-014",
+      "new_image_id": "at18-n11-c-ags-014",
+      "source_commit": "3d3bfb5784691a290384a966b6e632113889fa83"
+    },
+    {
       "question_id": "C-AGS-043",
       "original_image_id": "c-ags-015",
       "new_image_id": "at18-m11-c-ags-015",
@@ -481,6 +499,12 @@
       "source_commit": "4f05c141873bd813fd791098f3ef1e036cbdbfad"
     },
     {
+      "question_id": "C-AK-005",
+      "original_image_id": "c-ak-height",
+      "new_image_id": "at18-n08-c-ak-height",
+      "source_commit": "4f05c141873bd813fd791098f3ef1e036cbdbfad"
+    },
+    {
       "question_id": "C-AK-006",
       "original_image_id": "c-ak-fit",
       "new_image_id": "at18-a08-c-ak-fit",
@@ -550,6 +574,18 @@
       "question_id": "C-AK-018",
       "original_image_id": "c-ak-ball",
       "new_image_id": "at18-k08-c-ak-ball",
+      "source_commit": "4f05c141873bd813fd791098f3ef1e036cbdbfad"
+    },
+    {
+      "question_id": "C-AK-019",
+      "original_image_id": "c-ak-friction",
+      "new_image_id": "at18-n08-c-ak-friction",
+      "source_commit": "4f05c141873bd813fd791098f3ef1e036cbdbfad"
+    },
+    {
+      "question_id": "C-AK-020",
+      "original_image_id": "c-ak-friction",
+      "new_image_id": "at18-n08-c-ak-friction",
       "source_commit": "4f05c141873bd813fd791098f3ef1e036cbdbfad"
     },
     {
@@ -877,6 +913,42 @@
       "source_commit": "dc4fbc4dc28f870d92d4692909bcd95e33502ae1"
     },
     {
+      "question_id": "C-BRA-031",
+      "original_image_id": "c-bra-s11",
+      "new_image_id": "at18-n12-c-bra-s11",
+      "source_commit": "dc4fbc4dc28f870d92d4692909bcd95e33502ae1"
+    },
+    {
+      "question_id": "C-BRA-032",
+      "original_image_id": "c-bra-s11",
+      "new_image_id": "at18-n12-c-bra-s11",
+      "source_commit": "dc4fbc4dc28f870d92d4692909bcd95e33502ae1"
+    },
+    {
+      "question_id": "C-BRA-033",
+      "original_image_id": "c-bra-s11",
+      "new_image_id": "at18-n12-c-bra-s11",
+      "source_commit": "dc4fbc4dc28f870d92d4692909bcd95e33502ae1"
+    },
+    {
+      "question_id": "C-BRA-034",
+      "original_image_id": "c-bra-s12",
+      "new_image_id": "at18-n12-c-bra-s12",
+      "source_commit": "dc4fbc4dc28f870d92d4692909bcd95e33502ae1"
+    },
+    {
+      "question_id": "C-BRA-035",
+      "original_image_id": "c-bra-s12",
+      "new_image_id": "at18-n12-c-bra-s12",
+      "source_commit": "dc4fbc4dc28f870d92d4692909bcd95e33502ae1"
+    },
+    {
+      "question_id": "C-BRA-036",
+      "original_image_id": "c-bra-s12",
+      "new_image_id": "at18-n12-c-bra-s12",
+      "source_commit": "dc4fbc4dc28f870d92d4692909bcd95e33502ae1"
+    },
+    {
       "question_id": "C-BRA-037",
       "original_image_id": "c-bra-s13",
       "new_image_id": "at18-g12-c-bra-s13",
@@ -1102,6 +1174,18 @@
       "question_id": "C-FZW-016",
       "original_image_id": "c-fzw-round",
       "new_image_id": "at18-h10-c-fzw-round",
+      "source_commit": "3d04b24f07eeac42c2849bf2e8d0b6a0b3c31316"
+    },
+    {
+      "question_id": "C-FZW-017",
+      "original_image_id": "c-fzw-battery",
+      "new_image_id": "at18-n10-c-fzw-battery",
+      "source_commit": "3d04b24f07eeac42c2849bf2e8d0b6a0b3c31316"
+    },
+    {
+      "question_id": "C-FZW-018",
+      "original_image_id": "c-fzw-battery",
+      "new_image_id": "at18-n10-c-fzw-battery",
       "source_commit": "3d04b24f07eeac42c2849bf2e8d0b6a0b3c31316"
     },
     {
@@ -1471,6 +1555,18 @@
       "source_commit": "a98e84da8750cd5946f40416d710e5a2e5b6e8a7"
     },
     {
+      "question_id": "C-GAM-076",
+      "original_image_id": "c-res-holz",
+      "new_image_id": "at18-n15-c-res-holz",
+      "source_commit": "36601846787c8df00682e3f69818b46a1674004d"
+    },
+    {
+      "question_id": "C-GAM-077",
+      "original_image_id": "c-res-holz",
+      "new_image_id": "at18-n15-c-res-holz",
+      "source_commit": "36601846787c8df00682e3f69818b46a1674004d"
+    },
+    {
       "question_id": "C-GAM-078",
       "original_image_id": "c-gam-005",
       "new_image_id": "at18-a05-c-gam-005",
@@ -1777,6 +1873,18 @@
       "source_commit": "e1093127146ba5497003429d7fd3d6fe4fef3fc3"
     },
     {
+      "question_id": "C-RAD-003",
+      "original_image_id": "c-rad-003",
+      "new_image_id": "at18-n04-c-rad-003",
+      "source_commit": "e1093127146ba5497003429d7fd3d6fe4fef3fc3"
+    },
+    {
+      "question_id": "C-RAD-004",
+      "original_image_id": "c-rad-004",
+      "new_image_id": "at18-n04-c-rad-004",
+      "source_commit": "e1093127146ba5497003429d7fd3d6fe4fef3fc3"
+    },
+    {
       "question_id": "C-RAD-005",
       "original_image_id": "c-rad-005",
       "new_image_id": "at18-e04-c-rad-005",
@@ -1969,6 +2077,18 @@
       "source_commit": "3be7680d0dacdb6196c03dc0540c35730f09d124"
     },
     {
+      "question_id": "C-SBH-001",
+      "original_image_id": "c-sbh-001",
+      "new_image_id": "at18-n06-c-sbh-001",
+      "source_commit": "8ce38a2f2aaa56d03ca431796026897e953996fc"
+    },
+    {
+      "question_id": "C-SBH-002",
+      "original_image_id": "c-sbh-001",
+      "new_image_id": "at18-n06-c-sbh-001",
+      "source_commit": "8ce38a2f2aaa56d03ca431796026897e953996fc"
+    },
+    {
       "question_id": "C-SBH-003",
       "original_image_id": "c-sbh-002",
       "new_image_id": "at18-m06-c-sbh-002",
@@ -2062,6 +2182,18 @@
       "question_id": "C-SBH-020",
       "original_image_id": "c-sbh-010",
       "new_image_id": "at18-h06-c-sbh-010",
+      "source_commit": "8ce38a2f2aaa56d03ca431796026897e953996fc"
+    },
+    {
+      "question_id": "C-SBH-023",
+      "original_image_id": "c-sbh-012",
+      "new_image_id": "at18-n06-c-sbh-012",
+      "source_commit": "8ce38a2f2aaa56d03ca431796026897e953996fc"
+    },
+    {
+      "question_id": "C-SBH-024",
+      "original_image_id": "c-sbh-012",
+      "new_image_id": "at18-n06-c-sbh-012",
       "source_commit": "8ce38a2f2aaa56d03ca431796026897e953996fc"
     },
     {
@@ -2362,6 +2494,12 @@
       "question_id": "C-TRV-031",
       "original_image_id": "c-trv-014",
       "new_image_id": "at18-i02-c-trv-014",
+      "source_commit": "36601846787c8df00682e3f69818b46a1674004d"
+    },
+    {
+      "question_id": "C-TRV-035",
+      "original_image_id": "c-res-holz",
+      "new_image_id": "at18-n15-c-res-holz",
       "source_commit": "36601846787c8df00682e3f69818b46a1674004d"
     },
     {
@@ -2728,6 +2866,12 @@
       "question_id": "C-VS-034",
       "original_image_id": "c-vs-sicht",
       "new_image_id": "at18-k13-c-vs-sicht",
+      "source_commit": "fc4d708e134b8de41aa47d62ddf97193bd20f6bf"
+    },
+    {
+      "question_id": "C-VS-035",
+      "original_image_id": "c-vs-lieferweg",
+      "new_image_id": "at18-n13-c-vs-lieferweg",
       "source_commit": "fc4d708e134b8de41aa47d62ddf97193bd20f6bf"
     },
     {
