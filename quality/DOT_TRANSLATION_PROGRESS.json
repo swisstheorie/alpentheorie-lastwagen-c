@@ -5,18 +5,19 @@
  "locales": {
   "fr-CH": {
    "reused": 258,
-   "new": 188,
+   "new": 267,
    "changed_text": 60,
-   "captions": 205,
-   "questions": 446,
-   "options": 1338,
-   "option_explanations": 1338,
+   "captions": 226,
+   "questions": 525,
+   "options": 1575,
+   "option_explanations": 1575,
    "correct_positions": {
-    "A": 149,
-    "B": 149,
-    "C": 148
+    "A": 175,
+    "B": 175,
+    "C": 175
    },
    "categories": [
+    "aggregate-und-systeme",
     "anhaengerkupplungen",
     "arbeits-und-ruhezeit",
     "fahrzeugwartung",
@@ -33,16 +34,16 @@
   },
   "it-CH": {
    "reused": 258,
-   "new": 234,
+   "new": 281,
    "changed_text": 30,
-   "captions": 202,
-   "questions": 492,
-   "options": 1476,
-   "option_explanations": 1476,
+   "captions": 233,
+   "questions": 539,
+   "options": 1617,
+   "option_explanations": 1617,
    "correct_positions": {
-    "A": 164,
-    "B": 163,
-    "C": 165
+    "A": 180,
+    "B": 179,
+    "C": 180
    },
    "categories": [
     "aggregate-und-systeme",
@@ -56,23 +57,25 @@
     "sichtbehinderungen",
     "stoerungssuche",
     "transportvorschriften",
-    "unfallverhalten"
+    "unfallverhalten",
+    "verkehrsregeln-und-signale"
    ]
   },
   "tr": {
    "reused": 258,
-   "new": 188,
+   "new": 267,
    "changed_text": 51,
-   "captions": 161,
-   "questions": 446,
-   "options": 1338,
-   "option_explanations": 1338,
+   "captions": 226,
+   "questions": 525,
+   "options": 1575,
+   "option_explanations": 1575,
    "correct_positions": {
-    "A": 149,
-    "B": 149,
-    "C": 148
+    "A": 175,
+    "B": 175,
+    "C": 175
    },
    "categories": [
+    "aggregate-und-systeme",
     "anhaengerkupplungen",
     "arbeits-und-ruhezeit",
     "fahrzeugwartung",
@@ -89,20 +92,21 @@
   },
   "sq": {
    "reused": 258,
-   "new": 188,
+   "new": 263,
    "changed_text": 75,
-   "captions": 161,
-   "questions": 446,
-   "options": 1338,
-   "option_explanations": 1338,
+   "captions": 225,
+   "questions": 521,
+   "options": 1563,
+   "option_explanations": 1563,
    "correct_positions": {
-    "A": 149,
-    "B": 149,
-    "C": 148
+    "A": 174,
+    "B": 174,
+    "C": 173
    },
    "categories": [
     "anhaengerkupplungen",
     "arbeits-und-ruhezeit",
+    "bremsanlagen",
     "fahrzeugwartung",
     "gewichte-und-abmessungen",
     "ladungssicherung",

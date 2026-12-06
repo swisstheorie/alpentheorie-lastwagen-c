@@ -1,0 +1,1702 @@
+[
+ {
+  "id": "C-VS-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Guidate un autocarro scarico adibito al trasporto di cose. La licenza di circolazione indica un peso totale di 7,5 t. Potete accedere dove è posto il segnale raffigurato senza un’autorizzazione speciale?",
+  "options": [
+   "Sì, purché il peso effettivo sia inferiore a 3,5 t.",
+   "No, il divieto si applica all’autocarro anche quando è scarico.",
+   "Sì, purché non effettui una consegna commerciale."
+  ],
+  "correct_index": 1,
+  "explanation": "È determinante il tipo di veicolo. Una corsa a vuoto non ne cambia la classificazione.",
+  "option_explanations": [
+   "Il segnale non indica alcun limite riferito al peso effettivo del momento.",
+   "È determinante il tipo di veicolo. Una corsa a vuoto non ne cambia la classificazione.",
+   "Lo scopo della singola corsa non annulla il divieto."
+  ],
+  "image_id": "c-vs-verbot",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Alla prima diramazione si trova il segnale A, alla seconda il segnale B. Quale interessa un autoveicolo da 12 t immatricolato esclusivamente per il trasporto di cose?",
+  "options": [
+   "Solo A.",
+   "Solo B.",
+   "Entrambi."
+  ],
+  "correct_index": 0,
+  "explanation": "A vieta l’accesso agli autocarri.",
+  "option_explanations": [
+   "A vieta l’accesso agli autocarri.",
+   "B riguarda gli autobus.",
+   "Il solo peso più elevato non rende l’autocarro un autobus."
+  ],
+  "image_id": "c-vs-typen",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Zubringerdienst",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "L’indirizzo di consegna si trova direttamente nel tratto soggetto a divieto. Quale corsa è consentita dal pannello complementare?",
+  "options": [
+   "Ripercorrere la strada dopo la consegna per prendere una scorciatoia.",
+   "Attraversare senza fermarsi per raggiungere un cliente al di fuori del tratto.",
+   "Consegnare la merce ordinata a questo indirizzo."
+  ],
+  "correct_index": 2,
+  "explanation": "Consegnare in un fondo adiacente alla strada rientra nel servizio a domicilio.",
+  "option_explanations": [
+   "Il semplice transito successivo non ha alcun rapporto con l’indirizzo di consegna.",
+   "Il solo incarico fuori zona non costituisce servizio a domicilio.",
+   "Consegnare in un fondo adiacente alla strada rientra nel servizio a domicilio."
+  ],
+  "image_id": "c-vs-dienst",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S17",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Zubringerdienst",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Con l’autocarro accompagnate una montatrice a un intervento in un fondo adiacente alla strada. Non consegnate merci sul posto. Che cosa consente il pannello complementare?",
+  "options": [
+   "Soltanto il trasporto degli attrezzi, senza la montatrice.",
+   "Il viaggio soltanto se la montatrice abita anche lì.",
+   "Accompagnare la montatrice sul luogo dell’intervento."
+  ],
+  "correct_index": 2,
+  "explanation": "È compreso il trasporto di una persona che lavora in un fondo adiacente alla strada.",
+  "option_explanations": [
+   "L’eccezione comprende anche la persona accompagnata al lavoro.",
+   "Per svolgere un intervento non occorre essere domiciliati nel fondo.",
+   "È compreso il trasporto di una persona che lavora in un fondo adiacente alla strada."
+  ],
+  "image_id": "c-vs-dienst",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S17",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Geltungsbereich",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Il vostro autocarro da 18 t arriva al segnale martedì alle 08.30. È un normale giorno feriale. Che cosa vale a questo accesso?",
+  "options": [
+   "Il divieto locale è in vigore in questo momento.",
+   "L’indicazione oraria è una fascia per le consegne.",
+   "L’indicazione riguarda solo gli autocarri parcheggiati."
+  ],
+  "correct_index": 0,
+  "explanation": "Martedì e l’ora indicata rientrano nel periodo riportato.",
+  "option_explanations": [
+   "Martedì e l’ora indicata rientrano nel periodo riportato.",
+   "Il pannello delimita il periodo di validità del divieto soprastante.",
+   "Il segnale principale regola l’accesso, non il parcheggio."
+  ],
+  "image_id": "c-vs-zeit",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S16",
+   "VS13-S17",
+   "VS13-ASTRA",
+   "VS13-S19",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "L’autocarro traina un rimorchio commerciale con peso totale di 650 kg. Non c’è un pannello complementare. Che cosa significa il segnale per questo viaggio?",
+  "options": [
+   "L’accesso è ammesso perché il rimorchio pesa meno di 750 kg.",
+   "L’accesso con questo rimorchio è vietato.",
+   "L’accesso è ammesso se il rimorchio è scarico."
+  ],
+  "correct_index": 1,
+  "explanation": "Il divieto generale per i rimorchi comprende anche i rimorchi commerciali leggeri.",
+  "option_explanations": [
+   "La soglia risultante dalla licenza di circolazione non costituisce un’eccezione a questo segnale.",
+   "Il divieto generale per i rimorchi comprende anche i rimorchi commerciali leggeri.",
+   "Lo stato di carico non cambia il fatto che si sta trainando un rimorchio."
+  ],
+  "image_id": "c-vs-anhaenger",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Un rimorchio commerciale pesa oggi 480 kg. La sua licenza di circolazione indica un peso totale di 700 kg. Un autocarro può trainarlo qui?",
+  "options": [
+   "Sì, il suo peso effettivo è inferiore al valore del pannello complementare.",
+   "No, il suo peso totale iscritto supera il valore del pannello complementare.",
+   "Sì, perché non conta il peso a vuoto del veicolo trattore."
+  ],
+  "correct_index": 1,
+  "explanation": "Con questo pannello complementare conta il peso totale del rimorchio indicato nella licenza di circolazione.",
+  "option_explanations": [
+   "Il peso attuale non è il parametro da confrontare in questo caso.",
+   "Con questo pannello complementare conta il peso totale del rimorchio indicato nella licenza di circolazione.",
+   "Il peso del veicolo trattore non è determinante. È il rimorchio stesso a superare il valore."
+  ],
+  "image_id": "c-vs-grenze",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Trainate un rimorchio commerciale leggero ad asse centrale. Quale delle due varianti di segnale esclude espressamente dal divieto questo tipo costruttivo?",
+  "options": [
+   "Segnale A.",
+   "Segnale B.",
+   "Entrambi i segnali."
+  ],
+  "correct_index": 1,
+  "explanation": "Il segnale 2.09.1 esclude dal divieto i rimorchi ad asse centrale e i semirimorchi.",
+  "option_explanations": [
+   "Il divieto generale per i rimorchi non prevede un’eccezione per il solo fatto che siano ad asse centrale.",
+   "Il segnale 2.09.1 esclude dal divieto i rimorchi ad asse centrale e i semirimorchi.",
+   "I due segnali hanno campi di applicazione diversi."
+  ],
+  "image_id": "c-vs-arten",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Per il viaggio di oggi il vostro autocarro deve essere contrassegnato secondo l’SDR. Quale accesso gli è vietato per il solo obbligo di contrassegno? Entrambi gli accessi sono all’aperto.",
+  "options": [
+   "Accesso A.",
+   "Accesso B.",
+   "Necessariamente entrambi gli accessi."
+  ],
+  "correct_index": 0,
+  "explanation": "A indica il divieto per i veicoli con carico pericoloso.",
+  "option_explanations": [
+   "A indica il divieto per i veicoli con carico pericoloso.",
+   "B riguarda un determinato gruppo di carichi pericolosi per le acque. Il solo obbligo di contrassegno non basta.",
+   "L’applicabilità di B dipende dal carico concreto."
+  ],
+  "image_id": "c-vs-gefahr",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Trasportate merci che rientrano esplicitamente nell’allegato 2 cifra 2.2 SDR. Quale segnale indica la relativa restrizione a tutela delle acque?",
+  "options": [
+   "Segnale A.",
+   "Segnale B.",
+   "Nessuno dei due."
+  ],
+  "correct_index": 1,
+  "explanation": "Il simbolo con le onde indica il divieto per veicoli con carico pericoloso per le acque.",
+  "option_explanations": [
+   "A è il segnale generale per i carichi pericolosi e non riguarda specificamente la protezione delle acque.",
+   "Il simbolo con le onde indica il divieto per veicoli con carico pericoloso per le acque.",
+   "Per queste merci l’OSStr prevede il segnale con le onde."
+  ],
+  "image_id": "c-vs-gefahr",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Gewichtssignalisation",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Il peso totale indicato nella licenza di circolazione è di 7,5 t e il peso effettivo odierno di 5,3 t. Considerando soltanto il segnale mostrato, il vostro autocarro può passare?",
+  "options": [
+   "Sì, il valore attuale è inferiore a 5,5 t.",
+   "No, il valore della licenza supera 5,5 t.",
+   "Solo se scarico, indipendentemente dal peso attuale."
+  ],
+  "correct_index": 0,
+  "explanation": "Per il segnale di peso massimo conta il peso effettivo.",
+  "option_explanations": [
+   "Per il segnale di peso massimo conta il peso effettivo.",
+   "Il valore massimo iscritto non è quello da confrontare con il segnale.",
+   "Il segnale non impone di viaggiare a vuoto."
+  ],
+  "image_id": "c-vs-gewicht",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S20",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Gewichtssignalisation",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "La pesatura dà 2,1 t davanti e 2,6 t dietro. Quale dato impedisce il passaggio su questo ponte?",
+  "options": [
+   "La media dei due assi.",
+   "Il carico sull’asse posteriore.",
+   "La somma dei carichi dei due assi."
+  ],
+  "correct_index": 1,
+  "explanation": "2,6 t superano le 2,4 t segnalate per asse.",
+  "option_explanations": [
+   "Una media ammessa non compensa il carico eccessivo sull’asse posteriore.",
+   "2,6 t superano le 2,4 t segnalate per asse.",
+   "Il simbolo si riferisce a un singolo asse."
+  ],
+  "image_id": "c-vs-achse",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S20",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Streckenbezogene Fahrzeugmasse",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "La cabina fissa è alta 3,2 m. La carrozzeria trasportata arriva a 3,6 m sopra la carreggiata. Che cosa impone il segnale all’ingresso della galleria?",
+  "options": [
+   "Entrare, perché la cabina di guida è più bassa.",
+   "Passare lentamente sotto il punto più alto della volta.",
+   "Scegliere un altro itinerario."
+  ],
+  "correct_index": 2,
+  "explanation": "Con il carico l’autocarro supera i 3,5 m segnalati.",
+  "option_explanations": [
+   "La sola altezza della cabina di guida non basta.",
+   "Un presunto margine nella volta non annulla il limite segnalato.",
+   "Con il carico l’autocarro supera i 3,5 m segnalati."
+  ],
+  "image_id": "c-vs-hoehe",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S21",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Streckenbezogene Fahrzeugmasse",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "L’autocarro senza rimorchio è lungo 10,4 m con il carico che sporge posteriormente e 9,2 m senza il carico. Come valutate l’accesso?",
+  "options": [
+   "L’accesso è ammesso perché conta la lunghezza senza carico.",
+   "Il segnale riguarda soltanto gli autotreni.",
+   "La lunghezza segnalata è superata."
+  ],
+  "correct_index": 2,
+  "explanation": "La lunghezza determinante comprende il carico.",
+  "option_explanations": [
+   "Non si può escludere il carico dal confronto.",
+   "Vale anche per i veicoli singoli.",
+   "La lunghezza determinante comprende il carico."
+  ],
+  "image_id": "c-vs-laenge",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S21",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Davanti al vostro autocarro viaggia un’autovettura a 25 km/h. Potrebbe andare più veloce. Con la carreggiata opposta libera, potete sorpassarla qui?",
+  "options": [
+   "Sì, perché in questo momento viaggia a meno di 30 km/h.",
+   "Sì, perché è vietato solo sorpassare altri autocarri.",
+   "No, la sua velocità momentanea non costituisce un’eccezione."
+  ],
+  "correct_index": 2,
+  "explanation": "L’eccezione riguarda gli autoveicoli che non possono superare 30 km/h.",
+  "option_explanations": [
+   "Procedere lentamente non basta.",
+   "Il divieto comprende anche un’autovettura a più tracce in movimento.",
+   "L’eccezione riguarda gli autoveicoli che non possono superare 30 km/h."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Un carrello di lavoro davanti a voi può raggiungere al massimo 30 km/h per costruzione. Il tratto è ben visibile e non ci sono altre restrizioni. Che cosa è possibile?",
+  "options": [
+   "Sorpassarlo senza pericolo.",
+   "Sorpassarlo solo dopo che si è fermato.",
+   "Sorpassarlo solo quando procede a meno di 20 km/h."
+  ],
+  "correct_index": 0,
+  "explanation": "Per un autoveicolo che non può superare 30 km/h vale l’eccezione espressa.",
+  "option_explanations": [
+   "Per un autoveicolo che non può superare 30 km/h vale l’eccezione espressa.",
+   "L’eccezione consente di sorpassare il veicolo in movimento.",
+   "L’eccezione si basa sulla velocità che il veicolo può raggiungere, non su quella momentanea."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Il vostro autocarro si avvicina a una bicicletta. Che cosa vale per il segnale se ci sono visibilità, distanza laterale e spazio sufficienti?",
+  "options": [
+   "Il solo segnale non vieta di sorpassare la bicicletta.",
+   "Il segnale vieta di passare accanto a qualsiasi veicolo in movimento.",
+   "L’autocarro può passare solo se la persona è scesa dalla bicicletta."
+  ],
+  "correct_index": 0,
+  "explanation": "Una bicicletta non è un autoveicolo a più tracce né un tram.",
+  "option_explanations": [
+   "Una bicicletta non è un autoveicolo a più tracce né un tram.",
+   "L’insieme dei veicoli che non si possono sorpassare è più ristretto.",
+   "La norma non contiene questa condizione."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Un tram viaggia davanti al vostro autocarro. A destra del tram c’è una corsia libera nella quale potete circolare. Che cosa consente il segnale se la manovra avviene in sicurezza?",
+  "options": [
+   "Sorpassare il tram a sinistra perché viaggia su rotaie.",
+   "Passare a destra del tram in movimento.",
+   "Passare a destra soltanto se il tram non può superare 30 km/h per costruzione."
+  ],
+  "correct_index": 1,
+  "explanation": "Questo passaggio a destra è espressamente ammesso.",
+  "option_explanations": [
+   "Il divieto di sorpasso comprende espressamente i tram in movimento.",
+   "Questo passaggio a destra è espressamente ammesso.",
+   "La regola sul passaggio a destra è indipendente da questo limite costruttivo."
+  ],
+  "image_id": "c-vs-ueber",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Una macchina operatrice semovente con peso totale di 8 t è immatricolata come autoveicolo di lavoro pesante. Quale dei divieti di sorpasso raffigurati vale per lei?",
+  "options": [
+   "Solo il divieto generale A.",
+   "Entrambi.",
+   "Solo il divieto particolare B."
+  ],
+  "correct_index": 1,
+  "explanation": "Il divieto generale vale per gli autoveicoli; quello particolare comprende anche gli autoveicoli di lavoro pesanti.",
+  "option_explanations": [
+   "Anche il divieto B vale per gli autoveicoli di lavoro pesanti.",
+   "Il divieto generale vale per gli autoveicoli; quello particolare comprende anche gli autoveicoli di lavoro pesanti.",
+   "Un autoveicolo di lavoro rientra anche nel divieto generale."
+  ],
+  "image_id": "c-vs-vergleich",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Dopo un tratto con divieto di sorpasso per autocarri arrivate a questo segnale. Che cosa cambia?",
+  "options": [
+   "Termina anche il limite di velocità per l’autocarro.",
+   "Da qui soltanto un autocarro può sorpassare.",
+   "Termina il divieto di sorpasso particolare."
+  ],
+  "correct_index": 2,
+  "explanation": "Restano applicabili le normali condizioni per un sorpasso sicuro e consentito.",
+  "option_explanations": [
+   "Il segnale di fine del divieto riguarda il sorpasso.",
+   "Il segnale non conferisce alcun diritto di precedenza.",
+   "Restano applicabili le normali condizioni per un sorpasso sicuro e consentito."
+  ],
+  "image_id": "c-vs-ende",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S26",
+   "VS13-S32",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Signalisierter Abstand",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "In galleria vi precede un altro autocarro pesante. Su entrambe le licenze di circolazione è indicato un peso totale di 18 t. La vostra distanza è di 40 m. Come la valutate?",
+  "options": [
+   "È inferiore di almeno 10 m al minimo.",
+   "È sufficiente se l’autocarro davanti è scarico.",
+   "È sufficiente se entrambi i veicoli viaggiano alla stessa velocità."
+  ],
+  "correct_index": 0,
+  "explanation": "Sono segnalati 50 m. A 40 m mancano 10 m già solo per raggiungere il minimo.",
+  "option_explanations": [
+   "Sono segnalati 50 m. A 40 m mancano 10 m già solo per raggiungere il minimo.",
+   "È determinante la classificazione secondo il peso totale indicato nella licenza di circolazione.",
+   "Viaggiare a velocità costante non annulla la distanza minima."
+  ],
+  "image_id": "c-vs-abstand",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S28",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Signalisierter Abstand",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Davanti al vostro autocarro viaggia un’autovettura leggera con peso totale di 2 t. Che cosa vale per la distanza da questa autovettura?",
+  "options": [
+   "Il valore numerico vale obbligatoriamente per qualsiasi veicolo che precede.",
+   "Va rispettata la distanza di sicurezza generale.",
+   "Con un veicolo leggero davanti viene meno anche l’obbligo generale di distanza."
+  ],
+  "correct_index": 1,
+  "explanation": "Il valore numerico del segnale vale tra i veicoli pesanti indicati.",
+  "option_explanations": [
+   "L’autovettura leggera non rientra nella categoria di veicoli indicata.",
+   "Il valore numerico del segnale vale tra i veicoli pesanti indicati.",
+   "L’obbligo di mantenere una distanza di sicurezza resta in vigore."
+  ],
+  "image_id": "c-vs-abstand",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S28",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Schneekettensignalisation",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Sul retro del vostro autocarro c’è un asse motore con ruote gemellate. Quale configurazione di catene metalliche soddisfa il minimo richiesto dal segnale?",
+  "options": [
+   "Catene su entrambe le ruote della coppia gemellata sinistra.",
+   "Una catena su ciascuna ruota dell’asse anteriore non motore.",
+   "Una catena su una ruota di ciascun lato dell’asse motore."
+  ],
+  "correct_index": 2,
+  "explanation": "Con ruote gemellate basta una ruota motrice per ciascun lato dello stesso asse.",
+  "option_explanations": [
+   "Sul lato destro manca una catena.",
+   "La prescrizione impone di montare le catene sulle ruote motrici.",
+   "Con ruote gemellate basta una ruota motrice per ciascun lato dello stesso asse."
+  ],
+  "image_id": "c-vs-ketten",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Schneekettensignalisation",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Il vostro autocarro ha trazione integrale e pneumatici invernali. Il segnale non ha un pannello complementare. Che cosa vale?",
+  "options": [
+   "L’obbligo di montare le catene segnalato vale anche per questo autocarro.",
+   "La trazione integrale esenta sempre l’autocarro dall’obbligo.",
+   "L’obbligo vale soltanto quando le ruote slittano già."
+  ],
+  "correct_index": 0,
+  "explanation": "La sola trazione integrale con pneumatici invernali non sostituisce l’equipaggiamento prescritto.",
+  "option_explanations": [
+   "La sola trazione integrale con pneumatici invernali non sostituisce l’equipaggiamento prescritto.",
+   "Il tipo di trazione non comporta un’eccezione generale al segnale.",
+   "L’obbligo vale a partire dal segnale e non dipende da una perdita di trazione."
+  ],
+  "image_id": "c-vs-ketten",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Schneekettensignalisation",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Quale dei due segnali indica la fine dell’obbligo di montare catene da neve?",
+  "options": [
+   "Segnale A.",
+   "Entrambi, non appena l’asfalto è privo di neve.",
+   "Segnale B."
+  ],
+  "correct_index": 2,
+  "explanation": "La barra rossa diagonale revoca l’obbligo mostrato in precedenza.",
+  "option_explanations": [
+   "A ne indica l’inizio.",
+   "I due segnali indicano prescrizioni distinte; la superficie della carreggiata non ne cambia il significato.",
+   "La barra rossa diagonale revoca l’obbligo mostrato in precedenza."
+  ],
+  "image_id": "c-vs-kettenende",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29",
+   "VS13-S32",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Fahrzeugbezogene Geschwindigkeit",
+  "type": "Signalinterpretation",
+  "difficulty": "Grundlagen",
+  "question": "Sull’autostrada arrivate con l’autocarro da 18 t al segnale di cantiere illustrato. Qual è il limite massimo in condizioni favorevoli?",
+  "options": [
+   "80 km/h",
+   "100 km/h",
+   "60 km/h"
+  ],
+  "correct_index": 2,
+  "explanation": "Il limite inferiore indicato dal segnale vale anche per l’autocarro.",
+  "option_explanations": [
+   "La velocità massima del tipo di veicolo non annulla il limite più basso del tratto.",
+   "Né la segnaletica né il tipo di veicolo consentono qui 100 km/h.",
+   "Il limite inferiore indicato dal segnale vale anche per l’autocarro."
+  ],
+  "image_id": "c-vs-tempo",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V5",
+   "VS13-S22",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Mindestgeschwindigkeit",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "Secondo la licenza di circolazione un autoveicolo di lavoro pesante può viaggiare a non più di 25 km/h. Con condizioni favorevoli può percorrere il tratto indicato?",
+  "options": [
+   "Sì, purché lasci passare il traffico tenendosi a destra.",
+   "Sì, il numero indica la velocità massima.",
+   "No, la velocità ammessa per il veicolo è inferiore al minimo prescritto."
+  ],
+  "correct_index": 2,
+  "explanation": "Chi non è autorizzato a raggiungere la velocità minima non può percorrere il tratto.",
+  "option_explanations": [
+   "Il segnale non prevede questa condizione alternativa.",
+   "Il numero bianco su fondo blu indica una velocità minima.",
+   "Chi non è autorizzato a raggiungere la velocità minima non può percorrere il tratto."
+  ],
+  "image_id": "c-vs-minimum",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S23",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Fahrstreifen auf Autobahnen",
+  "type": "Verkehrssituation",
+  "difficulty": "Grundlagen",
+  "question": "Lo schema mostra tre corsie autostradali continue nello stesso senso di marcia. Quale non potete usare, nemmeno per sorpassare, con un autocarro limitato a 80 km/h?",
+  "options": [
+   "Corsia B.",
+   "Corsia A.",
+   "Corsia C."
+  ],
+  "correct_index": 1,
+  "explanation": "La corsia più a sinistra è riservata ai veicoli autorizzati a superare 100 km/h.",
+  "option_explanations": [
+   "B è la corsia centrale e non è soggetta a questo divieto particolare.",
+   "La corsia più a sinistra è riservata ai veicoli autorizzati a superare 100 km/h.",
+   "C è la corsia di marcia normale a destra."
+  ],
+  "image_id": "c-vs-streifen",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V36"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Fahrstreifen auf Autobahnen",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Sull’autostrada illustrata il traffico rallenta fino al passo d’uomo. Siete nella corsia B con l’autocarro. In quale direzione vi spostate per formare il corridoio di emergenza?",
+  "options": [
+   "Verso sinistra, fino alla linea tra A e B.",
+   "Passare in A e fermarsi sul suo lato destro.",
+   "Verso destra, nello spazio disponibile."
+  ],
+  "correct_index": 2,
+  "explanation": "Il corridoio si forma tra A e B. Chi è in B si tiene a destra.",
+  "option_explanations": [
+   "Così restringereste il corridoio previsto.",
+   "Passare nella corsia di sinistra non forma qui alcun corridoio.",
+   "Il corridoio si forma tra A e B. Chi è in B si tiene a destra."
+  ],
+  "image_id": "c-vs-gasse",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V36"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Kreuzen auf schmalen Strassen",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "I veicoli illustrati si incontrano in una strettoia in piano priva di segnali di precedenza. Non possono incrociarsi. Quale ha la precedenza in base al tipo di veicolo?",
+  "options": [
+   "L’autocarro.",
+   "Il veicolo che oggi ha il peso effettivo maggiore.",
+   "L’autobus."
+  ],
+  "correct_index": 2,
+  "explanation": "Quando non è possibile incrociarsi su una strada stretta, l’autobus ha la precedenza sull’autocarro.",
+  "option_explanations": [
+   "La carrozzeria per il trasporto di merci non dà all’autocarro la precedenza sull’autobus.",
+   "Qui conta il tipo di veicolo, non il valore rilevato oggi alla pesatura.",
+   "Quando non è possibile incrociarsi su una strada stretta, l’autobus ha la precedenza sull’autocarro."
+  ],
+  "image_id": "c-vs-eng",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-031",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Kreuzen auf schmalen Strassen",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Due autocarri senza rimorchio dello stesso tipo non possono incrociarsi su una strada in piano. Entrambi hanno alle spalle una piazzola idonea. Chi fa retromarcia?",
+  "options": [
+   "Autocarro A.",
+   "Autocarro B.",
+   "L’autocarro scarico, indipendentemente dalla distanza."
+  ],
+  "correct_index": 0,
+  "explanation": "A è più vicino alla propria piazzola di B.",
+  "option_explanations": [
+   "A è più vicino alla propria piazzola di B.",
+   "B dovrebbe percorrere in retromarcia il tratto più lungo.",
+   "Tra veicoli dello stesso tipo, qui conta la vicinanza alla piazzola."
+  ],
+  "image_id": "c-vs-bucht",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-032",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Bergstrassen",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Due autocarri dello stesso tipo si incontrano in una strettoia ripida. Nessuno è vicino a una piazzola. In linea di principio, chi deve fare retromarcia?",
+  "options": [
+   "L’autocarro che scende.",
+   "L’autocarro che sale.",
+   "L’autocarro con minore potenza del motore."
+  ],
+  "correct_index": 0,
+  "explanation": "Su una strada ripida questa è la regola generale tra veicoli dello stesso tipo.",
+  "option_explanations": [
+   "Su una strada ripida questa è la regola generale tra veicoli dello stesso tipo.",
+   "Qui non vale l’eccezione per una piazzola vicina.",
+   "La potenza del motore non determina come risolvere l’incontro."
+  ],
+  "image_id": "c-vs-berg",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V38"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-033",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Bergstrassen",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "L’autocarro A in salita si trova subito davanti a una piazzola idonea. L’autocarro B dello stesso tipo, in discesa, dovrebbe fare molta strada in retromarcia. Come consentite l’incrocio?",
+  "options": [
+   "B deve arretrare per un lungo tratto a prescindere dalla posizione di A.",
+   "A si sposta nella piazzola vicina.",
+   "Entrambi avanzano fino ad affiancarsi."
+  ],
+  "correct_index": 1,
+  "explanation": "La vicinanza alla piazzola è un’eccezione alla regola generale che si applica al veicolo in discesa.",
+  "option_explanations": [
+   "Si verifica il caso eccezionale a favore dell’uso della piazzola vicina.",
+   "La vicinanza alla piazzola è un’eccezione alla regola generale che si applica al veicolo in discesa.",
+   "Proprio lì manca lo spazio per incrociarsi."
+  ],
+  "image_id": "c-vs-berg2",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V38"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-034",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Fahren auf Sicht",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Su un tratto stretto è difficile incrociare altri veicoli con il vostro autocarro. A partire dalla curva avete ancora una visuale di 64 m. Entro quale distanza dovete potervi fermare?",
+  "options": [
+   "64 m",
+   "32 m",
+   "16 m"
+  ],
+  "correct_index": 1,
+  "explanation": "Se l’incrocio è difficile, vale metà della distanza visibile. 64 m ÷ 2 = 32 m.",
+  "option_explanations": [
+   "È l’intera distanza visibile.",
+   "Se l’incrocio è difficile, vale metà della distanza visibile. 64 m ÷ 2 = 32 m.",
+   "Un quarto della distanza visibile non è il parametro richiesto."
+  ],
+  "image_id": "c-vs-sicht",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V4"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-035",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Zubringerdienst",
+  "type": "Signalinterpretation",
+  "difficulty": "Anwendung",
+  "question": "La destinazione si trova sulla strada principale oltre il paese. L’itinerario secondario attraverso il quartiere è segnalato come illustrato. Dove passate con l’autocarro da 18 t?",
+  "options": [
+   "Sulla strada principale aperta.",
+   "Attraverso il quartiere, perché consegnerete merce più avanti.",
+   "Attraverso il quartiere, se il destinatario desidera il tragitto più breve."
+  ],
+  "correct_index": 0,
+  "explanation": "Nel quartiere non avete né una destinazione né un servizio a domicilio ammesso.",
+  "option_explanations": [
+   "Nel quartiere non avete né una destinazione né un servizio a domicilio ammesso.",
+   "Consegnare fuori dal quartiere non autorizza ad attraversarlo.",
+   "La preferenza del cliente non cambia la restrizione segnalata."
+  ],
+  "image_id": "c-vs-lieferweg",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S17",
+   "VS13-S19",
+   "VS13-ASTRA",
+   "VRV-41C"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-036",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Signalinterpretation",
+  "difficulty": "Prüfungstraining",
+  "question": "Guidate un autocarro da 6 t adibito al trasporto di cose. Oggi pesa 5,0 t. In base al segnale presente, quale dei due accessi separati è aperto?",
+  "options": [
+   "Accesso A.",
+   "Accesso B.",
+   "Entrambi gli accessi."
+  ],
+  "correct_index": 1,
+  "explanation": "5,0 t sono al di sotto del limite di peso di 5,5 t.",
+  "option_explanations": [
+   "Il divieto per gli autocarri si basa sul tipo di veicolo.",
+   "5,0 t sono al di sotto del limite di peso di 5,5 t.",
+   "Il peso effettivo più basso non annulla il divieto in A."
+  ],
+  "image_id": "c-vs-paar",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19",
+   "VS13-S20",
+   "VS13-ASTRA"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-037",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Fahrzeugbezogene Geschwindigkeit",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Sull’autostrada, prima di un cantiere, è segnalato un limite di 60 km/h. Qual è la velocità massima consentita in quel punto a un normale autocarro pesante, in buone condizioni?",
+  "options": [
+   "80 km/h in base al tipo di veicolo.",
+   "120 km/h in base al tipo di strada.",
+   "60 km/h in base alla segnaletica."
+  ],
+  "correct_index": 2,
+  "explanation": "Qui il limite segnalato è inferiore al limite di 80 km/h del veicolo.",
+  "option_explanations": [
+   "La velocità massima del tipo di veicolo non consente di superare un limite segnalato più basso.",
+   "Il limite generale autostradale cede di fronte al limite inferiore segnalato.",
+   "Qui il limite segnalato è inferiore al limite di 80 km/h del veicolo."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V5",
+   "VS13-S22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-038",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholen erleichtern",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Fuori località, su una normale strada a due corsie, diversi autocarri pesanti procedono uno dietro l’altro. I veicoli più veloci devono poterli sorpassare uno alla volta. Qual è la distanza minima che gli autocarri devono mantenere fra loro a questo scopo?",
+  "options": [
+   "100 m",
+   "50 m",
+   "La lunghezza di un autocarro"
+  ],
+  "correct_index": 0,
+  "explanation": "Questa distanza facilita il rientro dei veicoli più veloci fra gli autocarri.",
+  "option_explanations": [
+   "Questa distanza facilita il rientro dei veicoli più veloci fra gli autocarri.",
+   "È inferiore alla distanza prescritta in questa situazione.",
+   "La lunghezza di un veicolo non basta per questa prescrizione particolare."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V10"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-039",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Überholen erleichtern",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Su un tratto tortuoso fuori località si forma una colonna dietro il vostro autocarro lento. A destra c’è una piazzola libera adatta. Che cosa può essere necessario per agevolare il sorpasso?",
+  "options": [
+   "Fermarsi nella piazzola e far passare la colonna.",
+   "Nelle curve spostarsi verso il centro della strada, affinché chi segue possa vedere meglio.",
+   "Accelerare sulla carreggiata non appena qualcuno si sposta per sorpassare."
+  ],
+  "correct_index": 0,
+  "explanation": "Fuori località gli autoveicoli pesanti devono agevolare in misura adeguata il sorpasso ai veicoli più veloci.",
+  "option_explanations": [
+   "Fuori località gli autoveicoli pesanti devono agevolare in misura adeguata il sorpasso ai veicoli più veloci.",
+   "Ciò limita lo spazio per il traffico opposto e per il sorpasso.",
+   "Accelerare rende più difficile il sorpasso già iniziato."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V10"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-040",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Kreuzen auf schmalen Strassen",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Su una strada stretta e piana un autocarro pesante senza rimorchio e un’autovettura leggera senza rimorchio non riescono a incrociarsi. Non ci sono segnali che dispongano diversamente. Quale regola si applica?",
+  "options": [
+   "Il veicolo leggero ha la precedenza perché è più maneggevole.",
+   "L’autoveicolo pesante ha la precedenza su quello leggero.",
+   "Il veicolo più vicino a una piazzola ha sempre la precedenza."
+  ],
+  "correct_index": 1,
+  "explanation": "In questo incontro la regola dà precedenza agli autoveicoli pesanti rispetto a quelli leggeri.",
+  "option_explanations": [
+   "La maneggevolezza non dà precedenza in questo caso.",
+   "In questo incontro la regola dà precedenza agli autoveicoli pesanti rispetto a quelli leggeri.",
+   "La regola della piazzola più vicina si applica ai veicoli dello stesso tipo e stabilisce chi deve arretrare."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-041",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Kreuzen auf schmalen Strassen",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Su una strada piana senza segnale di precedenza, il vostro autocarro senza rimorchio e un autotreno proveniente in senso opposto non possono incrociarsi. Che cosa vale?",
+  "options": [
+   "L’autocarro senza rimorchio ha la precedenza se è caricato più pesantemente.",
+   "L’autocarro senza rimorchio ha la precedenza perché occupa meno spazio in lunghezza.",
+   "L’autotreno ha la precedenza."
+  ],
+  "correct_index": 2,
+  "explanation": "Su una strada stretta l’autotreno ha la precedenza sugli altri veicoli.",
+  "option_explanations": [
+   "Il carico utile attuale non cambia l’ordine di precedenza.",
+   "La minore lunghezza non conferisce qui la precedenza.",
+   "Su una strada stretta l’autotreno ha la precedenza sugli altri veicoli."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-V9"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-042",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Geltungsbereich",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Prima di un’intersezione vigeva un divieto di sorpasso per autocarri. Avete superato la fine dell’intersezione. Il divieto non è ripetuto e non vale nessun’altra restrizione. Che cosa vale dopo l’intersezione?",
+  "options": [
+   "Il divieto resta in vigore fino alla fine della località.",
+   "Il divieto resta finché un’autovettura non esegue un sorpasso.",
+   "Il divieto di sorpasso segnalato precedentemente non è più in vigore qui."
+  ],
+  "correct_index": 2,
+  "explanation": "Il divieto vale al massimo fino alla fine dell’intersezione successiva. Le regole generali sul sorpasso restano determinanti.",
+  "option_explanations": [
+   "In questo caso la fine della località non determina la fine del divieto.",
+   "Il comportamento degli altri conducenti non cambia il tratto di validità.",
+   "Il divieto vale al massimo fino alla fine dell’intersezione successiva. Le regole generali sul sorpasso restano determinanti."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S16",
+   "VS13-S26"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-043",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Schneekettensignalisation",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Sull’autocarro si vogliono usare dispositivi di trazione in tessuto anziché catene metalliche. A quale condizione possono soddisfare un obbligo di catene segnalato?",
+  "options": [
+   "Se il venditore li raccomanda genericamente per la neve.",
+   "Se il corrispondente dispositivo di altro materiale è autorizzato dall’USTRA.",
+   "Se il conducente li ha già usati una volta sullo stesso tratto."
+  ],
+  "correct_index": 1,
+  "explanation": "L’OSStr ammette dispositivi analoghi che siano stati autorizzati.",
+  "option_explanations": [
+   "La raccomandazione del venditore non sostituisce l’autorizzazione.",
+   "L’OSStr ammette dispositivi analoghi che siano stati autorizzati.",
+   "L’uso precedente non dimostra l’esistenza di un’autorizzazione."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S29"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-044",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Teilfahrverbote",
+  "type": "Verkehrssituation",
+  "difficulty": "Anwendung",
+  "question": "Per il rimorchio vale un divieto generale per i rimorchi segnalato senza pannello complementare. Quale tipo o impiego indica espressamente la prescrizione come eccezione?",
+  "options": [
+   "I rimorchi agricoli.",
+   "Tutti i rimorchi commerciali a un asse.",
+   "Tutti i rimorchi vuoti per il trasporto di cose."
+  ],
+  "correct_index": 0,
+  "explanation": "Il divieto generale 2.09 esclude i rimorchi agricoli.",
+  "option_explanations": [
+   "Il divieto generale 2.09 esclude i rimorchi agricoli.",
+   "Il numero di assi non dà diritto a questa eccezione.",
+   "Viaggiare a vuoto, da solo, non è un’eccezione."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S19"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-045",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Markierte Parkfelder",
+  "type": "Verkehrssituation",
+  "difficulty": "Prüfungstraining",
+  "question": "Cercate un parcheggio per l’autocarro senza rimorchio raffigurato. Quale spazio libero è idoneo in base alla demarcazione?",
+  "options": [
+   "Lo stallo B.",
+   "I due stalli A insieme.",
+   "Lo spazio C demarcato per gli autobus."
+  ],
+  "correct_index": 0,
+  "explanation": "L’autocarro può essere parcheggiato interamente all’interno dello stallo B, idoneo per le sue dimensioni.",
+  "option_explanations": [
+   "L’autocarro può essere parcheggiato interamente all’interno dello stallo B, idoneo per le sue dimensioni.",
+   "Usare insieme due stalli dimensionati per autovetture non li trasforma in uno stallo per autocarri.",
+   "La riserva espressa esclude l’autocarro."
+  ],
+  "image_id": "c-vs-park",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "VS13-S79"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "locale": "it-CH"
+ },
+ {
+  "id": "C-VS-046",
+  "category": "C",
+  "category_code": "2.13",
+  "category_path": "questions/C/verkehrsregeln-und-signale",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Einziehbare aerodynamische Heckelemente",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Gli elementi aerodinamici posteriori dispiegati sporgono di 600 mm oltre la lunghezza massima ammessa per il veicolo. Al tratto mostrato segue un tratto con limite segnalato di 50 km/h. Dove la prescrizione particolare impone di ripiegarli?",
+  "options": [
+   "Già nel tratto illustrato per il solo fatto che sporgono di 600 mm.",
+   "Sul tratto successivo con limite di 50 km/h.",
+   "Soltanto su un tratto con limite inferiore a 50 km/h."
+  ],
+  "correct_index": 1,
+  "explanation": "Lì coincidono una sporgenza superiore a 500 mm e una velocità massima segnalata non superiore a 50 km/h.",
+  "option_explanations": [
+   "I 60 km/h raffigurati superano la soglia di velocità di questa prescrizione.",
+   "Lì coincidono una sporgenza superiore a 500 mm e una velocità massima segnalata non superiore a 50 km/h.",
+   "Il limite comprende esattamente i 50 km/h."
+  ],
+  "image_id": "c-vs-tempo",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "RES-V58"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Einziehbare aerodynamische Heckelemente"
+  ]
+ },
+ {
+  "id": "C-VS-047",
+  "category": "C",
+  "category_code": "2.13",
+  "category_path": "questions/C/verkehrsregeln-und-signale",
+  "locale": "it-CH",
+  "objective_id": "VZV-AN11-II-2.13",
+  "topic": "Parkieren eines schweren Motorwagens im Gefälle",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Parcheggiate un autocarro pesante su una strada con lieve pendenza. Il freno di stazionamento è inserito e la marcia più bassa è innestata. Quando dovete usare anche il dispositivo di immobilizzazione raffigurato?",
+  "options": [
+   "Già su questa lieve pendenza.",
+   "Solo su una forte pendenza.",
+   "Solo se non è possibile innestare una marcia."
+  ],
+  "correct_index": 0,
+  "explanation": "Per gli autoveicoli pesanti i cunei fermaruota sono prescritti anche su una pendenza più lieve.",
+  "option_explanations": [
+   "Per gli autoveicoli pesanti i cunei fermaruota sono prescritti anche su una pendenza più lieve.",
+   "La regola speciale per gli autoveicoli pesanti vale già da una pendenza lieve.",
+   "La marcia inserita non sostituisce il cuneo richiesto in aggiunta per questo tipo di veicolo."
+  ],
+  "image_id": "c-rad-002",
+  "source_refs": [
+   "VS13-VZV",
+   "VS13-ASA",
+   "RES-V22"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_it-CH": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Parkieren eines schweren Motorwagens im Gefälle"
+  ]
+ }
+]

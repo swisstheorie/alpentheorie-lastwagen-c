@@ -151,7 +151,7 @@
   "topic": "Yasağın geçerliliği",
   "type": "Signalinterpretation",
   "difficulty": "Anwendung",
-  "question": "18 t’lik kamyonunuz salı günü saat 08.30’da levhaya ulaşıyor. Normal bir iş günü. Bu girişte ne geçerlidir?",
+  "question": "18 t’lik kamyonunuz salı günü saat 08:30’da levhaya ulaşıyor. Normal bir iş günü. Bu girişte ne geçerlidir?",
   "options": [
    "Yerel yasak şu anda geçerlidir.",
    "Saat bilgisi bir teslimat aralığını gösterir.",
@@ -1631,7 +1631,7 @@
   "options": [
    "Yalnızca 600 mm taşma nedeniyle daha görseldeki kesimde.",
    "Sonraki 50 km/sa’lik kesimde.",
-   "Ancak 50 km/sa’in altında hız sınırı olan bir kesimde."
+   "Ancak 50 km/sa’ten daha düşük hız sınırı olan bir kesimde."
   ],
   "correct_index": 1,
   "explanation": "500 mm’yi aşan taşma ve en fazla 50 km/sa levha sınırı orada aynı anda söz konusudur.",
