@@ -7623,5 +7623,510 @@
       }
     ],
     "sha256": "684f7a82482f8f7d00c904e3a8c79ca4605d1691eab18c2c5b74ed9d855b2129"
+  },
+  "at18-k08-c-ak-lock": {
+    "path": "questions/C/shared/images/at18-k08-c-ak-lock.webp",
+    "image_id": "at18-k08-c-ak-lock",
+    "question_ids": [
+      "C-AK-014"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 53482,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "JSK 37 · Kontrollbericht. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f5f3d2dbf3947114b1b4c9816b38fbb270854698dcd6a670a7496ed643829957",
+      "batch": "841cd11e-5c50-4a5f-829b-94cf8ad96198",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Aufliegerplatte",
+        "value": "liegt flächig auf"
+      },
+      {
+        "label": "Sicherungsfalle",
+        "value": "steht oben"
+      }
+    ],
+    "sha256": "87a29b1bddea721d3b6de54720ed85e0ce5da53e640203f6ae909425638b6b03"
+  },
+  "at18-k08-c-ak-ball": {
+    "path": "questions/C/shared/images/at18-k08-c-ak-ball.webp",
+    "image_id": "at18-k08-c-ak-ball",
+    "question_ids": [
+      "C-AK-017",
+      "C-AK-018"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 39846,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "AK 161 · Kontrollblatt. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f5f3d2dbf3947114b1b4c9816b38fbb270854698dcd6a670a7496ed643829957",
+      "batch": "841cd11e-5c50-4a5f-829b-94cf8ad96198",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Handgriff",
+        "value": "waagrecht"
+      },
+      {
+        "label": "Sicherheitsanzeige",
+        "value": "noch nicht festgehalten"
+      },
+      {
+        "label": "Verschleissmarkierung",
+        "value": "im positiven Bereich"
+      }
+    ],
+    "sha256": "7679b3c217f88ab482cbb413bf61cc93633221b2b1bc71985267afd5c6703e3e"
+  },
+  "at18-k09-c-sto-004": {
+    "path": "questions/C/shared/images/at18-k09-c-sto-004.webp",
+    "image_id": "at18-k09-c-sto-004",
+    "question_ids": [
+      "C-STO-007",
+      "C-STO-008"
+    ],
+    "categories": [
+      "stoerungssuche"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 59118,
+    "quality": 77,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Scheibenwaschanlage · erste Prüfung. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2213d785f8a1367291f321c71d3c0f644ea42aeab4e97d42aa192bf42c7ffdff",
+      "batch": "739ad14d-7bae-4333-a5ac-d5ab34003d87",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Vorratsbehälter",
+        "value": "gefüllt"
+      },
+      {
+        "label": "Gemeinsame Leitung",
+        "value": "bis zur Verzweigung"
+      },
+      {
+        "label": "Linke Düse",
+        "value": "sprüht"
+      },
+      {
+        "label": "Rechte Düse",
+        "value": "kein Strahl"
+      }
+    ],
+    "sha256": "da5b0fddbbe21fded0b957a150878ebf6e51c2bb2a8b1acad99a0c7ffc04e573"
+  },
+  "at18-k11-c-ags-019": {
+    "path": "questions/C/shared/images/at18-k11-c-ags-019.webp",
+    "image_id": "at18-k11-c-ags-019",
+    "question_ids": [
+      "C-AGS-055",
+      "C-AGS-056",
+      "C-AGS-057"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 63536,
+    "quality": 75,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei Wege zur Frontscheibe. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2213d785f8a1367291f321c71d3c0f644ea42aeab4e97d42aa192bf42c7ffdff",
+      "batch": "739ad14d-7bae-4333-a5ac-d5ab34003d87",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Flüssigkeitspfad",
+        "value": "Behälter → Pumpe → Düse"
+      },
+      {
+        "label": "Mechanischer Pfad",
+        "value": "Wischermotor → Wischerblatt"
+      }
+    ],
+    "sha256": "c07f19742dd945bf573907668126724904cd76ecb00e4068e7f4ba76e4692ab4",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB."
+  },
+  "at18-k13-c-vs-sicht": {
+    "path": "questions/C/shared/images/at18-k13-c-vs-sicht.webp",
+    "image_id": "at18-k13-c-vs-sicht",
+    "question_ids": [
+      "C-VS-034"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 78574,
+    "quality": 75,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Unübersichtliche Kurve. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "dee137324b7fe77d9b34396770cd9adc2ee7f10aed302d12eb482f7aa577b778",
+      "batch": "9b0c5b66-559d-4310-9e06-026fa36d6fbf",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Überblickbare Strecke",
+        "value": "64 m"
+      }
+    ],
+    "sha256": "b0db59c656bfef8041e739e2211a97f6ba753de8fc3a7f6926a694f2c57cecc7",
+    "size_exception_reason": "Detailaufnahme innerhalb der bevorzugten Obergrenze von 100 KB."
+  },
+  "at18-k08-c-ak-plate": {
+    "path": "questions/C/shared/images/at18-k08-c-ak-plate.webp",
+    "image_id": "at18-k08-c-ak-plate",
+    "question_ids": [
+      "C-AK-012",
+      "C-AK-013"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 38948,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei Aufsattelbefunde unter denselben Aufnahmebedingungen: direkter Plattenkontakt und sichtbarer Luftspalt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f5f3d2dbf3947114b1b4c9816b38fbb270854698dcd6a670a7496ed643829957",
+      "batch": "841cd11e-5c50-4a5f-829b-94cf8ad96198",
+      "quadrant": 1,
+      "quadrants": [
+        1,
+        2
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "Platten in Kontakt"
+      },
+      {
+        "label": "B",
+        "value": "Spalt zwischen Platten"
+      }
+    ],
+    "sha256": "dca664331f9dcd40eba407752cb3051c217cfa3bdd02aecfc992e0c193f1cb72"
+  },
+  "at18-k09-c-sto-007": {
+    "path": "questions/C/shared/images/at18-k09-c-sto-007.webp",
+    "image_id": "at18-k09-c-sto-007",
+    "question_ids": [
+      "C-STO-013",
+      "C-STO-014"
+    ],
+    "categories": [
+      "stoerungssuche"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 45746,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Direkter Vergleich der Fenster zweier Seitenkameras mit dem Befund der dazugehörigen Monitorbilder.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2213d785f8a1367291f321c71d3c0f644ea42aeab4e97d42aa192bf42c7ffdff",
+      "batch": "739ad14d-7bae-4333-a5ac-d5ab34003d87",
+      "quadrant": 1,
+      "quadrants": [
+        1,
+        2
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "Belag; Monitor trüb"
+      },
+      {
+        "label": "II",
+        "value": "sauber; Monitor scharf"
+      }
+    ],
+    "sha256": "3f575fd51ff80c6d966bc9305756589b7b584752043cb14fc1089d278fd58949"
+  },
+  "at18-k13-c-vs-park": {
+    "path": "questions/C/shared/images/at18-k13-c-vs-park.webp",
+    "image_id": "at18-k13-c-vs-park",
+    "question_ids": [
+      "C-VS-045"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 52398,
+    "quality": 77,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Längsparkierung. A bezeichnet zwei Personenwagenfelder, B das Lastwagenfeld und C den reservierten Busplatz.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "dee137324b7fe77d9b34396770cd9adc2ee7f10aed302d12eb482f7aa577b778",
+      "batch": "9b0c5b66-559d-4310-9e06-026fa36d6fbf",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "zwei Personenwagenfelder"
+      },
+      {
+        "label": "B",
+        "value": "Lastwagenfeld"
+      },
+      {
+        "label": "C",
+        "value": "für Busse reserviert"
+      }
+    ],
+    "sha256": "53341d583af46c2e12adb6d97f68c3c04898980b4dcef1cb6658782902fdab76"
+  },
+  "at18-k10-c-fzw-site": {
+    "path": "questions/C/shared/images/at18-k10-c-fzw-site.webp",
+    "image_id": "at18-k10-c-fzw-site",
+    "question_ids": [
+      "C-FZW-013",
+      "C-FZW-014"
+    ],
+    "categories": [
+      "fahrzeugwartung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 36572,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Drei Abstellplätze: A Gefälle, B befestigter ebener Werkhof, C ebene Fläche an einer befahrenen Strasse.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "6b1780bb3757bfd56c9a930b3c5d1a93c58713942c50a54d5984d7c6200d84a2",
+      "batch": "848bd020-95cf-4bd6-82b1-30e52afe55a1",
+      "quadrant": 4,
+      "additional_original_sha256": [
+        "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036",
+        "93e516decbafe440372281faec81fd4dd0e950803da45b0095859587e4fc725e"
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "Gefälle"
+      },
+      {
+        "label": "B",
+        "value": "abseits des Verkehrs"
+      },
+      {
+        "label": "C",
+        "value": "an der Fahrbahn"
+      }
+    ],
+    "sha256": "c1d9b814a3ec2072bdfd9227e7b65f9164bb95fd5b7be535f0ffaf3993f4eee3"
+  },
+  "at18-k09-c-sto-002": {
+    "path": "questions/C/shared/images/at18-k09-c-sto-002.webp",
+    "image_id": "at18-k09-c-sto-002",
+    "question_ids": [
+      "C-STO-003",
+      "C-STO-004"
+    ],
+    "categories": [
+      "stoerungssuche"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 55532,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Leckspur am oberen Kühlschlauch, Ansicht des Kühlers sowie separat abgebildeter Deckel des Ausgleichsbehälters.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2213d785f8a1367291f321c71d3c0f644ea42aeab4e97d42aa192bf42c7ffdff",
+      "batch": "739ad14d-7bae-4333-a5ac-d5ab34003d87",
+      "quadrant": 4,
+      "additional_original_sha256": "6b1780bb3757bfd56c9a930b3c5d1a93c58713942c50a54d5984d7c6200d84a2"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "Kühler"
+      },
+      {
+        "label": "II",
+        "value": "oberer Schlauchanschluss"
+      },
+      {
+        "label": "III",
+        "value": "Motorgehäuse ohne Spur"
+      },
+      {
+        "label": "D",
+        "value": "Deckel des Ausgleichsbehälters"
+      }
+    ],
+    "sha256": "a1ed18db95d105d51f888289ff4d2b0f450890daf6cc764db7f52c71ed937c29"
+  },
+  "at18-k09-c-sto-010": {
+    "path": "questions/C/shared/images/at18-k09-c-sto-010.webp",
+    "image_id": "at18-k09-c-sto-010",
+    "question_ids": [
+      "C-STO-019",
+      "C-STO-020"
+    ],
+    "categories": [
+      "stoerungssuche"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 19448,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Vergleich derselben linken äusseren Leuchte. Sichtbefund und Displaystatus für beide Prüfungen getrennt festgehalten.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "384e071cdf9039670fbab21cdc3892667aa86c0764e56ae13e36c9d2b3f590c0",
+      "batch": "5e2ed3b2-a76b-4b59-bbf6-ae44941f188e",
+      "quadrant": 2,
+      "quadrants": [
+        2,
+        1
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "Warnung; Leuchte an"
+      },
+      {
+        "label": "II",
+        "value": "keine Warnung; Leuchte aus"
+      }
+    ],
+    "sha256": "7a36083b41d235e67599ca05728edd6259257e2ba75b03b595a44a835bc5b0cd"
+  },
+  "at18-k09-c-sto-012": {
+    "path": "questions/C/shared/images/at18-k09-c-sto-012.webp",
+    "image_id": "at18-k09-c-sto-012",
+    "question_ids": [
+      "C-STO-023",
+      "C-STO-024"
+    ],
+    "categories": [
+      "stoerungssuche"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 31706,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei Prüfungen · zeitliche Abfolge. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036",
+      "batch": "61722d6e-e8ea-4433-aaf5-4a383ac46472",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I · Beginn",
+        "value": "keine Warnung"
+      },
+      {
+        "label": "I · Verbraucher II ein",
+        "value": "danach Warnung"
+      },
+      {
+        "label": "II · Beginn",
+        "value": "keine Warnung"
+      },
+      {
+        "label": "II · Verbraucher II ein",
+        "value": "danach Warnung"
+      }
+    ],
+    "sha256": "b07aa191b91d1f041c951a4101617cbf794fe92fd1cfe45358eebae3e891238c"
   }
 }

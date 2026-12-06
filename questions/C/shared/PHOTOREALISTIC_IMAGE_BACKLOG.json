@@ -3,8 +3,8 @@
   "source_question_total": 600,
   "legacy_illustrated": 487,
   "photorealistic_target_minimum": 480,
-  "photorealistic_mapped": 378,
-  "missing_to_target": 102,
+  "photorealistic_mapped": 400,
+  "missing_to_target": 80,
   "by_category": [
     {
       "category": "arbeits-und-ruhezeit",
@@ -52,25 +52,25 @@
       "category": "anhaengerkupplungen",
       "german_questions": 30,
       "legacy_illustrated": 24,
-      "photo_mapped": 10
+      "photo_mapped": 15
     },
     {
       "category": "stoerungssuche",
       "german_questions": 30,
       "legacy_illustrated": 24,
-      "photo_mapped": 12
+      "photo_mapped": 22
     },
     {
       "category": "fahrzeugwartung",
       "german_questions": 30,
       "legacy_illustrated": 24,
-      "photo_mapped": 16
+      "photo_mapped": 18
     },
     {
       "category": "aggregate-und-systeme",
       "german_questions": 79,
       "legacy_illustrated": 64,
-      "photo_mapped": 43
+      "photo_mapped": 46
     },
     {
       "category": "bremsanlagen",
@@ -82,7 +82,7 @@
       "category": "verkehrsregeln-und-signale",
       "german_questions": 47,
       "legacy_illustrated": 39,
-      "photo_mapped": 35
+      "photo_mapped": 37
     },
     {
       "category": "ladungssicherung",
@@ -235,24 +235,6 @@
     {
       "category": "anhaengerkupplungen",
       "source_task": 8,
-      "original_image_id": "c-ak-plate",
-      "question_ids": [
-        "C-AK-012",
-        "C-AK-013"
-      ]
-    },
-    {
-      "category": "anhaengerkupplungen",
-      "source_task": 8,
-      "original_image_id": "c-ak-ball",
-      "question_ids": [
-        "C-AK-017",
-        "C-AK-018"
-      ]
-    },
-    {
-      "category": "anhaengerkupplungen",
-      "source_task": 8,
       "original_image_id": "c-ak-friction",
       "question_ids": [
         "C-AK-019",
@@ -278,55 +260,10 @@
     {
       "category": "stoerungssuche",
       "source_task": 9,
-      "original_image_id": "c-sto-002",
-      "question_ids": [
-        "C-STO-003",
-        "C-STO-004"
-      ]
-    },
-    {
-      "category": "stoerungssuche",
-      "source_task": 9,
-      "original_image_id": "c-sto-004",
-      "question_ids": [
-        "C-STO-007",
-        "C-STO-008"
-      ]
-    },
-    {
-      "category": "stoerungssuche",
-      "source_task": 9,
       "original_image_id": "c-sto-005",
       "question_ids": [
         "C-STO-009",
         "C-STO-010"
-      ]
-    },
-    {
-      "category": "stoerungssuche",
-      "source_task": 9,
-      "original_image_id": "c-sto-007",
-      "question_ids": [
-        "C-STO-013",
-        "C-STO-014"
-      ]
-    },
-    {
-      "category": "stoerungssuche",
-      "source_task": 9,
-      "original_image_id": "c-sto-010",
-      "question_ids": [
-        "C-STO-019",
-        "C-STO-020"
-      ]
-    },
-    {
-      "category": "stoerungssuche",
-      "source_task": 9,
-      "original_image_id": "c-sto-012",
-      "question_ids": [
-        "C-STO-023",
-        "C-STO-024"
       ]
     },
     {
@@ -336,15 +273,6 @@
       "question_ids": [
         "C-FZW-007",
         "C-FZW-008"
-      ]
-    },
-    {
-      "category": "fahrzeugwartung",
-      "source_task": 10,
-      "original_image_id": "c-fzw-site",
-      "question_ids": [
-        "C-FZW-013",
-        "C-FZW-014"
       ]
     },
     {
@@ -417,16 +345,6 @@
       ]
     },
     {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
-      "original_image_id": "c-ags-019",
-      "question_ids": [
-        "C-AGS-055",
-        "C-AGS-056",
-        "C-AGS-057"
-      ]
-    },
-    {
       "category": "bremsanlagen",
       "source_task": 12,
       "original_image_id": "c-bra-s05",
@@ -477,25 +395,9 @@
     {
       "category": "verkehrsregeln-und-signale",
       "source_task": 13,
-      "original_image_id": "c-vs-sicht",
-      "question_ids": [
-        "C-VS-034"
-      ]
-    },
-    {
-      "category": "verkehrsregeln-und-signale",
-      "source_task": 13,
       "original_image_id": "c-vs-lieferweg",
       "question_ids": [
         "C-VS-035"
-      ]
-    },
-    {
-      "category": "verkehrsregeln-und-signale",
-      "source_task": 13,
-      "original_image_id": "c-vs-park",
-      "question_ids": [
-        "C-VS-045"
       ]
     },
     {
@@ -570,14 +472,6 @@
       ]
     },
     {
-      "category": "anhaengerkupplungen",
-      "source_task": 8,
-      "original_image_id": "c-ak-lock",
-      "question_ids": [
-        "C-AK-014"
-      ]
-    },
-    {
       "category": "fahrzeugwartung",
       "source_task": 10,
       "original_image_id": "c-fzw-latch",
@@ -588,10 +482,6 @@
     }
   ],
   "compatibility_review": [
-    {
-      "question_id": "C-AK-014",
-      "reason_de": "Eine Aufnahme der ungekuppelten Sattelkupplung zeigt keine flächig aufliegende Aufliegerplatte. Erforderlich ist ein neues Foto der gekuppelten Situation mit unveränderten Befunden aus dem Kontrollbericht."
-    },
     {
       "question_id": "C-FZW-023",
       "reason_de": "Bei Variante A muss der Riegel erkennbar am Halter anliegen. Das geprüfte KI-Motiv zeigte einen kleinen Abstand und wurde verworfen."
