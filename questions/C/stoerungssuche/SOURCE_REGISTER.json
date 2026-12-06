@@ -1,0 +1,114 @@
+{
+  "STO-VZV": {
+    "title": "Verkehrszulassungsverordnung (VZV), SR 741.51",
+    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20260101-de-pdf-a.pdf#page=132",
+    "provision": "Anhang 11 Ziff. II.2.9 (Lokalisierung von Störungen), Art. 21",
+    "version": "Stand 2026-01-01",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "ASA22": {
+    "title": "asa: Kompetenzenkatalog Lenkerinnen und Lenker schwerer Motorfahrzeuge",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=17",
+    "provision": "S. 15/17, Ziff. 2.2 VZV: Kontrollen und Wartung, K3 Anzeigen und Massnahmen, K4 Beurteilung technischer Störungen",
+    "version": "2023",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "ASA24": {
+    "title": "asa: Kompetenzenkatalog Lenkerinnen und Lenker schwerer Motorfahrzeuge",
+    "url": "https://cambus.ch/wp-content/uploads/2023/09/Kompetenzenkatalog_2023_D_FINAL.pdf#page=19",
+    "provision": "S. 15/19, Ziff. 2.4 VZV: Überwachen von Motor/Getriebe, Fehlfunktionen erkennen (K4)",
+    "version": "2023",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "SVG29": {
+    "title": "Strassenverkehrsgesetz (SVG), SR 741.01",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1959/679_705_685/de#art_29",
+    "provision": "Art. 29 SVG (Betriebssicherheit)",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "VG-FL": {
+    "title": "Volvo Trucks Driver Guide, Demo FL – Gauges",
+    "url": "https://driverguide.volvotrucks.com/lang/en/chassi/Z0000FL/topic/256503",
+    "provision": "Öldruckwarnung und fahrzeugspezifische Filterbeladungsanzeigen; Lehrgrafik ist kein Abbild des Herstellerdisplays",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "VG-COOL": {
+    "title": "Volvo Trucks Driver Guide, NRVNL440 – Coolant",
+    "url": "https://driverguide.volvotrucks.us/lang/en/chassi/NRVNL440/topic/296597/",
+    "provision": "Warnhinweis: Deckel bei heissem Motor/Kühler nicht entfernen; Lehrspur als vereinfachter Beobachtungsfall",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "STO-AIR": {
+    "title": "Health and Safety Executive: Air suspension systems on vehicles",
+    "url": "https://www.hse.gov.uk/safetybulletins/air-suspension-systems-on-vehicles.htm",
+    "provision": "Absenkgefahr luftgefederter Fahrzeuge; Fahrzeugniveau ist kein Personenschutz",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "VG-BAT": {
+    "title": "Volvo Trucks Driver Guide, Demo FH – Batteries status check",
+    "url": "https://driverguide.volvotrucks.com/lang/en/chassi/A0000FH/topic/68106",
+    "provision": "Batterie- und Spannungsanzeige; gespeicherte Meldungen als Hilfsmittel bei der Fehlersuche, ohne modellübergreifende Schwellwerte",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "VG-CAM": {
+    "title": "Volvo Trucks – Driving with a camera monitor system or mirrors",
+    "url": "https://www.volvotrucks.com/en-en/news-stories/insights/articles/2024/jan/driving-with-a-camera-monitor-system-or-mirrors.html",
+    "provision": "Indirekte Sicht, Seitenkamera/Monitor und Reinigung der Kameralinse",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "ZF-CLUTCH": {
+    "title": "ZF Aftermarket – Clutch slipping",
+    "url": "https://aftermarket.zf.com/en/aftermarket-portal/for-workshops/useful-tips/clutches/clutch-slipping/",
+    "provision": "Kupplungsschlupf und mehrere mögliche technische Ursachen; kein Reparaturverfahren",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "VG-FUSE": {
+    "title": "Volvo Trucks Driver Guide, NRVNL860 – Fuses",
+    "url": "https://driverguide.volvotrucks.us/lang/en/chassi/NRVNL860/topic/297475/",
+    "provision": "Schutz des Stromkreises, keine Sicherung mit höherem Nennstrom, Werkstattabklärung; 10/15/20 A im Bild sind fiktive Angaben",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "VG-START": {
+    "title": "Volvo Trucks Driver Guide, NRVNL440 – Starting",
+    "url": "https://driverguide.volvotrucks.us/lang/en/chassi/NRVNL440/topic/296503",
+    "provision": "Beispiel eines Startsystems, das Getriebeneutralstellung voraussetzt",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "VG-CAB": {
+    "title": "Volvo Trucks Driver Guide, AA000FHA – Cab tilt",
+    "url": "https://driverguide.volvotrucks.com/lang/en/chassi/AA000FHA/topic/95811",
+    "provision": "Prüfung auf Meldung einer nicht verriegelten Kippkabine nach dem Absenken",
+    "version": "Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  },
+  "VG-HV": {
+    "title": "Volvo Trucks – Product information for emergency services personnel: Alternative fuels FM/FH/FE",
+    "url": "https://www.volvotrucks.com/content/dam/volvo-trucks/markets/master/home/about-us/safety/product-information/Alternative-fuels-FM-FH-FE-English.pdf.coredownload.pdf#page=8",
+    "provision": "Berühren, Schneiden und Öffnen von orangefarbenen Hochvoltkabeln vermeiden",
+    "version": "Volvo Group, Onlinefassung am Prüftag",
+    "verified_on": "2026-12-06",
+    "expert_review": "pending"
+  }
+}

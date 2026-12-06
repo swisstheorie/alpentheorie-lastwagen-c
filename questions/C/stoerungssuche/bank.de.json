@@ -1,0 +1,1144 @@
+[
+  {
+    "id": "C-STO-001",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Öldruck und Ölstand",
+    "type": "Anzeigenvergleich",
+    "difficulty": "Grundlagen",
+    "question": "Bei laufendem Motor zeigt Feld I die rote Öldruckwarnung. Welches der beiden anderen Felder kann einen normalen Ölstand zeigen, ohne die Warnung zu entkräften?",
+    "options": [
+      "Feld III: Tankanzeige.",
+      "Feld II: Ölstandsanzeige.",
+      "Keines, da der Ölstand bei einer Druckwarnung zwingend zu niedrig ist."
+    ],
+    "correct_index": 1,
+    "explanation": "Feld II zeigt den Füllstand. Auch bei ausreichender Ölmenge kann der Öldruck ungenügend sein.",
+    "option_explanations": [
+      "Der Kraftstoffvorrat ist kein Befund zum Motoröl.",
+      "Feld II zeigt den Füllstand. Auch bei ausreichender Ölmenge kann der Öldruck ungenügend sein.",
+      "Öldruck und Ölstand sind unterschiedliche Grössen."
+    ],
+    "image_id": "c-sto-001",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-FL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Öldruck und Ölstand"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-002",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Öldruck und Ölstand",
+    "type": "Handlungsentscheid",
+    "difficulty": "Anwendung",
+    "question": "Während der Fahrt erscheint Feld I. Was tun Sie zuerst?",
+    "options": [
+      "Anhalten und den Motor im Leerlauf laufen lassen, bis die Anzeige erlischt.",
+      "Bis zur Werkstatt weiterfahren, wenn Feld II weiter einen normalen Stand zeigt.",
+      "Sobald es verkehrssicher möglich ist anhalten, den Motor abstellen und die Ursache abklären lassen."
+    ],
+    "correct_index": 2,
+    "explanation": "Die rote Druckwarnung bei laufendem Motor erfordert einen sicheren Halt und das Abstellen des Motors.",
+    "option_explanations": [
+      "Auch der Leerlauf schützt den Motor bei ungenügender Schmierung nicht.",
+      "Der normale Ölstand schliesst fehlenden Öldruck nicht aus.",
+      "Die rote Druckwarnung bei laufendem Motor erfordert einen sicheren Halt und das Abstellen des Motors."
+    ],
+    "image_id": "c-sto-001",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-FL",
+      "SVG29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Öldruck und Ölstand"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-003",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Kühlsystem",
+    "type": "Befundauswertung",
+    "difficulty": "Anwendung",
+    "question": "Der Lastwagen ist gesichert und der Motor ist abgekühlt. Bei der Sichtkontrolle finden Sie die im Bild markierten Spuren. Welche Stelle ist am ehesten Ausgangspunkt der Flüssigkeitsspur?",
+    "options": [
+      "Kühlerfläche I oberhalb ihrer trockenen Unterkante.",
+      "Gehäuse III ohne sichtbare Spur.",
+      "Verbindung II am oberen Kühlmittelschlauch."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Spur beginnt an II und verläuft von dort nach unten. Das grenzt den Bereich ein, beweist aber noch kein bestimmtes defektes Teil.",
+    "option_explanations": [
+      "Am Kühler selbst ist kein Beginn der Spur zu sehen.",
+      "An III fehlt ein Befund, der diese Stelle als Ausgangspunkt stützt.",
+      "Die Spur beginnt an II und verläuft von dort nach unten. Das grenzt den Bereich ein, beweist aber noch kein bestimmtes defektes Teil."
+    ],
+    "image_id": "c-sto-002",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-COOL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Kühlsystem"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-004",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Kühlsystem",
+    "type": "Gefährdungsbeurteilung",
+    "difficulty": "Anwendung",
+    "question": "Beim gezeigten Warnzustand des Kühlsystems halten Sie sicher an. Was gilt für den markierten Deckel D, solange das Kühlsystem heiss ist?",
+    "options": [
+      "Deckel D geschlossen lassen und das System gemäss Betriebsanleitung abkühlen lassen.",
+      "Deckel D öffnen und direkt kaltes Wasser nachfüllen.",
+      "Deckel D mit einem Tuch langsam öffnen, um zu prüfen, ob Druck entweicht."
+    ],
+    "correct_index": 0,
+    "explanation": "Im heissen Kühlsystem kann Überdruck bestehen. Beim Öffnen drohen Verbrühungen.",
+    "option_explanations": [
+      "Im heissen Kühlsystem kann Überdruck bestehen. Beim Öffnen drohen Verbrühungen.",
+      "Ein heisses System darf zum Nachfüllen nicht geöffnet werden.",
+      "Ein Tuch beseitigt die Gefahr durch austretenden Dampf und heisse Flüssigkeit nicht."
+    ],
+    "image_id": "c-sto-002",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-COOL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Kühlsystem"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-005",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Beleuchtung",
+    "type": "Signalvergleich",
+    "difficulty": "Grundlagen",
+    "question": "Die vier Felder zeigen die Rückleuchten desselben Lastwagens nach getrenntem Einschalten der beiden Funktionen. Welche Störung grenzt die obere Zeile ein?",
+    "options": [
+      "Die linke Leuchte der in der oberen Zeile geprüften Funktion bleibt dunkel.",
+      "Die Versorgung beider Leuchten der oberen Zeile ist ausgefallen.",
+      "Beide Funktionen am linken Heck sind ausgefallen."
+    ],
+    "correct_index": 0,
+    "explanation": "Rechts leuchtet die Funktion; der Befund betrifft in diesem Test nur die linke Seite.",
+    "option_explanations": [
+      "Rechts leuchtet die Funktion; der Befund betrifft in diesem Test nur die linke Seite.",
+      "Rechts ist die Funktion sichtbar aktiv. Ein vollständiger gemeinsamer Ausfall passt nicht zur Beobachtung.",
+      "In der unteren Zeile leuchtet die linke Seite."
+    ],
+    "image_id": "c-sto-003",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "SVG29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Beleuchtung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-006",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Beleuchtung",
+    "type": "Befundmeldung",
+    "difficulty": "Anwendung",
+    "question": "Welche Meldung über den Lampentest ist für die weitere Fehlersuche am nützlichsten?",
+    "options": [
+      "Beide Lampen der oberen Funktion leuchten ungleich hell.",
+      "Das ganze linke Rücklicht ist defekt; auf einen separaten Funktionstest kann verzichtet werden.",
+      "Nur eine Seite in der oberen Funktion fällt aus. Die zweite Funktion leuchtet auf beiden Seiten."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Meldung trennt die geprüften Funktionen und Seiten ohne eine unbestätigte Bauteildiagnose.",
+    "option_explanations": [
+      "Die linke Leuchte ist in der oberen Zeile aus, nicht nur dunkler.",
+      "Ein Totalausfall der linken Einheit widerspricht der unteren Zeile.",
+      "Die Meldung trennt die geprüften Funktionen und Seiten ohne eine unbestätigte Bauteildiagnose."
+    ],
+    "image_id": "c-sto-003",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "SVG29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Beleuchtung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-007",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Scheibenwaschanlage",
+    "type": "Schemaauswertung",
+    "difficulty": "Grundlagen",
+    "question": "Der Vorratsbehälter ist gefüllt. Beim eingeschalteten Waschsystem tritt links Wasser aus; rechts bleibt der in der Skizze markierte Strahl aus. Wo suchen Sie als Erstes nach einer örtlichen Auffälligkeit?",
+    "options": [
+      "In der gemeinsamen Zuleitung vor der Verzweigung.",
+      "In der gemeinsamen elektrischen Zuleitung der Pumpe.",
+      "Im rechten Zweig nach der Verzweigung."
+    ],
+    "correct_index": 2,
+    "explanation": "Da links Wasser ankommt, ist der rechte Zweig der naheliegende Prüfbereich. Düse und Leitung kommen als Ursachen infrage.",
+    "option_explanations": [
+      "Eine vollständig unterbrochene gemeinsame Zuleitung würde hier auch links den Strahl verhindern.",
+      "Der linke Strahl belegt, dass die Pumpe in diesem Versuch gefördert hat.",
+      "Da links Wasser ankommt, ist der rechte Zweig der naheliegende Prüfbereich. Düse und Leitung kommen als Ursachen infrage."
+    ],
+    "image_id": "c-sto-004",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Scheibenwaschanlage"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-008",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Scheibenwaschanlage",
+    "type": "Befundauswertung",
+    "difficulty": "Anwendung",
+    "question": "Bei einer zweiten Prüfung bleiben beide Strahlen aus. Der Behälter ist weiter gefüllt und die Pumpe hörbar. Welcher Abschnitt verdient jetzt einen ersten Blick?",
+    "options": [
+      "Nur der Wischermotor, unabhängig vom Flüssigkeitsweg.",
+      "Der gemeinsame Flüssigkeitsweg bis zur Verzweigung.",
+      "Nur die rechte Düse; links muss die gleiche Ursache vorliegen."
+    ],
+    "correct_index": 1,
+    "explanation": "Ein Befund im gemeinsamen Flüssigkeitsweg kann zu beiden ausgefallenen Strahlen passen. Pumpengeräusch allein beweist keine Förderung.",
+    "option_explanations": [
+      "Die Wischbewegung und der Flüssigkeitsweg sind im gezeigten System getrennt.",
+      "Ein Befund im gemeinsamen Flüssigkeitsweg kann zu beiden ausgefallenen Strahlen passen. Pumpengeräusch allein beweist keine Förderung.",
+      "Zwei einzelne Düsenfehler sind möglich, doch die ausschliesslich rechte Düse erklärt den linken Ausfall nicht."
+    ],
+    "image_id": "c-sto-004",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Scheibenwaschanlage"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-009",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Luftfederung",
+    "type": "Bildvergleich",
+    "difficulty": "Anwendung",
+    "question": "Das gesicherte Fahrzeug steht unbeladen und unverändert auf ebenem Boden. Welche Beobachtung unterscheidet Zeitpunkt II von I?",
+    "options": [
+      "Die linke Fahrzeugseite ist relativ zur Achse abgesunken.",
+      "Beide Seiten sind gegenüber der Achse gleich weit abgesunken.",
+      "Die rechte Fahrzeugseite ist relativ zur Achse abgesunken."
+    ],
+    "correct_index": 0,
+    "explanation": "Der Abstand zwischen Aufbau und Achse wird links kleiner; rechts bleibt er gleich.",
+    "option_explanations": [
+      "Der Abstand zwischen Aufbau und Achse wird links kleiner; rechts bleibt er gleich.",
+      "Der rechte Abstand ändert sich nicht.",
+      "Die Änderung liegt auf der linken Seite der Skizze."
+    ],
+    "image_id": "c-sto-005",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "STO-AIR"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Luftfederung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-010",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Luftfederung",
+    "type": "Gefährdungsbeurteilung",
+    "difficulty": "Vertiefung",
+    "question": "Zu der in II sichtbaren Schräglage hören Sie links ein anhaltendes Zischen. Was ist die geeignete Eingrenzung, ohne sich zu gefährden?",
+    "options": [
+      "Den auffälligen Bereich von einem sicheren Standplatz aus feststellen und den Befund melden; nicht unter das Fahrzeug kriechen.",
+      "Das Fahrniveau mehrfach verstellen, während eine zweite Person darunter nach der Austrittsstelle sucht.",
+      "Unter den abgesunkenen Aufbau kriechen, solange die Feststellbremse angezogen ist."
+    ],
+    "correct_index": 0,
+    "explanation": "Schräglage und Zischen grenzen den Bereich ein. Der Aufbau kann sich weiter absenken; eine Fachabklärung ist nötig.",
+    "option_explanations": [
+      "Schräglage und Zischen grenzen den Bereich ein. Der Aufbau kann sich weiter absenken; eine Fachabklärung ist nötig.",
+      "Die Bewegungsgefahr für die zweite Person wird durch das Verstellen grösser.",
+      "Die Feststellbremse verhindert kein Absenken des Aufbaus."
+    ],
+    "image_id": "c-sto-005",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "STO-AIR",
+      "SVG29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Luftfederung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-011",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Startanlage",
+    "type": "Mustervergleich",
+    "difficulty": "Anwendung",
+    "question": "Im Feld I zeigen die Anzeigen, was unmittelbar nach dem Startbefehl passiert. Welcher Bereich hat bei der ersten Eingrenzung Vorrang?",
+    "options": [
+      "Die Abgasnachbehandlung hinter dem Motor.",
+      "Die Schaltung der Hinterachssperre.",
+      "Die elektrische Startanlage und ihre Stromversorgung."
+    ],
+    "correct_index": 2,
+    "explanation": "Ein schwächer werdendes Bordnetz zusammen mit fehlender Anlasserdrehung weist zuerst auf den elektrischen Startpfad. Batterie, Verbindungen und Anlasser bleiben mögliche Ursachen.",
+    "option_explanations": [
+      "Der beobachtete Befund liegt bereits vor dem Drehen des Motors; er grenzt nicht die Abgasnachbehandlung ein.",
+      "Die Differenzialsperre erklärt die beobachteten elektrischen Anzeichen nicht.",
+      "Ein schwächer werdendes Bordnetz zusammen mit fehlender Anlasserdrehung weist zuerst auf den elektrischen Startpfad. Batterie, Verbindungen und Anlasser bleiben mögliche Ursachen."
+    ],
+    "image_id": "c-sto-006",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-BAT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Startanlage"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-012",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Startanlage",
+    "type": "Befundgrenzen",
+    "difficulty": "Vertiefung",
+    "question": "Feld II zeigt den Ablauf des zweiten Startversuchs. Der Motor läuft nach dem Loslassen des Startschalters nicht selbstständig an. Welche Folgerung ist gerechtfertigt?",
+    "options": [
+      "Das Startsignal fehlt, weil der Anlasser nicht reagiert.",
+      "Die Batterie ist nachweislich defekt, weil der Motor nicht anspringt.",
+      "Der Anlasser dreht den Motor; aus dem Befund allein lässt sich die weitere Ursache nicht sicher bestimmen."
+    ],
+    "correct_index": 2,
+    "explanation": "Die vorhandene Anlasserdrehung unterscheidet diesen Fall von einem fehlenden Startvorgang. Weitere Ursachen brauchen andere Anhaltspunkte.",
+    "option_explanations": [
+      "Eine Reaktion auf den Startbefehl ist tatsächlich vorhanden.",
+      "Die beobachtete Anlasserdrehung belegt keinen Batteriedefekt.",
+      "Die vorhandene Anlasserdrehung unterscheidet diesen Fall von einem fehlenden Startvorgang. Weitere Ursachen brauchen andere Anhaltspunkte."
+    ],
+    "image_id": "c-sto-006",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-BAT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Startanlage"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-013",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Kameraanzeige",
+    "type": "Bildvergleich",
+    "difficulty": "Grundlagen",
+    "question": "Das linke Monitorbild ist trüb. Wo liegt nach dem gezeigten Vergleich von Aussenkameras und Monitoren der erste Prüfpunkt?",
+    "options": [
+      "Am optischen Fenster von Kamera I.",
+      "An der gemeinsamen Speiseleitung für beide Kameras.",
+      "Am optischen Fenster von Kamera II."
+    ],
+    "correct_index": 0,
+    "explanation": "Der örtliche Belag passt zur Störung nur eines Kamerabilds.",
+    "option_explanations": [
+      "Der örtliche Belag passt zur Störung nur eines Kamerabilds.",
+      "Ein vollständig ausgefallener gemeinsamer Anschluss passt nicht zum klaren zweiten Bild.",
+      "Kamera II liefert ein scharfes Bild und ist nicht zuerst zu prüfen."
+    ],
+    "image_id": "c-sto-007",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-CAM"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Kameraanzeige"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-014",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Kameraanzeige",
+    "type": "Handlungsentscheid",
+    "difficulty": "Anwendung",
+    "question": "Nach der zulässigen Reinigung bleibt das Bild von I unbrauchbar. Die Kamera ist für die vorgeschriebene indirekte Sicht auf dieser Seite nötig. Wie fahren Sie fort?",
+    "options": [
+      "Weiterfahren, sofern das unbrauchbare Bild durch Umschalten ausgeblendet wird.",
+      "Nicht weiterfahren und die gestörte Sichtanlage abklären lassen.",
+      "Weiterfahren, weil Kamera II auf ihrer Seite ein scharfes Bild liefert."
+    ],
+    "correct_index": 1,
+    "explanation": "Die notwendige Sicht auf der betroffenen Seite fehlt trotz Reinigungsversuch; die Funktion muss abgeklärt werden.",
+    "option_explanations": [
+      "Das Ausblenden stellt die vorgeschriebene Sicht nicht wieder her.",
+      "Die notwendige Sicht auf der betroffenen Seite fehlt trotz Reinigungsversuch; die Funktion muss abgeklärt werden.",
+      "Das intakte Bild der anderen Seite deckt die fehlende Sicht nicht ab."
+    ],
+    "image_id": "c-sto-007",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-CAM",
+      "SVG29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Kameraanzeige"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-015",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Kraftübertragung",
+    "type": "Verlaufsvergleich",
+    "difficulty": "Vertiefung",
+    "question": "Feld I zeigt aufgezeichnete Daten einer Testfahrt: Kupplungspedal ganz losgelassen, unveränderter Gang und kein Durchdrehen der Antriebsräder. Welche Auffälligkeit passt am besten zu diesem Verlauf?",
+    "options": [
+      "Ein Drehzahlsprung durch den Wechsel in einen tieferen Gang.",
+      "Schlupf an der Reibkupplung.",
+      "Schlupf der Antriebsräder auf der Fahrbahn."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Motordrehzahl steigt ohne den dazu passenden Geschwindigkeitsanstieg. Unter den angegebenen Bedingungen ist Kupplungsschlupf naheliegend; die Ursache ist in der Werkstatt zu bestätigen.",
+    "option_explanations": [
+      "Im aufgezeichneten Abschnitt wurde der Gang nicht gewechselt.",
+      "Die Motordrehzahl steigt ohne den dazu passenden Geschwindigkeitsanstieg. Unter den angegebenen Bedingungen ist Kupplungsschlupf naheliegend; die Ursache ist in der Werkstatt zu bestätigen.",
+      "Durchdrehende Antriebsräder sind für die Beobachtung ausdrücklich ausgeschlossen."
+    ],
+    "image_id": "c-sto-008",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "ASA24",
+      "ZF-CLUTCH"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Kraftübertragung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-016",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Kraftübertragung",
+    "type": "Mustervergleich",
+    "difficulty": "Vertiefung",
+    "question": "Fahrprotokoll II zeigt dieselbe Fahrt vor und nach einem Gangwechsel. Welche Spur ist nach dem Vergleich von Motordrehzahl, Fahrtempo und Geräuschfolge zuerst plausibel?",
+    "options": [
+      "Eine Abhängigkeit von der Fahrzeuggeschwindigkeit im radseitigen Antriebsbereich prüfen lassen.",
+      "Den Gangwechsel als alleinige Ursache melden, weil das Geräusch unmittelbar danach nicht verschwindet.",
+      "Die Motorseite als erwiesen defekt melden, weil sich ihre Drehzahl verändert."
+    ],
+    "correct_index": 0,
+    "explanation": "Ein gleichbleibender Rhythmus bei gleichbleibendem Tempo trotz anderer Motordrehzahl ist ein Hinweis auf den fahrgeschwindigkeitsabhängigen Bereich, kein Beweis für ein Bauteil.",
+    "option_explanations": [
+      "Ein gleichbleibender Rhythmus bei gleichbleibendem Tempo trotz anderer Motordrehzahl ist ein Hinweis auf den fahrgeschwindigkeitsabhängigen Bereich, kein Beweis für ein Bauteil.",
+      "Das Geräusch lag bereits vor und hält über den Schaltvorgang an.",
+      "Bei einer rein motordrehzahlabhängigen Ursache wäre eine Änderung des Rhythmus zu erwarten."
+    ],
+    "image_id": "c-sto-008",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "ASA24"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Kraftübertragung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-017",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Elektrischer Stromkreis",
+    "type": "Dokumentauswertung",
+    "difficulty": "Grundlagen",
+    "question": "An Zweig II ist die zugängliche Sicherung durchgebrannt. Die abgebildeten Angaben stammen aus der fahrzeugspezifischen Anleitung. Welche Nennstromangabe gehört zu diesem Zweig?",
+    "options": [
+      "15 A.",
+      "10 A.",
+      "20 A."
+    ],
+    "correct_index": 0,
+    "explanation": "Im Schema steht am Zweig II 15 A. Massgeblich bleibt die Herstellerangabe für den konkreten Stromkreis.",
+    "option_explanations": [
+      "Im Schema steht am Zweig II 15 A. Massgeblich bleibt die Herstellerangabe für den konkreten Stromkreis.",
+      "10 A gehört im Beispiel zu Zweig I.",
+      "20 A gehört zu Zweig III und wäre für II zu hoch."
+    ],
+    "image_id": "c-sto-009",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-FUSE"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Elektrischer Stromkreis"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-018",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Elektrischer Stromkreis",
+    "type": "Gefährdungsbeurteilung",
+    "difficulty": "Anwendung",
+    "question": "Eine nach Anleitung zulässig eingesetzte Sicherung mit dem für II bezeichneten Nennstrom brennt erneut durch. Was folgt?",
+    "options": [
+      "Die Sicherung kurz überbrücken, um die Funktion des Verbrauchers zu prüfen.",
+      "Den Zweig nicht erneut in Betrieb nehmen und den wiederholten Ausfall der Werkstatt melden.",
+      "Die nächsthöhere Sicherung aus Feld III einsetzen, um zu sehen, ob die Ursache bleibt."
+    ],
+    "correct_index": 1,
+    "explanation": "Die wiederholte Auslösung weist auf einen fortbestehenden Fehler hin. Eine stärkere Sicherung oder Überbrückung schützt den Stromkreis nicht wie vorgesehen.",
+    "option_explanations": [
+      "Die Überbrückung umgeht den Schutz und kann Leitungen überhitzen.",
+      "Die wiederholte Auslösung weist auf einen fortbestehenden Fehler hin. Eine stärkere Sicherung oder Überbrückung schützt den Stromkreis nicht wie vorgesehen.",
+      "Der zu hohe Nennstrom kann den vorgeschriebenen Überlastschutz aufheben."
+    ],
+    "image_id": "c-sto-009",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-FUSE",
+      "SVG29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Elektrischer Stromkreis"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-019",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Beleuchtungsüberwachung",
+    "type": "Befundvergleich",
+    "difficulty": "Anwendung",
+    "question": "In Zeile I meldet das Fahrzeug einen Ausfall. Die Sichtkontrolle zeigt die äussere Leuchte jedoch in Betrieb. Wie lautet der sachgerechte Befund?",
+    "options": [
+      "Die Leuchte ist sicher unterbrochen, weil die Meldung Vorrang vor der Beobachtung hat.",
+      "Meldung und beobachtete Funktion widersprechen sich; eine sporadische Störung oder ein Problem der Überwachung ist noch zu prüfen.",
+      "Der Fehlerspeicher ist sicher leer, weil die Leuchte gerade funktioniert."
+    ],
+    "correct_index": 1,
+    "explanation": "Beide Beobachtungen gehören zur Meldung. Eine einzelne Sichtprobe erklärt nicht, was die Fahrzeugüberwachung erkannt hat.",
+    "option_explanations": [
+      "Eine momentan leuchtende Lampe ist keine durchgehend unterbrochene Lampe.",
+      "Beide Beobachtungen gehören zur Meldung. Eine einzelne Sichtprobe erklärt nicht, was die Fahrzeugüberwachung erkannt hat.",
+      "Die Sichtprobe gibt keinen Aufschluss über gespeicherte Meldungen."
+    ],
+    "image_id": "c-sto-010",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Beleuchtungsüberwachung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-020",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Beleuchtungsüberwachung",
+    "type": "Befundvergleich",
+    "difficulty": "Anwendung",
+    "question": "In Zeile II tritt keine Anzeige im Display auf. Bei der Funktionsprüfung bleibt die Leuchte dunkel. Welche Aussage trifft zu?",
+    "options": [
+      "Die fehlende Meldung beweist, dass der Fehler im Display liegt.",
+      "Die Leuchte gilt als funktionstüchtig, solange keine Meldung erscheint.",
+      "Die beobachtete Funktionsstörung muss unabhängig von der fehlenden Anzeige abgeklärt werden."
+    ],
+    "correct_index": 2,
+    "explanation": "Die unmittelbare Funktionsprobe zeigt einen Ausfall; die Anzeige ersetzt diese Kontrolle nicht.",
+    "option_explanations": [
+      "Ob die Funktion in diesem Fahrzeug überhaupt überwacht wird, ist nicht gegeben.",
+      "Die Leuchte bleibt trotz Prüfanforderung dunkel.",
+      "Die unmittelbare Funktionsprobe zeigt einen Ausfall; die Anzeige ersetzt diese Kontrolle nicht."
+    ],
+    "image_id": "c-sto-010",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "SVG29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Beleuchtungsüberwachung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-021",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Abgasnachbehandlung",
+    "type": "Anzeigenvergleich",
+    "difficulty": "Anwendung",
+    "question": "Die Betriebsanleitung dieses Lastwagens weist das Werkstattsymbol bei der Filteranzeige einem Servicehinweis zu. Welcher der beiden Einträge enthält dieses Symbol?",
+    "options": [
+      "Eintrag I mit der Kennzeichnung für die automatische Regeneration.",
+      "Beide Einträge, weil dasselbe Filterpiktogramm erscheint.",
+      "Eintrag II mit der Service-Kennzeichnung."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Begleitkennzeichnung von II unterscheidet den konkreten Handlungsauftrag von I.",
+    "option_explanations": [
+      "In I ist ein anderer Zustand dargestellt; die Angabe für II lässt sich nicht übertragen.",
+      "Dasselbe Grundsymbol bedeutet nicht bei allen Zusatzanzeigen denselben Handlungsauftrag.",
+      "Die Begleitkennzeichnung von II unterscheidet den konkreten Handlungsauftrag von I."
+    ],
+    "image_id": "c-sto-011",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-FL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Abgasnachbehandlung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-022",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Abgasnachbehandlung",
+    "type": "Befundgrenzen",
+    "difficulty": "Vertiefung",
+    "question": "Die Werkstatt fragt nach dem Eintrag II. Was lässt sich aus der Abbildung sicher melden, ohne eine Ursache zu behaupten?",
+    "options": [
+      "Dass der Sensor selbst defekt ist und der Filter frei bleibt.",
+      "Welche Anzeige erschien und dass das Fahrzeug dafür Service verlangt.",
+      "Dass der Filter innen mechanisch beschädigt ist."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Anzeige belegt den erkannten Zustand und den gezeigten Auftrag, nicht den Defekt eines konkreten Bauteils.",
+    "option_explanations": [
+      "Auch ein Sensordefekt ist ohne weitere Prüfung nicht erwiesen.",
+      "Die Anzeige belegt den erkannten Zustand und den gezeigten Auftrag, nicht den Defekt eines konkreten Bauteils.",
+      "Eine mechanische Beschädigung lässt sich aus einer Kombianzeige nicht ableiten."
+    ],
+    "image_id": "c-sto-011",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-FL"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Abgasnachbehandlung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-023",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Sporadische Störung",
+    "type": "Protokollauswertung",
+    "difficulty": "Anwendung",
+    "question": "Das Protokoll des gesichert abgestellten Lastwagens zeigt dieselbe Bordmeldung bei zwei Prüfungen. Welches Merkmal wiederholt sich bei den zwei Auftritten der Störung?",
+    "options": [
+      "Sie erscheint jeweils vor dem Einschalten irgendeines Verbrauchers.",
+      "Sie tritt ausschliesslich in der zweiten Prüfung auf.",
+      "Sie erscheint jeweils beim Einschalten von Verbraucher II."
+    ],
+    "correct_index": 2,
+    "explanation": "In beiden Zeitreihen folgt das Warnzeichen auf das Einschalten von II. Das grenzt die Bedingung ein, beweist aber nicht die Ursache.",
+    "option_explanations": [
+      "Vor dem Einschalten zeigen beide Reihen keine Warnung.",
+      "Das Warnzeichen ist in beiden Reihen vorhanden.",
+      "In beiden Zeitreihen folgt das Warnzeichen auf das Einschalten von II. Das grenzt die Bedingung ein, beweist aber nicht die Ursache."
+    ],
+    "image_id": "c-sto-012",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sporadische Störung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-024",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Sporadische Störung",
+    "type": "Protokollauswertung",
+    "difficulty": "Vertiefung",
+    "question": "Was sollte zur Wiederholung der Störung zusammen mit dem dargestellten Ablauf an die Werkstatt gemeldet werden?",
+    "options": [
+      "Nur die letzte Uhrzeit, weil der Schaltzustand nicht zur Eingrenzung beiträgt.",
+      "Welcher Verbraucher eingeschaltet wurde, die genauen Meldungsdaten und ob die Störung jeweils verschwand.",
+      "Nur, dass ein Bauteil von Verbraucher II ausgetauscht werden muss."
+    ],
+    "correct_index": 1,
+    "explanation": "Eintrittsbedingung, Meldung und weiteres Verhalten helfen, den Fehler einzugrenzen, ohne eine Diagnose vorwegzunehmen.",
+    "option_explanations": [
+      "Die Uhrzeit allein beschreibt nicht, was vor der Meldung geschah.",
+      "Eintrittsbedingung, Meldung und weiteres Verhalten helfen, den Fehler einzugrenzen, ohne eine Diagnose vorwegzunehmen.",
+      "Ein zeitlicher Zusammenhang benennt noch kein zu ersetzendes Teil."
+    ],
+    "image_id": "c-sto-012",
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-BAT"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Sporadische Störung"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-025",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Flüssigkeitsspur",
+    "type": "Befundgrenzen",
+    "difficulty": "Anwendung",
+    "question": "Neben dem abgestellten Lastwagen liegt ein frischer Ölfleck. Von der Seite sehen Sie, dass Flüssigkeit an einer Verkleidung nach hinten abläuft. Welcher Schluss ist zulässig?",
+    "options": [
+      "Das Bauteil senkrecht über dem Fleck ist damit eindeutig als undicht erkannt.",
+      "Die Tropfstelle grenzt den Bereich ein, kann aber hinter der eigentlichen Leckstelle liegen.",
+      "Ein Leck weiter vorn ist ausgeschlossen, weil der Fleck hinten liegt."
+    ],
+    "correct_index": 1,
+    "explanation": "Flüssigkeit kann an Verkleidungen oder Leitungen entlanglaufen. Fundort und sichtbaren Verlauf getrennt melden.",
+    "option_explanations": [
+      "Der Tropfpunkt muss nicht der Ursprung sein.",
+      "Flüssigkeit kann an Verkleidungen oder Leitungen entlanglaufen. Fundort und sichtbaren Verlauf getrennt melden.",
+      "Der sichtbare Verlauf zeigt gerade, dass Flüssigkeit von weiter vorn kommen kann."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "SVG29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Flüssigkeitsspur"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-026",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Startfreigabe",
+    "type": "Anzeigenvergleich",
+    "difficulty": "Grundlagen",
+    "question": "Beim Startversuch bleibt der Anlasser stumm. Das Display verlangt für dieses automatisierte Schaltgetriebe Neutralstellung; angezeigt wird ein Fahrgang. Was prüfen Sie zuerst, solange das Fahrzeug gegen Wegrollen gesichert ist?",
+    "options": [
+      "Ob die Betriebsbremse gelöst werden kann, damit das Fahrzeug beim Start rollen darf.",
+      "Ob beim Überbrücken des Anlasserrelais der Motor auch im Fahrgang anspringt.",
+      "Ob sich die vorgeschriebene Neutralstellung gemäss Betriebsanleitung wählen lässt und im Display bestätigt wird."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Anzeige weist auf eine nicht erfüllte Startbedingung hin. Ist sie nicht herstellbar, ist eine Abklärung nötig.",
+    "option_explanations": [
+      "Das Lösen der Bremse kann die Sicherung gegen Wegrollen aufheben und stellt die Startbedingung nicht her.",
+      "Das Überbrücken umgeht den Schutz und kann eine unbeabsichtigte Bewegung auslösen.",
+      "Die Anzeige weist auf eine nicht erfüllte Startbedingung hin. Ist sie nicht herstellbar, ist eine Abklärung nötig."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-START"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Startfreigabe"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-027",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Treibstoffsystem",
+    "type": "Gefährdungsbeurteilung",
+    "difficulty": "Anwendung",
+    "question": "Am sicher abgestellten Lastwagen sehen Sie fortlaufend Treibstoff aus der Nähe einer Leitung austreten. Was melden und veranlassen Sie?",
+    "options": [
+      "Den beobachteten Austrittsort melden, Motor nicht wieder starten und Hilfe veranlassen.",
+      "Den Motor starten, damit die Werkstatt anhand des grösseren Austritts die Leitung leichter findet.",
+      "Bis zur Werkstatt fahren, solange noch keine Meldung zum Treibstoffdruck erscheint."
+    ],
+    "correct_index": 0,
+    "explanation": "Fortlaufend austretender Treibstoff ist ein Sicherheitsbefund. Die Werkstatt kann den gemeldeten Bereich prüfen, ohne dass der Fahrer die Störung provoziert.",
+    "option_explanations": [
+      "Fortlaufend austretender Treibstoff ist ein Sicherheitsbefund. Die Werkstatt kann den gemeldeten Bereich prüfen, ohne dass der Fahrer die Störung provoziert.",
+      "Ein Startversuch kann den Austritt verstärken und schafft zusätzliche Gefahren.",
+      "Eine fehlende Meldung hebt die beobachtete Undichtigkeit nicht auf."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "SVG29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Treibstoffsystem"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-028",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Hochvolt-Fahrzeug",
+    "type": "Gefährdungsbeurteilung",
+    "difficulty": "Anwendung",
+    "question": "An einem gesichert abgestellten Elektro-Lastwagen ist ein orangefarbener Hochvolt-Leitungsschutz sichtbar beschädigt. Wie grenzen Sie den Befund ein?",
+    "options": [
+      "Nach Ausschalten der Zündung mit der Hand prüfen, ob die Leitung warm ist.",
+      "Die Stelle aus sicherer Distanz benennen und Fachhilfe anfordern; nichts an der Leitung berühren oder öffnen.",
+      "An der beschädigten Abdeckung ziehen, um die genaue Stelle freizulegen."
+    ],
+    "correct_index": 1,
+    "explanation": "Sichtbefund und Lage reichen für die erste Meldung. Bis zur fachgerechten Abklärung ist der Hochvoltbereich nicht zu berühren.",
+    "option_explanations": [
+      "Das Ausschalten allein ist kein Nachweis der Spannungsfreiheit.",
+      "Sichtbefund und Lage reichen für die erste Meldung. Bis zur fachgerechten Abklärung ist der Hochvoltbereich nicht zu berühren.",
+      "Das Freilegen ist ein gefährlicher Eingriff in den Hochvoltbereich."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-HV",
+      "SVG29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Hochvolt-Fahrzeug"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-029",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Anzeigen und Warnungen",
+    "type": "Befundauswertung",
+    "difficulty": "Vertiefung",
+    "question": "Bei der Übergabe ist eine Warnung gemeldet worden. Beim Einschalten leuchten am Armaturenbrett kurz mehrere Kontrolllampen im Selbsttest und erlöschen wieder. Der ursprüngliche Hinweis erscheint nicht. Was notieren Sie?",
+    "options": [
+      "Welche Meldung zuvor auftrat und wann; das aktuelle Erlöschen im Selbsttest getrennt festhalten.",
+      "Keine Störung, denn ein unauffälliger Selbsttest schliesst einen zeitweiligen Fehler aus.",
+      "Alle kurz leuchtenden Kontrolllampen als jeweils aktive Störung melden."
+    ],
+    "correct_index": 0,
+    "explanation": "Ein Selbsttest ist etwas anderes als die frühere betriebliche Warnung. Zeitpunkt und Umstände helfen bei der Abklärung einer sporadischen Störung.",
+    "option_explanations": [
+      "Ein Selbsttest ist etwas anderes als die frühere betriebliche Warnung. Zeitpunkt und Umstände helfen bei der Abklärung einer sporadischen Störung.",
+      "Der aktuelle Zustand widerlegt einen früheren Fehler nicht.",
+      "Die kurze Anzeige im vorgesehenen Selbsttest ist nicht für sich eine Fehlermeldung."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "STO-VZV",
+      "ASA22"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Anzeigen und Warnungen"
+    ],
+    "version": 1
+  },
+  {
+    "id": "C-STO-030",
+    "category": "C",
+    "locale": "de-CH",
+    "objective_id": "VZV-AN11-II-2.9",
+    "topic": "Fahrerhausverriegelung",
+    "type": "Handlungsentscheid",
+    "difficulty": "Grundlagen",
+    "question": "Nach Arbeiten am kippbaren Fahrerhaus bleibt die Anzeige der Fahrerhausverriegelung aktiv. Das Fahrerhaus sieht von aussen abgesenkt aus. Wie entscheiden Sie?",
+    "options": [
+      "Nicht abfahren und die Verriegelung gemäss Betriebsanleitung prüfen lassen.",
+      "Wenige Meter rollen und erst dann prüfen, ob die Meldung verschwindet.",
+      "Abfahren, wenn keine sichtbare Lücke zwischen Fahrerhaus und Rahmen besteht."
+    ],
+    "correct_index": 0,
+    "explanation": "Abgesenkt bedeutet nicht sicher verriegelt. Die unbeantwortete Warnung muss vor dem Anfahren abgeklärt werden.",
+    "option_explanations": [
+      "Abgesenkt bedeutet nicht sicher verriegelt. Die unbeantwortete Warnung muss vor dem Anfahren abgeklärt werden.",
+      "Das Rollen wäre bereits eine Bewegung mit unbestätigter Verriegelung.",
+      "Eine äussere Sichtprobe bestätigt nicht, dass der Mechanismus eingerastet ist."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "STO-VZV",
+      "ASA22",
+      "VG-CAB",
+      "SVG29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "academy_ref": null,
+    "reuse_tags": [
+      "Fahrerhausverriegelung"
+    ],
+    "version": 1
+  }
+]
