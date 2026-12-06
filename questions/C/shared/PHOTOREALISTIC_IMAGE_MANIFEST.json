@@ -4421,5 +4421,696 @@
       }
     ],
     "sha256": "395bfc7ebf80d832ac317a0d18f983ea3d3bea482bde99e56d13757a15410fa5"
+  },
+  "at18-f01-c-arz-004": {
+    "path": "questions/C/shared/images/at18-f01-c-arz-004.webp",
+    "image_id": "at18-f01-c-arz-004",
+    "question_ids": [
+      "C-ARZ-004"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 42670,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Fahrzeugwechsel · Einlageblatt. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2d5b7bc46993f1697dfc716af29000bba0466a0822e1a8a2815439c85079c35a",
+      "batch": "863fe1ed-53a6-4040-91e7-4a7ce6d53326",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A · 07.00 Uhr",
+        "value": "182 410 km"
+      },
+      {
+        "label": "A · 10.30 Uhr",
+        "value": "182 495 km"
+      },
+      {
+        "label": "B · 10.30 Uhr",
+        "value": "396 202 km"
+      }
+    ],
+    "sha256": "80ba217f76ff5d59e49accac5d004c326cf167981a1b025360edb2f4ec1480b1"
+  },
+  "at18-f01-c-arz-008": {
+    "path": "questions/C/shared/images/at18-f01-c-arz-008.webp",
+    "image_id": "at18-f01-c-arz-008",
+    "question_ids": [
+      "C-ARZ-008"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 55720,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Standort → Einsatzort. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "4fca90f64f1c1f2514c5e7458bf75836895deeb862cec873504bb37a42b52003",
+      "batch": "cfbaf6ab-1b82-49b6-97a1-82a7967ad2fd",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Direkte Distanz",
+        "value": "95 km"
+      },
+      {
+        "label": "Kürzeste Strassenroute",
+        "value": "105 km"
+      },
+      {
+        "label": "Tatsächlich gefahren",
+        "value": "110 km"
+      }
+    ],
+    "sha256": "12ece2f6b6712ad432571629c2a161227a014b41821e3667eaa902eae615ac32"
+  },
+  "at18-f05-c-gam-017": {
+    "path": "questions/C/shared/images/at18-f05-c-gam-017.webp",
+    "image_id": "at18-f05-c-gam-017",
+    "question_ids": [
+      "C-GAM-049",
+      "C-GAM-050",
+      "C-GAM-051"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 51912,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Längenaufnahme · Anhängerzug. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "4fca90f64f1c1f2514c5e7458bf75836895deeb862cec873504bb37a42b52003",
+      "batch": "cfbaf6ab-1b82-49b6-97a1-82a7967ad2fd",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Motorwagen",
+        "value": "9,80 m"
+      },
+      {
+        "label": "Freier Zwischenraum",
+        "value": "0,95 m"
+      },
+      {
+        "label": "Ab Aufbaufront bis Heck",
+        "value": "7,85 m"
+      }
+    ],
+    "sha256": "603922db110206988db2c59a4c93b51182ce6f7e0579582cbe95dbb0d40d982a"
+  },
+  "at18-f05-c-gam-019": {
+    "path": "questions/C/shared/images/at18-f05-c-gam-019.webp",
+    "image_id": "at18-f05-c-gam-019",
+    "question_ids": [
+      "C-GAM-055",
+      "C-GAM-056",
+      "C-GAM-057"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 52792,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Einzelradwaagen. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "4fca90f64f1c1f2514c5e7458bf75836895deeb862cec873504bb37a42b52003",
+      "batch": "cfbaf6ab-1b82-49b6-97a1-82a7967ad2fd",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Vorne links",
+        "value": "3350 kg"
+      },
+      {
+        "label": "Vorne rechts",
+        "value": "3650 kg"
+      },
+      {
+        "label": "Hinterachse gesamt",
+        "value": "10 250 kg"
+      }
+    ],
+    "sha256": "7682fb66a26dfa6a157f49aa8734c6a0780a3d2e251e59d7ebde566bc16d564b"
+  },
+  "at18-f05-c-gam-020": {
+    "path": "questions/C/shared/images/at18-f05-c-gam-020.webp",
+    "image_id": "at18-f05-c-gam-020",
+    "question_ids": [
+      "C-GAM-058",
+      "C-GAM-059",
+      "C-GAM-060"
+    ],
+    "categories": [
+      "gewichte-und-abmessungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 53276,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei Grenzen · Gliederzug. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "4fca90f64f1c1f2514c5e7458bf75836895deeb862cec873504bb37a42b52003",
+      "batch": "cfbaf6ab-1b82-49b6-97a1-82a7967ad2fd",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Motorwagen gewogen",
+        "value": "17,4 t"
+      },
+      {
+        "label": "Drehschemelanhänger gewogen",
+        "value": "16,8 t"
+      },
+      {
+        "label": "Gesamtzugsgewicht laut Ausweis",
+        "value": "35,0 t"
+      }
+    ],
+    "sha256": "86db51545ab5f74efb615ea34268bd3951b8c7aa826a9ee4929f5f5233c517e3"
+  },
+  "at18-f08-c-ak-load": {
+    "path": "questions/C/shared/images/at18-f08-c-ak-load.webp",
+    "image_id": "at18-f08-c-ak-load",
+    "question_ids": [
+      "C-AK-015"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 35132,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Auszug aus einem Typenschild. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "dd974131b6c0a242ba581dc81b7fda86a5efce1ba056a283df83a2f0c2870f9e",
+      "batch": "21f6654a-4645-4f68-aac5-c82dcf094465",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "D",
+        "value": "17 kN"
+      },
+      {
+        "label": "S",
+        "value": "100 kg"
+      }
+    ],
+    "sha256": "5d4719f447ec16001dd94155a8d82dc4fc5228556a1939985e96f5e98413081c"
+  },
+  "at18-f08-c-ak-limits": {
+    "path": "questions/C/shared/images/at18-f08-c-ak-limits.webp",
+    "image_id": "at18-f08-c-ak-limits",
+    "question_ids": [
+      "C-AK-016"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 49422,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Freigegebene Höchstwerte. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "65f93692885cca8cd9a5e35c6b2765e7634642305c0d85030eeb79230818fe82",
+      "batch": "874598d4-a8ba-4330-9384-8fd0c64669a4",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Zugfahrzeug",
+        "value": "75 kg"
+      },
+      {
+        "label": "Kupplung",
+        "value": "100 kg"
+      },
+      {
+        "label": "Anhänger",
+        "value": "90 kg"
+      }
+    ],
+    "sha256": "05e2c5788c47a17ce7fe8d31de31f21f3c27e0bf21ad5a413bf9dcb3051b0fc8"
+  },
+  "at18-f08-c-ak-class": {
+    "path": "questions/C/shared/images/at18-f08-c-ak-class.webp",
+    "image_id": "at18-f08-c-ak-class",
+    "question_ids": [
+      "C-AK-021"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 47300,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Lagerauszug · Bauteilklassen. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "65f93692885cca8cd9a5e35c6b2765e7634642305c0d85030eeb79230818fe82",
+      "batch": "874598d4-a8ba-4330-9384-8fd0c64669a4",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Fach 01",
+        "value": "A50"
+      },
+      {
+        "label": "Fach 02",
+        "value": "B50"
+      },
+      {
+        "label": "Fach 03",
+        "value": "D50"
+      }
+    ],
+    "sha256": "3051b244a7fed60b9c99de8bf51144c27088f1a7184be90b12590e066363bf86"
+  },
+  "at18-f11-c-ags-010": {
+    "path": "questions/C/shared/images/at18-f11-c-ags-010.webp",
+    "image_id": "at18-f11-c-ags-010",
+    "question_ids": [
+      "C-AGS-028",
+      "C-AGS-029",
+      "C-AGS-030"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 54134,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Anfahren im Gang · Motor / Getriebe. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "dd974131b6c0a242ba581dc81b7fda86a5efce1ba056a283df83a2f0c2870f9e",
+      "batch": "21f6654a-4645-4f68-aac5-c82dcf094465",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I · getrennt",
+        "value": "800 / 0 U/min"
+      },
+      {
+        "label": "II · gleitend",
+        "value": "1100 / 600 U/min"
+      },
+      {
+        "label": "III · geschlossen",
+        "value": "1200 / 1200 U/min"
+      }
+    ],
+    "sha256": "b87d128f46f401644aa7fe2418e6cfa13b6d7b5d0afa62a1ca0fae08af01f26e"
+  },
+  "at18-f08-c-ak-pairs": {
+    "path": "questions/C/shared/images/at18-f08-c-ak-pairs.webp",
+    "image_id": "at18-f08-c-ak-pairs",
+    "question_ids": [
+      "C-AK-001",
+      "C-AK-002"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 52722,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Drei Anhängerteile auf neutralem Hintergrund: Zugöse, Kugelaufnahme und der nach unten ragende Königszapfen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "65f93692885cca8cd9a5e35c6b2765e7634642305c0d85030eeb79230818fe82",
+      "batch": "874598d4-a8ba-4330-9384-8fd0c64669a4",
+      "quadrant": 1,
+      "quadrants": [
+        1,
+        2,
+        3
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "Zugöse"
+      },
+      {
+        "label": "B",
+        "value": "Kugelaufnahme"
+      },
+      {
+        "label": "C",
+        "value": "Königszapfen"
+      }
+    ],
+    "sha256": "8b83021082fdebc27784458815a8e5fe3030ea86d7e7e795f5de87b1f53dd9fb"
+  },
+  "at18-f09-c-sto-001": {
+    "path": "questions/C/shared/images/at18-f09-c-sto-001.webp",
+    "image_id": "at18-f09-c-sto-001",
+    "question_ids": [
+      "C-STO-001",
+      "C-STO-002"
+    ],
+    "categories": [
+      "stoerungssuche"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 15184,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "I rote Öldruckwarnung mit Kanne und Dreieck; II Ölstand mit Messmarken; III Treibstoffanzeige.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036",
+      "batch": "61722d6e-e8ea-4433-aaf5-4a383ac46472",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Anzeigen",
+        "value": "Piktogramme unverändert aus der Aufgabenillustration"
+      }
+    ],
+    "sha256": "1e706b5af6c73d0a6380878e56896ac21827ed91aaeb9036c64633aea581a013"
+  },
+  "at18-f09-c-sto-011": {
+    "path": "questions/C/shared/images/at18-f09-c-sto-011.webp",
+    "image_id": "at18-f09-c-sto-011",
+    "question_ids": [
+      "C-STO-021",
+      "C-STO-022"
+    ],
+    "categories": [
+      "stoerungssuche"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 15314,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Gleiches DPF-Symbol in beiden Feldern. I zeigt Umlaufpfeil, II Werkstattschlüssel.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "bc952aec6a6a49f5339bf67ec8fbb13645fe4cd82ac44cfb5f75858c11416036",
+      "batch": "61722d6e-e8ea-4433-aaf5-4a383ac46472",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Anzeigen",
+        "value": "Piktogramme unverändert aus der Aufgabenillustration"
+      }
+    ],
+    "sha256": "3c3f29d171a03c1ac9d3a7e494b6b1db2ca2bf9a3c14eb772c4a544c15d2f056"
+  },
+  "at18-f09-c-sto-006": {
+    "path": "questions/C/shared/images/at18-f09-c-sto-006.webp",
+    "image_id": "at18-f09-c-sto-006",
+    "question_ids": [
+      "C-STO-011",
+      "C-STO-012"
+    ],
+    "categories": [
+      "stoerungssuche"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 39518,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei Startversuche. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2d5b7bc46993f1697dfc716af29000bba0466a0822e1a8a2815439c85079c35a",
+      "batch": "863fe1ed-53a6-4040-91e7-4a7ce6d53326",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I · Batteriespannung",
+        "value": "bricht ein"
+      },
+      {
+        "label": "I · Anlasser / Licht",
+        "value": "steht / wird schwach"
+      },
+      {
+        "label": "II · Anlasser / Licht",
+        "value": "dreht / bleibt hell"
+      }
+    ],
+    "sha256": "3eddcebff29ba424bd8a6be815d10e934ddef5036e59c95c91cd38f4de09cc03"
+  },
+  "at18-f11-c-ags-013": {
+    "path": "questions/C/shared/images/at18-f11-c-ags-013.webp",
+    "image_id": "at18-f11-c-ags-013",
+    "question_ids": [
+      "C-AGS-037",
+      "C-AGS-038",
+      "C-AGS-039"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 40220,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Übersetzung · Eingang : Ausgang. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "dd974131b6c0a242ba581dc81b7fda86a5efce1ba056a283df83a2f0c2870f9e",
+      "batch": "21f6654a-4645-4f68-aac5-c82dcf094465",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Stufe I",
+        "value": "4 : 1"
+      },
+      {
+        "label": "Stufe II",
+        "value": "2 : 1"
+      },
+      {
+        "label": "Stufe III",
+        "value": "1 : 1"
+      }
+    ],
+    "sha256": "713f6e792a0bac8d6280673165b9ff4fbb32922fc96099a3fdcd97c380771391"
+  },
+  "at18-f03-c-uv-zufahrt": {
+    "path": "questions/C/shared/images/at18-f03-c-uv-zufahrt.webp",
+    "image_id": "at18-f03-c-uv-zufahrt",
+    "question_ids": [
+      "C-UV-022",
+      "C-UV-023"
+    ],
+    "categories": [
+      "unfallverhalten"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 58578,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Lagekarte · Unfall im Werkhof. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "fa15fc64ee9ca9e5497b6c29c07ac6128052c9d7563b349f70205b86f0ecc075",
+      "batch": "c005ce04-4582-4400-a654-64e617bf7b94",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Tor West · Werkstrasse",
+        "value": "offen"
+      },
+      {
+        "label": "Tor Ost · Uferstrasse",
+        "value": "verschlossen"
+      },
+      {
+        "label": "Abklärung",
+        "value": "1 Person verletzt"
+      },
+      {
+        "label": "Weitere Person",
+        "value": "noch nicht beurteilt"
+      }
+    ],
+    "sha256": "07c2ef3e399e7cba44f9f225ebe55e83790c30c9eb998c17bca9b09cbb1454b4"
+  },
+  "at18-f07-c-rf-steg": {
+    "path": "questions/C/shared/images/at18-f07-c-rf-steg.webp",
+    "image_id": "at18-f07-c-rf-steg",
+    "question_ids": [
+      "C-RF-012"
+    ],
+    "categories": [
+      "reifen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 56962,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Makroaufnahme der Profilrille mit begrenzender Markierung: P unterhalb des Stegs am Rillengrund; Q auf dem erhabenen Steg.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "163182ded094d6f1220a47e82f3734315df9b84b405a1e1d8f4bbe524dcb8a90",
+      "batch": "14cfe424-6f81-460f-b94a-2de50e8a48c5",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "P",
+        "value": "Rillengrund"
+      },
+      {
+        "label": "Q",
+        "value": "Steg"
+      }
+    ],
+    "sha256": "e759c696fd528973fb0b778337486d8598d664d89cf845eb50cc4ce99d5b4e3f"
+  },
+  "at18-f03-c-uv-autobahn": {
+    "path": "questions/C/shared/images/at18-f03-c-uv-autobahn.webp",
+    "image_id": "at18-f03-c-uv-autobahn",
+    "question_ids": [
+      "C-UV-004",
+      "C-UV-005",
+      "C-UV-006"
+    ],
+    "categories": [
+      "unfallverhalten"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 57982,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Getrennte Richtungsfahrbahnen mit Gegenrichtung Zürich und Richtung Bern. Der Lastwagen steht rechts auf dem Pannenstreifen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "fa15fc64ee9ca9e5497b6c29c07ac6128052c9d7563b349f70205b86f0ecc075",
+      "batch": "c005ce04-4582-4400-a654-64e617bf7b94",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Beschriftungen",
+        "value": "Fahrtrichtungen Zürich und Bern wie in der Aufgabe"
+      }
+    ],
+    "sha256": "25fa16f349323c62412984ef50e9c2f4fc3ae6acd2d837e9869e6254241c6475"
   }
 }
