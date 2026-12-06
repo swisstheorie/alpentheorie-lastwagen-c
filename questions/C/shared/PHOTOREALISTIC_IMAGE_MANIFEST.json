@@ -8388,5 +8388,448 @@
       }
     ],
     "sha256": "482ccd0eece5a2fbaca44c2b39b8b921d9d54f0da02d029813b6a6b5cb6d223d"
+  },
+  "at18-m03-c-uv-gleis": {
+    "path": "questions/C/shared/images/at18-m03-c-uv-gleis.webp",
+    "image_id": "at18-m03-c-uv-gleis",
+    "question_ids": [
+      "C-UV-009",
+      "C-UV-010"
+    ],
+    "categories": [
+      "unfallverhalten"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 55662,
+    "quality": 75,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Ein Lastwagen ragt im Unfallbeispiel in den Gleisbereich. Drei Standorte für den Notruf stehen zur Wahl.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "fa18e9dedd90e5435792cd7d53e5c7fab60998bf255cbbbf70979b08091b6721",
+      "batch": "e7de9e36-24d0-4de1-b05a-ed11fbf1ff16",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "1",
+        "value": "Gleisbereich"
+      },
+      {
+        "label": "2",
+        "value": "abseits von Strasse und Gleis"
+      },
+      {
+        "label": "3",
+        "value": "Fahrbahn"
+      }
+    ],
+    "sha256": "eb34bfcf87579b8b6fcf4bb52d65b71cb90c11c26e155af400ae93bce154ab67"
+  },
+  "at18-m03-c-uv-brand": {
+    "path": "questions/C/shared/images/at18-m03-c-uv-brand.webp",
+    "image_id": "at18-m03-c-uv-brand",
+    "question_ids": [
+      "C-UV-016",
+      "C-UV-017",
+      "C-UV-018"
+    ],
+    "categories": [
+      "unfallverhalten"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 27298,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt",
+    "production_instruction": "Im Tunnel brennt vor dem stehenden Lastwagen ein Personenwagen. Auf der rechten Tunnelseite ist eine Fluchttür vorhanden.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "fa18e9dedd90e5435792cd7d53e5c7fab60998bf255cbbbf70979b08091b6721",
+      "batch": "e7de9e36-24d0-4de1-b05a-ed11fbf1ff16",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [],
+    "sha256": "3646dad1addf9e2949149b1a6151fc235476d5e477372c6377df3ec314cce87f"
+  },
+  "at18-m02-c-trv-007": {
+    "path": "questions/C/shared/images/at18-m02-c-trv-007.webp",
+    "image_id": "at18-m02-c-trv-007",
+    "question_ids": [
+      "C-TRV-012"
+    ],
+    "categories": [
+      "transportvorschriften"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 54978,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt",
+    "production_instruction": "Eine Velofahrerin nähert sich von hinten rechts der Fahrgasttür des Lastwagens an einer Rampe.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "fa18e9dedd90e5435792cd7d53e5c7fab60998bf255cbbbf70979b08091b6721",
+      "batch": "e7de9e36-24d0-4de1-b05a-ed11fbf1ff16",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [],
+    "sha256": "6e47d1cfb5be118febe6a420b8cc687d90c199239efaca736e17921d7f80dc78"
+  },
+  "at18-m13-c-vs-berg2": {
+    "path": "questions/C/shared/images/at18-m13-c-vs-berg2.webp",
+    "image_id": "at18-m13-c-vs-berg2",
+    "question_ids": [
+      "C-VS-033"
+    ],
+    "categories": [
+      "verkehrsregeln-und-signale"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 58642,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei gleichartige Lastwagen treffen sich an enger Bergstrasse. Die Ausweichstelle liegt nahe beim bergwärts fahrenden A.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "fa18e9dedd90e5435792cd7d53e5c7fab60998bf255cbbbf70979b08091b6721",
+      "batch": "e7de9e36-24d0-4de1-b05a-ed11fbf1ff16",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "bergwärts, Ausweichstelle nahe"
+      },
+      {
+        "label": "B",
+        "value": "talwärts"
+      }
+    ],
+    "sha256": "e31cba8b3648ad26d1c2abe17a6e684ceaf2357da4a6ae65eb31320706fb7881"
+  },
+  "at18-m06-c-sbh-002": {
+    "path": "questions/C/shared/images/at18-m06-c-sbh-002.webp",
+    "image_id": "at18-m06-c-sbh-002",
+    "question_ids": [
+      "C-SBH-003",
+      "C-SBH-004"
+    ],
+    "categories": [
+      "sichtbehinderungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 34934,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Gleicher Augenpunkt im Fahrerhaus. Zwei Prüfkörper seitlich sichtbar. Die Position von II liegt im Schatten des rechten Kabinenpfostens.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "b6f41c3b149464b6cd087b3dc092deb4e2d23d4e3d05e1439ff7bce4faf60064",
+      "batch": "52162584-e341-45ab-aca9-a7c06c13cc61",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "Prüfkörper"
+      },
+      {
+        "label": "II",
+        "value": "Position hinter Pfosten"
+      },
+      {
+        "label": "III",
+        "value": "Prüfkörper"
+      }
+    ],
+    "sha256": "ebf1e2eadddf34ed57b2d2a32a95909a12ddee4678ba047266e97360dbda6b87"
+  },
+  "at18-m06-c-sbh-009": {
+    "path": "questions/C/shared/images/at18-m06-c-sbh-009.webp",
+    "image_id": "at18-m06-c-sbh-009",
+    "question_ids": [
+      "C-SBH-017",
+      "C-SBH-018"
+    ],
+    "categories": [
+      "sichtbehinderungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 39138,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei Spuren der rechten Räder in der Kurve. I auf der äusseren, II auf der inneren Spur, III abseits beider.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "b6f41c3b149464b6cd087b3dc092deb4e2d23d4e3d05e1439ff7bce4faf60064",
+      "batch": "52162584-e341-45ab-aca9-a7c06c13cc61",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "äussere Spur"
+      },
+      {
+        "label": "II",
+        "value": "innere Spur"
+      },
+      {
+        "label": "III",
+        "value": "abseits der Spuren"
+      }
+    ],
+    "sha256": "b0bbedc05889092f6c8a372608f8f0b0a6e66bef967c8a39023dea2b4e366cb1"
+  },
+  "at18-m08-c-ak-transfer": {
+    "path": "questions/C/shared/images/at18-m08-c-ak-transfer.webp",
+    "image_id": "at18-m08-c-ak-transfer",
+    "question_ids": [
+      "C-AK-022"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 49560,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Foto von hinten unter dem Fahrzeug. Der markierte tragende Querträger M liegt zwischen Heckkupplung und Fahrzeugrahmen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "a6dd8ec54eaec9f4f7afbf4be4571c038bc3dcd9a88210cd3282d78d0ae5b3d1",
+      "batch": "5944384d-6bdf-43c8-93d0-558185839470",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "M",
+        "value": "Querträger"
+      }
+    ],
+    "sha256": "28d82ad848a0ae892e7d4fa9e36fe5a4f08bfed731c3c3c6edd2acb19d68b39c"
+  },
+  "at18-m08-c-ak-wash": {
+    "path": "questions/C/shared/images/at18-m08-c-ak-wash.webp",
+    "image_id": "at18-m08-c-ak-wash",
+    "question_ids": [
+      "C-AK-011"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 53748,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Schnittmodell mit sichtbarem Kupplungsbolzen I und Auflagering II an der unteren Führung.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "a6dd8ec54eaec9f4f7afbf4be4571c038bc3dcd9a88210cd3282d78d0ae5b3d1",
+      "batch": "5944384d-6bdf-43c8-93d0-558185839470",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "Kupplungsbolzen"
+      },
+      {
+        "label": "II",
+        "value": "Auflagering"
+      }
+    ],
+    "sha256": "8203029119180340f8231511bb6a59e535891147249fc3434fe4f52f54aa8f04"
+  },
+  "at18-m08-c-ak-maul": {
+    "path": "questions/C/shared/images/at18-m08-c-ak-maul.webp",
+    "image_id": "at18-m08-c-ak-maul",
+    "question_ids": [
+      "C-AK-003",
+      "C-AK-004"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 59340,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Fotoausschnitt",
+    "production_instruction": "Fotografisches Schnittmodell einer Bolzenkupplung. Von links eingeführte Zugöse, nach aussen öffnendes Fangmaul und senkrechter Bolzen.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "a6dd8ec54eaec9f4f7afbf4be4571c038bc3dcd9a88210cd3282d78d0ae5b3d1",
+      "batch": "5944384d-6bdf-43c8-93d0-558185839470",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [],
+    "sha256": "e68e225596056bcffbad9133687c6abc15f3b6e7b4bc307d530d03cf7758bbdd"
+  },
+  "at18-m08-c-ak-axis": {
+    "path": "questions/C/shared/images/at18-m08-c-ak-axis.webp",
+    "image_id": "at18-m08-c-ak-axis",
+    "question_ids": [
+      "C-AK-024"
+    ],
+    "categories": [
+      "anhaengerkupplungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 52794,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei Anschlüsse im Vergleich. A mit querliegendem Gelenkbolzen, B starr am Anhänger geführt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "a6dd8ec54eaec9f4f7afbf4be4571c038bc3dcd9a88210cd3282d78d0ae5b3d1",
+      "batch": "5944384d-6bdf-43c8-93d0-558185839470",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "Gelenk in Vertikalebene"
+      },
+      {
+        "label": "B",
+        "value": "starr"
+      }
+    ],
+    "sha256": "169bdaef60d84b9d9e69379158f057e3b6c3a4225a7e1454f7f946eb2688110e"
+  },
+  "at18-m11-c-ags-008": {
+    "path": "questions/C/shared/images/at18-m11-c-ags-008.webp",
+    "image_id": "at18-m11-c-ags-008",
+    "question_ids": [
+      "C-AGS-022",
+      "C-AGS-023",
+      "C-AGS-024"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 57912,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Umlauf der Motorschmierung. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "fb74da58175f08c71b9af26af4b3c8d1f5324ddd5ef4ad0d1dbd4adb06f1e1b5",
+      "batch": "b8b88916-82b0-436e-a972-582d81081ae2",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Saugseite",
+        "value": "Ölwanne → Pumpe"
+      },
+      {
+        "label": "Druckseite",
+        "value": "Pumpe → Filter → Lager"
+      },
+      {
+        "label": "Rücklauf",
+        "value": "Lager → Ölwanne"
+      }
+    ],
+    "sha256": "aaf766a2634e06d37fde1c7dac3c1375a0170ae3df4a868574e267ba9a1551ef"
+  },
+  "at18-m11-c-ags-015": {
+    "path": "questions/C/shared/images/at18-m11-c-ags-015.webp",
+    "image_id": "at18-m11-c-ags-015",
+    "question_ids": [
+      "C-AGS-043",
+      "C-AGS-044",
+      "C-AGS-045"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 53906,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Automatisiertes Schaltgetriebe. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "fb74da58175f08c71b9af26af4b3c8d1f5324ddd5ef4ad0d1dbd4adb06f1e1b5",
+      "batch": "b8b88916-82b0-436e-a972-582d81081ae2",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Steuergerät",
+        "value": "erhält Drehzahlsignale"
+      },
+      {
+        "label": "Aktuator I",
+        "value": "wirkt auf das Ausrücksystem"
+      },
+      {
+        "label": "Aktuator II",
+        "value": "wirkt auf die Gangbetätigung"
+      }
+    ],
+    "sha256": "fdb57acdd32915209f27faa9eba1e9c70f8464a1d7d55a83694f6de7be36e6c2"
   }
 }

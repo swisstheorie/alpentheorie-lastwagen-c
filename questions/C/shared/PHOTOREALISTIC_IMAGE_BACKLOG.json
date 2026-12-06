@@ -3,8 +3,8 @@
   "source_question_total": 600,
   "legacy_illustrated": 487,
   "photorealistic_target_minimum": 480,
-  "photorealistic_mapped": 419,
-  "missing_to_target": 61,
+  "photorealistic_mapped": 441,
+  "missing_to_target": 39,
   "by_category": [
     {
       "category": "arbeits-und-ruhezeit",
@@ -16,13 +16,13 @@
       "category": "transportvorschriften",
       "german_questions": 37,
       "legacy_illustrated": 29,
-      "photo_mapped": 24
+      "photo_mapped": 25
     },
     {
       "category": "unfallverhalten",
       "german_questions": 29,
       "legacy_illustrated": 27,
-      "photo_mapped": 22
+      "photo_mapped": 27
     },
     {
       "category": "radwechsel",
@@ -40,7 +40,7 @@
       "category": "sichtbehinderungen",
       "german_questions": 31,
       "legacy_illustrated": 25,
-      "photo_mapped": 13
+      "photo_mapped": 17
     },
     {
       "category": "reifen",
@@ -52,7 +52,7 @@
       "category": "anhaengerkupplungen",
       "german_questions": 30,
       "legacy_illustrated": 24,
-      "photo_mapped": 15
+      "photo_mapped": 20
     },
     {
       "category": "stoerungssuche",
@@ -70,7 +70,7 @@
       "category": "aggregate-und-systeme",
       "german_questions": 79,
       "legacy_illustrated": 64,
-      "photo_mapped": 52
+      "photo_mapped": 58
     },
     {
       "category": "bremsanlagen",
@@ -82,7 +82,7 @@
       "category": "verkehrsregeln-und-signale",
       "german_questions": 47,
       "legacy_illustrated": 39,
-      "photo_mapped": 37
+      "photo_mapped": 38
     },
     {
       "category": "ladungssicherung",
@@ -92,33 +92,6 @@
     }
   ],
   "pending_groups": [
-    {
-      "category": "transportvorschriften",
-      "source_task": 2,
-      "original_image_id": "c-trv-007",
-      "question_ids": [
-        "C-TRV-012"
-      ]
-    },
-    {
-      "category": "unfallverhalten",
-      "source_task": 3,
-      "original_image_id": "c-uv-gleis",
-      "question_ids": [
-        "C-UV-009",
-        "C-UV-010"
-      ]
-    },
-    {
-      "category": "unfallverhalten",
-      "source_task": 3,
-      "original_image_id": "c-uv-brand",
-      "question_ids": [
-        "C-UV-016",
-        "C-UV-017",
-        "C-UV-018"
-      ]
-    },
     {
       "category": "radwechsel",
       "source_task": 4,
@@ -157,28 +130,10 @@
     {
       "category": "sichtbehinderungen",
       "source_task": 6,
-      "original_image_id": "c-sbh-002",
-      "question_ids": [
-        "C-SBH-003",
-        "C-SBH-004"
-      ]
-    },
-    {
-      "category": "sichtbehinderungen",
-      "source_task": 6,
       "original_image_id": "c-sbh-008",
       "question_ids": [
         "C-SBH-015",
         "C-SBH-016"
-      ]
-    },
-    {
-      "category": "sichtbehinderungen",
-      "source_task": 6,
-      "original_image_id": "c-sbh-009",
-      "question_ids": [
-        "C-SBH-017",
-        "C-SBH-018"
       ]
     },
     {
@@ -202,15 +157,6 @@
     {
       "category": "anhaengerkupplungen",
       "source_task": 8,
-      "original_image_id": "c-ak-maul",
-      "question_ids": [
-        "C-AK-003",
-        "C-AK-004"
-      ]
-    },
-    {
-      "category": "anhaengerkupplungen",
-      "source_task": 8,
       "original_image_id": "c-ak-height",
       "question_ids": [
         "C-AK-005"
@@ -227,34 +173,10 @@
     {
       "category": "anhaengerkupplungen",
       "source_task": 8,
-      "original_image_id": "c-ak-wash",
-      "question_ids": [
-        "C-AK-011"
-      ]
-    },
-    {
-      "category": "anhaengerkupplungen",
-      "source_task": 8,
       "original_image_id": "c-ak-friction",
       "question_ids": [
         "C-AK-019",
         "C-AK-020"
-      ]
-    },
-    {
-      "category": "anhaengerkupplungen",
-      "source_task": 8,
-      "original_image_id": "c-ak-transfer",
-      "question_ids": [
-        "C-AK-022"
-      ]
-    },
-    {
-      "category": "anhaengerkupplungen",
-      "source_task": 8,
-      "original_image_id": "c-ak-axis",
-      "question_ids": [
-        "C-AK-024"
       ]
     },
     {
@@ -278,31 +200,11 @@
     {
       "category": "aggregate-und-systeme",
       "source_task": 11,
-      "original_image_id": "c-ags-008",
-      "question_ids": [
-        "C-AGS-022",
-        "C-AGS-023",
-        "C-AGS-024"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
       "original_image_id": "c-ags-014",
       "question_ids": [
         "C-AGS-040",
         "C-AGS-041",
         "C-AGS-042"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
-      "original_image_id": "c-ags-015",
-      "question_ids": [
-        "C-AGS-043",
-        "C-AGS-044",
-        "C-AGS-045"
       ]
     },
     {
@@ -343,14 +245,6 @@
         "C-BRA-034",
         "C-BRA-035",
         "C-BRA-036"
-      ]
-    },
-    {
-      "category": "verkehrsregeln-und-signale",
-      "source_task": 13,
-      "original_image_id": "c-vs-berg2",
-      "question_ids": [
-        "C-VS-033"
       ]
     },
     {
