@@ -3,20 +3,20 @@
   "source_question_total": 600,
   "legacy_illustrated": 487,
   "photorealistic_target_minimum": 480,
-  "photorealistic_mapped": 282,
-  "missing_to_target": 198,
+  "photorealistic_mapped": 308,
+  "missing_to_target": 172,
   "by_category": [
     {
       "category": "arbeits-und-ruhezeit",
       "german_questions": 28,
       "legacy_illustrated": 23,
-      "photo_mapped": 18
+      "photo_mapped": 21
     },
     {
       "category": "transportvorschriften",
       "german_questions": 37,
       "legacy_illustrated": 29,
-      "photo_mapped": 14
+      "photo_mapped": 16
     },
     {
       "category": "unfallverhalten",
@@ -40,7 +40,7 @@
       "category": "sichtbehinderungen",
       "german_questions": 31,
       "legacy_illustrated": 25,
-      "photo_mapped": 6
+      "photo_mapped": 13
     },
     {
       "category": "reifen",
@@ -64,13 +64,13 @@
       "category": "fahrzeugwartung",
       "german_questions": 30,
       "legacy_illustrated": 24,
-      "photo_mapped": 14
+      "photo_mapped": 16
     },
     {
       "category": "aggregate-und-systeme",
       "german_questions": 79,
       "legacy_illustrated": 64,
-      "photo_mapped": 21
+      "photo_mapped": 33
     },
     {
       "category": "bremsanlagen",
@@ -101,14 +101,6 @@
       ]
     },
     {
-      "category": "arbeits-und-ruhezeit",
-      "source_task": 1,
-      "original_image_id": "c-arz-021",
-      "question_ids": [
-        "C-ARZ-021"
-      ]
-    },
-    {
       "category": "transportvorschriften",
       "source_task": 2,
       "original_image_id": "c-trv-002",
@@ -124,15 +116,6 @@
       "question_ids": [
         "C-TRV-005",
         "C-TRV-006"
-      ]
-    },
-    {
-      "category": "transportvorschriften",
-      "source_task": 2,
-      "original_image_id": "c-trv-004",
-      "question_ids": [
-        "C-TRV-007",
-        "C-TRV-008"
       ]
     },
     {
@@ -296,24 +279,6 @@
     {
       "category": "sichtbehinderungen",
       "source_task": 6,
-      "original_image_id": "c-sbh-003",
-      "question_ids": [
-        "C-SBH-005",
-        "C-SBH-006"
-      ]
-    },
-    {
-      "category": "sichtbehinderungen",
-      "source_task": 6,
-      "original_image_id": "c-sbh-004",
-      "question_ids": [
-        "C-SBH-007",
-        "C-SBH-008"
-      ]
-    },
-    {
-      "category": "sichtbehinderungen",
-      "source_task": 6,
       "original_image_id": "c-sbh-008",
       "question_ids": [
         "C-SBH-015",
@@ -327,15 +292,6 @@
       "question_ids": [
         "C-SBH-017",
         "C-SBH-018"
-      ]
-    },
-    {
-      "category": "sichtbehinderungen",
-      "source_task": 6,
-      "original_image_id": "c-sbh-010",
-      "question_ids": [
-        "C-SBH-019",
-        "C-SBH-020"
       ]
     },
     {
@@ -507,15 +463,6 @@
     {
       "category": "fahrzeugwartung",
       "source_task": 10,
-      "original_image_id": "c-fzw-round",
-      "question_ids": [
-        "C-FZW-015",
-        "C-FZW-016"
-      ]
-    },
-    {
-      "category": "fahrzeugwartung",
-      "source_task": 10,
       "original_image_id": "c-fzw-battery",
       "question_ids": [
         "C-FZW-017",
@@ -545,16 +492,6 @@
     {
       "category": "aggregate-und-systeme",
       "source_task": 11,
-      "original_image_id": "c-ags-005",
-      "question_ids": [
-        "C-AGS-013",
-        "C-AGS-014",
-        "C-AGS-015"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
       "original_image_id": "c-ags-006",
       "question_ids": [
         "C-AGS-016",
@@ -565,31 +502,11 @@
     {
       "category": "aggregate-und-systeme",
       "source_task": 11,
-      "original_image_id": "c-ags-007",
-      "question_ids": [
-        "C-AGS-019",
-        "C-AGS-020",
-        "C-AGS-021"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
       "original_image_id": "c-ags-008",
       "question_ids": [
         "C-AGS-022",
         "C-AGS-023",
         "C-AGS-024"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
-      "original_image_id": "c-ags-009",
-      "question_ids": [
-        "C-AGS-025",
-        "C-AGS-026",
-        "C-AGS-027"
       ]
     },
     {
@@ -630,16 +547,6 @@
         "C-AGS-043",
         "C-AGS-044",
         "C-AGS-045"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
-      "original_image_id": "c-ags-017",
-      "question_ids": [
-        "C-AGS-049",
-        "C-AGS-050",
-        "C-AGS-051"
       ]
     },
     {
@@ -869,25 +776,9 @@
     {
       "category": "arbeits-und-ruhezeit",
       "source_task": 15,
-      "original_image_id": "c-res-tage",
-      "question_ids": [
-        "C-ARZ-025"
-      ]
-    },
-    {
-      "category": "arbeits-und-ruhezeit",
-      "source_task": 15,
       "original_image_id": "c-arz-004",
       "question_ids": [
         "C-ARZ-026"
-      ]
-    },
-    {
-      "category": "arbeits-und-ruhezeit",
-      "source_task": 15,
-      "original_image_id": "c-res-blatt",
-      "question_ids": [
-        "C-ARZ-027"
       ]
     },
     {
@@ -955,14 +846,6 @@
       "original_image_id": "c-res-gabel",
       "question_ids": [
         "C-TRV-037"
-      ]
-    },
-    {
-      "category": "sichtbehinderungen",
-      "source_task": 15,
-      "original_image_id": "c-res-spiegel",
-      "question_ids": [
-        "C-SBH-031"
       ]
     },
     {

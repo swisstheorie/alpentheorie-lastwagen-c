@@ -5879,5 +5879,536 @@
       "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=104",
       "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20261001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20261001-de-pdf-a.pdf#page=104"
     ]
+  },
+  "at18-h02-c-trv-004": {
+    "path": "questions/C/shared/images/at18-h02-c-trv-004.webp",
+    "image_id": "at18-h02-c-trv-004",
+    "question_ids": [
+      "C-TRV-007",
+      "C-TRV-008"
+    ],
+    "categories": [
+      "transportvorschriften"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 58670,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Abstand am Trottoir · ohne Parksignalisation. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "93e516decbafe440372281faec81fd4dd0e950803da45b0095859587e4fc725e",
+      "batch": "155f392f-a13b-4df1-8553-f056a800555f",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Standort I",
+        "value": "1,40 m frei"
+      },
+      {
+        "label": "Standort II",
+        "value": "1,55 m frei"
+      },
+      {
+        "label": "Standort III · Palette",
+        "value": "1,20 m frei"
+      }
+    ],
+    "sha256": "4ea8e536e2e27f2a42b067d73eada86285006e7f795564dd0c881778607ab6f8"
+  },
+  "at18-h11-c-ags-007": {
+    "path": "questions/C/shared/images/at18-h11-c-ags-007.webp",
+    "image_id": "at18-h11-c-ags-007",
+    "question_ids": [
+      "C-AGS-019",
+      "C-AGS-020",
+      "C-AGS-021"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 58878,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Messung am Fahrzeugkühler. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "0099dbd8c0b382b10b0fbfb6cb8c286fb3f98cebbbdae44d31a5455efb784ce2",
+      "batch": "f4783e0e-2c29-4040-8d3b-e63e345bf6fb",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Kühlmittel am Eintritt",
+        "value": "90 °C"
+      },
+      {
+        "label": "Kühlmittel am Austritt",
+        "value": "82 °C"
+      },
+      {
+        "label": "Luft am Eintritt",
+        "value": "20 °C"
+      }
+    ],
+    "sha256": "95a285b7cc59472fe9e3ea340ceebf8ca4a705c790a74f0e4a4c4ffa60842856"
+  },
+  "at18-h11-c-ags-009": {
+    "path": "questions/C/shared/images/at18-h11-c-ags-009.webp",
+    "image_id": "at18-h11-c-ags-009",
+    "question_ids": [
+      "C-AGS-025",
+      "C-AGS-026",
+      "C-AGS-027"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 57476,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Gegenstrom · getrennte Kanäle. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "0099dbd8c0b382b10b0fbfb6cb8c286fb3f98cebbbdae44d31a5455efb784ce2",
+      "batch": "f4783e0e-2c29-4040-8d3b-e63e345bf6fb",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Motoröl · Eintritt",
+        "value": "105 °C"
+      },
+      {
+        "label": "Kühlmittel · Eintritt",
+        "value": "80 °C"
+      }
+    ],
+    "sha256": "f1a465697b7f73808d95b7c6bee6e9770e9458f95667ed6afb5c08624b84efd2"
+  },
+  "at18-h11-c-ags-017": {
+    "path": "questions/C/shared/images/at18-h11-c-ags-017.webp",
+    "image_id": "at18-h11-c-ags-017",
+    "question_ids": [
+      "C-AGS-049",
+      "C-AGS-050",
+      "C-AGS-051"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 58822,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Starten und Laden. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "0099dbd8c0b382b10b0fbfb6cb8c286fb3f98cebbbdae44d31a5455efb784ce2",
+      "batch": "f4783e0e-2c29-4040-8d3b-e63e345bf6fb",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Start · Batterie → Starter",
+        "value": "→ Kurbelwelle"
+      },
+      {
+        "label": "Laden · Kurbelwelle → Generator",
+        "value": "→ Bordnetz"
+      }
+    ],
+    "sha256": "359c3ac25e93093506e992a6354879c5ea42bec814baba4a473d2e009c6f566f"
+  },
+  "at18-h11-c-ags-005": {
+    "path": "questions/C/shared/images/at18-h11-c-ags-005.webp",
+    "image_id": "at18-h11-c-ags-005",
+    "question_ids": [
+      "C-AGS-013",
+      "C-AGS-014",
+      "C-AGS-015"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 35638,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Trainingsmodell eines Dieselfilters mit Filtermedium I und unterer Sammelkammer II.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "0099dbd8c0b382b10b0fbfb6cb8c286fb3f98cebbbdae44d31a5455efb784ce2",
+      "batch": "f4783e0e-2c29-4040-8d3b-e63e345bf6fb",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "Filtermedium"
+      },
+      {
+        "label": "II",
+        "value": "Sammelkammer"
+      },
+      {
+        "label": "Fluss",
+        "value": "Tank über I zur Hochdruckpumpe"
+      }
+    ],
+    "sha256": "5ed2c0998754d866a103d426ece0fb12e78932d52b853a9f9c0d12e58c0121da"
+  },
+  "at18-h15-c-res-tage": {
+    "path": "questions/C/shared/images/at18-h15-c-res-tage.webp",
+    "image_id": "at18-h15-c-res-tage",
+    "question_ids": [
+      "C-ARZ-025"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 39010,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "März · erster Tag ohne Fahrerkarte. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2d5b7bc46993f1697dfc716af29000bba0466a0822e1a8a2815439c85079c35a",
+      "batch": "863fe1ed-53a6-4040-91e7-4a7ce6d53326",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "1. März",
+        "value": "erster Tag ohne Karte"
+      },
+      {
+        "label": "Dienstfrei",
+        "value": "4., 5., 11. und 12. März"
+      }
+    ],
+    "sha256": "98295d399ac6e0c2e2dea50d60a101806c1347ad140803044f075af45922438d"
+  },
+  "at18-h15-c-res-blatt": {
+    "path": "questions/C/shared/images/at18-h15-c-res-blatt.webp",
+    "image_id": "at18-h15-c-res-blatt",
+    "question_ids": [
+      "C-ARZ-027"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 47502,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Einlageblatt · Fahrzeugprotokoll. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2d5b7bc46993f1697dfc716af29000bba0466a0822e1a8a2815439c85079c35a",
+      "batch": "863fe1ed-53a6-4040-91e7-4a7ce6d53326",
+      "quadrant": 1
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Einlegen am Montag",
+        "value": "06.00 Uhr"
+      },
+      {
+        "label": "Erster Einsatz endet am Montag",
+        "value": "14.30 Uhr"
+      },
+      {
+        "label": "Nächster Einsatz (Dienstag)",
+        "value": "05.40–08.00 Uhr"
+      }
+    ],
+    "sha256": "caa89e06582090074087c4840b0a1b7401225688038bbcf1cac21ec4951b1343"
+  },
+  "at18-h15-c-res-spiegel": {
+    "path": "questions/C/shared/images/at18-h15-c-res-spiegel.webp",
+    "image_id": "at18-h15-c-res-spiegel",
+    "question_ids": [
+      "C-SBH-031"
+    ],
+    "categories": [
+      "sichtbehinderungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 53840,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Sichtweite nach hinten · links / rechts. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "a2e253ffd67583b65db6cc1e5b600dacaf993e8e33da3a2e1c29b13b8455ac97",
+      "batch": "fd37ff66-2462-4e59-aeb1-5d0567fe6cc4",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Einstellung I",
+        "value": "120 m / 90 m"
+      },
+      {
+        "label": "Einstellung II",
+        "value": "100 m / 100 m"
+      }
+    ],
+    "sha256": "9d0615413f0281eb4647e33cf8cd309800cce33bd23d340e9bdde5d64e2c0b51"
+  },
+  "at18-h06-c-sbh-003": {
+    "path": "questions/C/shared/images/at18-h06-c-sbh-003.webp",
+    "image_id": "at18-h06-c-sbh-003",
+    "question_ids": [
+      "C-SBH-005",
+      "C-SBH-006"
+    ],
+    "categories": [
+      "sichtbehinderungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 25408,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Fahrzeugfront oben. I vor der Front, II neben der Beifahrertür rechts, III links hinter der Kabine.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f88e1e2591d2836fce8338df6f5d3478179b51789b7a2875ba5b20ee9465a2a2",
+      "batch": "db219619-0523-4836-b191-f4298425befa",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "vor der Fahrzeugfront"
+      },
+      {
+        "label": "II",
+        "value": "Beifahrerseite neben der Tür"
+      },
+      {
+        "label": "III",
+        "value": "links hinter der Kabine"
+      }
+    ],
+    "sha256": "ff1259925abe68179203119ef332d2839b7c15aa8b69062f019c3a7f2adeb920"
+  },
+  "at18-h06-c-sbh-010": {
+    "path": "questions/C/shared/images/at18-h06-c-sbh-010.webp",
+    "image_id": "at18-h06-c-sbh-010",
+    "question_ids": [
+      "C-SBH-019",
+      "C-SBH-020"
+    ],
+    "categories": [
+      "sichtbehinderungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 58948,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Über einer Aufsicht markierter Heckkamera-Ausschnitt mit I ausserhalb des Sichtbereichs. II und III liegen innerhalb.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "a2e253ffd67583b65db6cc1e5b600dacaf993e8e33da3a2e1c29b13b8455ac97",
+      "batch": "fd37ff66-2462-4e59-aeb1-5d0567fe6cc4",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "seitlich ausserhalb"
+      },
+      {
+        "label": "II",
+        "value": "innerhalb"
+      },
+      {
+        "label": "III",
+        "value": "innerhalb"
+      }
+    ],
+    "sha256": "4e1f748c123e8d327e69a934205c10df745a2823e5ecc6e1951344a06370cc5b"
+  },
+  "at18-h06-c-sbh-004": {
+    "path": "questions/C/shared/images/at18-h06-c-sbh-004.webp",
+    "image_id": "at18-h06-c-sbh-004",
+    "question_ids": [
+      "C-SBH-007",
+      "C-SBH-008"
+    ],
+    "categories": [
+      "sichtbehinderungen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 32220,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Messfelder rechts neben der Kabine. Markierung I im Hauptspiegel, II in der Überlappung, III im Weitwinkelspiegel.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f88e1e2591d2836fce8338df6f5d3478179b51789b7a2875ba5b20ee9465a2a2",
+      "batch": "db219619-0523-4836-b191-f4298425befa",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Blau",
+        "value": "Hauptspiegel"
+      },
+      {
+        "label": "Ocker",
+        "value": "Weitwinkelspiegel"
+      }
+    ],
+    "sha256": "79ad8eed0a994760e55624031579813152108cade338503e4c85fcbd5ea651a6"
+  },
+  "at18-h10-c-fzw-round": {
+    "path": "questions/C/shared/images/at18-h10-c-fzw-round.webp",
+    "image_id": "at18-h10-c-fzw-round",
+    "question_ids": [
+      "C-FZW-015",
+      "C-FZW-016"
+    ],
+    "categories": [
+      "fahrzeugwartung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 28758,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Kontrollgang in Aufsicht mit Fahrzeugfront rechts: 1 vorn, 2 links, 3 am Heck und 4 rechts.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "f88e1e2591d2836fce8338df6f5d3478179b51789b7a2875ba5b20ee9465a2a2",
+      "batch": "db219619-0523-4836-b191-f4298425befa",
+      "quadrant": 2
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "1",
+        "value": "vorn"
+      },
+      {
+        "label": "2",
+        "value": "linke Seite"
+      },
+      {
+        "label": "3",
+        "value": "hinten"
+      },
+      {
+        "label": "4",
+        "value": "rechte Seite"
+      }
+    ],
+    "sha256": "4aad4fc01cf05157d1ce93bcda1c266fe72197f92150523cb3357a97343c05a7"
+  },
+  "at18-h01-c-arz-021": {
+    "path": "questions/C/shared/images/at18-h01-c-arz-021.webp",
+    "image_id": "at18-h01-c-arz-021",
+    "question_ids": [
+      "C-ARZ-021"
+    ],
+    "categories": [
+      "arbeits-und-ruhezeit"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 29084,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Drei abgebildete Einlageblätter. A und B sind ganz; C ist am oberen rechten Rand beschädigt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "7401e32d54c78685b9aae3a3e05d87ed8649421bceeb8108b1f122f5b767f712",
+      "batch": "81b4179b-5785-43cc-893d-82805f6293bf",
+      "quadrant": 2,
+      "additional_original_sha256": "2d5b7bc46993f1697dfc716af29000bba0466a0822e1a8a2815439c85079c35a"
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "125 km/h"
+      },
+      {
+        "label": "B",
+        "value": "140 km/h"
+      },
+      {
+        "label": "C",
+        "value": "125 km/h"
+      }
+    ],
+    "sha256": "4bd855be9177037d950fb4290394bffb585cb1a51dfe5864bb4ffccc9eb6bbaa"
   }
 }
