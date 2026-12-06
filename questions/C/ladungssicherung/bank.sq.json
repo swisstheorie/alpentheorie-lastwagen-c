@@ -289,7 +289,7 @@
   "option_explanations": [
    "Për shkak të inercisë, arka lëviz përpara në raport me mjetin.",
    "Lëvizja drejt pjesës së pasme pritet kur mjeti niset.",
-   "Ngarkesa ushtrohet anash, për shembull, në kthesa."
+   "Forcat anësore veprojnë, për shembull, në kthesa."
   ],
   "image_id": "ls14-03",
   "source_refs": [
@@ -346,7 +346,7 @@
   "topic": "Fahrdynamik",
   "type": "Anwendung",
   "difficulty": "Anwendung",
-  "question": "Kamioni kalon një kthesë majtas me shpejtësi të pandryshuar. Nga cila anë mund të rrëshqasë arka në raport me mjetin?",
+  "question": "Kamioni kalon një kthesë majtas me shpejtësi të pandryshuar. Në cilin drejtim mund të rrëshqasë arka në raport me mjetin?",
   "options": [
    "Majtas, nga brenda kthesës.",
    "Djathtas, nga jashtë kthesës.",
@@ -414,7 +414,7 @@
   "topic": "Sicherungskräfte",
   "type": "Berechnung",
   "difficulty": "Prüfungstraining",
-  "question": "Çfarë force horizontale sigurimi duhet marrë përpara për ngarkesën A në një kamion mbi 3,5 t, pa llogaritur fërkimin?",
+  "question": "Çfarë force horizontale sigurimi duhet llogaritur në drejtimin përpara për ngarkesën A në një kamion mbi 3,5 t, pa llogaritur fërkimin?",
   "options": [
    "960 daN",
    "600 daN",
@@ -792,7 +792,7 @@
   "question": "Në A, arka mbështetet pa boshllëk te muri ballor. Fërkimi nuk mjafton për ta mbajtur kundër lëvizjes prapa. Cili pohim është i saktë?",
   "options": [
    "Mbajtja prapa sigurohet nga qëndrueshmëria e të njëjtit mur ballor.",
-   "Mbështetja në murin ballor e mban arkën edhe kur ajo zhvendoset prapa gjatë nisjes.",
+   "Mbështetja te muri ballor e pengon arkën të lëvizë prapa edhe gjatë nisjes.",
    "Për këtë duhet një sigurim tjetër i efektshëm."
   ],
   "correct_index": 2,
@@ -1106,7 +1106,7 @@
   "explanation": "Platforma horizontale e ngarkesës është sipërfaqja e referencës.",
   "option_explanations": [
    "Platforma horizontale e ngarkesës është sipërfaqja e referencës.",
-   "Ky do të ishte këndi që plotëson këndin e matur ndaj vertikales.",
+   "Ky do të ishte këndi ndaj vertikales, plotësues i këndit ndaj horizontales.",
    "Krahasimi i dy segmenteve jep një kënd tjetër."
   ],
   "image_id": "ls14-09",

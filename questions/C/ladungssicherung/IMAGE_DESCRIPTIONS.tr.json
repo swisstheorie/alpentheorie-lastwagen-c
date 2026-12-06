@@ -1,0 +1,15 @@
+{
+ "ls14-01": "Aynı kasaların üç yerleşimi, üstten görünüş. A simetrik; B kesik çizgili boyuna eksenin sağında, C solunda.",
+ "ls14-02": "Aynı taban çizgisinde, aynı yükseklikte iki kasa. Nokta A’da yüksekliğin yaklaşık üçte birinde, B’de yaklaşık dörtte üçünde.",
+ "ls14-03": "Üstten görünüşte kabin önde. A sürüş yönünü, B aracın arkasını, C sağı gösteriyor.",
+ "ls14-04": "Düşey olarak aşağıya bakan iki ok. A’da 1200 daN, B’de 600 daN yazıyor.",
+ "ls14-05": "Her biri 800 daN ağırlık kuvveti alan iki destek. A’da μ 0,30, B’de μ 0,60. İki temas yüzeyi de temiz ve kuru.",
+ "ls14-06": "Üstten görünüşte kabin yukarıda. A’da kasanın üst kenarı yükleme yüzeyinin üst kenarıyla çakışıyor. B ve C’de arada boş yükleme yüzeyi görünüyor.",
+ "ls14-07": "A kesitinde kayış kasanın üzerinden geçiyor. B kesitinde solda tek bir doğrudan bağlama kayışı kolu var. Bunlar kesit, tam sabitleme planı değil.",
+ "ls14-08": "Şematik etiket kesiti: LC 2500 daN, STF 350 daN, SHF 50 daN.",
+ "ls14-09": "Birer kayış kolu. Yatay yükleme yüzeyine göre A 30, B 75 derece açı yapıyor.",
+ "ls14-10": "Üç kayış durumu. A’da kayış kesik, B’de etiket eksik, C’de kayış burulmuş.",
+ "ls14-11": "Ekseni enine duran bir rulonun ve üstteki keskin kenarı işaretli bir kasanın şematik yan görünüşleri. Sürüş yönü sağa.",
+ "ls14-12": "İki enine engel arasında paletler. Üstte iki palet de var. Altta 2 numaralı palet boşaltıldıktan sonra 1 numaralı paletin arkasında boşluk var.",
+ "c-res-achse": "Aynı dingile göre ağırlık merkezinin önde, üstte veya arkada olduğu üç durum."
+}

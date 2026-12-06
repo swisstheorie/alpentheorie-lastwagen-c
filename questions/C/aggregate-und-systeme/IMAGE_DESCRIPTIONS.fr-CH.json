@@ -1,0 +1,23 @@
+{
+ "c-ags-001": "Tableau des phases I à IV, avec le sens du déplacement du piston et les positions des soupapes.",
+ "c-ags-002": "I désigne le piston, II la bielle et III l’axe de rotation du vilebrequin ; le maneton est décalé.",
+ "c-ags-003": "Le filtre à air, le compresseur et le refroidisseur d’air de suralimentation mènent au cylindre. Les gaz d’échappement vont du cylindre à la turbine ; l’arbre commun est en pointillé.",
+ "c-ags-004": "À gauche, I est relié à II par une conduite. Trois conduites partent de II vers les trois composants marqués III.",
+ "c-ags-005": "Le carburant arrive par la gauche, traverse le milieu filtrant I et rejoint la pompe haute pression. Un flux séparé arrive dans le compartiment collecteur inférieur II.",
+ "c-ags-006": "Pompe, moteur et thermostat. Retour supérieur par le radiateur, retour inférieur par la dérivation.",
+ "c-ags-007": "Réseau de tubes à ailettes : liquide de refroidissement à 90 °C à l’entrée et 82 °C à la sortie ; courant d’air latéral à 20 °C à l’entrée.",
+ "c-ags-008": "Carter d’huile, pompe, filtre et palier forment un circuit fléché, avec retour du palier vers le carter.",
+ "c-ags-009": "Deux canaux séparés à contre-courant : huile moteur à 105 °C et liquide de refroidissement à 80 °C à leurs entrées respectives.",
+ "c-ags-010": "Mesures côté moteur / côté boîte de vitesses, en tr/min : I 800/0, II 1100/600, III 1200/1200.",
+ "c-ags-011": "Moteur, I, boîte de vitesses manuelle, II et III en série. Deux sorties partent de III, vers la roue gauche et vers la roue droite.",
+ "c-ags-012": "Petit pignon menant I à 20 dents et grande roue menée II à 60 dents, en prise extérieure directe.",
+ "c-ags-013": "Rapports I à III : quatre, deux ou un tour d’entrée par tour de sortie.",
+ "c-ags-014": "Essieu au début d’un virage à gauche, centre de la courbe à gauche. Deux trajectoires concentriques ; celle de droite est extérieure.",
+ "c-ags-015": "Calculateur avec signaux de régime et deux actionneurs. I agit sur le système de débrayage, II sur la commande du rapport.",
+ "c-ags-016": "Deux batteries de 12 V et 100 Ah chacune. La borne positive de gauche est reliée à la borne négative de droite.",
+ "c-ags-017": "Deux rangées séparées montrent les composants au démarrage et à la charge. Dans la rangée supérieure, le démarreur est relié au vilebrequin.",
+ "c-ags-018": "Deux branches d’éclairage en parallèle entre le positif et la masse, chacune avec son interrupteur fermé.",
+ "c-ags-019": "En haut, le liquide va du réservoir à la buse via la pompe ; en bas, la transmission mécanique va du moteur d’essuie-glace au balai.",
+ "c-ags-020": "Exemples I, II et III : régimes de 900, 1200 et 1800 tr/min, et couples de 1400, 1800 et 1500 Nm.",
+ "c-res-impuls": "Une petite impulsion brève I précède l’impulsion principale II, plus grande."
+}

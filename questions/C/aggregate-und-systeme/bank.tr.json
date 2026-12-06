@@ -1,0 +1,3115 @@
+[
+ {
+  "id": "C-AGS-001",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Dört zamanlı çalışma",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Görseldeki dört zamanlı dizel motor hangi evrede temiz hava emer?",
+  "options": [
+   "I",
+   "II",
+   "IV"
+  ],
+  "correct_index": 0,
+  "explanation": "Emme supabı açık; aşağı inen piston silindir hacmini artırır.",
+  "option_explanations": [
+   "Emme supabı açık; aşağı inen piston silindir hacmini artırır.",
+   "Supaplar kapalıyken yükselen piston içerideki havayı sıkıştırır.",
+   "Yukarı strokta açık egzoz supabından egzoz gazı çıkar."
+  ],
+  "image_id": "c-ags-001",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viertaktverfahren"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-002",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Dört zamanlı çalışma",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "II. evrede yakıt püskürtülmeden önce hava neden ısınır?",
+  "options": [
+   "Egzoz supabı sıcak egzoz gazını geri iletir.",
+   "Piston havayı sıkıştırırken hava üzerinde iş yapar.",
+   "Enjektör havayı kıvılcımla ısıtır."
+  ],
+  "correct_index": 1,
+  "explanation": "Supaplar kapalıyken hacim azalır ve sıcaklık yükselir.",
+  "option_explanations": [
+   "Görseldeki evrede egzoz supabı kapalıdır.",
+   "Supaplar kapalıyken hacim azalır ve sıcaklık yükselir.",
+   "Dizel enjektör yakıtı dozlar; ateşleme kıvılcımı üretmez."
+  ],
+  "image_id": "c-ags-001",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viertaktverfahren"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-003",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Dört zamanlı çalışma",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "I. ve III. evrelerde piston aşağı iniyor. III. evreyi I’den ayıran nedir?",
+  "options": [
+   "Genleşen yanma gazı pistonu iter.",
+   "Piston açık emme supabından temiz hava çeker.",
+   "Piston egzoz gazını açık egzoz supabından dışarı iter."
+  ],
+  "correct_index": 0,
+  "explanation": "İş zamanında gaz, krank mekanizmasına enerji aktarır.",
+  "option_explanations": [
+   "İş zamanında gaz, krank mekanizmasına enerji aktarır.",
+   "Bu, I. evreyi tarif eder.",
+   "Bu işlem IV. evrede piston yükselirken gerçekleşir."
+  ],
+  "image_id": "c-ags-001",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viertaktverfahren"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-004",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Krank mekanizması",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Kesit çiziminde piston pimini krank kol muylusuna hangi parça bağlar?",
+  "options": [
+   "I",
+   "III",
+   "II"
+  ],
+  "correct_index": 2,
+  "explanation": "Biyel kolu pistonu krank milinin eksenden kaçık muylusuna bağlar.",
+  "option_explanations": [
+   "Piston gaz basıncını karşılar. Krank kol muylusuna kadar uzanmaz.",
+   "Krank mili, kol muylusunu taşır ve dönme çıkışını oluşturur.",
+   "Biyel kolu pistonu krank milinin eksenden kaçık muylusuna bağlar."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kurbeltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-005",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Krank mekanizması",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Krank kol muylusunun III numaralı dönme ekseninden kaçık olması ne sağlar?",
+  "options": [
+   "Biyel kuvveti krank milinde tork oluşturabilir.",
+   "Supapların açık kalma süresini belirler.",
+   "Püskürtülen yakıt miktarını dozlar."
+  ],
+  "correct_index": 0,
+  "explanation": "Eksenden kaçık muylu, ölü noktalar dışında kuvvete etkili bir moment kolu sağlar.",
+  "option_explanations": [
+   "Eksenden kaçık muylu, ölü noktalar dışında kuvvete etkili bir moment kolu sağlar.",
+   "Supapların açık kalma süresini supap kumandası belirler.",
+   "Dozlama püskürtme sistemiyle yapılır."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kurbeltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-006",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Krank mekanizması",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Tam bir dört zamanlı çevrimde krank mili iki tur attığında I numaralı parça ne yapar?",
+  "options": [
+   "İki strok yapar.",
+   "Sekiz strok yapar.",
+   "Dört strok yapar."
+  ],
+  "correct_index": 2,
+  "explanation": "Krank milinin her turunda piston bir kez yukarı, bir kez aşağı hareket eder. 2 × 2 = 4 strok.",
+  "option_explanations": [
+   "İki strok, krank milinin sadece bir turuna karşılık gelir.",
+   "Sekiz strok için krank milinin dört tur atması gerekir.",
+   "Krank milinin her turunda piston bir kez yukarı, bir kez aşağı hareket eder. 2 × 2 = 4 strok."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kurbeltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-007",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Egzoz turboşarjı ve basınçlı emme havası",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Şemada türbin çarkını hangi madde akışı döndürür?",
+  "options": [
+   "Silindirden gelen egzoz gazı.",
+   "Hava filtresinden gelen temiz hava.",
+   "Soğutucudan çıkan basınçlı emme havası."
+  ],
+  "correct_index": 0,
+  "explanation": "Dışarı akan gaz türbine enerji aktarır.",
+  "option_explanations": [
+   "Dışarı akan gaz türbine enerji aktarır.",
+   "Temiz hava kompresöre gider ve orada sıkıştırılır.",
+   "Soğutulmuş hava emme tarafına gider; türbini döndürmez."
+  ],
+  "image_id": "c-ags-003",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TURBO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasturbolader und Ladeluft"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-008",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Egzoz turboşarjı ve basınçlı emme havası",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "İki çark arasındaki kesik çizgiyle gösterilen bağlantı ne aktarır?",
+  "options": [
+   "Ortak bir mil üzerinden tork.",
+   "Bağlantı kanalı üzerinden egzoz basıncı.",
+   "Egzoz tarafına geri giden basınçlı emme havası."
+  ],
+  "correct_index": 0,
+  "explanation": "Türbin, kompresörü mekanik olarak tahrik eder.",
+  "option_explanations": [
+   "Türbin, kompresörü mekanik olarak tahrik eder.",
+   "Burada gaz akış yolları birbirinden ayrıdır.",
+   "Mil bir hava hattı değildir."
+  ],
+  "image_id": "c-ags-003",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TURBO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasturbolader und Ladeluft"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-009",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Egzoz turboşarjı ve basınçlı emme havası",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Turkuazla işaretlenmiş hava yolundaki soğutucu, basınç yaklaşık sabitken ne sağlar?",
+  "options": [
+   "Soğutucu emme havasının sıkıştırılmasının yerini alır.",
+   "Soğuyan basınçlı emme havasının yoğunluğu artar.",
+   "Soğuyan basınçlı emme havasında oksijen yüzdesi artar."
+  ],
+  "correct_index": 1,
+  "explanation": "Böylece aynı hacimde daha fazla hava kütlesi bulunur.",
+  "option_explanations": [
+   "Basıncı kompresör çarkı oluşturur.",
+   "Böylece aynı hacimde daha fazla hava kütlesi bulunur.",
+   "Soğutma burada kuru havanın bileşimini değil, yoğunluğunu değiştirir."
+  ],
+  "image_id": "c-ags-003",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TURBO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Abgasturbolader und Ladeluft"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-010",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Common Rail püskürtme sistemi",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Bu Common Rail sisteminde I numaralı parça artık yakıt beslemiyor. Püskürtme sürerken ortak yakıt rampasındaki basınç ne olur?",
+  "options": [
+   "Enjektörler yakıt verdiği için artar.",
+   "Depolama hacmi sayesinde sürekli sabit kalır.",
+   "Yakıt çekildiği ve yerine yenisi gelmediği için düşer."
+  ],
+  "correct_index": 2,
+  "explanation": "Yakıt çekilmeye devam ederken yüksek basınç pompası besleme yapmazsa basınç düşer.",
+  "option_explanations": [
+   "Rampadan yakıt çekilmesi basıncı artırmaz.",
+   "Ortak rampa basınç dalgalanmalarını sönümler ancak yakıt beslemesinin yerini tutmaz.",
+   "Yakıt çekilmeye devam ederken yüksek basınç pompası besleme yapmazsa basınç düşer."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL",
+   "AGS-PUMPE",
+   "AGS-INJEKT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Common-Rail-Einspritzung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-011",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Common Rail püskürtme sistemi",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "II numaralı parça, bir pompa ile birkaç enjektör arasında ne işe yarar?",
+  "options": [
+   "Her silindire mekanik olarak ayrı bir pompa stroku atar.",
+   "Enjektörlere ortak bir kaynaktan basınçlı yakıt sağlar.",
+   "Hava miktarını her silindir için paylaştırır."
+  ],
+  "correct_index": 1,
+  "explanation": "Ortak rampa yakıtı depolar ve birkaç çıkışı besler.",
+  "option_explanations": [
+   "Common Rail sisteminde basıncın oluşturulması ile püskürtme birbirinden ayrıdır.",
+   "Ortak rampa yakıtı depolar ve birkaç çıkışı besler.",
+   "Çizimdeki hatlar dizel yakıt taşır."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL",
+   "AGS-PUMPE",
+   "AGS-INJEKT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Common-Rail-Einspritzung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-012",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Common Rail püskürtme sistemi",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Motor aynı rampa basıncında farklı bir anda yakıt püskürtecek. Hangi işlemin zamanlaması değişmelidir?",
+  "options": [
+   "İlgili enjektörün açılmasının.",
+   "Ön besleme pompasının yakıt iletmeye başlamasının.",
+   "Emme supabının açılmasının."
+  ],
+  "correct_index": 0,
+  "explanation": "Enjektöre verilen kumanda, püskürtme başlangıcını belirler.",
+  "option_explanations": [
+   "Enjektöre verilen kumanda, püskürtme başlangıcını belirler.",
+   "Ön besleme pompası yakıt tedarikini sağlar; tek tek püskürtmeleri başlatmaz.",
+   "Supap kumandası gaz değişiminin zamanlarını belirler, enjektöre verilen komutu değil."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL",
+   "AGS-PUMPE",
+   "AGS-INJEKT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Common-Rail-Einspritzung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-013",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Yakıtın hazırlanması",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "I numaralı noktada filtre malzemesinde ne kalır?",
+  "options": [
+   "Dizel yakıttaki katı kir parçacıkları.",
+   "Sıvı yakıtın tamamı.",
+   "Emilen yanma havası."
+  ],
+  "correct_index": 0,
+  "explanation": "Filtre malzemesi, püskürtme sistemine zarar verebilecek parçacıkları tutar.",
+  "option_explanations": [
+   "Filtre malzemesi, püskürtme sistemine zarar verebilecek parçacıkları tutar.",
+   "Temizlenen dizel yakıt filtre malzemesinden geçebilmelidir.",
+   "Hava akışı dizel filtresinden geçmez."
+  ],
+  "image_id": "c-ags-005",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FILTER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffaufbereitung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-014",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Yakıtın hazırlanması",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "II numaralı haznede normal olarak hangi sıvı birikir?",
+  "options": [
+   "Ayrıştırılan su.",
+   "Püskürtmeye hazır temiz dizel yakıt.",
+   "Basınçlı emme havası soğutucusundan gelen yoğuşma sıvısı."
+  ],
+  "correct_index": 0,
+  "explanation": "Su ayırıcı, suyu yakıttan ayırıp ayrı bir yerde toplar.",
+  "option_explanations": [
+   "Su ayırıcı, suyu yakıttan ayırıp ayrı bir yerde toplar.",
+   "Temiz dizel yakıt, filtre ünitesinden temiz taraftaki çıkış üzerinden ayrılır.",
+   "Hazne yakıt yoluna aittir."
+  ],
+  "image_id": "c-ags-005",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FILTER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffaufbereitung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-015",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Yakıtın hazırlanması",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki ünite neden püskürtme sistemine giden yol üzerinde bulunur?",
+  "options": [
+   "Sonraki hassas parçaları kir parçacıklarından ve sudan korur.",
+   "Filtrenin sonrasında püskürtme basıncını oluşturur.",
+   "Filtrenin sonrasında püskürtme miktarını belirler."
+  ],
+  "correct_index": 0,
+  "explanation": "Yakıt bu parçalara ulaşmadan önce parçacıklar ve su ayrılır.",
+  "option_explanations": [
+   "Yakıt bu parçalara ulaşmadan önce parçacıklar ve su ayrılır.",
+   "Basınç oluşturmak için pompa gerekir.",
+   "Püskürtme miktarı püskürtme sisteminde dozlanır."
+  ],
+  "image_id": "c-ags-005",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FILTER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Treibstoffaufbereitung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-016",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Soğutma sıvısı devresi",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki iki devreli sistemde, motor soğukken termostat ilk başta hangi yolu büyük ölçüde kapalı tutar?",
+  "options": [
+   "Motorun içinden geçen yolun tamamını.",
+   "Aracın radyatöründen geçen yolu.",
+   "Baypastan pompaya dönüş yolunu."
+  ],
+  "correct_index": 1,
+  "explanation": "Böylece motor ısınırken büyük radyatörden daha az ısı kaybeder.",
+  "option_explanations": [
+   "Soğutma sıvısı küçük devrede de dolaşmalıdır.",
+   "Böylece motor ısınırken büyük radyatörden daha az ısı kaybeder.",
+   "Bu yol burada küçük devreye aittir."
+  ],
+  "image_id": "c-ags-006",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelkreislauf"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-017",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Soğutma sıvısı devresi",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Radyatör kolu kapalıyken bile sıvının dolaşmasını hangi parça sağlar?",
+  "options": [
+   "Soğutma sıvısı pompası.",
+   "Termostat.",
+   "Radyatör fanı."
+  ],
+  "correct_index": 0,
+  "explanation": "Pompa, açık kalan küçük devrede sıvıyı dolaştırır.",
+  "option_explanations": [
+   "Pompa, açık kalan küçük devrede sıvıyı dolaştırır.",
+   "Termostat sıvının yolunu değiştirir ancak pompa görevi yapmaz.",
+   "Fan motorun içindeki soğutma sıvısını değil, havayı hareket ettirir."
+  ],
+  "image_id": "c-ags-006",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelkreislauf"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-018",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Soğutma sıvısı devresi",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Sıcaklık yükseldikçe düzenleyici üst kolu daha fazla açıyor. Bunun doğrudan etkisi nedir?",
+  "options": [
+   "Fan, pompayla aynı devirde çalışmak zorunda kalır.",
+   "Aracın radyatöründen daha fazla soğutma sıvısı geçebilir.",
+   "Sistemde bulunan soğutma sıvısı miktarı artar."
+  ],
+  "correct_index": 1,
+  "explanation": "Daha geniş geçiş, radyatör üzerinden daha fazla ısı atılmasını sağlar.",
+  "option_explanations": [
+   "Sıvı yolunun açılması, fan ile pompanın devirlerini birbirine bağlamaz.",
+   "Daha geniş geçiş, radyatör üzerinden daha fazla ısı atılmasını sağlar.",
+   "Bir kolun açılması kapalı sisteme sıvı eklemez."
+  ],
+  "image_id": "c-ags-006",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelkreislauf"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-019",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Radyatörde ısı aktarımı",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Gösterilen giriş sıcaklıklarında ısı hangi yönde aktarılır?",
+  "options": [
+   "Havadan daha sıcak olan soğutma sıvısına.",
+   "Radyatör peteğinden havaya.",
+   "Akışkanlar karışmadığı sürece ısı aktarılmaz."
+  ],
+  "correct_index": 1,
+  "explanation": "Daha sıcak olan soğutma sıvısı radyatör duvarı üzerinden çevre havasına ısı verir.",
+  "option_explanations": [
+   "Bu, gerçek ısı akışının ters yönü olurdu.",
+   "Daha sıcak olan soğutma sıvısı radyatör duvarı üzerinden çevre havasına ısı verir.",
+   "Isı, ayırıcı boru duvarları ve kanatçıklar üzerinden de havaya aktarılır."
+  ],
+  "image_id": "c-ags-007",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wärmeabgabe am Kühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-020",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Radyatörde ısı aktarımı",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Kamyon duruyor ve motor çalışıyor. Hareketten oluşan hava akımı olmasa da çizimdeki hava akışını hangi parça sürdürebilir?",
+  "options": [
+   "Soğutma sıvısı pompası.",
+   "Devreye alınan fan.",
+   "Genleşme deposu."
+  ],
+  "correct_index": 1,
+  "explanation": "Fan, araç hareket etmese de hava akımı oluşturur.",
+  "option_explanations": [
+   "Pompa, soğutma sistemindeki sıvıyı hareket ettirir.",
+   "Fan, araç hareket etmese de hava akımı oluşturur.",
+   "Genleşme deposu, soğutma sıvısının hacmindeki değişimlere yer sağlar."
+  ],
+  "image_id": "c-ags-007",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wärmeabgabe am Kühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-021",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Radyatörde ısı aktarımı",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Soğutma sıvısı boruları arasında geniş kanatçık yüzeyi ne işe yarar?",
+  "options": [
+   "Sıvı haznesini aynı şekilde büyütür.",
+   "Pompa gibi çalışıp soğutma sıvısı basıncını artırır.",
+   "Havayla ısı alışverişi için yüzeyi genişletir."
+  ],
+  "correct_index": 2,
+  "explanation": "Etkin yüzeyin büyümesi ısının atılmasını kolaylaştırır.",
+  "option_explanations": [
+   "Kanatçıklar hava tarafındadır; ek bir sıvı deposu oluşturmaz.",
+   "Kanatçıklar pasif ısı aktarım yüzeyleridir.",
+   "Etkin yüzeyin büyümesi ısının atılmasını kolaylaştırır."
+  ],
+  "image_id": "c-ags-007",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wärmeabgabe am Kühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-022",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Basınçlı yağlama",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Görseldeki ıslak karterli sistemde pompa nereden emer?",
+  "options": [
+   "Yağ karterinden.",
+   "Hava filtresi gövdesinden.",
+   "Soğutma sıvısı genleşme deposundan."
+  ],
+  "correct_index": 0,
+  "explanation": "Motordan dönen yağ burada birikir.",
+  "option_explanations": [
+   "Motordan dönen yağ burada birikir.",
+   "Hava filtresi emme havasının geçtiği yolun parçasıdır.",
+   "Genleşme deposu soğutma sıvısı içerir ve ayrı bir devreye aittir."
+  ],
+  "image_id": "c-ags-008",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckumlaufschmierung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-023",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Basınçlı yağlama",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki besleme yolunda filtrenin görevi nedir?",
+  "options": [
+   "Taşınan parçacıkları yağlama noktalarına ulaşmadan tutmak.",
+   "Yağ akışını yataktan tamamen ayırmak.",
+   "Yağ pompasının dönmesini sağlamak."
+  ],
+  "correct_index": 0,
+  "explanation": "Temizlenen yağ, filtre malzemesinden geçerek yataklara ulaşır.",
+  "option_explanations": [
+   "Temizlenen yağ, filtre malzemesinden geçerek yataklara ulaşır.",
+   "Besleme yolunun kesilmesi yağlamayı engellerdi.",
+   "Filtre mekanik tahrik sağlamaz."
+  ],
+  "image_id": "c-ags-008",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckumlaufschmierung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-024",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Basınçlı yağlama",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Yağ, hareketli yatak yüzeyleri arasında hangi etkiyi sağlamalıdır?",
+  "options": [
+   "Bütün yatakların yağ basıncını sabit bir değerde sınırlamak.",
+   "Yük taşıyan bir yağ filmi oluşturmak.",
+   "Aşınma parçacıklarını yatak boşluğunda tutmak."
+  ],
+  "correct_index": 1,
+  "explanation": "Yağ filmi doğrudan teması ve aşınmayı azaltır.",
+  "option_explanations": [
+   "Basınç, yağ devresinde sınırlanır; bu, yatak aralığındaki yağlamanın temel görevi değildir.",
+   "Yağ filmi doğrudan teması ve aşınmayı azaltır.",
+   "Parçacıklar yağla taşınıp filtrede tutulmalıdır."
+  ],
+  "image_id": "c-ags-008",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-OEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckumlaufschmierung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-025",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motor yağı soğutucusu",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Görseldeki motor yağı soğutucusundan hangi iki akışkan geçiyor?",
+  "options": [
+   "Motor yağı ve soğutma sıvısı.",
+   "Motor yağı ve emme havası.",
+   "Dizel yakıt ve soğutma sıvısı."
+  ],
+  "correct_index": 0,
+  "explanation": "Birbirinden ayrı iki kanal bu akışkanlar içindir.",
+  "option_explanations": [
+   "Birbirinden ayrı iki kanal bu akışkanlar içindir.",
+   "Bu örnekte ikinci kanalda soğutma sisteminden gelen sıvı var.",
+   "Sıcak kanal yağlama devresine bağlıdır."
+  ],
+  "image_id": "c-ags-009",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TAUSCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorölkühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-026",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motor yağı soğutucusu",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Yağ, soğutma sıvısından daha sıcak giriyor. Isı ayırıcı duvardan hangi yönde geçer?",
+  "options": [
+   "Soğutma sıvısından daha sıcak yağa.",
+   "Yağdan soğutma sıvısına.",
+   "Yalnızca yağın akış yönünde."
+  ],
+  "correct_index": 1,
+  "explanation": "Sıcaklık farkı ısının daha sıcak akışkandan daha soğuk akışkana geçmesini sağlar.",
+  "option_explanations": [
+   "Bu, verilen sıcaklık farkına ters düşer.",
+   "Sıcaklık farkı ısının daha sıcak akışkandan daha soğuk akışkana geçmesini sağlar.",
+   "Isı duvardan akış yönüne dik olarak da aktarılabilir."
+  ],
+  "image_id": "c-ags-009",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TAUSCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorölkühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-027",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motor yağı soğutucusu",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Kesintisiz ayırıcı duvar normal çalışmada ne sağlar?",
+  "options": [
+   "Isı aktarılabilir, iki akışkan ayrı kalır.",
+   "Az miktarda yağ soğutma kanalına geçmelidir.",
+   "İki akışkan aynı işletme basıncında olmalıdır."
+  ],
+  "correct_index": 0,
+  "explanation": "Isı eşanjöründe ısı aktarımı için akışkanların karışması gerekmez.",
+  "option_explanations": [
+   "Isı eşanjöründe ısı aktarımı için akışkanların karışması gerekmez.",
+   "Burada akışkanlar arasında madde alışverişi öngörülmemiştir.",
+   "Ayrı devreler farklı basınçlarda çalışabilir."
+  ],
+  "image_id": "c-ags-009",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-TAUSCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorölkühler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-028",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Sürtünmeli debriyaj",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Yük aktarılırken hangi ölçüm evresinde sürtünmeli debriyajın iki tarafı arasında devir farkı yoktur?",
+  "options": [
+   "I",
+   "III",
+   "II"
+  ],
+  "correct_index": 1,
+  "explanation": "III’te her iki taraf da 1200 dev/dak ile dönüyor. Deneye göre debriyaj kavramış durumda.",
+  "option_explanations": [
+   "Motor tarafı dönüyor, şanzıman tarafı duruyor.",
+   "III’te her iki taraf da 1200 dev/dak ile dönüyor. Deneye göre debriyaj kavramış durumda.",
+   "1100 ile 600 dev/dak arasındaki fark, hâlâ kayma olduğunu gösterir."
+  ],
+  "image_id": "c-ags-010",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Reibkupplung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-029",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Sürtünmeli debriyaj",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "II. evrede debriyaj tork aktarıyor. Devir farkı nedeniyle enerjinin bir kısmı nerede ısıya dönüşür?",
+  "options": [
+   "Yalnızca birbirine geçen şanzıman dişlerinde.",
+   "Yalnızca volanda, ek dönme enerjisi olarak.",
+   "Birbirine göre kayan sürtünme yüzeylerinde."
+  ],
+  "correct_index": 2,
+  "explanation": "Yük altında kayma sürtünme ısısı oluşturur.",
+  "option_explanations": [
+   "Ölçülen devir farkı daha debriyajın iki tarafında oluşuyor.",
+   "Volan enerjiyi dönme hareketi olarak depolar. Sürtünme ısısı, debriyaj yüzeylerinin yük altında birbirine göre kaydığı yerde oluşur.",
+   "Yük altında kayma sürtünme ısısı oluşturur."
+  ],
+  "image_id": "c-ags-010",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Reibkupplung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-030",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Sürtünmeli debriyaj",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "I. evrede debriyaj tamamen ayrılmış. Sürüş vitesi takılı ve motor çalışıyor. Araç nasıl hareketsiz kalabilir?",
+  "options": [
+   "Dingil redüksiyonu tekerlek devrini sıfırlar.",
+   "Debriyaj krank milini yavaşlatıp durdurur.",
+   "Motor ile şanzıman girişi arasında tahrik torku aktarılmaz."
+  ],
+  "correct_index": 2,
+  "explanation": "Ayrılan sürtünme yüzeyleri, motorun hareketsiz aktarma organlarından bağımsız çalışmasını sağlar.",
+  "option_explanations": [
+   "Sabit dingil dişli oranı tahrik bağlantısını kesmez.",
+   "Motor çalışmayı sürdürür. Ayrılmış debriyaj krank milini durdurmaz.",
+   "Ayrılan sürtünme yüzeyleri, motorun hareketsiz aktarma organlarından bağımsız çalışmasını sağlar."
+  ],
+  "image_id": "c-ags-010",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Reibkupplung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-031",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Mekanik güç aktarım yolu",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Görseldeki arkadan çekiş düzeninde, şanzımanın hemen önündeki ayrılabilir bağlantı hangi noktada?",
+  "options": [
+   "II’de",
+   "I’de",
+   "III’te"
+  ],
+  "correct_index": 1,
+  "explanation": "I, motor ile şanzıman arasındaki debriyajı gösterir.",
+  "option_explanations": [
+   "II, şanzıman ile dingil tahriki arasındaki mesafeyi kapatır.",
+   "I, motor ile şanzıman arasındaki debriyajı gösterir.",
+   "III, dingil tahriki bölgesindedir."
+  ],
+  "image_id": "c-ags-011",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WELLE",
+   "AGS-DIFF",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Mechanischer Kraftweg"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-032",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Mekanik güç aktarım yolu",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "II. bölümde torku boyuna yönde arka dingil tahrikine hangi parça iletir?",
+  "options": [
+   "Eksantrik mili.",
+   "Kardan mili.",
+   "Yandaki aks mili."
+  ],
+  "correct_index": 1,
+  "explanation": "Kardan mili, şanzıman çıkışını uzaktaki dingil tahrikine bağlar.",
+  "option_explanations": [
+   "Eksantrik mili, motorun supap kumandasına aittir.",
+   "Kardan mili, şanzıman çıkışını uzaktaki dingil tahrikine bağlar.",
+   "Aks mili diferansiyelden tekerleğe uzanır."
+  ],
+  "image_id": "c-ags-011",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WELLE",
+   "AGS-DIFF",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Mechanischer Kraftweg"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-033",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Mekanik güç aktarım yolu",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "III’ten sonra güç aktarım yolu ikiye ayrılıyor. Torku buradan iki tekerleğe hangi parçalar iletir?",
+  "options": [
+   "Şanzımanın giriş ve çıkış milleri.",
+   "Emme ve egzoz eksantrik milleri.",
+   "Sol ve sağ aks milleri."
+  ],
+  "correct_index": 2,
+  "explanation": "Her tahrik tekerleği bir aks miliyle diferansiyele bağlıdır.",
+  "option_explanations": [
+   "Bu miller kardan milinden önce yer alır.",
+   "Bu miller supapları kumanda eder; tekerlekleri döndürmez.",
+   "Her tahrik tekerleği bir aks miliyle diferansiyele bağlıdır."
+  ],
+  "image_id": "c-ags-011",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WELLE",
+   "AGS-DIFF",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Mechanischer Kraftweg"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-034",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Dişli çark çifti",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Daha küçük I numaralı dişli 1200 dev/dak ile tahrik ediyorsa II numaralı dişlinin devri nedir?",
+  "options": [
+   "400 dev/dak",
+   "600 dev/dak",
+   "3600 dev/dak"
+  ],
+  "correct_index": 0,
+  "explanation": "Oran 60 : 20 = 3’tür. Çıkış 1200 ÷ 3 = 400 dev/dak ile döner.",
+  "option_explanations": [
+   "Oran 60 : 20 = 3’tür. Çıkış 1200 ÷ 3 = 400 dev/dak ile döner.",
+   "Bu değer için 3 değil, 2 oranında redüksiyon gerekir.",
+   "Bu sonuç tahrik ve çıkış yer değiştirirse elde edilir."
+  ],
+  "image_id": "c-ags-012",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Zahnradpaar"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-035",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Dişli çark çifti",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "I numaralı dişlide 150 Nm varken ideal durumda II numaralı dişlide ne kadar tork oluşur?",
+  "options": [
+   "50 Nm",
+   "150 Nm",
+   "450 Nm"
+  ],
+  "correct_index": 2,
+  "explanation": "Kayıp yoksa tork 60 ÷ 20 = 3 katsayısıyla artar. Sonuç 150 × 3 = 450 Nm’dir.",
+  "option_explanations": [
+   "Üçe bölme, ters aktarım oranını ifade eder.",
+   "Burada aynı tork ancak kayıpsız 1 : 1 aktarımda beklenir.",
+   "Kayıp yoksa tork 60 ÷ 20 = 3 katsayısıyla artar. Sonuç 150 × 3 = 450 Nm’dir."
+  ],
+  "image_id": "c-ags-012",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Zahnradpaar"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-036",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Dişli çark çifti",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki iki dıştan dişli çark, dişleri doğrudan kavraştığında nasıl döner?",
+  "options": [
+   "Zıt yönlere.",
+   "Farklı devirlerle aynı yöne.",
+   "Biri dururken sırayla."
+  ],
+  "correct_index": 0,
+  "explanation": "Bir diş, ortak kavrama noktasında karşı çarkı ters dönme yönünde iter.",
+  "option_explanations": [
+   "Bir diş, ortak kavrama noktasında karşı çarkı ters dönme yönünde iter.",
+   "Devirlerin farklı olması doğru, ancak dönme yönleri zıttır.",
+   "Kavraşarak çalışırken iki dişli aynı anda hareket eder."
+  ],
+  "image_id": "c-ags-012",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Zahnradpaar"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-037",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Şanzıman kademeleri",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Aynı giriş torkunda, ideal durumda hangi kademe en büyük çıkış torkunu verir?",
+  "options": [
+   "Kademe I",
+   "Kademe II",
+   "Kademe III"
+  ],
+  "correct_index": 0,
+  "explanation": "En büyük redüksiyon, torku en fazla artırır.",
+  "option_explanations": [
+   "En büyük redüksiyon, torku en fazla artırır.",
+   "Orta redüksiyon, torku I. kademedekinden daha az artırır.",
+   "1 : 1 oranında tork ideal olarak değişmeden iletilir."
+  ],
+  "image_id": "c-ags-013",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Getriebestufen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-038",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Şanzıman kademeleri",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "II’den III’e vites yükseltilirken çıkış devri aynı kalıyor. Gereken giriş devri nasıl değişir?",
+  "options": [
+   "İki katına çıkar.",
+   "Aynı kalır.",
+   "Yarıya iner."
+  ],
+  "correct_index": 2,
+  "explanation": "Oran 2 : 1’den 1 : 1’e iner. Aynı çıkış devri için giriş devrinin yarısı yeterlidir.",
+  "option_explanations": [
+   "Bu, III’ten II’ye doğru ters değişimde geçerli olurdu.",
+   "Oran değişince aynı çıkış devri için farklı bir giriş devri gerekir.",
+   "Oran 2 : 1’den 1 : 1’e iner. Aynı çıkış devri için giriş devrinin yarısı yeterlidir."
+  ],
+  "image_id": "c-ags-013",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Getriebestufen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-039",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Şanzıman kademeleri",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Hangi kademede giriş ve çıkış mili aynı devirde döner?",
+  "options": [
+   "III",
+   "II",
+   "I"
+  ],
+  "correct_index": 0,
+  "explanation": "Tabloda III. kademe için 1 : 1 oranı gösteriliyor.",
+  "option_explanations": [
+   "Tabloda III. kademe için 1 : 1 oranı gösteriliyor.",
+   "2 : 1 oranında giriş, çıkışın iki katı hızla döner.",
+   "4 : 1 oranında giriş dört kat hızlı döner."
+  ],
+  "image_id": "c-ags-013",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Getriebestufen"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-040",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Dingil diferansiyeli",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki sol virajda tahrik dingilinin hangi tekerleği daha uzun yol alır?",
+  "options": [
+   "Sol tekerlek.",
+   "İkisi de aynı uzunlukta yol alır.",
+   "Sağ tekerlek."
+  ],
+  "correct_index": 2,
+  "explanation": "Sağ tekerlek, yarıçapı daha büyük olan dış yayda ilerler.",
+  "option_explanations": [
+   "Sol tekerlek viraj merkezine daha yakındır.",
+   "Yarıçaplar farklıyken süre aynı olsa da kat edilen yol aynı olmaz.",
+   "Sağ tekerlek, yarıçapı daha büyük olan dış yayda ilerler."
+  ],
+  "image_id": "c-ags-014",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-DIFF"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Achsdifferenzial"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-041",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Dingil diferansiyeli",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Açık dingil diferansiyeli, eşit boyutta ve kaymadan dönen lastiklerle görseldeki virajın alınmasını nasıl sağlar?",
+  "options": [
+   "İki tekerleği aynı devirde dönmeye zorlar.",
+   "Tekerleklerin farklı devirlerle dönmesine izin verir.",
+   "Virajın içindeki tekerleği tahrikten tamamen ayırır."
+  ],
+  "correct_index": 1,
+  "explanation": "Dıştaki tekerlek aynı sürede daha fazla tur atabilir.",
+  "option_explanations": [
+   "Bu durumda iki farklı mesafe kaymadan alınamazdı.",
+   "Dıştaki tekerlek aynı sürede daha fazla tur atabilir.",
+   "Devir farkını karşılamak için böyle bir ayırma gerekmez."
+  ],
+  "image_id": "c-ags-014",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-DIFF"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Achsdifferenzial"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-042",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Dingil diferansiyeli",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Yol tutuşu iyi olan aynı virajda diferansiyelin tamamen kilitlenmesi neye yol açar?",
+  "options": [
+   "Dış tekerlek bağımsız olarak daha hızlı dönebilir.",
+   "İki tekerlek izinin viraj yarıçapı eşit olur.",
+   "Gerekli devir farkı oluşamaz."
+  ],
+  "correct_index": 2,
+  "explanation": "Farklı mesafeler, lastiğin kayması veya aktarma organlarının gerilmesiyle telafi edilmek zorunda kalır.",
+  "option_explanations": [
+   "Kilit iki aks milini aynı devirde dönmeye zorlar.",
+   "Diferansiyel kilitliyken de iz genişliği değişmez.",
+   "Farklı mesafeler, lastiğin kayması veya aktarma organlarının gerilmesiyle telafi edilmek zorunda kalır."
+  ],
+  "image_id": "c-ags-014",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-DIFF"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Achsdifferenzial"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-043",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Otomatikleştirilmiş manuel şanzıman",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Otomatikleştirilmiş manuel şanzıman şemasında hangi bileşen çalışma verilerine göre vites değiştirme komutuna karar verir?",
+  "options": [
+   "Debriyaj aktüatörü.",
+   "Kontrol ünitesi.",
+   "Vites çatalı."
+  ],
+  "correct_index": 1,
+  "explanation": "Giriş sinyallerini işler ve aktüatörleri kumanda eder.",
+  "option_explanations": [
+   "Debriyajı hareket ettirme komutunu uygular.",
+   "Giriş sinyallerini işler ve aktüatörleri kumanda eder.",
+   "Şanzımanda mekanik bir hareket yapar."
+  ],
+  "image_id": "c-ags-015",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-AMT",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Automatisiertes Schaltgetriebe"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-044",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Otomatikleştirilmiş manuel şanzıman",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Bu sistemde hangi aktüatör debriyaj kumandasını hareket ettirir?",
+  "options": [
+   "Aktüatör II.",
+   "Devir sensörü.",
+   "Aktüatör I."
+  ],
+  "correct_index": 2,
+  "explanation": "I, debriyaj ayırma sistemine bağlıdır.",
+  "option_explanations": [
+   "II vites kumandasına bağlıdır.",
+   "Sensör bir ölçüm değeri bildirir; debriyajı hareket ettirmez.",
+   "I, debriyaj ayırma sistemine bağlıdır."
+  ],
+  "image_id": "c-ags-015",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-AMT",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Automatisiertes Schaltgetriebe"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-045",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Otomatikleştirilmiş manuel şanzıman",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Bu otomatikleştirilmiş manuel şanzımanda debriyaj pedalı olmadığı hâlde neden debriyaj gerekir?",
+  "options": [
+   "Dingil dişli oranını sürekli olarak sabit tutmak için.",
+   "Değiştirilebilir tüm dişli kademelerinin yerine geçmek için.",
+   "Kalkış ve vites değişimi sırasında güç aktarımını kesmek ve yeniden bağlamak için."
+  ],
+  "correct_index": 2,
+  "explanation": "Debriyaj kalkışta bağlantıyı kademeli kurar. Vites değişiminde aktüatör, güç aktarımını kesip yeniden sağlayabilir.",
+  "option_explanations": [
+   "Aktarım oranı dişlilerle oluşturulur.",
+   "Değiştirilebilir kademeler şanzımanın parçası olmaya devam eder.",
+   "Debriyaj kalkışta bağlantıyı kademeli kurar. Vites değişiminde aktüatör, güç aktarımını kesip yeniden sağlayabilir."
+  ],
+  "image_id": "c-ags-015",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-AMT",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Automatisiertes Schaltgetriebe"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-046",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Akü grubu",
+  "type": "Berechnung",
+  "difficulty": "Grundlagen",
+  "question": "Görseldeki seri bağlantının iki dış kutbu arasındaki nominal gerilim nedir?",
+  "options": [
+   "12 V",
+   "48 V",
+   "24 V"
+  ],
+  "correct_index": 2,
+  "explanation": "Aynı yönde seri bağlantıda gerilimler toplanır: 12 V + 12 V = 24 V.",
+  "option_explanations": [
+   "Bu, tek bir akünün nominal gerilimidir.",
+   "Bu değer için böyle dört aküyü seri bağlamak gerekir.",
+   "Aynı yönde seri bağlantıda gerilimler toplanır: 12 V + 12 V = 24 V."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Batteriesatz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-047",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Akü grubu",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Görseldeki iki eş aküden oluşan grubun Ah cinsinden nominal kapasitesi nedir?",
+  "options": [
+   "200 Ah",
+   "100 Ah",
+   "50 Ah"
+  ],
+  "correct_index": 1,
+  "explanation": "Seri bağlantıda iki aküden de aynı akım geçer. Kapasite 100 Ah olarak kalır.",
+  "option_explanations": [
+   "Ah değerleri paralel bağlantıda toplanırdı.",
+   "Seri bağlantıda iki aküden de aynı akım geçer. Kapasite 100 Ah olarak kalır.",
+   "Seri bağlantı Ah kapasitesini yarıya düşürmez."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Batteriesatz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-048",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Akü grubu",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Görseldeki akü grubunun tamamı için hesaplanan nominal enerji miktarı nedir?",
+  "options": [
+   "1,2 kWh",
+   "4,8 kWh",
+   "2,4 kWh"
+  ],
+  "correct_index": 2,
+  "explanation": "24 V × 100 Ah = 2400 Wh = 2,4 kWh.",
+  "option_explanations": [
+   "12 V × 100 Ah, iki aküden yalnız birini ifade eder.",
+   "24 V ve 200 Ah ile hesaplamak, gerilim ve kapasiteyi aynı anda iki katına çıkarmak olurdu.",
+   "24 V × 100 Ah = 2400 Wh = 2,4 kWh."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-BAT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Batteriesatz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-049",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Marş ve şarj sistemi",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Dizel motor durmuş. Marş denemesinde marş motoru krank milini döndürüyor. Marş motorunda hangi enerji dönüşümü gerçekleşir?",
+  "options": [
+   "Mekanik dönme enerjisi elektrik enerjisine dönüşür.",
+   "Dizel yakıtın kimyasal enerjisi dönme enerjisine dönüşür.",
+   "Elektrik enerjisi mekanik dönme enerjisine dönüşür."
+  ],
+  "correct_index": 2,
+  "explanation": "Marş motoru, aküden aldığı elektrikle tork üretir.",
+  "option_explanations": [
+   "Bu dönüşüm yönü jeneratör çalışmasına özgüdür.",
+   "Marş motoru yakıt yakmaz.",
+   "Marş motoru, aküden aldığı elektrikle tork üretir."
+  ],
+  "image_id": "c-ags-017",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-GEN",
+   "AGS-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Start- und Ladesystem"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-050",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Marş ve şarj sistemi",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Görseldeki şarj sisteminin jeneratöründe ne olur?",
+  "options": [
+   "Krank milini döndürmek için elektrik gücü kullanılır.",
+   "Elektrik enerjisi bir sonraki marş için kimyasal olarak depolanır.",
+   "Mekanik tahrik gücü elektrik gücüne dönüşür."
+  ],
+  "correct_index": 2,
+  "explanation": "Krank mili, araç elektrik sistemini besleyen jeneratörü döndürür.",
+  "option_explanations": [
+   "Bu, marş motorunun görevidir.",
+   "Bu, akünün şarj sırasındaki görevidir.",
+   "Krank mili, araç elektrik sistemini besleyen jeneratörü döndürür."
+  ],
+  "image_id": "c-ags-017",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-GEN",
+   "AGS-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Start- und Ladesystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-051",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Marş ve şarj sistemi",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Motor çalışıyor. Jeneratör, diğer tüketicilerin ihtiyacından fazla akım üretiyor. Akü şarj kabul edebiliyorsa fazla akım nereye gider?",
+  "options": [
+   "Sürekli dönmekte olan marş pinyonuna.",
+   "Şarj akımı olarak aküye.",
+   "Elektrik enerjisi deposu olarak şasi bağlantısına."
+  ],
+  "correct_index": 1,
+  "explanation": "Akü gelen enerjiyi kimyasal olarak depolayabilir.",
+  "option_explanations": [
+   "Marş motorunun bağlantısı motor çalıştıktan sonra ayrılır.",
+   "Akü gelen enerjiyi kimyasal olarak depolayabilir.",
+   "Şasi bağlantısı akımın dönüş yoludur; şarj enerjisi depolamaz."
+  ],
+  "image_id": "c-ags-017",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-GEN",
+   "AGS-START"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Start- und Ladesystem"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-052",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Araç elektrik sistemindeki tüketiciler",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Hatların ideal olduğu varsayılırsa, açık iki lambanın her birinin uçları arasında hangi gerilim vardır?",
+  "options": [
+   "Her birinde 12 V.",
+   "Her birinde 48 V.",
+   "Her birinde 24 V."
+  ],
+  "correct_index": 2,
+  "explanation": "İki kol da doğrudan aynı iki besleme hattı arasındadır.",
+  "option_explanations": [
+   "Gerilim iki eş tüketici seri bağlandığında bölünebilir.",
+   "Paralel tüketiciler besleme gerilimini artırmaz.",
+   "İki kol da doğrudan aynı iki besleme hattı arasındadır."
+  ],
+  "image_id": "c-ags-018",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-STROM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Verbraucher am Bordnetz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-053",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Araç elektrik sistemindeki tüketiciler",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "I. anahtar açılıyor, II. anahtar kapalı kalıyor. Görseldeki devrede ne olur?",
+  "options": [
+   "Her iki lamba söner.",
+   "II. lamba artık iki kat gerilimle yanar.",
+   "Yalnızca II. lamba yanmaya devam eder."
+  ],
+  "correct_index": 2,
+  "explanation": "II. lambanın paralel kolunda kapalı akım yolu kalır.",
+  "option_explanations": [
+   "I. anahtar yalnız kendi kolunu keser.",
+   "Besleme hatları arasındaki gerilim değişmez.",
+   "II. lambanın paralel kolunda kapalı akım yolu kalır."
+  ],
+  "image_id": "c-ags-018",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-STROM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Verbraucher am Bordnetz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-054",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Araç elektrik sistemindeki tüketiciler",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "I. kol 2 A ve II. kol 3 A çekiyorsa ortak besleme hattından kaç amper geçer?",
+  "options": [
+   "5 A",
+   "3 A",
+   "1 A"
+  ],
+  "correct_index": 0,
+  "explanation": "Kollardaki akımlar toplanır: 2 + 3 = 5 A.",
+  "option_explanations": [
+   "Kollardaki akımlar toplanır: 2 + 3 = 5 A.",
+   "Tek başına daha büyük olan akım, iki kolun tüketimini kapsamaz.",
+   "Akımlar tüketicilere doğru gider ve birbirinden çıkarılmaz."
+  ],
+  "image_id": "c-ags-018",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-STROM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Verbraucher am Bordnetz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-055",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Cam yıkama sistemi",
+  "type": "Schemaauswertung",
+  "difficulty": "Grundlagen",
+  "question": "Şemada depodan ön cama sıvıyı hangi parça gönderir?",
+  "options": [
+   "Elektrikli cam yıkama pompası.",
+   "Silecek motoru.",
+   "Püskürtme memesi."
+  ],
+  "correct_index": 0,
+  "explanation": "Pompa depodan memelere sıvı akışını sağlar.",
+  "option_explanations": [
+   "Pompa depodan memelere sıvı akışını sağlar.",
+   "Motor silecek mekanizmasını hareket ettirir; sıvı pompalamaz.",
+   "Meme püskürtülen sıvının biçimini belirler; sıvı akışını sağlayan parça değildir."
+  ],
+  "image_id": "c-ags-019",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-WASCH",
+   "AGS-WISCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-056",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Cam yıkama sistemi",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Sıvı yolundaki son parçanın görevi nedir?",
+  "options": [
+   "Yıkama sıvısını cama yönlendirmek ve dağıtmak.",
+   "Silecek lastiğini cam üzerinde hareket ettirmek.",
+   "Kullanılan yıkama sıvısını tekrar toplamak."
+  ],
+  "correct_index": 0,
+  "explanation": "Meme, çıkıştaki püskürtme biçimini belirler.",
+  "option_explanations": [
+   "Meme, çıkıştaki püskürtme biçimini belirler.",
+   "Sileceği ayrı bir mekanik tahrik hareket ettirir.",
+   "Gösterilen yol camda sonlanır."
+  ],
+  "image_id": "c-ags-019",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-WASCH",
+   "AGS-WISCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-057",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Cam yıkama sistemi",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Temizlik birlikte başlatıldığı hâlde şemada cama giden iki yol neden var?",
+  "options": [
+   "Silecek lastiği yıkama sıvısının basıncıyla hareket eder.",
+   "Püskürtme memesine sıvı silecek mekanizmasından gelir.",
+   "Sıvı pompalanır; silecek lastiği mekanik olarak hareket ettirilir."
+  ],
+  "correct_index": 2,
+  "explanation": "İki işlev birbirini destekler, ancak farklı tahrik yollarına ihtiyaç duyar.",
+  "option_explanations": [
+   "Şemada sileceği hareket ettiren silecek motorudur.",
+   "Sıvıyı pompadan gelen hortum taşır.",
+   "İki işlev birbirini destekler, ancak farklı tahrik yollarına ihtiyaç duyar."
+  ],
+  "image_id": "c-ags-019",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-WASCH",
+   "AGS-WISCH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Scheibenwaschanlage"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-058",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motor karakteristiği",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Karakteristik değer tablosuna göre motor hangi çalışma noktasında en yüksek torku üretir?",
+  "options": [
+   "I’de.",
+   "II’de.",
+   "III’te."
+  ],
+  "correct_index": 1,
+  "explanation": "1800 Nm, 1400 ve 1500 Nm’den büyüktür.",
+  "option_explanations": [
+   "1400 Nm, II’deki 1800 Nm’den küçüktür.",
+   "1800 Nm, 1400 ve 1500 Nm’den büyüktür.",
+   "Daha yüksek devir her zaman daha yüksek tork anlamına gelmez."
+  ],
+  "image_id": "c-ags-020",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ASA34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorcharakteristik"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-059",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motor karakteristiği",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "III’teki motor gücü II’ye göre nasıldır? Tork × devir karşılaştırması yapın.",
+  "options": [
+   "III’te daha düşüktür.",
+   "III’te daha yüksektir.",
+   "Güç aynıdır."
+  ],
+  "correct_index": 1,
+  "explanation": "1500 × 1800 = 2 700 000, buna karşılık 1800 × 1200 = 2 160 000. Dönüşüm katsayısı aynıdır.",
+  "option_explanations": [
+   "Daha düşük tork, daha yüksek devir sayesinde fazlasıyla telafi edilir.",
+   "1500 × 1800 = 2 700 000, buna karşılık 1800 × 1200 = 2 160 000. Dönüşüm katsayısı aynıdır.",
+   "Tork ile devir çarpımları birbirinden farklıdır."
+  ],
+  "image_id": "c-ags-020",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ASA34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorcharakteristik"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-060",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Motor karakteristiği",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "Motor hangi çalışma noktasında krank milinin bir turunda daha fazla mekanik iş yapar? İlgili tork tur boyunca sabit kalıyor.",
+  "options": [
+   "İkisinde de aynı.",
+   "I’de II’den fazla.",
+   "II’de I’den fazla."
+  ],
+  "correct_index": 2,
+  "explanation": "Dönme açısı aynıysa tork büyüdükçe yapılan iş artar. 1800 Nm, 1400 Nm’den büyüktür.",
+  "option_explanations": [
+   "Dönme açısının aynı olması tek başına yapılan işi belirlemez.",
+   "Aynı açıda I’deki düşük tork daha az iş yapar.",
+   "Dönme açısı aynıysa tork büyüdükçe yapılan iş artar. 1800 Nm, 1400 Nm’den büyüktür."
+  ],
+  "image_id": "c-ags-020",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ASA34"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Motorcharakteristik"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-061",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kendiliğinden tutuşma",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Dizel motor ilk çalıştırılırken önce yalnızca havayı sıkıştırır. Püskürtülen dizel yakıtın daha sonra yanmasını ne başlatır?",
+  "options": [
+   "Enjektörde bir kıvılcım.",
+   "Yakıt deposundaki basınç.",
+   "Sıkıştırılan havanın yüksek sıcaklığı."
+  ],
+  "correct_index": 2,
+  "explanation": "İnce damlacıklar hâlinde püskürtülen yakıt kısa bir gecikmeyle sıcak havada kendiliğinden tutuşur.",
+  "option_explanations": [
+   "Enjektör yakıtı ince damlacıklar hâline getirir; kıvılcım üretmez.",
+   "Depo basıncı silindirdeki havayı tutuşma sıcaklığına kadar ısıtmaz.",
+   "İnce damlacıklar hâlinde püskürtülen yakıt kısa bir gecikmeyle sıcak havada kendiliğinden tutuşur."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR",
+   "AGS-GLUEH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Selbstzündung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-062",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Kızdırma bujisi",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundlagen",
+  "question": "Kızdırma bujisi bulunan dizel motorda bu parça soğuk çalıştırma sırasında ne yapar?",
+  "options": [
+   "Her püskürtmede bir kıvılcımla yakıtı ateşler.",
+   "Kendiliğinden tutuşmaya yardımcı olmak için ek ısı sağlar.",
+   "İlk çalışma için az miktarda dizel yakıt püskürtür."
+  ],
+  "correct_index": 1,
+  "explanation": "Isıtıcı eleman soğuk çalıştırma koşullarında yanmayı kolaylaştırır.",
+  "option_explanations": [
+   "Kızdırma bujisi yüzeyini ısıtır; zamanlamalı ateşleme kıvılcımı oluşturmaz.",
+   "Isıtıcı eleman soğuk çalıştırma koşullarında yanmayı kolaylaştırır.",
+   "Yakıtı dozlayıp püskürten parça enjektördür."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-GLUEH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Glühkerze"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-063",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Dıştan ateşleme",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Araç tanımına göre gaz yakıtlı kamyonda dıştan ateşlemeli Otto motoru var. Normal yanmayı ne başlatır?",
+  "options": [
+   "Sürekli açık alev olarak kızdırma bujisi.",
+   "Yalnızca sıkıştırmayla gazın kendiliğinden tutuşması.",
+   "Ateşleme bujisinde zamanlaması kontrol edilen kıvılcım."
+  ],
+  "correct_index": 2,
+  "explanation": "Kıvılcım, tutuşabilir gaz-hava karışımını ateşler.",
+  "option_explanations": [
+   "Kızdırma açık alev değildir ve burada öngörülen ateşleme yöntemi de değildir.",
+   "Tanımlanan motor dıştan ateşlemeli olarak çalışır.",
+   "Kıvılcım, tutuşabilir gaz-hava karışımını ateşler."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-FUNK"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Fremdzündung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-064",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Volan",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "İki iş zamanı arasında silindir yanmayla yeni iş üretmez. Krank milinin daha düzgün dönmeye devam etmesine ne yardımcı olur?",
+  "options": [
+   "Ortak yakıt rampasında depolanan yakıt.",
+   "Volanda depolanan hareket enerjisi.",
+   "Yalnızca supap yaylarının ön germesi."
+  ],
+  "correct_index": 1,
+  "explanation": "Dönen kütle enerji alır ve çevrim sırasında geri verir.",
+  "option_explanations": [
+   "Rampa, krank milinin dönme hareketini değil, basınçlı yakıtı depolar.",
+   "Dönen kütle enerji alır ve çevrim sırasında geri verir.",
+   "Supap yayları supapları kapatır; volanın dönen kütlesinin yerini tutmaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-SCHWUNG"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Schwungrad"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-065",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Supap mekanizması",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Mekanik supap mekanizması, supapların açılmasını piston hareketiyle hangi parça sayesinde eşzamanlar?",
+  "options": [
+   "Tekerlek devriyle eşzamanlı kardan miliyle.",
+   "Krank miliyle eşzamanlı eksantrik miliyle.",
+   "Radyatör fanının devriyle."
+  ],
+  "correct_index": 1,
+  "explanation": "Eksantrik çıkıntılarının konumu, çalışma çevriminde supapların ne zaman hareket edeceğini belirler.",
+  "option_explanations": [
+   "Tekerlek devri, vites seçimiyle supap zamanlamasından bağımsız değişebilir.",
+   "Eksantrik çıkıntılarının konumu, çalışma çevriminde supapların ne zaman hareket edeceğini belirler.",
+   "Soğutma havası ihtiyacı, supap zamanlamasını belirlemez."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-MOTOR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Ventiltrieb"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-066",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Viskozite",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundlagen",
+  "question": "Motor yağının viskozitesi hangi özelliğini ifade eder?",
+  "options": [
+   "Kilogram başına ısı kapasitesini.",
+   "Akmaya karşı direncini.",
+   "Litre başına kütlesini."
+  ],
+  "correct_index": 1,
+  "explanation": "Viskozite, belirli bir sıcaklıktaki akış davranışını ifade eder.",
+  "option_explanations": [
+   "Bu, sıcaklığı değiştirmek için gereken ısıyı ifade eder.",
+   "Viskozite, belirli bir sıcaklıktaki akış davranışını ifade eder.",
+   "Birim hacim başına kütle yoğunluğu ifade eder."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-VISKO"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Viskosität"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-067",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Genleşme deposu",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Kapalı soğutma sisteminde neden genleşme alanı olan bir genleşme deposu bulunur?",
+  "options": [
+   "Depo, motorun bütün ısısını havaya vermek zorundadır.",
+   "Depo motor supaplarının açılma anını belirler.",
+   "Soğutma sıvısının hacmi ısınınca artabilir."
+  ],
+  "correct_index": 2,
+  "explanation": "Genleşme alanı, devredeki sıvının hacim değişimini karşılar.",
+  "option_explanations": [
+   "Havaya aktarılan ısının büyük bölümü radyatörden atılır.",
+   "Bu anı supap mekanizması ayarlar.",
+   "Genleşme alanı, devredeki sıvının hacim değişimini karşılar."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Ausgleichsbehälter"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-068",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Soğutma sıvısı katkıları",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Bu kullanım için onaylı bir soğutma sıvısı katkısı, karışımın ısı taşımasına ek olarak hangi iki görevi yerine getirir?",
+  "options": [
+   "Donma ve korozyon koruması.",
+   "Pompa devrini ve sistem basıncını düzenleme.",
+   "Fanı ve termostatı kumanda etme."
+  ],
+  "correct_index": 0,
+  "explanation": "Uygun karışım donmayı önler ve soğutma devresindeki malzemeleri korur.",
+  "option_explanations": [
+   "Uygun karışım donmayı önler ve soğutma devresindeki malzemeleri korur.",
+   "Pompayı tahrik etmek ve basıncı düzenlemek, ilgili parçaların görevleridir.",
+   "Sıcaklığı, bu iş için tasarlanmış parçalar düzenler."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUEHL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Kühlmittelzusätze"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-069",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Tork konvertörü",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Konvertörün pompa çarkının görevi kuru sürtünme diskinin görevinden nasıl ayrılır?",
+  "options": [
+   "Pompa çarkı yağı hızlandırır ve bu yolla türbin çarkına güç aktarır.",
+   "Pompa çarkı kuru balataları türbin çarkına bastırır.",
+   "Pompa çarkı kaydırılarak bir dişli çifti seçilir."
+  ],
+  "correct_index": 0,
+  "explanation": "Kilitleme devrede değilken konvertör, hareketli sıvı üzerinden güç aktarır.",
+  "option_explanations": [
+   "Kilitleme devrede değilken konvertör, hareketli sıvı üzerinden güç aktarır.",
+   "Bu, hidrodinamik çalışma ilkesi değildir.",
+   "Vites seçimi, konvertörde güç aktarımından farklı bir görevdir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WANDLER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Drehmomentwandler"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-070",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Konvertör kilitlemesi",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Tork konvertörünün kilitleme kavraması tam kapalıyken hangi etki oluşur?",
+  "options": [
+   "Pompa çarkı ile türbin çarkı arasındaki kayma artar.",
+   "Giriş ve çıkış mekanik olarak bağlanır, konvertördeki kayma önlenir.",
+   "Motor şanzımandan tamamen ayrılır."
+  ],
+  "correct_index": 1,
+  "explanation": "Güç akışı hidrodinamik aktarım yolunu atlayabilir.",
+  "option_explanations": [
+   "Kapalı mekanik bağlantı devirleri eşitler.",
+   "Güç akışı hidrodinamik aktarım yolunu atlayabilir.",
+   "Kilitlemenin kendisi, mekanik bağlantıyı kurar."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-WANDLER",
+   "AGS-KUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Wandlerüberbrückung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-071",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Boş vites",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Motor çalışıyor, debriyaj kavramış ve şanzıman boşta. Neden tekerleklere kadar kesintisiz tahrik oluşmaz?",
+  "options": [
+   "Diferansiyel boş viteste her iki aks milini ayırır.",
+   "Şanzıman giriş milini çıkışa bağlayan bir sürüş vitesi takılı değildir.",
+   "Motor çalışırken krank mili durur."
+  ],
+  "correct_index": 1,
+  "explanation": "Giriş mili motorla birlikte döner. Boşta, torku çıkış miline ileten bir sürüş vitesi yoktur.",
+  "option_explanations": [
+   "Kesinti daha şanzımanın içinde oluşur.",
+   "Giriş mili motorla birlikte döner. Boşta, torku çıkış miline ileten bir sürüş vitesi yoktur.",
+   "Çalışan pistonlu motorun krank mili döner."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-KUP",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Neutralstellung"
+  ],
+  "version": 2
+ },
+ {
+  "id": "C-AGS-072",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Hat koruması",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Bir elektrik tüketicisinin kolunda uygun boyutlandırılmış eriyen sigorta ne işe yarar?",
+  "options": [
+   "Gerilimi sürekli olarak üzerinde yazan amper değerine sınırlar.",
+   "İlk çalıştırma için kısa süreli akım depolar.",
+   "Aşırı akım yeterince büyük ve uzun süreliyse devreyi keser."
+  ],
+  "correct_index": 2,
+  "explanation": "Böylece hat, izin verilmeyen ölçüde ısınmaya karşı korunur.",
+  "option_explanations": [
+   "Amper, akım şiddetini ifade eder. Eriyen sigorta gerilim düzenleyicisi değildir.",
+   "Sigorta enerji deposu değildir.",
+   "Böylece hat, izin verilmeyen ölçüde ısınmaya karşı korunur."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-SICH"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Leitungsschutz"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-073",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Gerilim düzenleme",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Motor devri değişirken elektrik beslemesi uygun kalsın diye jeneratör regülatörü hangi büyüklüğü etkiler?",
+  "options": [
+   "Jeneratörün uyartımını ve dolayısıyla çıkış gerilimini.",
+   "Takılı sürüş vitesinin aktarım oranını.",
+   "Marş pinyonunun aktarım oranını."
+  ],
+  "correct_index": 0,
+  "explanation": "Regülatör, jeneratörün çıkışını işletim koşullarına uyarlar.",
+  "option_explanations": [
+   "Regülatör, jeneratörün çıkışını işletim koşullarına uyarlar.",
+   "Bu, şanzımanın bir işlevidir.",
+   "Normal sürüş sırasında marş motoru devrede değildir."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-REGLER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Spannungsregelung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-074",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Şasi bağlantısı",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Eksi kutbu şasiye bağlı bir kamyonda lambaya yalnızca artı kablosu gidiyor. Kapalı akım yolu nasıl oluşabilir?",
+  "options": [
+   "İletken şasi bağlantısı üzerinden eksi kutba dönerek.",
+   "Lastiklerden yol yüzeyine, oradan aküye dönerek.",
+   "İkinci akü kutbuna bağlantı olmadan yalnız artı kablosu üzerinden."
+  ],
+  "correct_index": 0,
+  "explanation": "Araç şasisi ve şasi kablosu dönüş yolunu oluşturur.",
+  "option_explanations": [
+   "Araç şasisi ve şasi kablosu dönüş yolunu oluşturur.",
+   "Araç elektrik devresinin dönüş yolu olarak yol yüzeyi kullanılmaz.",
+   "Dönüş yolu olmayan tek bağlantı devreyi kapatmaz."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "AGS-MASSE"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Masseverbindung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-075",
+  "category": "C",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Toplam aktarım oranı",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Sürüş vitesinin redüksiyon oranı 3 : 1, ardından gelen dingil tahrikinin oranı 4 : 1. Düz sürüşte tekerleğin her turunda şanzıman girişi kaç tur döner?",
+  "options": [
+   "7 tur.",
+   "12 tur.",
+   "4 tur."
+  ],
+  "correct_index": 1,
+  "explanation": "Redüksiyonlar art arda etki eder. Tekerleğin bir turu için giriş 3 × 4 = 12 tur atar.",
+  "option_explanations": [
+   "Kademelerin oranları çarpılır. 3 + 4 toplamı güç aktarım yolunu ifade etmez.",
+   "Redüksiyonlar art arda etki eder. Tekerleğin bir turu için giriş 3 × 4 = 12 tur atar.",
+   "Bu, yalnızca dingil tahrikini hesaba katar ve takılı vitesi atlar."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-ZAHN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "academy_ref": null,
+  "reuse_tags": [
+   "Gesamtübersetzung"
+  ],
+  "version": 1
+ },
+ {
+  "id": "C-AGS-076",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Common Rail sisteminde basınç geri bildirimi",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Kontrol ünitesi ortak yakıt rampasındaki gerçek basıncı hedef değerle karşılaştıracak. Rampa basınç sensörü değeri hangi işaretli parçada ölçer?",
+  "options": [
+   "I numaralı ölçüm noktasında.",
+   "II numaralı ölçüm noktasında.",
+   "III numaralı ölçüm noktasında."
+  ],
+  "correct_index": 1,
+  "explanation": "II ortak yakıt rampasını gösterir. Burada ölçülen basınç, düzenleme için geri bildirim olarak kullanılır.",
+  "option_explanations": [
+   "Pompa girişi, yüksek basıncın oluşturulduğu noktadan önce yer alır.",
+   "II ortak yakıt rampasını gösterir. Burada ölçülen basınç, düzenleme için geri bildirim olarak kullanılır.",
+   "Enjektör çıkışı, ortak rampadaki basıncın ölçüm noktası değildir."
+  ],
+  "image_id": "c-ags-004",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "AGS-RAIL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Druckrückmeldung beim Common Rail"
+  ]
+ },
+ {
+  "id": "C-AGS-077",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Dizel motorda ön püskürtme",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Şema tek çalışma çevriminde aynı enjektörün iki püskürtme darbesini gösteriyor. Ana püskürtmeden önceki I numaralı darbede verilen az miktarda yakıtın amacı nedir?",
+  "options": [
+   "Ana yanma tamamlandıktan sonra egzoz sıcaklığını yükseltmek.",
+   "Bu çevrim için öngörülen dizel yakıtın tamamını baştan püskürtmek.",
+   "Ana yakıt miktarının yanmaya daha yumuşak başlamasını sağlamak."
+  ],
+  "correct_index": 2,
+  "explanation": "Küçük bir ön püskürtme, ana yanmadaki basınç artışını ve yanma sesini azaltabilir.",
+  "option_explanations": [
+   "Sonradan püskürtme ana püskürtmeden sonra olurdu.",
+   "Şemada daha büyük yakıt miktarını II numaralı darbe verir.",
+   "Küçük bir ön püskürtme, ana yanmadaki basınç artışını ve yanma sesini azaltabilir."
+  ],
+  "image_id": "c-res-impuls",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "RES-PILOT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Voreinspritzung im Dieselmotor"
+  ]
+ },
+ {
+  "id": "C-AGS-078",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Pistonun yağla soğutulması",
+  "type": "Schemaauswertung",
+  "difficulty": "Anwendung",
+  "question": "Alttan püskürtülen yağ I numaralı parçaya çarpıyor. Yağ neden bu noktaya yönlendirilir?",
+  "options": [
+   "Yanma odasını emme kanalına karşı sızdırmaz kılmak için.",
+   "Yanma odasındaki püskürtme basıncını ayarlamak için.",
+   "Pistonun alt yüzeyinden ısı almak için."
+  ],
+  "correct_index": 2,
+  "explanation": "Yağ, sıcak pistonun ısısını alır ve yağlama devresine geri döner.",
+  "option_explanations": [
+   "Yağ püskürtmesi supabın sızdırmazlığını sağlamaz.",
+   "Püskürtme basıncını yakıt sistemi oluşturur.",
+   "Yağ, sıcak pistonun ısısını alır ve yağlama devresine geri döner."
+  ],
+  "image_id": "c-ags-002",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA24",
+   "RES-KOLBEN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 2,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Ölkühlung des Kolbens"
+  ]
+ },
+ {
+  "id": "C-AGS-079",
+  "category": "C",
+  "category_code": "2.11",
+  "category_path": "questions/C/aggregate-und-systeme",
+  "locale": "tr",
+  "objective_id": "VZV-AN11-II-2.11",
+  "topic": "Marş akülerinin dengesiz yüklenmesi",
+  "type": "Schemaauswertung",
+  "difficulty": "Prüfungstraining",
+  "question": "12 V’luk bir tüketicinin görseldeki grupta yalnız sol aküye bağlanması öneriliyor. Neden aracın bu iş için öngörülen 24/12 V beslemesi tercih edilmelidir?",
+  "options": [
+   "Tek aküden besleme iki aküyü farklı miktarlarda boşaltır.",
+   "Tek aküden besleme 12 V’luk tüketiciye 24 V verir.",
+   "Tek aküden besleme iki aküyü bütün tüketiciler için paralel bağlar."
+  ],
+  "correct_index": 0,
+  "explanation": "Ek akımı yalnızca sol akü sağlardı. Uygun dönüştürücü ise grubun tamamını kullanır.",
+  "option_explanations": [
+   "Ek akımı yalnızca sol akü sağlardı. Uygun dönüştürücü ise grubun tamamını kullanır.",
+   "Tek bir akünün kutupları arasında burada akünün nominal gerilimi olan 12 V bulunur.",
+   "Bir aküye ek tüketici bağlamak akülerin kendi arasındaki bağlantıyı paralel hâle getirmez."
+  ],
+  "image_id": "c-ags-016",
+  "source_refs": [
+   "AGS-VZV",
+   "AGS-ASA25",
+   "RES-BATT"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_tr": "draft"
+  },
+  "version": 1,
+  "academy_ref": null,
+  "reuse_tags": [
+   "Unsymmetrische Belastung der Starterbatterien"
+  ]
+ }
+]

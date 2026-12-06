@@ -2742,9 +2742,9 @@
    "4,30 t."
   ],
   "correct_index": 0,
-  "explanation": "Araç 6,4 + 10,8 = 17,2 t ağırlığındadır. Bunun yüzde 20’si 0,20 × 17,2 = 3,44 t’dir.",
+  "explanation": "Araç 6,4 + 10,8 = 17,2 t ağırlığındadır. Bundan 0,20 × 17,2 = 3,44 t elde edilir.",
   "option_explanations": [
-   "Araç 6,4 + 10,8 = 17,2 t ağırlığındadır. Bunun yüzde 20’si 0,20 × 17,2 = 3,44 t’dir.",
+   "Araç 6,4 + 10,8 = 17,2 t ağırlığındadır. Bundan 0,20 × 17,2 = 3,44 t elde edilir.",
    "3,60 t, izin verilen 18 t toplam ağırlığın yüzde 20’sidir. Esas alınan değer fiilî ağırlıktır.",
    "4,30 t yüzde 25’e karşılık gelir. Burada yönlendirme dingili kuralı inceleniyor."
   ],

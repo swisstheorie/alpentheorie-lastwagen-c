@@ -35,3 +35,5 @@ Task 019 sonrası onaylı görselleri mevcut `image_id`, kategori ve yol ile kar
 | `C-SBH-031` | `sichtbehinderungen/images/c-res-spiegel.webp` | — | `image_id`, dört dilde görsel açıklaması; değişen görsel ipucu varsa kök/seçenek/gerekçe |
 
 Mevcut 001–008 WebP etiketlerinin bir bölümü hâlâ Almancadır. Bu liste Task 017’nin hedefli işaretlerini kapsar; Task 019 başka bir varlığı değiştirirse aynı karşılaştırma o varlık ve bağlı sorular için de yapılmalıdır. Yeni görseller görülmeden uygunluk veya uzman onayı verilmez.
+
+Aynı kimlik iki kategoride yer alabilir: `c-res-holz` (002/005) ve `c-rad-002` (004/013). Açıklama ve yol eşleştirmesinde global `image_id` yerine `(kategori, image_id)` çifti kullanılmalıdır.

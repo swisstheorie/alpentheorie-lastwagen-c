@@ -1,0 +1,23 @@
+{
+ "c-ags-001": "I–IV evreleri, piston hareket yönü ve supap konumlarıyla tabloda gösteriliyor.",
+ "c-ags-002": "I pistonu, II biyel kolunu, III krank milinin dönüş eksenini gösteriyor. Biyel muylusu eksenden kaçık.",
+ "c-ags-003": "Hava filtresi, kompresör ve şarj havası soğutucusu silindire bağlı. Egzoz gazı silindirden türbine akıyor. Ortak mil kesik çizgiyle gösterilmiş.",
+ "c-ags-004": "Solda I ve ondan II’ye giden hat. II’den, III ile işaretlenmiş üç parçaya üç hat çıkıyor.",
+ "c-ags-005": "Yakıt soldan I filtre malzemesinden geçerek yüksek basınç pompasına gidiyor. Ayrılan akış II toplama haznesine iniyor.",
+ "c-ags-006": "Pompa, motor ve termostat. Üst dönüş yolu radyatörden, alt dönüş yolu baypas hattından geçiyor.",
+ "c-ags-007": "Kanatçıklı boru ağı. Soğutma sıvısı girişte 90 °C, çıkışta 82 °C; yandan giren hava 20 °C.",
+ "c-ags-008": "Yağ karteri, pompa, filtre ve yatak yönlü bir devre oluşturuyor; akış yataktan kartere dönüyor.",
+ "c-ags-009": "Ters yönlü akışa sahip iki ayrı kanal. Motor yağı kendi girişinde 105 °C, soğutma sıvısı kendi girişinde 80 °C.",
+ "c-ags-010": "Motor tarafı/vites kutusu tarafı ölçümleri, dev/dak: I 800/0, II 1100/600, III 1200/1200.",
+ "c-ags-011": "Motor, I, vites kutusu, II ve III ardışık. III’ten sol ve sağ tekerleğe birer çıkış gidiyor.",
+ "c-ags-012": "I küçük tahrik dişlisi 20 dişli, II büyük çıkış dişlisi 60 dişli; dış dişleri doğrudan birbirine geçiyor.",
+ "c-ags-013": "I–III kademeleri: bir çıkış devri başına dört, iki veya bir giriş devri.",
+ "c-ags-014": "Dingil sol virajın başlangıcında, viraj merkezi solda. Eş merkezli iki iz var; sağdaki dış iz.",
+ "c-ags-015": "Devir sinyalleri ve iki aktüatörle kontrol ünitesi. I debriyaj ayırma düzenine, II vites değiştirme düzenine etki ediyor.",
+ "c-ags-016": "Her biri 12 V ve 100 Ah olan iki akü. Soldakinin artı kutbu sağdakinin eksi kutbuna bağlı.",
+ "c-ags-017": "İki ayrı sıra marş ve şarj sırasındaki parçaları gösteriyor. Üst sırada marş motoru krank miline bağlı.",
+ "c-ags-018": "Artı kutup ile şasi arasında iki paralel lamba kolu. Her birinin ayrı, kapalı bir anahtarı var.",
+ "c-ags-019": "Üstte sıvı hattı depodan pompaya, oradan püskürtme memesine gidiyor. Altta mekanik aktarım silecek motorundan silecek lastiğine gidiyor.",
+ "c-ags-020": "I, II ve III örnek değerleri: motor devirleri 900, 1200, 1800 dev/dak; torklar sırasıyla 1400, 1800, 1500 Nm.",
+ "c-res-impuls": "Kısa ve küçük I darbesi, daha büyük II ana darbesinden önce oluşuyor."
+}

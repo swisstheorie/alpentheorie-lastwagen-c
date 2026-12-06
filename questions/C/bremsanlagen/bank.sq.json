@@ -1,0 +1,2632 @@
+[
+ {
+  "id": "C-BRA-001",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Luftversorgung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Në cilën pjesë puna mekanike e mekanizmit të lëvizjes shndërrohet në rritje të presionit të ajrit?",
+  "options": [
+   "Te B.",
+   "Te A.",
+   "Te C."
+  ],
+  "correct_index": 1,
+  "explanation": "Kompresori ngjesh ajrin që thith.",
+  "option_explanations": [
+   "Tharësi largon lagështinë nga ajri.",
+   "Kompresori ngjesh ajrin që thith.",
+   "Rezervuari ruan ajrin tashmë të ngjeshur."
+  ],
+  "image_id": "c-bra-s01",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-002",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Luftversorgung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Cilin problem duhet të pakësojë përbërësi B, veçanërisht në kushte ngrice?",
+  "options": [
+   "Formimin e akullit në valvulat pneumatike.",
+   "Dobësimin e fërkimit në disqet e nxehta.",
+   "Bllokimin e një rrote mbi të cilën është ulur ngarkesa."
+  ],
+  "correct_index": 0,
+  "explanation": "Më pak lagështi do të thotë më pak kondensat që mund të ngrijë.",
+  "option_explanations": [
+   "Më pak lagështi do të thotë më pak kondensat që mund të ngrijë.",
+   "Tharësi nuk ndikon në temperaturën e frenave të rrotave.",
+   "Për këtë shërben sistemi i kontrollit të rrëshqitjes."
+  ],
+  "image_id": "c-bra-s01",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-003",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Luftversorgung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Pse një frenim i vetëm me frenin e shërbimit mund të furnizohet drejtpërdrejt nga C edhe kur kompresori nuk po furnizon me ajër?",
+  "options": [
+   "Tharësi vazhdon të furnizojë me ajër gjatë frenimit.",
+   "Në çdo shtypje pedali i frenit ngjesh ajrin e nevojshëm.",
+   "Ajri i ngjeshur është gati si rezervë energjie."
+  ],
+  "correct_index": 2,
+  "explanation": "Rezervuari mbulon nevojën e çastit të frenit për ajër.",
+  "option_explanations": [
+   "Tharja nuk e zëvendëson ngjeshjen.",
+   "Pedali dozon furnizimin nga rezerva.",
+   "Rezervuari mbulon nevojën e çastit të frenit për ajër."
+  ],
+  "image_id": "c-bra-s01",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-004",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Förderregelung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Kompresori është ndalur në 10,0 bar. Presioni zbret në 9,0 bar. Çfarë pritet nga rregullimi me dy pragje i paraqitur?",
+  "options": [
+   "Furnizimi rifillon në 9,0 bar.",
+   "Rregullatori e zbraz rezervuarin deri në 8,0 bar.",
+   "Furnizimi mbetet i ndërprerë për momentin."
+  ],
+  "correct_index": 2,
+  "explanation": "Kur presioni bie, furnizimi rifillon vetëm në pragun e poshtëm.",
+  "option_explanations": [
+   "Vlera e mesit nuk është prag kyçjeje ose shkyçjeje.",
+   "Rregullatori komandon furnizimin dhe nuk detyron një ulje të tillë të presionit.",
+   "Kur presioni bie, furnizimi rifillon vetëm në pragun e poshtëm."
+  ],
+  "image_id": "c-bra-s02",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-005",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Förderregelung",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Sa është diferenca midis pragjeve të ndezjes dhe të ndaljes në shembullin e paraqitur?",
+  "options": [
+   "8,0 bar",
+   "2,0 bar",
+   "9,0 bar"
+  ],
+  "correct_index": 1,
+  "explanation": "10,0 − 8,0 = 2,0 bar.",
+  "option_explanations": [
+   "Ky është presioni i rifillimit, jo diferenca midis pragjeve.",
+   "10,0 − 8,0 = 2,0 bar.",
+   "Kjo është vlera e mesit midis dy pragjeve."
+  ],
+  "image_id": "c-bra-s02",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-006",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Förderregelung",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Gjatë mbushjes presioni rritet deri në 8,5 bar. Drejtuesi pret që kompresori të ndalet tashmë. Cila vlerë është vendimtare?",
+  "options": [
+   "Vlera e fundit e matur, 8,5 bar.",
+   "Pragu i sipërm prej 10,0 bar.",
+   "Pragu i poshtëm prej 8,0 bar."
+  ],
+  "correct_index": 1,
+  "explanation": "Gjatë mbushjes vlen pragu i ndërprerjes.",
+  "option_explanations": [
+   "Një vlerë ndërmjetëse nuk shkakton kalim nga një gjendje në tjetrën në këtë sistem rregullimi.",
+   "Gjatë mbushjes vlen pragu i ndërprerjes.",
+   "Ky prag përcakton rifillimin e furnizimit kur presioni bie."
+  ],
+  "image_id": "c-bra-s02",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-007",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Zwei Vorratskreise",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Pse dy rezervat e ajrit në skemë janë të mbrojtura nga njëra-tjetra?",
+  "options": [
+   "Qarku i dytë duhet t’i shërbejë vetëm frenit të parkimit.",
+   "Të dy rezervuarët duhet të zbrazen njësoj shpejt në rast rrjedhjeje.",
+   "Humbja e presionit në njërin qark nuk duhet ta zbrazë plotësisht tjetrin."
+  ],
+  "correct_index": 2,
+  "explanation": "Ndarja ruan një rezervë ajri për funksionin e mbetur të frenimit.",
+  "option_explanations": [
+   "Këtu janë paraqitur dy qarqe të frenit të shërbimit.",
+   "Funksioni mbrojtës ka për qëllim pikërisht të kufizojë këtë humbje të përbashkët të presionit.",
+   "Ndarja ruan një rezervë ajri për funksionin e mbetur të frenimit."
+  ],
+  "image_id": "c-bra-s03",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-008",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Zwei Vorratskreise",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Qarku I humb presion gjatë lëvizjes, ndërsa qarku II mbetet i mbushur. Çfarë ndodh me efektin e frenimit?",
+  "options": [
+   "Me uljen e parë të presionit humbet i gjithë efekti i frenit të shërbimit.",
+   "Një efekt frenimi mund të mbetet, por efekti i plotë nuk është i sigurt.",
+   "Fuqia e frenimit mbetet në çdo rast e plotë."
+  ],
+  "correct_index": 1,
+  "explanation": "Qarku i mbetur vepron vetëm nëpërmjet frenave që i përkasin atij.",
+  "option_explanations": [
+   "Rezerva e dytë e mbrojtur mund të lejojë ende frenimin.",
+   "Qarku i mbetur vepron vetëm nëpërmjet frenave që i përkasin atij.",
+   "Një qark funksional nuk i zëvendëson plotësisht frenat që kanë dalë jashtë funksionit."
+  ],
+  "image_id": "c-bra-s03",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-009",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Zwei Vorratskreise",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Cili tregues do ta fshihte gjendjen e qarkut I, po të krahasoheshin dy rezervat?",
+  "options": [
+   "Një vlerë e veçantë e presionit për qarkun I.",
+   "Dy vlera të ndara të presionit me shënimin e qarkut përkatës.",
+   "Një tregues vetëm për presionin e qarkut II."
+  ],
+  "correct_index": 2,
+  "explanation": "Qarku funksional mund të vazhdojë të tregojë presion normal.",
+  "option_explanations": [
+   "Ai tregon drejtpërdrejt gjendjen e rezervës në fjalë.",
+   "Kështu dallohet ndryshimi midis qarqeve.",
+   "Qarku funksional mund të vazhdojë të tregojë presion normal."
+  ],
+  "image_id": "c-bra-s03",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-010",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anzeige vor der Abfahrt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Kontrolli i detyrueshëm i presionit bëhet me mjetin të siguruar kundër lëvizjes. Çfarë vendimi del nga të dy treguesit?",
+  "options": [
+   "Të niseni, sepse mesatarja është saktësisht 7,0 bar.",
+   "Të niseni, sepse qarku I ka presion mbi vlerën e kërkuar.",
+   "Ta lini mjetin të siguruar, derisa edhe qarku II të arrijë vlerën e përcaktuar."
+  ],
+  "correct_index": 2,
+  "explanation": "Kërkesa vlen për secilin qark veçmas.",
+  "option_explanations": [
+   "Një mesatare nuk e zëvendëson verifikimin që të dy qarqet plotësojnë pragun e nisjes.",
+   "Rezerva në I nuk e kompenson presionin tepër të ulët në II.",
+   "Kërkesa vlen për secilin qark veçmas."
+  ],
+  "image_id": "c-bra-s04",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-011",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anzeige vor der Abfahrt",
+  "type": "Berechnung",
+  "difficulty": "Grundwissen",
+  "question": "Sa presion i mungon qarkut me presion më të ulët për të arritur pragun e nisjes për këtë mjet?",
+  "options": [
+   "0,4 bar",
+   "1,2 bar",
+   "0,6 bar"
+  ],
+  "correct_index": 2,
+  "explanation": "7,0 − 6,4 = 0,6 bar.",
+  "option_explanations": [
+   "Me 0,4 bar më shumë do të arriheshin vetëm 6,8 bar.",
+   "Kjo është diferenca midis dy vlerave të treguara.",
+   "7,0 − 6,4 = 0,6 bar."
+  ],
+  "image_id": "c-bra-s04",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-012",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anzeige vor der Abfahrt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Presioni i qarkut II rritet në 7,2 bar. Paralajmërimi i kuq i frenave mbetet aktiv pas vetëkontrollit të parashikuar. Çfarë vendosni?",
+  "options": [
+   "E lini mjetin të siguruar dhe verifikoni shkakun e paralajmërimit sipas udhëzimeve.",
+   "Niseni, sepse të dyja vlerat tani janë mbi pragun e nisjes.",
+   "E rillogaritni mesataren dhe niseni nëse është mbi 7 bar."
+  ],
+  "correct_index": 0,
+  "explanation": "Vetëm presioni i mjaftueshëm në rezervuar nuk shpjegon pse paralajmërimi i frenave mbetet aktiv.",
+  "option_explanations": [
+   "Vetëm presioni i mjaftueshëm në rezervuar nuk shpjegon pse paralajmërimi i frenave mbetet aktiv.",
+   "Vlerat nuk e zhvlerësojnë paralajmërimin që mbetet aktiv.",
+   "Mesatarja nuk jep informacion për shkakun e paralajmërimit."
+  ],
+  "image_id": "c-bra-s04",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-013",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Betriebsbremsung",
+  "type": "Situation",
+  "difficulty": "Grundwissen",
+  "question": "Drejtuesi e mban pedalin në një pozicion të ndërmjetëm. Çfarë funksioni ka pika 2 në sistemin konvencional?",
+  "options": [
+   "Përcjell të gjithë presionin e rezervës sa herë që pedali shtypet.",
+   "Rimbush rezervuarin kur shtypet pedali.",
+   "Rregullon presionin e frenimit në përputhje me shtypjen e pedalit."
+  ],
+  "correct_index": 2,
+  "explanation": "Valvula dozon kalimin e ajrit nga rezerva në anën e punës.",
+  "option_explanations": [
+   "Frenimi i shërbimit duhet të mund të dozohet me nivele të ndryshme presioni.",
+   "Me këtë merret sistemi i furnizimit me ajër.",
+   "Valvula dozon kalimin e ajrit nga rezerva në anën e punës."
+  ],
+  "image_id": "c-bra-s05",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-014",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Betriebsbremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Cili shndërrim i energjisë ndodh te pika 3?",
+  "options": [
+   "Rrotullimi i rrotës prodhon rrymë elektrike komanduese.",
+   "Presioni i ajrit prodhon forcë mekanike veprimi.",
+   "Forca në pedal krijon presion në rezervuar."
+  ],
+  "correct_index": 1,
+  "explanation": "Presioni vepron mbi membranën dhe lëviz shufrën shtytëse.",
+  "option_explanations": [
+   "Cilindri me membranë nuk është sensor i shpejtësisë së rrotës.",
+   "Presioni vepron mbi membranën dhe lëviz shufrën shtytëse.",
+   "Cilindri furnizohet me ajër nga rezerva."
+  ],
+  "image_id": "c-bra-s05",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-015",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Betriebsbremsung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Drejtuesi e lëshon plotësisht pedalin. Çfarë ndodh me ajrin në anën e punës të njësisë 3 në këtë fren shërbimi?",
+  "options": [
+   "Kthehet në rezervuar me presion më të lartë.",
+   "Qëndron nën presion frenimi te membrana.",
+   "Shkarkohet nëpërmjet valvulave të parashikuara për këtë qëllim."
+  ],
+  "correct_index": 2,
+  "explanation": "Ulja e presionit e lejon frenin e rrotës të kthehet në pozicionin fillestar.",
+  "option_explanations": [
+   "Në këtë sistem ajri nga ana e punës shkarkohet.",
+   "Kështu freni do të mbetej i aktivizuar.",
+   "Ulja e presionit e lejon frenin e rrotës të kthehet në pozicionin fillestar."
+  ],
+  "image_id": "c-bra-s05",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-016",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Relaisventil · Hinterachse",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Nëpërmjet cilës lidhjeje hyn në valvulën rele ajri i nevojshëm për cilindrin e frenit të pasëm gjatë frenimit?",
+  "options": [
+   "Nëpërmjet S.",
+   "Nëpërmjet Z.",
+   "Nëpërmjet P."
+  ],
+  "correct_index": 2,
+  "explanation": "Rezervuari pranë valvulës furnizon ajrin e punës.",
+  "option_explanations": [
+   "Kjo linjë përcjell komandën pneumatike.",
+   "Z çon ajrin e punës nga valvula te cilindri.",
+   "Rezervuari pranë valvulës furnizon ajrin e punës."
+  ],
+  "image_id": "c-bra-s06",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV",
+   "BRA-WAB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-017",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Relaisventil · Hinterachse",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Çfarë përparësie ka skema e paraqitur kur largësia nga vendi i drejtuesit është e madhe?",
+  "options": [
+   "Linja e gjatë shërben për komandën, ndërsa rrjedha e madhe e ajrit përshkon një rrugë të shkurtër.",
+   "Presioni në cilindër është gjithmonë njësoj i lartë, pavarësisht pedalit.",
+   "Drejtuesit nuk i duhet më presion rezerve në aksin e pasëm."
+  ],
+  "correct_index": 0,
+  "explanation": "Kështu presioni në cilindrin e frenit të pasëm mund të rritet më shpejt.",
+  "option_explanations": [
+   "Kështu presioni në cilindrin e frenit të pasëm mund të rritet më shpejt.",
+   "Dozimi vazhdon të ndjekë komandën e frenimit.",
+   "Valvula rele përdor pikërisht rezervën lokale."
+  ],
+  "image_id": "c-bra-s06",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV",
+   "BRA-WAB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-018",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Relaisventil · Hinterachse",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Në lidhjen S ka një sinjal komandues kur pedali është i shtypur. Çfarë mund të nxirret vetëm nga kjo?",
+  "options": [
+   "Rezerva lokale është plotësisht e mbushur.",
+   "Komanda e frenimit arrin te valvula rele.",
+   "Cilindri i frenit ka arritur forcën e plotë."
+  ],
+  "correct_index": 1,
+  "explanation": "Që frenimi të ketë efekt, duhet të funksionojnë edhe furnizimi, dalja e valvulës dhe freni i rrotës.",
+  "option_explanations": [
+   "Presioni i komandës nuk mat sasinë e ajrit në rezervuar.",
+   "Që frenimi të ketë efekt, duhet të funksionojnë edhe furnizimi, dalja e valvulës dhe freni i rrotës.",
+   "Sinjali nuk provon as presionin në dalje, as veprimin mekanik."
+  ],
+  "image_id": "c-bra-s06",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV",
+   "BRA-WAB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-019",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Federspeicher · Parkteil",
+  "type": "Situation",
+  "difficulty": "Grundwissen",
+  "question": "Çfarë e mban mjetin në vend në pozicionin P, kur freni me sustë akumuluese është në rregull?",
+  "options": [
+   "Presioni i ajrit në dhomën e lirimit.",
+   "Presioni i frenit të shërbimit që zbatohet vazhdimisht.",
+   "Forca mekanike e sustës."
+  ],
+  "correct_index": 2,
+  "explanation": "Kur ajri shkarkohet, susta akumuluese mund të aktivizojë frenin e rrotës.",
+  "option_explanations": [
+   "Në pozicionin P ajri është shkarkuar nga kjo dhomë.",
+   "Për ta mbajtur mjetin mekanikisht të palëvizshëm, pjesës së parkimit nuk i duhet presioni i frenit të shërbimit.",
+   "Kur ajri shkarkohet, susta akumuluese mund të aktivizojë frenin e rrotës."
+  ],
+  "image_id": "c-bra-s07",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-020",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Federspeicher · Parkteil",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Pse freni me sustë akumuluese nuk kalon normalisht në pozicionin F kur mungon presioni i lirimit?",
+  "options": [
+   "Para lirimit, susta duhet të mbushet me ajër duke shtypur pedalin e frenit.",
+   "Dhoma nga e cila është shkarkuar ajri e mban tashmë sustën të ngjeshur.",
+   "Mungon forca pneumatike që e shtyn sustën akumuluese mbrapsht."
+  ],
+  "correct_index": 2,
+  "explanation": "Vetëm një presion i mjaftueshëm lirimi mund t’i kundërvihet sustës.",
+  "option_explanations": [
+   "Susta ruan energji mekanike dhe nuk mbushet me ajër.",
+   "Është pikërisht presioni i lirimit që e mban sustën në atë gjendje.",
+   "Vetëm një presion i mjaftueshëm lirimi mund t’i kundërvihet sustës."
+  ],
+  "image_id": "c-bra-s07",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-021",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Federspeicher · Parkteil",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Në mjetin e siguruar, mekanizmi i parkimit kalon nga P në F. Çfarë ka rëndësi vendimtare për të mos lejuar që mjeti të rrokulliset?",
+  "options": [
+   "Sigurimi duhet të mbetet efektiv edhe kur lirohet freni i parkimit.",
+   "Pozicioni neutral i kambios e mban autokamionin në vend.",
+   "Presioni i krijuar i lirimit mjafton si mbrojtje nga rrokullisja."
+  ],
+  "correct_index": 0,
+  "explanation": "Me presionin e lirimit mekanizmi i parkimit pushon së mbajturi mjetin.",
+  "option_explanations": [
+   "Me presionin e lirimit mekanizmi i parkimit pushon së mbajturi mjetin.",
+   "Pozicioni neutral nuk krijon forcë mbajtëse në rrota.",
+   "Ky presion anulon veprimin e sustës akumuluese."
+  ],
+  "image_id": "c-bra-s07",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-022",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Scheibenbremse · Querschnitt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Ku krijohet fërkimi që përdoret për ngadalësim?",
+  "options": [
+   "Midis X dhe Y.",
+   "Midis X dhe qendrës mbajtëse të rrotës.",
+   "Midis Z dhe fiksimit të tij."
+  ],
+  "correct_index": 0,
+  "explanation": "Ferrotat e frenimit shtypen nga të dyja anët mbi diskun që rrotullohet.",
+  "option_explanations": [
+   "Ferrotat e frenimit shtypen nga të dyja anët mbi diskun që rrotullohet.",
+   "Disku rrotullohet bashkë me qendrën mbajtëse të rrotës.",
+   "Fiksimi shërben për transmetimin e forcës dhe nuk është sipërfaqe e parashikuar fërkimi."
+  ],
+  "image_id": "c-bra-s08",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-023",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Scheibenbremse · Querschnitt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Cili pohim përshkruan lëvizjen e përbërësve gjatë një frenimi normal?",
+  "options": [
+   "X rrotullohet bashkë me rrotën dhe Y shtypet mbi X.",
+   "X dhe Y rrotullohen bashkë me të njëjtën shpejtësi.",
+   "Y rrotullohet bashkë me rrotën dhe X qëndron i palëvizshëm."
+  ],
+  "correct_index": 0,
+  "explanation": "Kështu krijohet një moment që i kundërvihet rrotullimit të rrotës.",
+  "option_explanations": [
+   "Kështu krijohet një moment që i kundërvihet rrotullimit të rrotës.",
+   "Pa lëvizje relative nuk do të kishte fërkimin rrëshqitës të nevojshëm për ngadalësimin.",
+   "Këtu ngatërrohen pjesa që rrotullohet dhe pjesa që mbështetet."
+  ],
+  "image_id": "c-bra-s08",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-024",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Scheibenbremse · Querschnitt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Forca e ushtruar mbi Y rritet, ndërsa koeficienti i fërkimit mbetet i pandryshuar. Cila madhësi rritet drejtpërdrejt në disk?",
+  "options": [
+   "Momenti i fërkimit.",
+   "Diametri efektiv i diskut.",
+   "Presioni i rezervës në rezervuar."
+  ],
+  "correct_index": 0,
+  "explanation": "Me të njëjtën rreze efektive dhe të njëjtin koeficient fërkimi, një forcë më e madhe shtypëse jep moment më të madh frenimi.",
+  "option_explanations": [
+   "Me të njëjtën rreze efektive dhe të njëjtin koeficient fërkimi, një forcë më e madhe shtypëse jep moment më të madh frenimi.",
+   "Ai përcaktohet nga gjeometria e frenit.",
+   "Forca më e madhe shtypëse nuk e mbush rezervuarin."
+  ],
+  "image_id": "c-bra-s08",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-025",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Trommelbremse · S-Nocken",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Cilën lëvizje transmeton A në boshtin e gungës kur aktivizohet freni?",
+  "options": [
+   "Lëvizja lineare e shufrës shtytëse shndërrohet në rrotullim.",
+   "Shufra shtytëse e rrotullon tamburin kundër drejtimit të lëvizjes.",
+   "Shufra shtytëse i tërheq nofullat e frenit radialisht nga brenda."
+  ],
+  "correct_index": 0,
+  "explanation": "Leva rrotullon boshtin që lidhet me gungën.",
+  "option_explanations": [
+   "Leva rrotullon boshtin që lidhet me gungën.",
+   "Tamburi është i lidhur me rrotën.",
+   "Për të frenuar, nofullat duhet të mbështeten në faqen e brendshme të tamburit."
+  ],
+  "image_id": "c-bra-s09",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-026",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Trommelbremse · S-Nocken",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Si vepron B mbi nofullat e frenit C?",
+  "options": [
+   "I hap nofullat nga jashtë, drejt tamburit.",
+   "Shtyp dy ferrota nga jashtë mbi një disk.",
+   "Ngjesh me ajër të kompresuar sustën e mekanizmit të parkimit."
+  ],
+  "correct_index": 0,
+  "explanation": "Forma e gungës e shndërron rrotullimin në hapje të nofullave.",
+  "option_explanations": [
+   "Forma e gungës e shndërron rrotullimin në hapje të nofullave.",
+   "Kjo përshkruan një fren me disk.",
+   "Gunga në formë S është pjesë e mekanizmit të aktivizimit të frenit të rrotës."
+  ],
+  "image_id": "c-bra-s09",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-027",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Trommelbremse · S-Nocken",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë pasoje ka hapësira tepër e madhe midis C dhe tamburit për kursin e përdorshëm të cilindrit?",
+  "options": [
+   "Kursi i nevojshëm mbetet i njëjtë për sa kohë presioni në rezervë është i rregullt.",
+   "Mbetet më shumë kurs për të krijuar forcë pasi ferrotat të kenë prekur sipërfaqen.",
+   "Një pjesë më e madhe e kursit harxhohet derisa veshjet e frenit të prekin tamburin."
+  ],
+  "correct_index": 2,
+  "explanation": "Kështu ulet kursi i mbetur që mund të përdoret për frenim.",
+  "option_explanations": [
+   "Presioni në rezervë nuk e heq hapësirën mekanike.",
+   "Pikërisht kjo rezervë harxhohet gjatë lëvizjes shtesë pa kontakt.",
+   "Kështu ulet kursi i mbetur që mund të përdoret për frenim."
+  ],
+  "image_id": "c-bra-s09",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-RAD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-028",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Lastabhängige Bremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Pse një rregullator mekanik ALB, në kushtet e ngarkesës së pjesshme të paraqitur, dërgon te aksi i pasëm i mjetit L presion më të ulët frenimi?",
+  "options": [
+   "Kur karroceria është bosh, aksi i përparmë mbetet automatikisht pa frenim.",
+   "Rrotat me ngarkesë të vogël mund t’i transmetojnë rrugës më pak forcë frenimi.",
+   "Kur karroceria është bosh, rezervuari përmban domosdoshmërisht më pak ajër."
+  ],
+  "correct_index": 1,
+  "explanation": "Përshtatja ul prirjen e këtyre rrotave për t’u bllokuar.",
+  "option_explanations": [
+   "Rregullimi i frenimit në aksin e pasëm nuk e çaktivizon frenin e aksit të përparmë.",
+   "Përshtatja ul prirjen e këtyre rrotave për t’u bllokuar.",
+   "ALB merr parasysh ngarkesën mbi aks, jo sasinë e ajrit në rezervuar."
+  ],
+  "image_id": "c-bra-s10",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-ALB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-029",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Lastabhängige Bremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Cili sinjal është i përshtatshëm për të përcaktuar mekanikisht ngarkesën në një autokamion me susta me fletë?",
+  "options": [
+   "Pozicioni i aksit ndaj shasisë, që ndryshon me ngarkesën.",
+   "Pozicioni i pedalit të gazit.",
+   "Presioni në rezervuar."
+  ],
+  "correct_index": 0,
+  "explanation": "Ngjeshja e pezullimit mund t’i përcillet rregullatorit nëpërmjet një lidhjeje mekanike me shufra.",
+  "option_explanations": [
+   "Ngjeshja e pezullimit mund t’i përcillet rregullatorit nëpërmjet një lidhjeje mekanike me shufra.",
+   "Ai tregon kërkesën për fuqi lëvizëse, jo ngarkesën mbi aks.",
+   "Ai duhet të mbetet mjaftueshëm i lartë edhe kur platforma e ngarkesës është bosh."
+  ],
+  "image_id": "c-bra-s10",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-ALB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-030",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Lastabhängige Bremsung",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë e dallon përshtatjen e ALB te L dhe S nga ndërhyrja e ABS?",
+  "options": [
+   "ALB e rregullon shpejtësinë e mjetit në një vlerë fikse.",
+   "ALB aktivizohet vetëm kur një gomë bllokohet plotësisht.",
+   "ALB merr parasysh ngarkesën edhe kur nuk ka rrezik bllokimi."
+  ],
+  "correct_index": 2,
+  "explanation": "Ai e përshtat shpërndarjen e forcës së frenimit me ngarkesën mbi aks.",
+  "option_explanations": [
+   "Rregullatori i forcës së frenimit nuk është kufizues shpejtësie.",
+   "Shpërndarja sipas ngarkesës vepron që më parë.",
+   "Ai e përshtat shpërndarjen e forcës së frenimit me ngarkesën mbi aks."
+  ],
+  "image_id": "c-bra-s10",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-ALB"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-031",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "ABS · Bremsung auf nasser Fahrbahn",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Në çastin II, ABS dallon rrezik bllokimi majtas. Cili ndryshim i presionit mund ta bëjë rrotën të rifillojë rrotullimin?",
+  "options": [
+   "Shkarkimi i presionit të rezervës në të gjithë mjetin.",
+   "Ulja e presionit të frenimit në rrotën e prekur.",
+   "Rritja e presionit të frenimit në rrotën e prekur."
+  ],
+  "correct_index": 1,
+  "explanation": "Një moment më i vogël frenimi e lejon rrotën t’i afrohet sërish shpejtësisë së lëvizjes së mjetit.",
+  "option_explanations": [
+   "Rregullimi bëhet në mënyrë të synuar te rrotat ose kanalet që kontrollohen.",
+   "Një moment më i vogël frenimi e lejon rrotën t’i afrohet sërish shpejtësisë së lëvizjes së mjetit.",
+   "Momenti më i madh i frenimit e shton prirjen për bllokim."
+  ],
+  "image_id": "c-bra-s11",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-032",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "ABS · Bremsung auf nasser Fahrbahn",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Çfarë informacioni i duhet ABS për të dalluar ndryshimin e paraqitur në figurë?",
+  "options": [
+   "Vetëm marshi i futur.",
+   "Si ndryshojnë me kohën shpejtësitë e rrotullimit të rrotave.",
+   "Vetëm sa të mbushur janë të dy rezervuarët e ajrit të frenave."
+  ],
+  "correct_index": 1,
+  "explanation": "Sensorët japin të dhënat që lejojnë të dallohet prirja për bllokim.",
+  "option_explanations": [
+   "Marshi nuk tregon sjelljen e secilës rrotë.",
+   "Sensorët japin të dhënat që lejojnë të dallohet prirja për bllokim.",
+   "Niveli tregon rezervën e energjisë, jo rrotullimin e rrotës."
+  ],
+  "image_id": "c-bra-s11",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-033",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "ABS · Bremsung auf nasser Fahrbahn",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë përparësie për sjelljen e mjetit ka në këtë situatë rifillimi i rrotullimit të rrotës së përparme?",
+  "options": [
+   "Pavarësisht lagështisë, goma fiton më shumë kapje se në rrugë të thatë.",
+   "Rrota mund të zhvillojë sërish më mirë forcë anësore për drejtim.",
+   "Mjeti ruan drejtimin fillestar pavarësisht sa kthehet timoni."
+  ],
+  "correct_index": 1,
+  "explanation": "Një rrotë që bllokohet humbet një pjesë të madhe të forcës anësore.",
+  "option_explanations": [
+   "ABS rregullon frenimin brenda kufijve të kapjes së disponueshme.",
+   "Një rrotë që bllokohet humbet një pjesë të madhe të forcës anësore.",
+   "Drejtimi i lëvizjes vazhdon të varet nga timoni dhe forca anësore."
+  ],
+  "image_id": "c-bra-s11",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-034",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "EBS · Signal und Energie",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Komanda elektrike e frenimit arrin te modulatori i aksit, por modulatori nuk furnizohet me ajër të ngjeshur. Pse nuk krijohet presion në cilindrin e frenit të paraqitur?",
+  "options": [
+   "Komanda e frenimit drejton modulatorin. Ajri i punës duhet të vijë nga rezerva.",
+   "Sensori i pedalit furnizon drejtpërdrejt cilindrin e frenit me ajër pune.",
+   "Sensori i shpejtësisë së rrotës krijon presionin që mungon në rezervë."
+  ],
+  "correct_index": 0,
+  "explanation": "Sinjali elektrik përcjell kërkesën. Energjia për aktivizimin pneumatik vjen nga rezerva e ajrit të ngjeshur.",
+  "option_explanations": [
+   "Sinjali elektrik përcjell kërkesën. Energjia për aktivizimin pneumatik vjen nga rezerva e ajrit të ngjeshur.",
+   "Sensori përcjell kërkesën e drejtuesit. Ai nuk është burim ajri të ngjeshur për cilindrin.",
+   "Sensori zbulon lëvizjen e rrotës dhe nuk ngjesh ajër."
+  ],
+  "image_id": "c-bra-s12",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-035",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "EBS · Signal und Energie",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Çfarë funksioni ka modulatori i aksit aty ku takohen dy rrugët e sipërme?",
+  "options": [
+   "Mbush rezervuarin duke ngjeshur mekanikisht ajrin.",
+   "E kthen vlerën e kërkuar në presion të rregulluar frenimi.",
+   "E shndërron të gjithë lëvizjen e mjetit në energji elektrike."
+  ],
+  "correct_index": 1,
+  "explanation": "Për këtë, ai komandon furnizimin me ajër dhe shkarkimin e anës së punës.",
+  "option_explanations": [
+   "Këtë e bën kompresori.",
+   "Për këtë, ai komandon furnizimin me ajër dhe shkarkimin e anës së punës.",
+   "Modulatori i paraqitur nuk është gjenerator."
+  ],
+  "image_id": "c-bra-s12",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-036",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "EBS · Signal und Energie",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Rruga e sinjalit elektrik është e shpejtë. Pse këtij sistemi EBS i duhet gjithsesi presion i mjaftueshëm në rezervë?",
+  "options": [
+   "Rezerva përdoret vetëm kur ndërhyn ABS.",
+   "Cilindrat e frenave të rrotave vazhdojnë të aktivizohen në mënyrë pneumatike.",
+   "Rezerva ruan sinjalet e shpejtësisë së rrotave për elektronikën."
+  ],
+  "correct_index": 1,
+  "explanation": "Vetëm një vlerë e kërkuar elektrike nuk krijon atje forcë shtypëse.",
+  "option_explanations": [
+   "Edhe frenimi normal me frenin e shërbimit kërkon ajër pune.",
+   "Vetëm një vlerë e kërkuar elektrike nuk krijon atje forcë shtypëse.",
+   "Rezervuari ruan ajër të ngjeshur."
+  ],
+  "image_id": "c-bra-s12",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-037",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anhänger · Zweileitungsbremse",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Cila lidhje mbush H te rimorkioja e lidhur me frenim konvencional?",
+  "options": [
+   "G",
+   "Lidhja elektrike e ABS",
+   "R"
+  ],
+  "correct_index": 2,
+  "explanation": "Linja e furnizimit e furnizon sistemin me ajër të ngjeshur.",
+  "option_explanations": [
+   "Linja e frenimit përcjell kërkesën e dozuar të frenimit.",
+   "Kjo lidhje nuk përcjell ajër të ngjeshur.",
+   "Linja e furnizimit e furnizon sistemin me ajër të ngjeshur."
+  ],
+  "image_id": "c-bra-s13",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TRL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-038",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anhänger · Zweileitungsbremse",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Mjeti tërheqës frenon në mënyrë të dozuar. Në një sistem vetëm me komandim pneumatik, çfarë ndryshimi pritet te G?",
+  "options": [
+   "Presioni mbetet gjithmonë në nivelin e rezervës, pavarësisht pozicionit të pedalit.",
+   "Presioni bie në zero në çdo frenim normal.",
+   "Presioni komandues rritet në përputhje me kërkesën e frenimit."
+  ],
+  "correct_index": 2,
+  "explanation": "Valvula e frenimit të rimorkios e përdor këtë sinjal për të dozuar frenimin.",
+  "option_explanations": [
+   "Atëherë frenimi nuk mund të dozohej nëpërmjet G.",
+   "Rënia e presionit në linjën e furnizimit nuk është komanda normale e frenimit te G.",
+   "Valvula e frenimit të rimorkios e përdor këtë sinjal për të dozuar frenimin."
+  ],
+  "image_id": "c-bra-s13",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TRL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-039",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Anhänger · Zweileitungsbremse",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Pse H ndodhet pranë frenave të rimorkios?",
+  "options": [
+   "Ajri i punës për frenimin e rimorkios është i disponueshëm aty pranë.",
+   "Rimorkioja mund të funksionojë pa asnjë komandë frenimi.",
+   "Rimorkioja prodhon kështu vetë ajër të ngjeshur, pavarësisht nga mjeti tërheqës."
+  ],
+  "correct_index": 0,
+  "explanation": "Komanda e frenimit mund të lirojë aty një sasi më të madhe ajri.",
+  "option_explanations": [
+   "Komanda e frenimit mund të lirojë aty një sasi më të madhe ajri.",
+   "Për frenim të dozuar duhet ende një komandë.",
+   "Vetë rezervuari nuk ngjesh ajër."
+  ],
+  "image_id": "c-bra-s13",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TRL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-040",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Gefällstrecke",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Me ngarkesë të plotë, ku e planifikoni marshin dhe shpejtësinë me të cilën do të hyni në zbritje?",
+  "options": [
+   "Vetëm në hyrje të kthesës R.",
+   "Vetëm në mes të Q.",
+   "Te P."
+  ],
+  "correct_index": 2,
+  "explanation": "Para pjerrësisë mund të vendosni kushte të përshtatshme për të nisur zbritjen.",
+  "option_explanations": [
+   "Atje, shpejtësia dhe marshi duhet të jenë tashmë të përshtatshëm për kthesën.",
+   "Deri atje mjeti mund të ketë marrë tashmë shpejtësi të panevojshme.",
+   "Para pjerrësisë mund të vendosni kushte të përshtatshme për të nisur zbritjen."
+  ],
+  "image_id": "c-bra-s14",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-041",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Gefällstrecke",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Në Q, vetëm freni i vazhdueshëm nuk e mban më shpejtësinë e zgjedhur. Si veproni kur sipërfaqja e rrugës ofron kapje të mirë?",
+  "options": [
+   "E lini autokamionin të përshpejtojë derisa të afrohet kthesa e radhës.",
+   "Ngadalësoni në mënyrë të kontrolluar me frenin e shërbimit dhe vazhdoni zbritjen me një shpejtësi më të përshtatshme.",
+   "E kaloni kambion në pozicion neutral dhe vazhdoni me inerci."
+  ],
+  "correct_index": 1,
+  "explanation": "Shpejtësia duhet të mbetet e kontrollueshme pa mbingarkuar vazhdimisht frenat me fërkim.",
+  "option_explanations": [
+   "Kështu shtohet energjia e lëvizjes që duhet të shpërndahet më vonë.",
+   "Shpejtësia duhet të mbetet e kontrollueshme pa mbingarkuar vazhdimisht frenat me fërkim.",
+   "Në veçanti, kështu mund të humbasë efekti i frenimit nga motori."
+  ],
+  "image_id": "c-bra-s14",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-042",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Gefällstrecke",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Para R, autokamioni duhet të ngadalësojë dukshëm. Kur e ulni pjesën kryesore të shpejtësisë së tepërt?",
+  "options": [
+   "Vetëm kur timoni të jetë kthyer më shumë.",
+   "Ende në pjesën më të drejtë para kthesës.",
+   "Vetëm pasi të keni kaluar kulmin e kthesës."
+  ],
+  "correct_index": 1,
+  "explanation": "Me hyrjen në kthesë nevojitet edhe forcë anësore për drejtimin.",
+  "option_explanations": [
+   "Atëherë gomat duhet të transmetojnë njëherësh forca të mëdha gjatësore dhe anësore.",
+   "Me hyrjen në kthesë nevojitet edhe forcë anësore për drejtimin.",
+   "Shpejtësia në hyrje të kthesës do të ishte tashmë tepër e lartë."
+  ],
+  "image_id": "c-bra-s14",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-043",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Hydrodynamischer Retarder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Cili ndërveprim krijon këtu moment frenimi në bosht?",
+  "options": [
+   "W krijon një fushë magnetike në stator.",
+   "S shtyp dy veshje të thata frenimi mbi R.",
+   "R përshpejton W dhe S i ndryshon drejtimin rrjedhës."
+  ],
+  "correct_index": 2,
+  "explanation": "Shkëmbimi i impulsit të lëngut i kundërvihet rrotullimit të rotorit.",
+  "option_explanations": [
+   "Mekanizmi magnetik i përket frenit me rryma vorbullore.",
+   "Veprimi hidrodinamik bazohet te rrjedhja, jo te fërkimi i veshjeve.",
+   "Shkëmbimi i impulsit të lëngut i kundërvihet rrotullimit të rotorit."
+  ],
+  "image_id": "c-bra-s15",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-HYD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-044",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Hydrodynamischer Retarder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Në këtë ngadalësues, nxehtësia kalon në qarkun e ftohjes nëpërmjet një shkëmbyesi nxehtësie. Pse fuqia e vazhdueshme mund të kufizohet gjatë një zbritjeje të gjatë?",
+  "options": [
+   "Rezervuarët e ajrit të frenave duhet të thithin të gjithë energjinë e zbritjes.",
+   "Nxehtësia e krijuar duhet të largohet vazhdimisht.",
+   "Statorit i duhen veshje të reja fërkimi për çdo frenim."
+  ],
+  "correct_index": 1,
+  "explanation": "Largimi i nxehtësisë kufizon fuqinë e frenimit që mund të përdoret vazhdimisht.",
+  "option_explanations": [
+   "Këtu kjo energji kalon në formë nxehtësie në sistemin termik të ngadalësuesit.",
+   "Largimi i nxehtësisë kufizon fuqinë e frenimit që mund të përdoret vazhdimisht.",
+   "Rotori dhe statori punojnë në mënyrë hidrodinamike, pa veshje të tilla."
+  ],
+  "image_id": "c-bra-s15",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-HYD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-045",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Hydrodynamischer Retarder",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë ndodh me efektin e frenimit hidrodinamik kur autokamioni ndalon pasi ka lëvizur me inerci dhe R nuk rrotullohet më?",
+  "options": [
+   "Efekti zhduket kur rotori pushon së rrotulluari.",
+   "Shndërrohet në një efekt mekanik parkimi.",
+   "Arrin vlerën më të lartë kur rotori është i palëvizshëm."
+  ],
+  "correct_index": 0,
+  "explanation": "Pa lëvizje relative nuk krijohet rrjedha përkatëse e lëngut të punës.",
+  "option_explanations": [
+   "Pa lëvizje relative nuk krijohet rrjedha përkatëse e lëngut të punës.",
+   "Ngadalësuesi nuk e bllokon boshtin.",
+   "Pa rrotullimin e rotorit, rrjedhës nuk i jepet energji."
+  ],
+  "image_id": "c-bra-s15",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-HYD"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-046",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Elektrischer Retarder",
+  "type": "Situation",
+  "difficulty": "Grundwissen",
+  "question": "Çfarë krijohet në përbërësin 2 kur bobinat janë të ndezura dhe boshti rrotullohet?",
+  "options": [
+   "Presion hidraulik pune.",
+   "Presion pneumatik komandues.",
+   "Rryma vorbullore."
+  ],
+  "correct_index": 2,
+  "explanation": "Lëvizja në fushën magnetike indukton rryma në rotorin përçues.",
+  "option_explanations": [
+   "Ngadalësuesi i paraqitur punon pa dhomë pune hidrodinamike.",
+   "Disqet e rotorit nuk përmbajnë qark komandimi pneumatik.",
+   "Lëvizja në fushën magnetike indukton rryma në rotorin përçues."
+  ],
+  "image_id": "c-bra-s16",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-047",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Elektrischer Retarder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Pse frenimi nuk kërkon kontakt fërkimi përmes hapësirës 3?",
+  "options": [
+   "Fusha magnetike vepron përmes hapësirës së ajrit.",
+   "Bobinat i tërheqin disqet drejt njëri-tjetrit derisa të fërkohen.",
+   "Disqet e ruajnë energjinë e frenimit vetëm si ajër të ngjeshur."
+  ],
+  "correct_index": 0,
+  "explanation": "Rrymat e induktuara krijojnë moment rrotullues kundërveprues.",
+  "option_explanations": [
+   "Rrymat e induktuara krijojnë moment rrotullues kundërveprues.",
+   "Në funksionim normal, hapësira me ajër duhet të ruhet.",
+   "Ngadalësuesi e shndërron energjinë kryesisht në nxehtësi."
+  ],
+  "image_id": "c-bra-s16",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-048",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Elektrischer Retarder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Ku shkon një pjesë e konsiderueshme e energjisë së lëvizjes që shpërndahet në këtë ngadalësues me rryma vorbullore?",
+  "options": [
+   "Në formë nxehtësie te rotorët dhe prej tyre në mjedis.",
+   "Në formë ngarkese elektrike drejtpërdrejt te bateria e nisjes.",
+   "Në formë tensioni të ruajtur te sustat akumuluese."
+  ],
+  "correct_index": 0,
+  "explanation": "Rrymat e induktuara e nxehin materialin përçues.",
+  "option_explanations": [
+   "Rrymat e induktuara e nxehin materialin përçues.",
+   "Ngadalësuesi me rryma vorbullore nuk është fren me rikuperim energjie.",
+   "Sustat akumuluese janë të ndara nga kjo rrugë e energjisë."
+  ],
+  "image_id": "c-bra-s16",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-TEL"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-049",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremsarbeit · Vergleich auf ebener Strecke",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Cili është raporti i energjive të lëvizjes së B ndaj A?",
+  "options": [
+   "1 : 1",
+   "4 : 1",
+   "2 : 1"
+  ],
+  "correct_index": 2,
+  "explanation": "Me shpejtësi të njëjtë, dyfishi i masës dyfishon energjinë.",
+  "option_explanations": [
+   "Masa e ndryshme e ndryshon energjinë.",
+   "Shpejtësia, jo masa, hyn në llogaritje në katror.",
+   "Me shpejtësi të njëjtë, dyfishi i masës dyfishon energjinë."
+  ],
+  "image_id": "c-bra-s17",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-050",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremsarbeit · Vergleich auf ebener Strecke",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Cili udhëtim kërkon të shpërndajë më shumë energji kur frenohet deri në ndalim? Rezistencat e tjera ndaj lëvizjes nuk merren parasysh.",
+  "options": [
+   "Udhëtimi B.",
+   "Udhëtimi A.",
+   "Udhëtimi C."
+  ],
+  "correct_index": 2,
+  "explanation": "Krahasuar me A, C ka katërfishin e energjisë dhe B dyfishin.",
+  "option_explanations": [
+   "Dyfishi i masës jep më pak energji se dyfishi i shpejtësisë në C.",
+   "A ka më pak energji se B dhe se C.",
+   "Krahasuar me A, C ka katërfishin e energjisë dhe B dyfishin."
+  ],
+  "image_id": "c-bra-s17",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-051",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremsarbeit · Vergleich auf ebener Strecke",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Udhëtimi C ngadalësohet fillimisht deri në shpejtësinë e A. Çfarë pjese e energjisë fillestare të lëvizjes është shpërndarë deri atëherë?",
+  "options": [
+   "25 %",
+   "50 %",
+   "75 %"
+  ],
+  "correct_index": 2,
+  "explanation": "Kur shpejtësia përgjysmohet, mbetet një e katërta. Tri të katërtat janë shpërndarë.",
+  "option_explanations": [
+   "Kjo është pjesa që mbetet, jo ajo që është shpërndarë.",
+   "Energjia ulet sipas katrorit të shpejtësisë, jo në përpjesëtim të drejtë me të.",
+   "Kur shpejtësia përgjysmohet, mbetet një e katërta. Tri të katërtat janë shpërndarë."
+  ],
+  "image_id": "c-bra-s17",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-052",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremswegmodell · ebene Fahrbahn",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Sa zgjat vetëm faza e frenimit në këtë model të thjeshtuar?",
+  "options": [
+   "6 s",
+   "5 s",
+   "4 s"
+  ],
+  "correct_index": 1,
+  "explanation": "20 m/s pjesëtuar me 4 m/s² japin 5 s.",
+  "option_explanations": [
+   "Kjo do të ishte koha duke përfshirë edhe reagimin.",
+   "20 m/s pjesëtuar me 4 m/s² japin 5 s.",
+   "Pas 4 s do të mbeteshin ende 4 m/s."
+  ],
+  "image_id": "c-bra-s18",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-053",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremswegmodell · ebene Fahrbahn",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Sa larg lëviz mjeti nga fillimi i ngadalësimit konstant deri në ndalim?",
+  "options": [
+   "50 m",
+   "100 m",
+   "70 m"
+  ],
+  "correct_index": 0,
+  "explanation": "Shpejtësia mesatare është 10 m/s. Në 5 s përshkohen 50 m.",
+  "option_explanations": [
+   "Shpejtësia mesatare është 10 m/s. Në 5 s përshkohen 50 m.",
+   "Kjo vlerë nënkupton shpejtësi të pandryshuar gjatë të gjithë frenimit.",
+   "Kjo largësi përfshin edhe rrugën e përshkuar gjatë reagimit."
+  ],
+  "image_id": "c-bra-s18",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-054",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremswegmodell · ebene Fahrbahn",
+  "type": "Berechnung",
+  "difficulty": "Prüfungstraining",
+  "question": "Në vend të kohës së paraqitur, drejtuesi reagon pas 1,5 s. Me të njëjtin frenim, sa zgjatet distanca e përgjithshme e ndalimit?",
+  "options": [
+   "50 m",
+   "10 m",
+   "30 m"
+  ],
+  "correct_index": 1,
+  "explanation": "0,5 s shtesë me 20 m/s japin 10 m.",
+  "option_explanations": [
+   "Kjo është distanca vetëm e frenimit, e cila mbetet e pandryshuar.",
+   "0,5 s shtesë me 20 m/s japin 10 m.",
+   "Kjo është e gjithë distanca e re e përshkuar gjatë reagimit."
+  ],
+  "image_id": "c-bra-s18",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-055",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Dichtheitskontrolle · Prüfblatt",
+  "type": "Berechnung",
+  "difficulty": "Anwendung",
+  "question": "Çfarë humbjeje të presionit tregon matja në kushtet e përcaktuara në fletën e provës?",
+  "options": [
+   "0,3 bar",
+   "0,5 bar",
+   "0,2 bar"
+  ],
+  "correct_index": 1,
+  "explanation": "8,2 − 7,7 = 0,5 bar.",
+  "option_explanations": [
+   "Kjo është toleranca e shembullit, jo humbja e matur.",
+   "8,2 − 7,7 = 0,5 bar.",
+   "Kjo është vlera me të cilën tejkalohet toleranca."
+  ],
+  "image_id": "c-bra-s19",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-056",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Dichtheitskontrolle · Prüfblatt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Çfarë vendimi del nga matja me kompresorin e fikur dhe me komandën e frenimit të pandryshuar?",
+  "options": [
+   "Të niseni, sepse në fund mbeten ende 7,7 bar.",
+   "Ta lini mjetin të siguruar dhe të kërkoni një kontroll profesional të sistemit.",
+   "Të rimbushni me ajër dhe të shënoni vetëm presionin e ri përfundimtar."
+  ],
+  "correct_index": 1,
+  "explanation": "Humbja prej 0,5 bar tejkalon vlerën e përcaktuar për këtë shembull.",
+  "option_explanations": [
+   "Presioni i lartë i mbetur nuk e zëvendëson kalimin me sukses të provës së hermeticitetit.",
+   "Humbja prej 0,5 bar tejkalon vlerën e përcaktuar për këtë shembull.",
+   "Rimbushja e fsheh humbjen gjatë kohës së matjes."
+  ],
+  "image_id": "c-bra-s19",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-057",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Dichtheitskontrolle · Prüfblatt",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Pse në procedurën e paraqitur koha fillon të matet vetëm pasi të jetë stabilizuar presioni?",
+  "options": [
+   "Llamba paralajmëruese duhet të ndizet patjetër para çdo prove.",
+   "Kompresori duhet të kompensojë plotësisht humbjen gjatë matjes.",
+   "Mbushja fillestare e dhomave të punës nuk duhet të llogaritet si humbje nga rrjedhja."
+  ],
+  "correct_index": 2,
+  "explanation": "Krahasimi kërkon një komandë frenimi të pandryshuar dhe një gjendje fillestare të përcaktuar.",
+  "option_explanations": [
+   "Paralajmërimi aktiv për presion të ulët nuk është kusht për fillimin e provës.",
+   "Kjo do ta shtrembëronte matjen e humbjes së presionit.",
+   "Krahasimi kërkon një komandë frenimi të pandryshuar dhe një gjendje fillestare të përcaktuar."
+  ],
+  "image_id": "c-bra-s19",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-058",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Geschwindigkeitsbegrenzer · N3",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Kufizuesi i paraqitur është vendosur në 90 km/h. Çfarë madhësie ndikon një kufizues që e rregullon shpejtësinë nëpërmjet komandimit të motorit?",
+  "options": [
+   "Presionin e gomave në aksin lëvizës.",
+   "Fuqinë lëvizëse që jep motori.",
+   "Raportin e transmetimit të diferencialit të aksit."
+  ],
+  "correct_index": 1,
+  "explanation": "Kur nevojitet, kufizuesi ul fuqinë lëvizëse. Kjo nuk e përjashton drejtuesin nga detyrimi për të respektuar kufijtë më të ulët të shpejtësisë.",
+  "option_explanations": [
+   "Presioni i gomave nuk bën pjesë në rregullimin e shpejtësisë përmes motorit.",
+   "Kur nevojitet, kufizuesi ul fuqinë lëvizëse. Kjo nuk e përjashton drejtuesin nga detyrimi për të respektuar kufijtë më të ulët të shpejtësisë.",
+   "Raporti fiks i transmetimit të aksit nuk ndryshon kur ndërhyn sistemi i komandimit të motorit."
+  ],
+  "image_id": "c-bra-s20",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-LIM",
+   "BRA-VRV5"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 2,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-059",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Geschwindigkeitsbegrenzer · N3",
+  "type": "Situation",
+  "difficulty": "Prüfungstraining",
+  "question": "Në një segment me punime, shpejtësia maksimale e sinjalizuar ulet në 60 km/h. Çfarë do të thotë kjo për kufizuesin e paraqitur me rregullim fiks?",
+  "options": [
+   "Shënimi në tabelë lejon lëvizjen me 90 km/h deri në fund të segmentit me punime.",
+   "Drejtuesi duhet ta respektojë vetë kufirin më të ulët.",
+   "Mjafton të lëvizë me 80 km/h, sepse ky është kufiri i mjetit."
+  ],
+  "correct_index": 1,
+  "explanation": "Cilësimi në 90 km/h nuk e mbikëqyr këtë kufi lokal.",
+  "option_explanations": [
+   "Cilësimi i pajisjes nuk ka përparësi ndaj kufirit të sinjalizuar.",
+   "Cilësimi në 90 km/h nuk e mbikëqyr këtë kufi lokal.",
+   "Kufiri më i ulët i sinjalizuar është i detyrueshëm."
+  ],
+  "image_id": "c-bra-s20",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-LIM",
+   "BRA-VRV5"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-060",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Geschwindigkeitsbegrenzer · N3",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Përveç shpejtësisë së vendosur, çfarë të dhënash duhet të përmbajë të paktën etiketa informuese?",
+  "options": [
+   "Shenjën e miratimit të tipit dhe datën e kalibrimit të fundit.",
+   "Përmasat e gomës dhe datën e ndërrimit të fundit të rrotës.",
+   "Numrin e shasisë dhe datën e provës së ardhshme të frenave."
+  ],
+  "correct_index": 0,
+  "explanation": "Këto të dhëna në etiketë kërkohen nga neni 99, paragrafi 4 i VTS.",
+  "option_explanations": [
+   "Këto të dhëna në etiketë kërkohen nga neni 99, paragrafi 4 i VTS.",
+   "Këto nuk janë të dhënat minimale për kufizuesin.",
+   "Këto të dhëna nuk i zëvendësojnë shënimet e kërkuara."
+  ],
+  "image_id": "c-bra-s20",
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-LIM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-061",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Hilfsbremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Grundwissen",
+  "question": "Çfarë roli ka funksioni ndihmës i frenimit kur sistemi i frenit të shërbimit ka defekt?",
+  "options": [
+   "Ta mbajë shpejtësinë në një zbritje të gjatë me konsum të vogël.",
+   "Ta ndalë mjetin në lëvizje duke përdorur efektin e mbetur të frenimit.",
+   "Ta mbajë mjetin e parkuar të palëvizshëm për kohë të gjatë."
+  ],
+  "correct_index": 1,
+  "explanation": "Funksioni ndihmës shërben për të ngadalësuar mjetin kur frenimi normal i shërbimit del jashtë funksionit.",
+  "option_explanations": [
+   "Ky është roli tipik i frenit të vazhdueshëm.",
+   "Funksioni ndihmës shërben për të ngadalësuar mjetin kur frenimi normal i shërbimit del jashtë funksionit.",
+   "Ky është roli i frenit të parkimit."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-062",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Gangwahl",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Para një zbritjeje të gjatë, drejtuesi mund të zgjedhë midis dy marsheve. Cili kriter është vendimtar kur përdor frenin e motorit?",
+  "options": [
+   "Marshi më i lartë i mundshëm është i duhuri pavarësisht pjerrësisë.",
+   "Marshi më i ulët është i duhuri për çdo shpejtësi në hyrje.",
+   "Me shpejtësinë e përshtatshme, motori duhet të mbetet në intervalin e lejuar dhe efektiv të rrotullimeve."
+  ],
+  "correct_index": 2,
+  "explanation": "Me transmetimin të lidhur, marshi dhe shpejtësia përcaktojnë rrotullimet e motorit dhe, kështu, efektin e frenimit që mund të shfrytëzohet.",
+  "option_explanations": [
+   "Një regjim shumë i ulët i motorit mund ta kufizojë efektin e frenimit nga motori.",
+   "Një marsh tepër i ulët mund ta çojë motorin përtej intervalit të lejuar të rrotullimeve.",
+   "Me transmetimin të lidhur, marshi dhe shpejtësia përcaktojnë rrotullimet e motorit dhe, kështu, efektin e frenimit që mund të shfrytëzohet."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-063",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Kraftschluss",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Kur freni i motorit është në veprim, drejtuesi e shtyp deri në fund pedalin e friksionit. Pse pakësohet ngadalësimi që jep motori?",
+  "options": [
+   "Ulet presioni në rezervën e frenit të shërbimit.",
+   "Ndërpritet transmetimi i forcës midis rrotave lëvizëse dhe motorit.",
+   "Freni i shërbimit kalon automatikisht në funksionin e parkimit."
+  ],
+  "correct_index": 1,
+  "explanation": "Momenti rezistues i motorit nuk përcillet më te rrotat si më parë.",
+  "option_explanations": [
+   "Friksioni nuk e shkarkon ajrin nga qarqet e frenit të shërbimit.",
+   "Momenti rezistues i motorit nuk përcillet më te rrotat si më parë.",
+   "Ky nuk është efekt i shkëputjes së friksionit."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-064",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Glatte Fahrbahn",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Para një zbritjeje ka një pjesë të mbuluar me akull. Pse mund të jetë problematik një ngadalësues i transmisionit i aktivizuar në shkallë të lartë?",
+  "options": [
+   "Momenti i frenimit mund të tejkalojë kapjen e vogël të rrotave lëvizëse.",
+   "Në akull ngadalësuesi vepron vetëm mbi rrotat drejtuese të përparme.",
+   "Kapja e gomave rritet me çdo shkallë shtesë të ngadalësuesit."
+  ],
+  "correct_index": 0,
+  "explanation": "Forca gjatësore e disponueshme në akull është e vogël. Përdorimi dhe shkalla duhet t’i përshtaten rrugës dhe udhëzimeve.",
+  "option_explanations": [
+   "Forca gjatësore e disponueshme në akull është e vogël. Përdorimi dhe shkalla duhet t’i përshtaten rrugës dhe udhëzimeve.",
+   "Momenti i frenimit i ngadalësuesit përcillet nëpërmjet transmisionit përkatës.",
+   "Një moment më i lartë nuk e rrit kapjen e disponueshme."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-065",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Fading",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Pas përdorimit të zgjatur, në të njëjtën shpejtësi, drejtuesit i duhet dukshëm më shumë komandë frenimi për të njëjtin ngadalësim. Frenat me fërkim janë nxehur fort. Çfarë përshkruan dukuria «fading»?",
+  "options": [
+   "Efekti i frenimit dobësohet nga nxehja.",
+   "Kur ka rrezik bllokimi, ABS ul për pak çaste presionin.",
+   "Rregullatori i presionit fik kompresorin kur rezerva është plot."
+  ],
+  "correct_index": 0,
+  "explanation": "Në temperaturë të lartë, freni me fërkim mund të japë më pak moment frenimi edhe kur aktivizohet.",
+  "option_explanations": [
+   "Në temperaturë të lartë, freni me fërkim mund të japë më pak moment frenimi edhe kur aktivizohet.",
+   "Ky është kontroll i rrëshqitjes dhe nuk shpjegon dobësimin termik të frenimit.",
+   "Ky është një veprim normal i furnizimit me ajër."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ENER"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-066",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Bremsprobe",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Gjatë provës së parashikuar të frenimit, në një sipërfaqe të lirë e të rrafshët, autokamioni tërheq dukshëm nga njëra anë. Çfarë do të thotë kjo për nisjen?",
+  "options": [
+   "Të niseni vetëm me shpejtësi më të ulët dhe të prisni frenimin e ardhshëm të plotë.",
+   "Ta shtyni udhëtimin dhe të kërkoni kontrollin e frenimit të pabarabartë.",
+   "Të niseni nëse të dy treguesit e rezervës tregojnë të njëjtin presion."
+  ],
+  "correct_index": 1,
+  "explanation": "Tërheqja e dukshme nga njëra anë gjatë provës ka rëndësi për sigurinë.",
+  "option_explanations": [
+   "Një defekt i njohur duhet të kontrollohet para udhëtimit.",
+   "Tërheqja e dukshme nga njëra anë gjatë provës ka rëndësi për sigurinë.",
+   "Presioni i njëjtë në rezervë nuk provon efekt të barabartë në rrota."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-067",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Niederdruckwarnung",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Gjatë udhëtimit dëgjohet paralajmërimi për presion të ulët. Çfarë ka përparësi?",
+  "options": [
+   "Ta përdorni rezervën e frenimit që mbetet për një ndalim të kontrolluar në një vend të sigurt.",
+   "Të rritni presionin në rezervë duke shtypur e lëshuar vazhdimisht pedalin.",
+   "Të vazhdoni deri në pushimin e planifikuar, për sa kohë motori punon."
+  ],
+  "correct_index": 0,
+  "explanation": "Humbja e mëtejshme e presionit mund të dobësojë efektin e frenimit që mbetet.",
+  "option_explanations": [
+   "Humbja e mëtejshme e presionit mund të dobësojë efektin e frenimit që mbetet.",
+   "Te freni me ajër të ngjeshur, shtypja e përsëritur harxhon ajër.",
+   "Një motor në punë nuk garanton krijimin e presionit të mjaftueshëm."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SUP"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-068",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Kombizylinder",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Një cilindër frenimi i kombinuar ka një pjesë me membranë dhe një pjesë me sustë akumuluese. Si mund të veprojnë të dyja mbi të njëjtin fren të rrotës?",
+  "options": [
+   "Të dy mekanizmat përcjellin forcë në frenin e përbashkët mekanik të rrotës.",
+   "Të dyja dhomat duhet të zbrazen plotësisht nga ajri për çdo frenim shërbimi.",
+   "Të dyja dhomat kanë vazhdimisht nevojë për presion që ta mbajnë mjetin e parkuar."
+  ],
+  "correct_index": 0,
+  "explanation": "Presioni i frenit të shërbimit dhe susta akumuluese veprojnë përmes pjesëve të ndryshme të mekanizmit.",
+  "option_explanations": [
+   "Presioni i frenit të shërbimit dhe susta akumuluese veprojnë përmes pjesëve të ndryshme të mekanizmit.",
+   "Pjesa e frenit të shërbimit e krijon forcën me presion.",
+   "Forca mbajtëse e pjesës së parkimit krijohet mekanikisht."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SPR"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-069",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "EBS-Rückfallebene",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Te një EBS me qark pneumatik rezervë, komanda elektronike e frenimit del jashtë funksionit. Cili pohim për funksionimin rezervë është i saktë?",
+  "options": [
+   "Një linjë pneumatike mund të përcjellë ende komandën e frenimit, por disa funksione elektronike të rregullimit mund të mungojnë.",
+   "Linja pneumatike rikthen të gjitha funksionet elektronike të komoditetit dhe të rregullimit.",
+   "Funksionimi rezervë krijon energji frenimi pa ajër të ngjeshur."
+  ],
+  "correct_index": 0,
+  "explanation": "Ruajtja e efektit të frenimit nuk do të thotë se EBS funksionon pa kufizime.",
+  "option_explanations": [
+   "Ruajtja e efektit të frenimit nuk do të thotë se EBS funksionon pa kufizime.",
+   "Këto funksione kërkojnë përpunim elektronik.",
+   "Edhe linja rezervë kërkon furnizim pneumatik."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-EBS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-070",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Notbremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Nevojitet frenim emergjence. Kur ABS funksionon, si e përdorni pedalin e frenit sipas udhëzimeve të zakonshme të përdorimit?",
+  "options": [
+   "Frenoni shpejt e fort dhe mbani forcën e nevojshme mbi pedal.",
+   "Kaloni te freni i parkimit sapo të ndërhyjë sistemi i rregullimit.",
+   "Lëshoni dhe shtypni përsëri pedalin disa herë radhazi me shpejtësi."
+  ],
+  "correct_index": 0,
+  "explanation": "ABS bën përshtatjen e shpejtë kur ekziston rreziku i bllokimit.",
+  "option_explanations": [
+   "ABS bën përshtatjen e shpejtë kur ekziston rreziku i bllokimit.",
+   "Kjo nuk e zëvendëson siç duhet frenimin e rregulluar të shërbimit.",
+   "Shtypja dhe lëshimi i përsëritur nga drejtuesi e ndërpret efektin e kërkuar të frenimit."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ABS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-071",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Haftungsgrenze",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Pse në rrugë të lagur duhet të ruani largësi të mjaftueshme edhe kur ABS funksionon?",
+  "options": [
+   "Rregullimi vepron vetëm pasi të jenë bllokuar plotësisht të gjitha rrotat.",
+   "ABS siguron të njëjtën distancë ndalimi në çdo frenim.",
+   "Kapja e disponueshme dhe rruga e përshkuar gjatë reagimit vazhdojnë të kufizojnë ndalimin."
+  ],
+  "correct_index": 2,
+  "explanation": "ABS nuk e parandalon reagimin e vonuar dhe nuk mund të krijojë kapjen që mungon.",
+  "option_explanations": [
+   "ABS reagon që kur dallon rrezikun e bllokimit.",
+   "Distanca e ndalimit varet, ndër të tjera, nga shpejtësia, reagimi dhe sipërfaqja e rrugës.",
+   "ABS nuk e parandalon reagimin e vonuar dhe nuk mund të krijojë kapjen që mungon."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-ABS"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-072",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Vorrats- und Arbeitsdruck",
+  "type": "Situation",
+  "difficulty": "Anwendung",
+  "question": "Një drejtues ngatërron presionin në rezervë me presionin në cilindrin e frenit. Cili vëzhgim është normal kur freni i shërbimit është i liruar?",
+  "options": [
+   "Nëse nga cilindri i frenit të shërbimit është shkarkuar ajri, të dy qarqet rezervë janë bosh.",
+   "Rezerva është plot, ndërsa cilindri që i përket vetëm frenit të shërbimit është shkarkuar nga ajri.",
+   "Rezerva plot do të thotë presion i plotë në çdo cilindër të frenit të shërbimit."
+  ],
+  "correct_index": 1,
+  "explanation": "Presioni i punës kalon në cilindër vetëm pasi të jepet komanda e frenimit.",
+  "option_explanations": [
+   "Valvulat e ndajnë anën e punës nga rezerva.",
+   "Presioni i punës kalon në cilindër vetëm pasi të jepet komanda e frenimit.",
+   "Atëherë frenat e shërbimit do të ishin vazhdimisht të aktivizuara."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-SERV"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-073",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Luftverlust",
+  "type": "Funktionsverständnis",
+  "difficulty": "Prüfungstraining",
+  "question": "Pasi mjeti është fikur, te një linjë frenimi dëgjohet një fërshëllimë e vazhdueshme. Si ndryshon nga zhurma e shkurtër e shkarkimit të ajrit kur lirohet freni?",
+  "options": [
+   "Zhurma e vazhdueshme mund të tregojë humbje të pandërprerë ajri dhe duhet kontrolluar.",
+   "Zhurma e shkurtër gjatë lirimit është gjithmonë më e rrezikshme se një fërshëllimë e vazhdueshme.",
+   "Të dyja zhurmat provojnë se presioni në rezervë është i mjaftueshëm."
+  ],
+  "correct_index": 0,
+  "explanation": "Shkarkimi normal i ajrit nga dhoma e punës zgjat vetëm pak.",
+  "option_explanations": [
+   "Shkarkimi normal i ajrit nga dhoma e punës zgjat vetëm pak.",
+   "Lirimi normal kërkon ulje të presionit.",
+   "Një zhurmë nuk lejon matje të besueshme të presionit."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.2",
+   "BRA-TEST"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-074",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Plombierung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Gjatë kontrollit me sy vini re se mungon një vulë e detyrueshme te kufizuesi i shpejtësisë së autokamionit. Si veproni?",
+  "options": [
+   "Raportoni mangësinë dhe ia besoni riparimin një ofiçine të autorizuar.",
+   "Kontrolloni vetëm nëse pajisja ende tregon 90 km/h dhe nuk e merrni parasysh mangësinë.",
+   "E zëvendësoni vulën me një shenjë tuajën."
+  ],
+  "correct_index": 0,
+  "explanation": "Neni 99, paragrafi 4 i VTS kërkon vulat e nevojshme nga një ofiçinë e autorizuar.",
+  "option_explanations": [
+   "Neni 99, paragrafi 4 i VTS kërkon vulat e nevojshme nga një ofiçinë e autorizuar.",
+   "Vlera e treguar nuk e zëvendëson vulosjen e detyrueshme.",
+   "Një shenjë e tillë nuk e plotëson kërkesën."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-2.1",
+   "BRA-LIM"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ },
+ {
+  "id": "C-BRA-075",
+  "category": "C",
+  "objective_id": "VZV-AN11-II-2.12",
+  "topic": "Zielbremsung",
+  "type": "Funktionsverständnis",
+  "difficulty": "Anwendung",
+  "question": "Para semaforit të kuq ka hapësirë të mjaftueshme për ndalim normal. Si e përshtatni frenimin kur ngarkesa është delikate?",
+  "options": [
+   "E lini mjetin të ecë me inerci sa më gjatë dhe frenoni fort vetëm pak para vijës.",
+   "Mbani deri në ndalim të njëjtën forcë të lartë mbi pedal si në një frenim emergjence.",
+   "Ngadalësoni herët e në mënyrë të dozuar dhe ulni siç duhet presionin e frenimit para ndalimit."
+  ],
+  "correct_index": 2,
+  "explanation": "Kështu mund të arrini pikën e synuar të ndalimit pa një goditje të panevojshme.",
+  "option_explanations": [
+   "Kjo kërkon ngadalësim më të fortë dhe ushtron më shumë forcë mbi ngarkesën.",
+   "Kur ndalimi në pikën e caktuar mund të planifikohet, kjo forcë nuk është e nevojshme.",
+   "Kështu mund të arrini pikën e synuar të ndalimit pa një goditje të panevojshme."
+  ],
+  "image_id": null,
+  "source_refs": [
+   "VZV-AN11-II-2.12",
+   "BRA-ASA-3.7",
+   "BRA-DOWN"
+  ],
+  "review_status": {
+   "editorial": "draft",
+   "language_de": "internal_checked",
+   "expert": "pending",
+   "language_sq": "draft"
+  },
+  "version": 1,
+  "locale": "sq"
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "c-bra-s01": "Furnizimi me ajër. A: ajri i thithur → kompresori. B: tharësi i ajrit. C: rezervuari i ajrit.",
+ "c-bra-s02": "Rregullimi i furnizimit. Shembull: aktivizim në 8,0 bar, çaktivizim në 10,0 bar. Presioni në rezervuar bie duke nisur nga 10,0 bar.",
+ "c-bra-s03": "Dy qarqe me rezervuarë. Furnizim i përbashkët me ajër. Degë të mbrojtura I dhe II. Nga një rezervuar për secilin qark.",
+ "c-bra-s04": "Treguesit para nisjes. Sipas udhëzuesit, për nisje kërkohen 7,0 bar në secilin qark. Qarku I: 7,6 bar. Qarku II: 6,4 bar.",
+ "c-bra-s05": "Frenimi me frenën e shërbimit. 1: rezervuari. 2: valvula e pedalit të frenës. 3: cilindri me membranë.",
+ "c-bra-s06": "Valvula rele në aksin e pasmë. P: linja e shkurtër nga rezervuari lokal. S: linja e komandimit nga valvula e pedalit të frenës. Z: linja drejt cilindrit të frenës.",
+ "c-bra-s07": "Aktuatori i frenës me sustë, pjesa e parkimit. P: ajri i dhomës së lirimit është shkarkuar. F: dhoma është nën presion lirimi. Forca ruhet nga susta e parangarkuar.",
+ "c-bra-s08": "Prerje tërthore e frenës me disk. X: disku rrotullues. Y: dy ferota përballë njëra-tjetrës. Z: kaliperi i frenës.",
+ "c-bra-s09": "Frenë me tambur dhe kamë në formë S. A: shufra shtytëse dhe leva. B: kama S që rrotullohet. C: nofullat e frenës brenda tamburit.",
+ "c-bra-s10": "Frenimi sipas ngarkesës. E njëjta kërkesë në pedal. Aksi i pasmë i mjetit L ka ngarkesë të lehtë; ai i mjetit S ka ngarkesë të rëndë.",
+ "c-bra-s11": "ABS: frenim në pjesën e lagur të rrugës ku qarkullojnë mjetet. Në çastin I të dyja rrotat rrotullohen. Në II rrota e majtë ngadalësohet shpejt. Mjeti vazhdon të ecë përpara.",
+ "c-bra-s12": "Tre blloqe të lidhura për sensorin, njësinë e komandimit dhe modulatorin. Poshtë tyre, rrugë e veçantë e ajrit të kompresuar nga rezervuari te cilindri.",
+ "c-bra-s13": "Frena e rimorkios me dy linja. R: linja e furnizimit. G: linja pneumatike e frenimit. H: rezervuari në rimorkio.",
+ "c-bra-s14": "Rrugë në zbritje. P: para kreshtës. Q: zbritje e gjatë. R: kthesë e ngushtë në fund.",
+ "c-bra-s15": "Retarder hidrodinamik. R: rotori në bosht. S: statori i fiksuar në trup. W: lëngu i punës.",
+ "c-bra-s16": "Retarder elektrik. 1: bobinat magnetike të palëvizshme. 2: disqet metalike që rrotullohen. 3: hapësira e ajrit.",
+ "c-bra-s17": "Krahasimi i punës së frenimit në rrugë të sheshtë. A: 12 t me 40 km/h. B: 24 t me 40 km/h. C: 12 t me 80 km/h.",
+ "c-bra-s18": "Modeli i distancës së frenimit në rrugë të rrafshët. Shpejtësia para frenimit 20 m/s. Ngadalësimi konstant 4 m/s². Koha e reagimit para frenimit 1,0 s.",
+ "c-bra-s19": "Fleta e kontrollit për rrjedhje. Mjeti i siguruar, prova zgjat 60 s. Rënia e lejuar sipas fletës: 0,3 bar. Matja pas stabilizimit: 8,2 → 7,7 bar.",
+ "c-bra-s20": "Kufizuesi i shpejtësisë N3. Kamion i zakonshëm me naftë, i saporegjistruar. Etiketa në kufizues 90 km/h; sinjalistika në autostradën zvicerane 100 km/h."
+}

@@ -889,9 +889,9 @@
    "Son sürüşten sonra çıktı alınırsa yalnız B’nin kayıtları."
   ],
   "correct_index": 0,
-  "explanation": "Saat 10.30’daki araç değişimi, faaliyeti iki cihaza böler. Her iki araçtan da ilgili çıktılar alınmalıdır.",
+  "explanation": "Saat 10:30’daki araç değişimi, faaliyeti iki cihaza böler. Her iki araçtan da ilgili çıktılar alınmalıdır.",
   "option_explanations": [
-   "Saat 10.30’daki araç değişimi, faaliyeti iki cihaza böler. Her iki araçtan da ilgili çıktılar alınmalıdır.",
+   "Saat 10:30’daki araç değişimi, faaliyeti iki cihaza böler. Her iki araçtan da ilgili çıktılar alınmalıdır.",
    "A’nın kayıtları B ile yapılan sonraki işi içermez.",
    "B’deki cihaz A ile yapılan sürüşü kaydetmemiştir."
   ],
@@ -923,16 +923,16 @@
   "topic": "Analog takograf kayıt diskinin kullanım süresi",
   "type": "Berechnung",
   "difficulty": "Anwendung",
-  "question": "Görseldeki analog takograf kayıt diski 24 saat için tasarlanmış. Bir sonraki görev salı günü saat 05.40’ta başlayıp 08.00’de bitiyor. Bu görev bütünüyle aynı diske kaydedilebilir mi?",
+  "question": "Görseldeki analog takograf kayıt diski 24 saat için tasarlanmış. Bir sonraki görev salı günü saat 05:40’ta başlayıp 08:00’de bitiyor. Bu görev bütünüyle aynı diske kaydedilebilir mi?",
   "options": [
    "Hayır, diskin izin verilen süresi görev sırasında sona erer.",
    "Evet, sürüş saatlerinin toplamı 24’ün altında kalıyor.",
-   "Evet, görev salı günü 06.00’dan önce başlıyor."
+   "Evet, görev salı günü 06:00’dan önce başlıyor."
   ],
   "correct_index": 0,
-  "explanation": "Pazartesi 06.00’da başlayan 24 saat salı günü 06.00’da dolar. Kaydın devamı için uygun yeni bir disk zamanında takılmalıdır.",
+  "explanation": "Pazartesi 06:00’da başlayan 24 saat salı günü 06:00’da dolar. Kaydın devamı için uygun yeni bir disk zamanında takılmalıdır.",
   "option_explanations": [
-   "Pazartesi 06.00’da başlayan 24 saat salı günü 06.00’da dolar. Kaydın devamı için uygun yeni bir disk zamanında takılmalıdır.",
+   "Pazartesi 06:00’da başlayan 24 saat salı günü 06:00’da dolar. Kaydın devamı için uygun yeni bir disk zamanında takılmalıdır.",
    "Durulan süreler diskin öngörülen kullanım süresini uzatmaz.",
    "Kaydın sonu da diskin kullanım süresi içinde kalmalıdır."
   ],
