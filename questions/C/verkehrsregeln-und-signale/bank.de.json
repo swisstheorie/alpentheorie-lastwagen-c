@@ -1,0 +1,1523 @@
+[
+  {
+    "id": "C-VS-001",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Teilfahrverbote",
+    "type": "Signalinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Sie fahren einen leeren Lastwagen zum Sachentransport. Im Ausweis stehen 7,5 t Gesamtgewicht. Dürfen Sie beim abgebildeten Signal ohne Ausnahmebewilligung einfahren?",
+    "options": [
+      "Ja, sofern das aktuelle Gewicht unter 3,5 t liegt.",
+      "Nein, das Verbot erfasst den Lastwagen auch leer.",
+      "Ja, sofern keine gewerbliche Lieferung erfolgt."
+    ],
+    "correct_index": 1,
+    "explanation": "Massgebend ist die Fahrzeugart. Eine Leerfahrt ändert die Einteilung nicht.",
+    "option_explanations": [
+      "Das Signal nennt keine Grenze für das momentane Betriebsgewicht.",
+      "Massgebend ist die Fahrzeugart. Eine Leerfahrt ändert die Einteilung nicht.",
+      "Der Zweck der einzelnen Fahrt hebt das Verbot nicht auf."
+    ],
+    "image_id": "c-vs-verbot",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S19",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-002",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Teilfahrverbote",
+    "type": "Signalinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Am ersten Abzweiger steht Signal A, am zweiten Signal B. Welches erfasst einen schweren Motorwagen, der ausschliesslich zum Sachentransport zugelassen ist?",
+    "options": [
+      "Nur A.",
+      "Nur B.",
+      "Beide."
+    ],
+    "correct_index": 0,
+    "explanation": "A verbietet die Durchfahrt mit Lastwagen.",
+    "option_explanations": [
+      "A verbietet die Durchfahrt mit Lastwagen.",
+      "B betrifft Gesellschaftswagen.",
+      "Das höhere Fahrzeuggewicht allein macht den Lastwagen nicht zum Gesellschaftswagen."
+    ],
+    "image_id": "c-vs-typen",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S19",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-003",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Zubringerdienst",
+    "type": "Signalinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Die Lieferadresse liegt direkt im gesperrten Abschnitt. Welche Fahrt ist gemäss Zusatztafel gestattet?",
+    "options": [
+      "Die Strasse nach der Lieferung nochmals als Abkürzung durchfahren.",
+      "Unterwegs zu einem auswärtigen Kunden ohne Halt durchfahren.",
+      "Die bestellte Ware an dieser Adresse abliefern."
+    ],
+    "correct_index": 2,
+    "explanation": "Eine Lieferung auf ein anliegendes Grundstück ist Zubringerdienst.",
+    "option_explanations": [
+      "Die spätere reine Durchfahrt hat keinen Bezug zur Lieferadresse.",
+      "Ein auswärtiger Auftrag allein begründet keinen Zubringerdienst.",
+      "Eine Lieferung auf ein anliegendes Grundstück ist Zubringerdienst."
+    ],
+    "image_id": "c-vs-dienst",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S17",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-004",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Zubringerdienst",
+    "type": "Signalinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Sie bringen mit dem Lastwagen eine Monteurin zu einem Einsatz auf einem anliegenden Grundstück. Sie liefern dort keine Ware ab. Was erlaubt die Zusatztafel?",
+    "options": [
+      "Nur das Befördern der Werkzeuge ohne die Monteurin.",
+      "Nur die Fahrt, wenn die Monteurin dort auch wohnt.",
+      "Die Monteurin zum Einsatzort bringen."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Beförderung einer Person, die auf einem anliegenden Grundstück arbeitet, ist eingeschlossen.",
+    "option_explanations": [
+      "Die Ausnahme erfasst auch die zur Arbeit gebrachte Person.",
+      "Für den Arbeitseinsatz ist kein Wohnsitz auf dem Grundstück erforderlich.",
+      "Die Beförderung einer Person, die auf einem anliegenden Grundstück arbeitet, ist eingeschlossen."
+    ],
+    "image_id": "c-vs-dienst",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S17",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-005",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Geltungsbereich",
+    "type": "Signalinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Der Lastwagen erreicht das Signal am Dienstag um 08.30 Uhr. Es ist ein gewöhnlicher Werktag. Was gilt an dieser Einfahrt?",
+    "options": [
+      "Das örtliche Verbot gilt jetzt.",
+      "Die Zeitangabe ist ein Lieferfenster.",
+      "Die Angabe betrifft nur parkierte Lastwagen."
+    ],
+    "correct_index": 0,
+    "explanation": "Der Dienstag und die Uhrzeit liegen im angegebenen Zeitraum.",
+    "option_explanations": [
+      "Der Dienstag und die Uhrzeit liegen im angegebenen Zeitraum.",
+      "Die Tafel begrenzt die Geltung des darüberstehenden Verbots.",
+      "Das Hauptsignal regelt die Einfahrt, nicht das Parkieren."
+    ],
+    "image_id": "c-vs-zeit",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S16",
+      "VS13-S17",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-006",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Teilfahrverbote",
+    "type": "Signalinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Ihr Lastwagen zieht einen gewerblichen Anhänger mit 650 kg Gesamtgewicht. Es fehlt eine Zusatztafel. Was bedeutet das Signal für diese Fahrt?",
+    "options": [
+      "Die Einfahrt ist erlaubt, da der Anhänger unter 750 kg bleibt.",
+      "Die Einfahrt mit diesem Anhänger ist verboten.",
+      "Die Einfahrt ist erlaubt, wenn der Anhänger unbeladen ist."
+    ],
+    "correct_index": 1,
+    "explanation": "Das allgemeine Anhängerverbot erfasst auch leichte gewerbliche Anhänger.",
+    "option_explanations": [
+      "Die Ausweisgrenze ist keine Ausnahme von diesem Signal.",
+      "Das allgemeine Anhängerverbot erfasst auch leichte gewerbliche Anhänger.",
+      "Der Ladezustand ändert nichts daran, dass ein Anhänger mitgeführt wird."
+    ],
+    "image_id": "c-vs-anhaenger",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S19",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-007",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Teilfahrverbote",
+    "type": "Signalinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Ein gewerblicher Anhänger wiegt heute 480 kg. Im Ausweis stehen 700 kg Gesamtgewicht. Darf ein Lastwagen ihn hier mitführen?",
+    "options": [
+      "Ja, sein Betriebsgewicht liegt unter dem Zusatzwert.",
+      "Nein, sein eingetragenes Gesamtgewicht überschreitet den Zusatzwert.",
+      "Ja, weil das Leergewicht des Zugfahrzeugs ausser Betracht fällt."
+    ],
+    "correct_index": 1,
+    "explanation": "Bei dieser Zusatztafel zählt das Gesamtgewicht des Anhängers im Fahrzeugausweis.",
+    "option_explanations": [
+      "Das aktuelle Gewicht ist hier nicht der Vergleichswert.",
+      "Bei dieser Zusatztafel zählt das Gesamtgewicht des Anhängers im Fahrzeugausweis.",
+      "Das Zugfahrzeuggewicht ist nicht entscheidend. Der Anhänger selbst überschreitet den Wert."
+    ],
+    "image_id": "c-vs-grenze",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S19",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-008",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Teilfahrverbote",
+    "type": "Signalinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Sie ziehen einen leichten gewerblichen Zentralachsanhänger. Welche der beiden Signalvarianten nimmt diese Bauart ausdrücklich aus?",
+    "options": [
+      "Signal A.",
+      "Signal B.",
+      "Beide Signale."
+    ],
+    "correct_index": 1,
+    "explanation": "2.09.1 nimmt Zentralachs- und Sattelanhänger aus.",
+    "option_explanations": [
+      "Das allgemeine Anhängerverbot enthält keine Ausnahme allein wegen der Zentralachsbauart.",
+      "2.09.1 nimmt Zentralachs- und Sattelanhänger aus.",
+      "Die zwei Darstellungen haben unterschiedliche Geltungsbereiche."
+    ],
+    "image_id": "c-vs-arten",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S19",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-009",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Teilfahrverbote",
+    "type": "Signalinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Ihr Lastwagen muss für die heutige Fahrt gemäss SDR gekennzeichnet sein. Welche Einfahrt ist allein wegen dieser Kennzeichnungspflicht für ihn gesperrt? Beide Einfahrten liegen im Freien.",
+    "options": [
+      "Einfahrt A.",
+      "Einfahrt B.",
+      "Beide Einfahrten zwingend."
+    ],
+    "correct_index": 0,
+    "explanation": "A steht für das Verbot für Fahrzeuge mit gefährlicher Ladung.",
+    "option_explanations": [
+      "A steht für das Verbot für Fahrzeuge mit gefährlicher Ladung.",
+      "B betrifft eine bestimmte Gruppe wassergefährdender Ladungen. Die Kennzeichnungspflicht allein reicht dafür nicht.",
+      "Ob B gilt, hängt von der konkreten Ladung ab."
+    ],
+    "image_id": "c-vs-gefahr",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S19",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-010",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Teilfahrverbote",
+    "type": "Signalinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Sie befördern Güter, die ausdrücklich unter Anhang 2 Ziffer 2.2 SDR fallen. Welches Signal kennzeichnet die entsprechende Beschränkung zum Gewässerschutz?",
+    "options": [
+      "Signal A.",
+      "Signal B.",
+      "Keines der beiden."
+    ],
+    "correct_index": 1,
+    "explanation": "Das Sinnbild mit Wellen bezeichnet das Verbot für Fahrzeuge mit wassergefährdender Ladung.",
+    "option_explanations": [
+      "A bezeichnet das allgemeine Gefahrgutsignal und kennzeichnet nicht spezifisch den Gewässerschutz.",
+      "Das Sinnbild mit Wellen bezeichnet das Verbot für Fahrzeuge mit wassergefährdender Ladung.",
+      "Für diese Güter sieht die SSV das Signal mit den Wellen vor."
+    ],
+    "image_id": "c-vs-gefahr",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S19",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-011",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Gewichtssignalisation",
+    "type": "Signalinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Das Gesamtgewicht im Ausweis beträgt 7,5 t, das heutige Betriebsgewicht 5,3 t. Darf Ihr Lastwagen allein nach dem gezeigten Signal passieren?",
+    "options": [
+      "Ja, der aktuelle Wert liegt unter 5,5 t.",
+      "Nein, der Ausweiswert liegt über 5,5 t.",
+      "Nur leer, unabhängig vom heutigen Gewicht."
+    ],
+    "correct_index": 0,
+    "explanation": "Beim Signal Höchstgewicht zählt das Betriebsgewicht.",
+    "option_explanations": [
+      "Beim Signal Höchstgewicht zählt das Betriebsgewicht.",
+      "Der eingetragene Höchstwert wird hier nicht mit dem Signal verglichen.",
+      "Das Signal enthält kein Leerfahrtgebot."
+    ],
+    "image_id": "c-vs-gewicht",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S20",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-012",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Gewichtssignalisation",
+    "type": "Signalinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Die Wägung ergibt vorne 2,1 t und hinten 2,6 t. Welche Angabe entscheidet an dieser Brücke gegen die Durchfahrt?",
+    "options": [
+      "Der Mittelwert aus beiden Achsen.",
+      "Die Last auf der Hinterachse.",
+      "Die Summe aus beiden Achsen."
+    ],
+    "correct_index": 1,
+    "explanation": "2,6 t überschreiten die signalisierten 2,4 t je Achse.",
+    "option_explanations": [
+      "Ein zulässiger Durchschnitt gleicht die belastete Hinterachse nicht aus.",
+      "2,6 t überschreiten die signalisierten 2,4 t je Achse.",
+      "Das Symbol bezieht sich auf eine einzelne Achse."
+    ],
+    "image_id": "c-vs-achse",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S20",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-013",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Streckenbezogene Fahrzeugmasse",
+    "type": "Signalinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Die feste Kabine ist 3,2 m hoch. Der transportierte Aufbau reicht bis auf 3,6 m über die Fahrbahn. Was verlangt das Signal am Tunnel?",
+    "options": [
+      "Einfahren, da das Fahrerhaus tiefer ist.",
+      "Langsam unter dem höchsten Punkt des Gewölbes durchfahren.",
+      "Eine andere Route wählen."
+    ],
+    "correct_index": 2,
+    "explanation": "Mit Ladung überschreitet der Lastwagen die signalisierten 3,5 m.",
+    "option_explanations": [
+      "Die Höhe des Fahrerhauses allein genügt nicht.",
+      "Eine vermeintliche Reserve im Gewölbe hebt die signalisierte Grenze nicht auf.",
+      "Mit Ladung überschreitet der Lastwagen die signalisierten 3,5 m."
+    ],
+    "image_id": "c-vs-hoehe",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S21",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-014",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Streckenbezogene Fahrzeugmasse",
+    "type": "Signalinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Ihr Solo-Lastwagen ist mit der nach hinten ragenden Ladung 10,4 m lang, ohne Ladung 9,2 m. Wie beurteilen Sie die Einfahrt?",
+    "options": [
+      "Die Einfahrt ist erlaubt, weil die Fahrzeuglänge ohne Ladung zählt.",
+      "Das Signal betrifft nur Anhängerzüge.",
+      "Die signalisierte Länge wird überschritten."
+    ],
+    "correct_index": 2,
+    "explanation": "Zur massgebenden Länge gehört die Ladung.",
+    "option_explanations": [
+      "Die Ladung darf beim Vergleich nicht abgezogen werden.",
+      "Es gilt auch für einzelne Fahrzeuge.",
+      "Zur massgebenden Länge gehört die Ladung."
+    ],
+    "image_id": "c-vs-laenge",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S21",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-015",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Überholverbote",
+    "type": "Signalinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Vor Ihrem Lastwagen fährt ein Personenwagen mit 25 km/h. Er könnte schneller fahren. Dürfen Sie ihn hier bei freier Gegenfahrbahn überholen?",
+    "options": [
+      "Ja, weil er aktuell langsamer als 30 km/h fährt.",
+      "Ja, weil nur das Überholen anderer Lastwagen untersagt ist.",
+      "Nein, seine momentane Geschwindigkeit begründet keine Ausnahme."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Ausnahme betrifft Motorfahrzeuge, die nicht schneller als 30 km/h fahren können.",
+    "option_explanations": [
+      "Langsames Fahren allein reicht nicht.",
+      "Auch ein fahrender mehrspuriger Personenwagen ist erfasst.",
+      "Die Ausnahme betrifft Motorfahrzeuge, die nicht schneller als 30 km/h fahren können."
+    ],
+    "image_id": "c-vs-ueber",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S26",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-016",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Überholverbote",
+    "type": "Signalinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Ein Arbeitskarren vor Ihnen kann bauartbedingt höchstens 30 km/h fahren. Die Strecke ist übersichtlich, es gilt keine weitere Beschränkung. Was ist möglich?",
+    "options": [
+      "Ein gefahrloses Überholen.",
+      "Überholen nur, wenn der Arbeitskarren vorher anhält.",
+      "Überholen erst, wenn der Arbeitskarren weniger als 20 km/h fährt."
+    ],
+    "correct_index": 0,
+    "explanation": "Für ein Motorfahrzeug, das nicht schneller als 30 km/h fahren kann, gilt die ausdrückliche Ausnahme.",
+    "option_explanations": [
+      "Für ein Motorfahrzeug, das nicht schneller als 30 km/h fahren kann, gilt die ausdrückliche Ausnahme.",
+      "Die Ausnahme erlaubt das Überholen des fahrenden Fahrzeugs.",
+      "Die Ausnahme knüpft an sein Können und nicht an diese Momentangeschwindigkeit an."
+    ],
+    "image_id": "c-vs-ueber",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S26",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-017",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Überholverbote",
+    "type": "Signalinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Ihr Lastwagen nähert sich einem Velo. Welche Aussage trifft auf das Signal zu, wenn genügend Sicht, Seitenabstand und Platz vorhanden sind?",
+    "options": [
+      "Das Signal allein verbietet das Überholen des Velos nicht.",
+      "Das Signal verbietet jede Vorbeifahrt an einem fahrenden Fahrzeug.",
+      "Nur bei abgestiegenem Velofahrer darf der Lastwagen vorbeifahren."
+    ],
+    "correct_index": 0,
+    "explanation": "Ein Velo ist kein mehrspuriges Motorfahrzeug und keine Strassenbahn.",
+    "option_explanations": [
+      "Ein Velo ist kein mehrspuriges Motorfahrzeug und keine Strassenbahn.",
+      "Der Kreis der Fahrzeuge, die nicht überholt werden dürfen, ist enger.",
+      "Diese Voraussetzung enthält die Vorschrift nicht."
+    ],
+    "image_id": "c-vs-ueber",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S26",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-018",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Überholverbote",
+    "type": "Signalinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Eine Strassenbahn fährt vor Ihrem Lastwagen. Rechts neben ihr ist eine freie, für Sie zugelassene Fahrspur. Was lässt das Signal bei sicherer Ausführung zu?",
+    "options": [
+      "Die Strassenbahn links überholen, weil sie auf Schienen fährt.",
+      "Rechts an der fahrenden Strassenbahn vorbeifahren.",
+      "Nur rechts vorbeifahren, wenn die Strassenbahn bauartbedingt höchstens 30 km/h fahren kann."
+    ],
+    "correct_index": 1,
+    "explanation": "Diese Vorbeifahrt rechts ist ausdrücklich zugelassen.",
+    "option_explanations": [
+      "Fahrende Strassenbahnen sind vom Überholverbot ausdrücklich erfasst.",
+      "Diese Vorbeifahrt rechts ist ausdrücklich zugelassen.",
+      "Die Regel zur rechten Vorbeifahrt ist unabhängig von dieser Bauartgrenze."
+    ],
+    "image_id": "c-vs-ueber",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S26",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-019",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Überholverbote",
+    "type": "Signalinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Eine schwere selbstfahrende Arbeitsmaschine ist als schwerer Arbeitsmotorwagen zugelassen. Welches der gezeigten Überholverbote gilt für sie?",
+    "options": [
+      "Nur das allgemeine Verbot A.",
+      "Beide.",
+      "Nur das spezielle Verbot B."
+    ],
+    "correct_index": 1,
+    "explanation": "Das allgemeine Verbot gilt für Motorfahrzeuge; das spezielle Verbot erfasst auch schwere Arbeitsmotorwagen.",
+    "option_explanations": [
+      "Auch das Verbot B gilt für schwere Arbeitsmotorwagen.",
+      "Das allgemeine Verbot gilt für Motorfahrzeuge; das spezielle Verbot erfasst auch schwere Arbeitsmotorwagen.",
+      "Ein Arbeitsmotorwagen fällt ebenso unter das allgemeine Verbot."
+    ],
+    "image_id": "c-vs-vergleich",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S26",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-020",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Überholverbote",
+    "type": "Signalinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Nach einer Strecke mit Lastwagen-Überholverbot erreichen Sie dieses Signal. Was ändert sich hier?",
+    "options": [
+      "Auch das Tempolimit des Lastwagens endet.",
+      "Ab hier darf ausschliesslich ein Lastwagen überholen.",
+      "Das besondere Überholverbot endet."
+    ],
+    "correct_index": 2,
+    "explanation": "Die üblichen Voraussetzungen für ein sicheres und zulässiges Überholen gelten weiter.",
+    "option_explanations": [
+      "Das Ende-Signal betrifft das Überholverbot.",
+      "Das Signal begründet kein Vorrecht.",
+      "Die üblichen Voraussetzungen für ein sicheres und zulässiges Überholen gelten weiter."
+    ],
+    "image_id": "c-vs-ende",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S26",
+      "VS13-S32",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-021",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Signalisierter Abstand",
+    "type": "Signalinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Im Tunnel fährt vor Ihnen ein anderer schwerer Lastwagen. Beide Ausweise nennen mehr als 3,5 t Gesamtgewicht. Ihr Abstand beträgt 40 m. Wie beurteilen Sie ihn?",
+    "options": [
+      "Er ist mindestens 10 m zu klein.",
+      "Er reicht, wenn der vordere Lastwagen unbeladen ist.",
+      "Er reicht bei gleicher Geschwindigkeit beider Fahrzeuge."
+    ],
+    "correct_index": 0,
+    "explanation": "50 m sind signalisiert. Bei 40 m fehlen bereits zum Mindestwert 10 m.",
+    "option_explanations": [
+      "50 m sind signalisiert. Bei 40 m fehlen bereits zum Mindestwert 10 m.",
+      "Massgebend ist die Einteilung nach Gesamtgewicht im Ausweis.",
+      "Gleichbleibende Geschwindigkeit hebt den Mindestabstand nicht auf."
+    ],
+    "image_id": "c-vs-abstand",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S28",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-022",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Signalisierter Abstand",
+    "type": "Signalinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Vor Ihrem Lastwagen fährt ein leichter Personenwagen mit 2 t Gesamtgewicht. Was gilt für den Abstand zum Personenwagen?",
+    "options": [
+      "Der Zahlenwert gilt zwingend zu jedem vorausfahrenden Fahrzeug.",
+      "Der allgemeine sichere Abstand ist einzuhalten.",
+      "Bei einem leichten Vorderfahrzeug entfällt auch die allgemeine Abstandspflicht."
+    ],
+    "correct_index": 1,
+    "explanation": "Das Signal setzt seinen Zahlenwert für die bezeichneten schweren Fahrzeuge unter sich fest.",
+    "option_explanations": [
+      "Der leichte Personenwagen fällt nicht unter den bezeichneten Fahrzeugkreis.",
+      "Das Signal setzt seinen Zahlenwert für die bezeichneten schweren Fahrzeuge unter sich fest.",
+      "Die Pflicht zum sicheren Abstand bleibt bestehen."
+    ],
+    "image_id": "c-vs-abstand",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S28",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-023",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Schneekettensignalisation",
+    "type": "Signalinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Ihr Lastwagen hat hinten eine angetriebene Achse mit Doppelrädern. Welche Ausstattung mit Metallketten erfüllt die Mindestanforderung dieses Signals?",
+    "options": [
+      "Beide Räder des linken Zwillingspaars mit Ketten.",
+      "Je ein Rad der nicht angetriebenen Vorderachse mit Kette.",
+      "Auf jeder Seite der Antriebsachse ein Rad mit Kette."
+    ],
+    "correct_index": 2,
+    "explanation": "Bei Doppelrädern genügt je ein Antriebsrad pro Seite derselben Achse.",
+    "option_explanations": [
+      "Auf der rechten Seite fehlt eine Kette.",
+      "Die Vorschrift verlangt die Ausrüstung an Antriebsrädern.",
+      "Bei Doppelrädern genügt je ein Antriebsrad pro Seite derselben Achse."
+    ],
+    "image_id": "c-vs-ketten",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S29",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-024",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Schneekettensignalisation",
+    "type": "Signalinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Ihr Lastwagen hat Allradantrieb und Winterreifen. Am Signal fehlt eine Zusatztafel. Was gilt?",
+    "options": [
+      "Die signalisierte Kettenpflicht gilt auch für diesen Lastwagen.",
+      "Allradantrieb befreit den Lastwagen immer von der Pflicht.",
+      "Die Pflicht gilt nur bei bereits durchdrehenden Rädern."
+    ],
+    "correct_index": 0,
+    "explanation": "Allradantrieb und Winterreifen allein ersetzen die vorgeschriebene Ausrüstung nicht.",
+    "option_explanations": [
+      "Allradantrieb und Winterreifen allein ersetzen die vorgeschriebene Ausrüstung nicht.",
+      "Aus dem Antrieb ergibt sich keine allgemeine Ausnahme vom Signal.",
+      "Sie gilt ab dem Signal und hängt nicht von einem Traktionsverlust ab."
+    ],
+    "image_id": "c-vs-ketten",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S29",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-025",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Schneekettensignalisation",
+    "type": "Signalinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Welches der beiden Signale bezeichnet das Ende des Schneekettenobligatoriums?",
+    "options": [
+      "Signal A.",
+      "Beide, sobald der Asphalt schneefrei ist.",
+      "Signal B."
+    ],
+    "correct_index": 2,
+    "explanation": "Der rote Schrägstrich hebt das zuvor gezeigte Obligatorium auf.",
+    "option_explanations": [
+      "A bezeichnet dessen Beginn.",
+      "Die Bilder bezeichnen unterschiedliche Anordnungen; die Fahrbahnoberfläche ändert ihre Bedeutung nicht.",
+      "Der rote Schrägstrich hebt das zuvor gezeigte Obligatorium auf."
+    ],
+    "image_id": "c-vs-kettenende",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S29",
+      "VS13-S32",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-026",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Fahrzeugbezogene Geschwindigkeit",
+    "type": "Signalinterpretation",
+    "difficulty": "Grundlagen",
+    "question": "Auf der Autobahn kommen Sie mit dem 18-t-Lastwagen zur gezeigten Baustellentafel. Welche Obergrenze gilt hier bei günstigen Verhältnissen?",
+    "options": [
+      "80 km/h",
+      "100 km/h",
+      "60 km/h"
+    ],
+    "correct_index": 2,
+    "explanation": "Das signalisierte tiefere Limit gilt auch für den Lastwagen.",
+    "option_explanations": [
+      "Die fahrzeugbezogene Höchstgeschwindigkeit hebt das tiefere Streckenlimit nicht auf.",
+      "Weder die Signalisation noch die Fahrzeugart erlaubt hier 100 km/h.",
+      "Das signalisierte tiefere Limit gilt auch für den Lastwagen."
+    ],
+    "image_id": "c-vs-tempo",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V5",
+      "VS13-S22",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-027",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Mindestgeschwindigkeit",
+    "type": "Signalinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Ein schwerer Arbeitsmotorwagen darf gemäss Fahrzeugausweis höchstens 25 km/h fahren. Darf er bei günstigen Verhältnissen auf die gezeigte Strecke?",
+    "options": [
+      "Ja, solange er den Verkehr rechts vorbeilässt.",
+      "Ja, die Zahl bezeichnet eine Höchstgeschwindigkeit.",
+      "Nein, seine zulässige Geschwindigkeit liegt unter dem Mindestwert."
+    ],
+    "correct_index": 2,
+    "explanation": "Wer die Mindestgeschwindigkeit nicht erreichen darf, darf die Strecke nicht befahren.",
+    "option_explanations": [
+      "Eine solche Ersatzbedingung sieht das Signal nicht vor.",
+      "Die weisse Zahl auf blauem Grund bezeichnet eine Mindestgeschwindigkeit.",
+      "Wer die Mindestgeschwindigkeit nicht erreichen darf, darf die Strecke nicht befahren."
+    ],
+    "image_id": "c-vs-minimum",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S23",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-028",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Fahrstreifen auf Autobahnen",
+    "type": "Verkehrssituation",
+    "difficulty": "Grundlagen",
+    "question": "Die Skizze zeigt drei durchgehende Autobahnfahrstreifen derselben Richtung. Welchen dürfen Sie mit einem auf 80 km/h begrenzten Lastwagen auch zum Überholen nicht benützen?",
+    "options": [
+      "Streifen B.",
+      "Streifen A.",
+      "Streifen C."
+    ],
+    "correct_index": 1,
+    "explanation": "Der äusserste linke Streifen ist Fahrzeugen vorbehalten, die mehr als 100 km/h fahren dürfen.",
+    "option_explanations": [
+      "B ist der mittlere Streifen und unterliegt diesem besonderen Verbot nicht.",
+      "Der äusserste linke Streifen ist Fahrzeugen vorbehalten, die mehr als 100 km/h fahren dürfen.",
+      "C ist der rechte Normalstreifen."
+    ],
+    "image_id": "c-vs-streifen",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V36"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-029",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Fahrstreifen auf Autobahnen",
+    "type": "Verkehrssituation",
+    "difficulty": "Prüfungstraining",
+    "question": "Auf der abgebildeten Autobahn stockt der Verkehr bis zur Schrittgeschwindigkeit. Sie fahren mit dem Lastwagen auf B. Wohin weichen Sie für die Rettungsgasse aus?",
+    "options": [
+      "Nach links zur Linie zwischen A und B.",
+      "Auf A wechseln und dort rechts anhalten.",
+      "Nach rechts innerhalb des verfügbaren Raums."
+    ],
+    "correct_index": 2,
+    "explanation": "Die Gasse entsteht zwischen A und B. B hält sich rechts.",
+    "option_explanations": [
+      "So würden Sie den vorgesehenen Korridor verengen.",
+      "Ein Wechsel auf den linken Streifen schafft hier keine Gasse.",
+      "Die Gasse entsteht zwischen A und B. B hält sich rechts."
+    ],
+    "image_id": "c-vs-gasse",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V36"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-030",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Kreuzen auf schmalen Strassen",
+    "type": "Verkehrssituation",
+    "difficulty": "Anwendung",
+    "question": "An einer ebenen Engstelle ohne Vortrittssignale treffen sich die abgebildeten Fahrzeuge. Sie können nicht kreuzen. Welches hat nach der Fahrzeugart Vortritt?",
+    "options": [
+      "Der Lastwagen.",
+      "Das Fahrzeug mit dem höheren heutigen Betriebsgewicht.",
+      "Der Gesellschaftswagen."
+    ],
+    "correct_index": 2,
+    "explanation": "Beim unmöglichen Kreuzen auf schmaler Strasse hat der Gesellschaftswagen vor dem Lastwagen Vortritt.",
+    "option_explanations": [
+      "Sein Güteraufbau begründet gegenüber dem Gesellschaftswagen keinen Vortritt.",
+      "Hier entscheidet die Fahrzeugart, nicht der heutige Waagwert.",
+      "Beim unmöglichen Kreuzen auf schmaler Strasse hat der Gesellschaftswagen vor dem Lastwagen Vortritt."
+    ],
+    "image_id": "c-vs-eng",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V9"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-031",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Kreuzen auf schmalen Strassen",
+    "type": "Verkehrssituation",
+    "difficulty": "Anwendung",
+    "question": "Zwei gleichartige Solo-Lastwagen können auf der ebenen Strasse nicht kreuzen. Beide haben hinter sich eine geeignete Ausweichstelle. Wer fährt zurück?",
+    "options": [
+      "Lastwagen A.",
+      "Lastwagen B.",
+      "Der unbeladene Lastwagen, unabhängig von der Entfernung."
+    ],
+    "correct_index": 0,
+    "explanation": "A steht näher bei seiner Ausweichstelle als B.",
+    "option_explanations": [
+      "A steht näher bei seiner Ausweichstelle als B.",
+      "B müsste den längeren Weg rückwärts fahren.",
+      "Bei gleichartigen Fahrzeugen entscheidet hier die Nähe zur Ausweichstelle."
+    ],
+    "image_id": "c-vs-bucht",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V9"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-032",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Bergstrassen",
+    "type": "Verkehrssituation",
+    "difficulty": "Anwendung",
+    "question": "Zwei gleichartige Lastwagen treffen sich an der steilen Engstelle. Keiner steht nahe bei einer Ausweichstelle. Wer muss grundsätzlich zurückfahren?",
+    "options": [
+      "Der abwärtsfahrende Lastwagen.",
+      "Der aufwärtsfahrende Lastwagen.",
+      "Der Lastwagen mit weniger Motorleistung."
+    ],
+    "correct_index": 0,
+    "explanation": "Auf steiler Strasse gilt unter gleichartigen Fahrzeugen grundsätzlich diese Regel.",
+    "option_explanations": [
+      "Auf steiler Strasse gilt unter gleichartigen Fahrzeugen grundsätzlich diese Regel.",
+      "Für ihn greift hier keine Ausnahme wegen einer nahen Ausweichstelle.",
+      "Die Motorleistung entscheidet die Begegnung nicht."
+    ],
+    "image_id": "c-vs-berg",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V38"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-033",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Bergstrassen",
+    "type": "Verkehrssituation",
+    "difficulty": "Prüfungstraining",
+    "question": "Der aufwärtsfahrende Lastwagen A steht unmittelbar vor einer geeigneten Ausweichstelle. Der gleichartige talwärtsfahrende B müsste weit zurückfahren. Wie lösen Sie die Begegnung?",
+    "options": [
+      "B muss unabhängig von der Position von A weit zurückfahren.",
+      "A weicht bei seiner nahen Ausweichstelle aus.",
+      "Beide fahren bis auf gleiche Höhe vor."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Nähe zur Ausweichstelle ist die Ausnahme von der Grundregel für das abwärtsfahrende Fahrzeug.",
+    "option_explanations": [
+      "Die Ausnahmesituation zugunsten der nahen Ausweichstelle ist gegeben.",
+      "Die Nähe zur Ausweichstelle ist die Ausnahme von der Grundregel für das abwärtsfahrende Fahrzeug.",
+      "Dort fehlt gerade der Platz zum Kreuzen."
+    ],
+    "image_id": "c-vs-berg2",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V38"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-034",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Fahren auf Sicht",
+    "type": "Verkehrssituation",
+    "difficulty": "Prüfungstraining",
+    "question": "Auf einer schmalen Strecke ist das Kreuzen mit Ihrem Lastwagen schwierig. Ab der Kurve überblicken Sie noch 64 m. Innerhalb welcher Strecke müssen Sie anhalten können?",
+    "options": [
+      "64 m",
+      "32 m",
+      "16 m"
+    ],
+    "correct_index": 1,
+    "explanation": "Bei schwierigem Kreuzen gilt halbe Sichtweite. 64 m ÷ 2 = 32 m.",
+    "option_explanations": [
+      "Das ist die ganze Sichtweite.",
+      "Bei schwierigem Kreuzen gilt halbe Sichtweite. 64 m ÷ 2 = 32 m.",
+      "Ein Viertel der Sichtweite ist nicht der geforderte Vergleichswert."
+    ],
+    "image_id": "c-vs-sicht",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V4"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-035",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Zubringerdienst",
+    "type": "Signalinterpretation",
+    "difficulty": "Anwendung",
+    "question": "Das Ziel liegt an der Hauptstrasse hinter dem Dorf. Die Nebenroute durch das Quartier ist wie gezeigt signalisiert. Wo fahren Sie mit dem Lastwagen durch?",
+    "options": [
+      "Auf der offenen Hauptstrasse.",
+      "Durch das Quartier, weil Sie später Ware abliefern.",
+      "Durch das Quartier, sofern der Empfänger den kürzeren Weg wünscht."
+    ],
+    "correct_index": 0,
+    "explanation": "Im Quartier haben Sie weder ein Ziel noch eine zulässige Zubringeraufgabe.",
+    "option_explanations": [
+      "Im Quartier haben Sie weder ein Ziel noch eine zulässige Zubringeraufgabe.",
+      "Die Lieferung ausserhalb des Quartiers berechtigt nicht zur Durchfahrt.",
+      "Ein Kundenwunsch ändert die signalisierte Einschränkung nicht."
+    ],
+    "image_id": "c-vs-lieferweg",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S17",
+      "VS13-S19",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-036",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Teilfahrverbote",
+    "type": "Signalinterpretation",
+    "difficulty": "Prüfungstraining",
+    "question": "Sie fahren einen 6-t-Lastwagen zum Sachentransport. Heute wiegt er 5,0 t. Welche der zwei getrennten Zufahrten ist nach dem jeweils gezeigten Signal offen?",
+    "options": [
+      "Zufahrt A.",
+      "Zufahrt B.",
+      "Beide Zufahrten."
+    ],
+    "correct_index": 1,
+    "explanation": "5,0 t liegen unter der Gewichtsbeschränkung von 5,5 t.",
+    "option_explanations": [
+      "Das Lastwagenverbot knüpft an die Fahrzeugart an.",
+      "5,0 t liegen unter der Gewichtsbeschränkung von 5,5 t.",
+      "Das tiefere aktuelle Gewicht hebt das Verbot bei A nicht auf."
+    ],
+    "image_id": "c-vs-paar",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S19",
+      "VS13-S20",
+      "VS13-ASTRA"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-037",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Fahrzeugbezogene Geschwindigkeit",
+    "type": "Verkehrssituation",
+    "difficulty": "Anwendung",
+    "question": "Auf der Autobahn ist für den allgemeinen Verkehr 120 km/h zulässig. Welche fahrzeugbezogene Höchstgeschwindigkeit gilt für Ihren gewöhnlichen schweren Lastwagen ohne Anhänger?",
+    "options": [
+      "100 km/h",
+      "120 km/h",
+      "80 km/h"
+    ],
+    "correct_index": 2,
+    "explanation": "Für den schweren Motorwagen zum Sachentransport gilt 80 km/h.",
+    "option_explanations": [
+      "Die höhere Sondergrenze bestimmter anderer Fahrzeugarten gilt nicht für diesen Lastwagen.",
+      "Das allgemeine Autobahnlimit hebt die Fahrzeuggrenze nicht auf.",
+      "Für den schweren Motorwagen zum Sachentransport gilt 80 km/h."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V5"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-038",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Überholen erleichtern",
+    "type": "Verkehrssituation",
+    "difficulty": "Anwendung",
+    "question": "Ausserorts folgen auf einer gewöhnlichen zweispurigen Strasse mehrere schwere Lastwagen aufeinander. Schnellere Fahrzeuge sollen einzeln überholen können. Welchen Abstand müssen die Lastwagen zu diesem Zweck unter sich mindestens wahren?",
+    "options": [
+      "100 m",
+      "50 m",
+      "Eine Lastwagenlänge"
+    ],
+    "correct_index": 0,
+    "explanation": "Dieser Abstand erleichtert es schnelleren Fahrzeugen, zwischen den Lastwagen wieder einzuschwenken.",
+    "option_explanations": [
+      "Dieser Abstand erleichtert es schnelleren Fahrzeugen, zwischen den Lastwagen wieder einzuschwenken.",
+      "Das unterschreitet den für diese Situation vorgeschriebenen Abstand.",
+      "Eine Fahrzeuglänge genügt für diese besondere Vorschrift nicht."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V10"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-039",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Überholen erleichtern",
+    "type": "Verkehrssituation",
+    "difficulty": "Anwendung",
+    "question": "Auf einer kurvigen Ausserortsstrecke bildet sich hinter Ihrem langsamen Lastwagen eine Kolonne. Rechts liegt ein geeigneter freier Ausweichplatz. Was kann nötig sein, um das Überholen zu erleichtern?",
+    "options": [
+      "Auf dem Ausweichplatz halten und die Kolonne vorbeilassen.",
+      "In den Kurven zur Strassenmitte fahren, damit die Kolonne besser sieht.",
+      "Auf der Fahrbahn beschleunigen, sobald jemand ausschert."
+    ],
+    "correct_index": 0,
+    "explanation": "Schwere Motorwagen müssen schnelleren Fahrzeugen ausserorts das Überholen angemessen erleichtern.",
+    "option_explanations": [
+      "Schwere Motorwagen müssen schnelleren Fahrzeugen ausserorts das Überholen angemessen erleichtern.",
+      "Damit wird Raum für den Gegenverkehr und für das Überholen eingeschränkt.",
+      "Beschleunigen erschwert den begonnenen Überholvorgang."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V10"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-040",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Kreuzen auf schmalen Strassen",
+    "type": "Verkehrssituation",
+    "difficulty": "Anwendung",
+    "question": "Auf einer ebenen schmalen Strasse können ein schwerer Solo-Lastwagen und ein leichter Personenwagen ohne Anhänger nicht kreuzen. Es gibt keine abweichende Signalisation. Welche Regel gilt?",
+    "options": [
+      "Der leichte Wagen hat Vortritt, weil er wendiger ist.",
+      "Der schwere Motorwagen hat vor dem leichten Vortritt.",
+      "Der näher an einer Ausweichstelle stehende Wagen hat immer Vortritt."
+    ],
+    "correct_index": 1,
+    "explanation": "Die Regel für diese Begegnung ordnet schwere vor leichten Motorfahrzeugen ein.",
+    "option_explanations": [
+      "Wendigkeit begründet hier keinen Vortritt.",
+      "Die Regel für diese Begegnung ordnet schwere vor leichten Motorfahrzeugen ein.",
+      "Die Regel zur näheren Ausweichstelle betrifft gleichartige Fahrzeuge und bestimmt das Zurückfahren."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V9"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-041",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Kreuzen auf schmalen Strassen",
+    "type": "Verkehrssituation",
+    "difficulty": "Anwendung",
+    "question": "Auf einer ebenen Strasse ohne Vortrittssignal können Ihr Solo-Lastwagen und ein entgegenkommender Anhängerzug nicht kreuzen. Was gilt?",
+    "options": [
+      "Der Solo-Lastwagen hat Vortritt, falls er schwerer beladen ist.",
+      "Der Solo-Lastwagen hat Vortritt, weil er weniger Strassenlänge beansprucht.",
+      "Der Anhängerzug hat Vortritt."
+    ],
+    "correct_index": 2,
+    "explanation": "Auf der schmalen Strasse hat der Anhängerzug vor anderen Fahrzeugen Vortritt.",
+    "option_explanations": [
+      "Die aktuelle Nutzlast ändert die Rangfolge nicht.",
+      "Die kürzere Bauweise begründet hier keinen Vortritt.",
+      "Auf der schmalen Strasse hat der Anhängerzug vor anderen Fahrzeugen Vortritt."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-V9"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-042",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Geltungsbereich",
+    "type": "Verkehrssituation",
+    "difficulty": "Prüfungstraining",
+    "question": "Vor einer Verzweigung galt ein Überholverbot für Lastwagen. Sie haben das Ende der Verzweigung passiert. Das Verbot wurde nicht wiederholt und es gilt keine andere Beschränkung. Was gilt danach?",
+    "options": [
+      "Es gilt bis zum Ortsende weiter.",
+      "Es gilt weiter, bis ein Personenwagen überholt hat.",
+      "Das bisherige signalisierte Überholverbot gilt hier nicht weiter."
+    ],
+    "correct_index": 2,
+    "explanation": "Es gilt höchstens bis zum Ende der nächsten Verzweigung. Die allgemeinen Überholregeln bleiben massgebend.",
+    "option_explanations": [
+      "Das Ortsende bestimmt in diesem Fall nicht das Ende des Verbots.",
+      "Das Verhalten anderer Fahrer ändert die Geltungsstrecke nicht.",
+      "Es gilt höchstens bis zum Ende der nächsten Verzweigung. Die allgemeinen Überholregeln bleiben massgebend."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S16",
+      "VS13-S26"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-043",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Schneekettensignalisation",
+    "type": "Verkehrssituation",
+    "difficulty": "Anwendung",
+    "question": "Am Lastwagen sollen anstelle von Metallketten textile Traktionshilfen verwendet werden. Unter welcher Voraussetzung können sie ein signalisiertes Kettenobligatorium erfüllen?",
+    "options": [
+      "Wenn der Verkäufer sie allgemein für Schnee empfiehlt.",
+      "Wenn die entsprechende Vorrichtung aus anderem Material vom ASTRA bewilligt ist.",
+      "Wenn der Fahrer sie auf derselben Strecke schon einmal verwendet hat."
+    ],
+    "correct_index": 1,
+    "explanation": "Die SSV lässt solche bewilligten gleichartigen Vorrichtungen zu.",
+    "option_explanations": [
+      "Eine Verkaufsempfehlung ersetzt die Bewilligung nicht.",
+      "Die SSV lässt solche bewilligten gleichartigen Vorrichtungen zu.",
+      "Die bisherige Nutzung weist keine Bewilligung nach."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S29"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-044",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Teilfahrverbote",
+    "type": "Verkehrssituation",
+    "difficulty": "Anwendung",
+    "question": "Für den Anhänger gilt ein signalisiertes allgemeines Anhängerverbot ohne Zusatztafel. Welche Bauart beziehungsweise Verwendung nennt diese Vorschrift ausdrücklich als Ausnahme?",
+    "options": [
+      "Landwirtschaftliche Anhänger.",
+      "Alle einachsigen gewerblichen Anhänger.",
+      "Alle leeren Sachentransportanhänger."
+    ],
+    "correct_index": 0,
+    "explanation": "Das allgemeine Verbot 2.09 nimmt landwirtschaftliche Anhänger aus.",
+    "option_explanations": [
+      "Das allgemeine Verbot 2.09 nimmt landwirtschaftliche Anhänger aus.",
+      "Die Zahl der Achsen begründet keine solche Ausnahme.",
+      "Eine Leerfahrt allein ist keine Ausnahme."
+    ],
+    "image_id": null,
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S19"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  },
+  {
+    "id": "C-VS-045",
+    "category": "C",
+    "objective_id": "VZV-AN11-II-2.13",
+    "topic": "Markierte Parkfelder",
+    "type": "Verkehrssituation",
+    "difficulty": "Prüfungstraining",
+    "question": "Sie suchen zum Parkieren einen Platz für den abgebildeten Solo-Lastwagen. Welche der freien Flächen ist nach ihrer Markierung geeignet?",
+    "options": [
+      "Feld B.",
+      "Die beiden Felder A zusammen.",
+      "Die markierte Fläche C für Gesellschaftswagen."
+    ],
+    "correct_index": 0,
+    "explanation": "B ist für die Abmessungen des Lastwagens ausgelegt. Er steht vollständig innerhalb des einzelnen Feldes.",
+    "option_explanations": [
+      "B ist für die Abmessungen des Lastwagens ausgelegt. Er steht vollständig innerhalb des einzelnen Feldes.",
+      "Zwei für Personenwagen dimensionierte Felder werden durch gemeinsame Nutzung nicht zum Lastwagenfeld.",
+      "Die ausdrückliche Reservierung schliesst den Lastwagen aus."
+    ],
+    "image_id": "c-vs-park",
+    "source_refs": [
+      "VS13-VZV",
+      "VS13-ASA",
+      "VS13-S79"
+    ],
+    "review_status": {
+      "editorial": "draft",
+      "language_de": "internal_checked",
+      "expert": "pending"
+    },
+    "version": 1
+  }
+]
