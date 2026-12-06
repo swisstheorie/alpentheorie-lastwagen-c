@@ -3,8 +3,8 @@
   "source_question_total": 600,
   "legacy_illustrated": 487,
   "photorealistic_target_minimum": 480,
-  "photorealistic_mapped": 400,
-  "missing_to_target": 80,
+  "photorealistic_mapped": 419,
+  "missing_to_target": 61,
   "by_category": [
     {
       "category": "arbeits-und-ruhezeit",
@@ -58,7 +58,7 @@
       "category": "stoerungssuche",
       "german_questions": 30,
       "legacy_illustrated": 24,
-      "photo_mapped": 22
+      "photo_mapped": 24
     },
     {
       "category": "fahrzeugwartung",
@@ -70,13 +70,13 @@
       "category": "aggregate-und-systeme",
       "german_questions": 79,
       "legacy_illustrated": 64,
-      "photo_mapped": 46
+      "photo_mapped": 52
     },
     {
       "category": "bremsanlagen",
       "german_questions": 75,
       "legacy_illustrated": 60,
-      "photo_mapped": 48
+      "photo_mapped": 51
     },
     {
       "category": "verkehrsregeln-und-signale",
@@ -88,7 +88,7 @@
       "category": "ladungssicherung",
       "german_questions": 61,
       "legacy_illustrated": 49,
-      "photo_mapped": 40
+      "photo_mapped": 48
     }
   ],
   "pending_groups": [
@@ -258,15 +258,6 @@
       ]
     },
     {
-      "category": "stoerungssuche",
-      "source_task": 9,
-      "original_image_id": "c-sto-005",
-      "question_ids": [
-        "C-STO-009",
-        "C-STO-010"
-      ]
-    },
-    {
       "category": "fahrzeugwartung",
       "source_task": 10,
       "original_image_id": "c-fzw-wiper",
@@ -297,26 +288,6 @@
     {
       "category": "aggregate-und-systeme",
       "source_task": 11,
-      "original_image_id": "c-ags-011",
-      "question_ids": [
-        "C-AGS-031",
-        "C-AGS-032",
-        "C-AGS-033"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
-      "original_image_id": "c-ags-012",
-      "question_ids": [
-        "C-AGS-034",
-        "C-AGS-035",
-        "C-AGS-036"
-      ]
-    },
-    {
-      "category": "aggregate-und-systeme",
-      "source_task": 11,
       "original_image_id": "c-ags-014",
       "question_ids": [
         "C-AGS-040",
@@ -342,16 +313,6 @@
         "C-AGS-052",
         "C-AGS-053",
         "C-AGS-054"
-      ]
-    },
-    {
-      "category": "bremsanlagen",
-      "source_task": 12,
-      "original_image_id": "c-bra-s05",
-      "question_ids": [
-        "C-BRA-013",
-        "C-BRA-014",
-        "C-BRA-015"
       ]
     },
     {
@@ -398,28 +359,6 @@
       "original_image_id": "c-vs-lieferweg",
       "question_ids": [
         "C-VS-035"
-      ]
-    },
-    {
-      "category": "ladungssicherung",
-      "source_task": 14,
-      "original_image_id": "ls14-09",
-      "question_ids": [
-        "C-LS14-033",
-        "C-LS14-034",
-        "C-LS14-035",
-        "C-LS14-036"
-      ]
-    },
-    {
-      "category": "ladungssicherung",
-      "source_task": 14,
-      "original_image_id": "ls14-12",
-      "question_ids": [
-        "C-LS14-045",
-        "C-LS14-046",
-        "C-LS14-047",
-        "C-LS14-048"
       ]
     },
     {

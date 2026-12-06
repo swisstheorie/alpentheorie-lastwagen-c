@@ -8128,5 +8128,265 @@
       }
     ],
     "sha256": "b07aa191b91d1f041c951a4101617cbf794fe92fd1cfe45358eebae3e891238c"
+  },
+  "at18-l14-ls14-09": {
+    "path": "questions/C/shared/images/at18-l14-ls14-09.webp",
+    "image_id": "at18-l14-ls14-09",
+    "question_ids": [
+      "C-LS14-033",
+      "C-LS14-034",
+      "C-LS14-035",
+      "C-LS14-036"
+    ],
+    "categories": [
+      "ladungssicherung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 36846,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei Zurrstränge als Aufnahmen mit gleicher Bezugsebene. Die Winkel sind die Werte des Aufgabenbeispiels.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2105f18cbebd6614aa35181c31805d3c3392a8934b831de1b356a52764b9ef69",
+      "batch": "648c48c5-7489-4429-9b45-25d60cf9f844",
+      "quadrant": 1,
+      "quadrants": [
+        1,
+        2
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "A",
+        "value": "30° zur Ladefläche"
+      },
+      {
+        "label": "B",
+        "value": "75° zur Ladefläche"
+      }
+    ],
+    "sha256": "b7808ae4fb4b2f6dccf50aa583d42ca710964180744eaf118231e1f331aafa42"
+  },
+  "at18-l14-ls14-12": {
+    "path": "questions/C/shared/images/at18-l14-ls14-12.webp",
+    "image_id": "at18-l14-ls14-12",
+    "question_ids": [
+      "C-LS14-045",
+      "C-LS14-046",
+      "C-LS14-047",
+      "C-LS14-048"
+    ],
+    "categories": [
+      "ladungssicherung"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 51606,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Zwei Teilbilder derselben Ladestelle. Nach dem Entfernen der hinteren Palette bleibt Abstand hinter Palette 1 bis zur hinteren Querabsperrung.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "2105f18cbebd6614aa35181c31805d3c3392a8934b831de1b356a52764b9ef69",
+      "batch": "648c48c5-7489-4429-9b45-25d60cf9f844",
+      "quadrant": 3,
+      "quadrants": [
+        3,
+        4
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Links",
+        "value": "Paletten 1 und 2"
+      },
+      {
+        "label": "Rechts",
+        "value": "Palette 1 nach der Teilentladung"
+      }
+    ],
+    "sha256": "2a3109e5c858055943ef514daf562dc4ca93bb5c8f3144b639f5636d1d5b3485"
+  },
+  "at18-l09-c-sto-005": {
+    "path": "questions/C/shared/images/at18-l09-c-sto-005.webp",
+    "image_id": "at18-l09-c-sto-005",
+    "question_ids": [
+      "C-STO-009",
+      "C-STO-010"
+    ],
+    "categories": [
+      "stoerungssuche"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 44006,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Gleiche Hinteransicht in zwei Zuständen. Achse waagrecht. Der Aufbau ist in II auf der linken Seite tiefer.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "96f7dbe5d1585ceb26b1709cc630429b8397f61bc3e091134693adad6a78cf6f",
+      "batch": "2c39e8ed-9c67-4ce0-90b4-ffec9befae9c",
+      "quadrant": 1,
+      "quadrants": [
+        1,
+        2
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "Rahmen waagrecht"
+      },
+      {
+        "label": "II",
+        "value": "Rahmen links tiefer"
+      }
+    ],
+    "sha256": "9ce677e0049a6256ecdc4046a25350a64ee09a42393b5340c1778bce61f1dac1"
+  },
+  "at18-l11-c-ags-012": {
+    "path": "questions/C/shared/images/at18-l11-c-ags-012.webp",
+    "image_id": "at18-l11-c-ags-012",
+    "question_ids": [
+      "C-AGS-034",
+      "C-AGS-035",
+      "C-AGS-036"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 51552,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Aussenverzahnte Stahlräder im direkten Eingriff des idealisierten Aufgabenbeispiels.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "96f7dbe5d1585ceb26b1709cc630429b8397f61bc3e091134693adad6a78cf6f",
+      "batch": "2c39e8ed-9c67-4ce0-90b4-ffec9befae9c",
+      "quadrant": 3
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "I",
+        "value": "Antrieb, 20 Zähne"
+      },
+      {
+        "label": "II",
+        "value": "Abtrieb, 60 Zähne"
+      }
+    ],
+    "sha256": "84e506a426a98a3e516d69ccc285a1b30eb97c13448821ec91e38764c5a42ff4"
+  },
+  "at18-l11-c-ags-011": {
+    "path": "questions/C/shared/images/at18-l11-c-ags-011.webp",
+    "image_id": "at18-l11-c-ags-011",
+    "question_ids": [
+      "C-AGS-031",
+      "C-AGS-032",
+      "C-AGS-033"
+    ],
+    "categories": [
+      "aggregate-und-systeme"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 56766,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Kraftweg · Hinterradantrieb. Foto mit separat gesetzten Werten aus dem unveränderten Aufgabenmaterial.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "96f7dbe5d1585ceb26b1709cc630429b8397f61bc3e091134693adad6a78cf6f",
+      "batch": "2c39e8ed-9c67-4ce0-90b4-ffec9befae9c",
+      "quadrant": 4
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "Vor dem Getriebe",
+        "value": "Motor → I → Schaltgetriebe"
+      },
+      {
+        "label": "Hinter dem Getriebe",
+        "value": "Schaltgetriebe → II → III"
+      },
+      {
+        "label": "Nach III",
+        "value": "je ein Abgang zu beiden Rädern"
+      }
+    ],
+    "sha256": "799713790e566743ac0c9602e47a1b84bf80f6d8f3da04ea290e3bd3f5ecc1d4"
+  },
+  "at18-l12-c-bra-s05": {
+    "path": "questions/C/shared/images/at18-l12-c-bra-s05.webp",
+    "image_id": "at18-l12-c-bra-s05",
+    "question_ids": [
+      "C-BRA-013",
+      "C-BRA-014",
+      "C-BRA-015"
+    ],
+    "categories": [
+      "bremsanlagen"
+    ],
+    "format": "WebP",
+    "width": 800,
+    "height": 600,
+    "bytes": 42140,
+    "quality": 83,
+    "rights": "Original KI-generiert für AlpenTheorie. Keine Drittanbieterfotos übernommen.",
+    "production_method": "OpenAI ImageGen, Foto mit präzisen Aufgabenbeschriftungen",
+    "production_instruction": "Die drei Stationen der Betriebsbremse separat fotografisch dargestellt.",
+    "generation_record": {
+      "kind": "AI-generated",
+      "original_sha256": "055d92dc029dd45e4b78d7dc26f92b9c7646c68918cd7987874d885178819e48",
+      "batch": "8f7b58d1-b4d2-40ef-8500-1e2ab38427cf",
+      "quadrant": 3,
+      "quadrants": [
+        1,
+        3,
+        4
+      ]
+    },
+    "technical_review_status": "internal_checked_expert_pending",
+    "technical_scope": "Die Fotoumgebung illustriert den Vorgang. Nur die beschrifteten Prüf- und Beispielwerte sind Aufgabendaten.",
+    "technical_annotations": [
+      {
+        "label": "1",
+        "value": "Druckluftvorrat"
+      },
+      {
+        "label": "2",
+        "value": "Fussbremsventil"
+      },
+      {
+        "label": "3",
+        "value": "Membranteil des Bremszylinders"
+      }
+    ],
+    "sha256": "482ccd0eece5a2fbaca44c2b39b8b921d9d54f0da02d029813b6a6b5cb6d223d"
   }
 }
